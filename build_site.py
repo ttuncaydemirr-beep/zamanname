@@ -21,7 +21,7 @@ KOK = "https://zamanname.com"
 ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı kimliği
 DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
-YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/"}
+YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}
 YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim]
     "tr": ["/gizlilik/", "/hakkimizda/", "/iletisim/"],
     "en": ["/en/privacy/", "/en/about/", "/en/contact/"],
