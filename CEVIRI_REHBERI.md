@@ -1,4 +1,4 @@
-# Çeviri rehberi: "Zamanın İzinde"
+# Çeviri rehberi: "Zamanname"
 
 Görevin, sana verilen hikâyeleri Türkçeden hedef dile çevirmek. Hedef dil İngilizce (en), Almanca (de) ya da Arapça (ar) olacak. Hikâyelerin olguları editörler tarafından doğrulandı. Görevin çevirmek; içerik eklemek, çıkarmak ya da "düzeltmek" değil.
 

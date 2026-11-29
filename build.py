@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zamanın İzinde: bölüm JSON dosyalarını, testleri ve çevirileri birleştirip index.html üretir; içerik denetimi yapar.
+"""Zamanname: bölüm JSON dosyalarını, testleri ve çevirileri birleştirip index.html üretir; içerik denetimi yapar.
 Kullanım: python3 build.py"""
 import json, re, pathlib
 
