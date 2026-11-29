@@ -171,6 +171,9 @@ footer .mail{user-select:all;color:var(--fg)}
 footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px}
 footer .legal a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 footer .legal a:hover{text-decoration-color:currentColor}
+footer .legal a.ig{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+footer .legal a.ig span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+[dir=rtl] footer .legal a.ig span{direction:ltr;unicode-bidi:isolate}
 .copy{background:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px;cursor:pointer;font-family:var(--f-label);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-left:8px}
 
 /* Araçlar */
