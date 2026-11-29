@@ -335,7 +335,7 @@ function relatedHtml(h){
 /* ---------- Reklam alanları (AdSense) ----------
    Kurallar: Atatürk hikâyelerinde, testte, ana sayfada ve ilk ekranda reklam yok; yapışkan/tam ekran reklam yok.
    client boşken hiçbir reklam alanı çıkmaz. Yerleşimi görmek için adrese ?reklam=onizle ekleyin. */
-const ADS={client:"",inArticle:"",sidebar:""};
+const ADS={client:"ca-pub-3269207938446570",inArticle:"2872456677",sidebar:"5554460339"};
 const AD_PREV=/[?&]reklam=onizle/.test(location.search);
 const AD_LBL={tr:"Reklam",en:"Advertisement",de:"Anzeige",ar:"إعلان"};
 const adOk=h=>(ADS.client||AD_PREV)&&h.kategori!=="ataturk"&&!ATA_EXTRA.has(h.id);
@@ -344,7 +344,7 @@ function adSlot(kind,slot){
   if(!ADS.client)return `<div class="ad-slot ad-${kind} ad-prev" aria-hidden="true">${lbl}<div class="ad-box">${kind==="in"?"336×280 / duyarlı":"300×600"}</div></div>`;
   return `<div class="ad-slot ad-${kind}">${lbl}<div class="ad-box"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="${ADS.client}" data-ad-slot="${slot}" data-ad-format="${kind==="in"?"fluid":"auto"}"${kind==="in"?' data-ad-layout="in-article"':""}></ins></div></div>`}
 function fillAds(){if(!ADS.client)return;
-  if(!window.__adsLoaded){window.__adsLoaded=1;const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADS.client;document.head.appendChild(sc)}
+  if(!window.__adsLoaded&&!document.querySelector('script[src*="adsbygoogle.js"]')){window.__adsLoaded=1;const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADS.client;document.head.appendChild(sc)}
   document.querySelectorAll("#reader ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(el=>{if(el.offsetParent===null)return;try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
 /* ---------- Okuma ---------- */
 const paras=t=>String(t||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("");
