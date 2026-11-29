@@ -1,0 +1,478 @@
+
+(function(){
+/* Çalışma kipleri:
+   - tek dosya (build.py → index.html): veri gömülü, adresler #h-<id>
+   - çok sayfalı site (build_site.py → dist/): window.__ZN ayarı; veri JSON dosyalarından fetch edilir, adresler /h/<id>/ ve /<dil>/h/<id>/
+   - derleme sırasında sayfa üretimi (window.__ZN_PRERENDER): veri gömülü, adresler gerçek; window.__ZN_API ile HTML parçaları alınır */
+const SITE = window.__ZN || null;
+const PRE = !!window.__ZN_PRERENDER;
+const PATHS = !!(SITE||PRE);
+let D = {kategoriler:[],hikayeler:[]}, CATS = [], ALL = [], byKey = {}, SUBS = {};
+function initData(d){
+  D=d; CATS=D.kategoriler.filter(c=>D.hikayeler.some(h=>h.kategori===c.key));               // [{key,ad,aciklama}]
+  ALL=D.hikayeler.slice().sort((a,b)=>a.yil-b.yil);
+  byKey=Object.fromEntries(CATS.map(c=>[c.key,c]));
+  SUBS={}; CATS.forEach(c=>(c.altBolumler||[]).forEach(a=>{SUBS[c.key+"/"+a.key]=Object.assign({ust:c.key},a)}));
+  CEV=D.ceviri||{}; TESTS=D.testler||{}; ATA_EXTRA=new Set(D.ataturkIlgili||[]);
+  ALL.forEach(h=>{h._tr={};FIELDS.forEach(f=>h._tr[f]=h[f]);h._lang="tr"});
+}
+const subOf = h=> h.altBolum ? SUBS[h.kategori+"/"+h.altBolum] : null;
+const catName = h=>{const k=h.altBolum?h.kategori+"/"+h.altBolum:h.kategori;const x=catT(k);return x?x[0]:(subOf(h)||byKey[h.kategori]||{ad:h.kategori}).ad};
+const catAd=(c,key)=>{const x=catT(key||c.key);return x?x[0]:c.ad};const catDesc=(c,key)=>{const x=catT(key||c.key);return x?x[1]:c.aciklama};
+const I18N={"tr": {"brandTag": "Tarih, hikâye gibi", "ata": "Atatürk", "rnd": "Rastgele hikâye", "heroH": "Tarihi <em>oradaymış</em> gibi oku.", "heroP": "Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.", "stStories": "hikâye", "stSections": "bölüm", "stYears": "yıllık yolculuk", "ribbon": "Zaman şeridi", "ribbonHint": "Bir yıla dokun, hikâyeyi aç", "searchPh": "Hikâye, kişi, yer ya da yıl ara", "searchAria": "Hikâyelerde ara", "chipsAria": "Bölüm seç", "sortAria": "Sıralama", "byCat": "Bölümlere göre", "byYear": "Yıllara göre", "all": "Tümü", "footer": "Zamanname · Hikâyeler güvenilir kaynaklara dayanır; anlatım için kurulan sahneler kurgusaldır.", "contact": "İletişim:", "copy": "Kopyala", "copied": "Kopyalandı", "toTop": "Sayfanın başına dön", "seen": "✓ Okundu", "read": "Hikâyeyi oku →", "min": "dk", "lifeAria": "Hayat çizelgesi", "also": "Sitede ayrıca", "special": "Özel bölüm", "nStories": "{n} hikâye", "sub": "Alt bölüm", "eraNote": "{n} hikâye, eskiden yeniye.", "emptySec": "Bu bölümde henüz hikâye yok.", "resTitle": "“{q}” için {n} hikâye", "clear": "Aramayı temizle", "noRes": "Bu aramayla eşleşen hikâye yok. Bir kişi adı (Barbaros), bir yer (Efes) ya da bir yıl (1453) deneyin.", "results": "{n} sonuç", "today": "Bugün tarihte", "upcoming": "Yaklaşan yıl dönümü · {d}", "resume": "Kaldığın yerden devam et", "readPct": "%{p} okundu", "journey": "Okuma yolculuğun", "nOfRead": "{n} / {N} hikâye okundu", "journeyY": "Okuduğun hikâyeler kartlarda işaretlenir.", "journeyN": "Bir hikâyeyi sonuna kadar okuduğunda burada işaretlenir.", "progressAria": "Okuma ilerlemesi", "sameSec": "Aynı bölüm", "sameEra": "Aynı dönem: {x}", "samePlace": "Aynı yer: {x}", "sameCountry": "Aynı ülke: {x}", "shared": "Ortak konu: {x}", "sameYear": "Aynı yıl", "yearsApart": "{n} yıl arayla", "similar": "Benzer konu", "related": "Bunu da okuyun", "back": "← Tüm hikâyeler", "fsDown": "Yazıyı küçült", "fsUp": "Yazıyı büyüt", "share": "Bağlantıyı kopyala", "linkCopied": "Bağlantı kopyalandı", "readMin": "{n} dk okuma", "chrono": "Kronoloji", "dyk": "Biliyor muydun?", "sources": "Kaynaklar", "prev": "← Önceki", "next": "Sonraki →", "kbd": "İpucu: ← ve → tuşlarıyla hikâyeler arasında geçebilir, Esc ile ana sayfaya dönebilirsin.", "quiz": "Kendini sına", "quizLead": "{n} soru. Cevabını seç; açıklama hemen altında çıkar.", "q": "SORU", "correct": "Doğru.", "correctIs": "Doğru cevap {x}.", "score": "{n} sorudan {r} doğru.", "bravo": "Tebrikler!", "retry": "Hikâyeye dönüp yeniden bakabilirsin.", "bc": "MÖ {y}", "trOnly": "", "trOnlyHome": "", "langAria": "Dil", "partial": "", "privacy": "Gizlilik", "about": "Hakkımızda", "contactPage": "İletişim", "legalAria": "Site bilgileri", "illus": "{x} için illüstrasyon"}, "en": {"brandTag": "History, told as stories", "ata": "Atatürk", "rnd": "Random story", "heroH": "Read history as if <em>you were there</em>.", "heroP": "From battlefields to laboratories, from thrones to stadiums: humanity's turning points, told through the eyes of the people who lived them.", "stStories": "stories", "stSections": "sections", "stYears": "years of history", "ribbon": "Timeline", "ribbonHint": "Tap a year to open its story", "searchPh": "Search stories, people, places or years", "searchAria": "Search the stories", "chipsAria": "Choose a section", "sortAria": "Sort", "byCat": "By section", "byYear": "By era", "all": "All", "footer": "Zamanname · The stories are based on reliable sources; the opening scenes are imagined for the telling.", "contact": "Contact:", "copy": "Copy", "copied": "Copied", "toTop": "Back to top", "seen": "✓ Read", "read": "Read the story →", "min": "min", "lifeAria": "Life timeline", "also": "Also on the site", "special": "Special section", "nStories": "{n} stories", "sub": "Subsection", "eraNote": "{n} stories, oldest first.", "emptySec": "No stories in this section yet.", "resTitle": "{n} stories for “{q}”", "clear": "Clear search", "noRes": "No stories match this search. Try a person (Barbaros), a place (Ephesus) or a year (1453).", "results": "{n} results", "today": "On this day", "upcoming": "Coming anniversary · {d}", "resume": "Continue where you left off", "readPct": "{p}% read", "journey": "Your reading journey", "nOfRead": "{n} / {N} stories read", "journeyY": "Stories you have read are marked on their cards.", "journeyN": "When you finish a story, it is marked here.", "progressAria": "Reading progress", "sameSec": "Same section", "sameEra": "Same era: {x}", "samePlace": "Same place: {x}", "sameCountry": "Same country: {x}", "shared": "Shared topic: {x}", "sameYear": "Same year", "yearsApart": "{n} years apart", "similar": "Similar topic", "related": "Read next", "back": "← All stories", "fsDown": "Smaller text", "fsUp": "Larger text", "share": "Copy link", "linkCopied": "Link copied", "readMin": "{n} min read", "chrono": "Timeline", "dyk": "Did you know?", "sources": "Sources", "prev": "← Previous", "next": "Next →", "kbd": "Tip: use ← and → to move between stories, and Esc to return home.", "quiz": "Test yourself", "quizLead": "{n} questions. Pick an answer; the explanation appears right below.", "q": "QUESTION", "correct": "Correct.", "correctIs": "The correct answer is {x}.", "score": "{r} of {n} correct.", "bravo": "Well done!", "retry": "You can look back at the story and try again.", "bc": "{y} BC", "trOnly": "This story is currently available in Turkish only.", "trOnlyHome": "The interface is in English; the stories themselves are currently in Turkish.", "langAria": "Language", "partial": "{n} of {N} stories are available in English so far; the rest are shown in Turkish.", "nStories1": "1 story", "resTitle1": "1 story for “{q}”", "results1": "1 result", "eraNote1": "1 story.", "privacy": "Privacy", "about": "About", "contactPage": "Contact", "legalAria": "Site information", "illus": "Illustration for {x}"}, "de": {"brandTag": "Geschichte, erzählt wie eine Geschichte", "ata": "Atatürk", "rnd": "Zufällige Geschichte", "heroH": "Lies Geschichte, als wärst du <em>dabei gewesen</em>.", "heroP": "Von Schlachtfeldern bis zu Laboren, von Thronen bis zu Stadien: die Wendepunkte der Menschheit, erzählt aus der Sicht derer, die sie erlebten.", "stStories": "Geschichten", "stSections": "Bereiche", "stYears": "Jahre Geschichte", "ribbon": "Zeitleiste", "ribbonHint": "Tippe auf ein Jahr, um die Geschichte zu öffnen", "searchPh": "Geschichten, Personen, Orte oder Jahre suchen", "searchAria": "In den Geschichten suchen", "chipsAria": "Bereich wählen", "sortAria": "Sortierung", "byCat": "Nach Bereichen", "byYear": "Nach Epochen", "all": "Alle", "footer": "Zamanname · Die Geschichten stützen sich auf verlässliche Quellen; die Eingangsszenen sind für die Erzählung erdacht.", "contact": "Kontakt:", "copy": "Kopieren", "copied": "Kopiert", "toTop": "Nach oben", "seen": "✓ Gelesen", "read": "Geschichte lesen →", "min": "Min.", "lifeAria": "Lebenszeitleiste", "also": "Außerdem auf der Seite", "special": "Sonderbereich", "nStories": "{n} Geschichten", "sub": "Unterbereich", "eraNote": "{n} Geschichten, die ältesten zuerst.", "emptySec": "In diesem Bereich gibt es noch keine Geschichten.", "resTitle": "{n} Geschichten zu „{q}“", "clear": "Suche löschen", "noRes": "Keine Geschichte passt zu dieser Suche. Versuche eine Person (Barbaros), einen Ort (Ephesos) oder ein Jahr (1453).", "results": "{n} Ergebnisse", "today": "Heute in der Geschichte", "upcoming": "Nächster Jahrestag · {d}", "resume": "Weiterlesen, wo du aufgehört hast", "readPct": "{p} % gelesen", "journey": "Deine Lesereise", "nOfRead": "{n} / {N} Geschichten gelesen", "journeyY": "Gelesene Geschichten werden auf ihren Karten markiert.", "journeyN": "Wenn du eine Geschichte zu Ende liest, wird sie hier markiert.", "progressAria": "Lesefortschritt", "sameSec": "Gleicher Bereich", "sameEra": "Gleiche Epoche: {x}", "samePlace": "Gleicher Ort: {x}", "sameCountry": "Gleiches Land: {x}", "shared": "Gemeinsames Thema: {x}", "sameYear": "Gleiches Jahr", "yearsApart": "{n} Jahre auseinander", "similar": "Ähnliches Thema", "related": "Lies auch", "back": "← Alle Geschichten", "fsDown": "Schrift verkleinern", "fsUp": "Schrift vergrößern", "share": "Link kopieren", "linkCopied": "Link kopiert", "readMin": "{n} Min. Lesezeit", "chrono": "Zeittafel", "dyk": "Wusstest du?", "sources": "Quellen", "prev": "← Zurück", "next": "Weiter →", "kbd": "Tipp: Mit ← und → wechselst du zwischen Geschichten, mit Esc kommst du zur Startseite.", "quiz": "Teste dich", "quizLead": "{n} Fragen. Wähle eine Antwort; die Erklärung erscheint direkt darunter.", "q": "FRAGE", "correct": "Richtig.", "correctIs": "Richtig ist {x}.", "score": "{r} von {n} richtig.", "bravo": "Glückwunsch!", "retry": "Du kannst in der Geschichte nachlesen und es noch einmal versuchen.", "bc": "{y} v. Chr.", "trOnly": "Diese Geschichte gibt es derzeit nur auf Türkisch.", "trOnlyHome": "Die Oberfläche ist auf Deutsch; die Geschichten selbst sind derzeit auf Türkisch.", "langAria": "Sprache", "partial": "{n} von {N} Geschichten gibt es bisher auf Deutsch; die übrigen werden auf Türkisch angezeigt.", "nStories1": "1 Geschichte", "resTitle1": "1 Geschichte zu „{q}“", "results1": "1 Ergebnis", "eraNote1": "1 Geschichte.", "privacy": "Datenschutz", "about": "Über uns", "contactPage": "Kontakt", "legalAria": "Informationen zur Website", "illus": "Illustration zu {x}"}, "ar": {"brandTag": "التاريخ كما تُروى الحكايات", "ata": "أتاتورك", "rnd": "حكاية عشوائية", "heroH": "اقرأ التاريخ كأنك <em>كنت هناك</em>.", "heroP": "من ساحات المعارك إلى المختبرات، ومن العروش إلى الملاعب: منعطفات البشرية كما رآها من عاشوها.", "stStories": "حكاية", "stSections": "قسمًا", "stYears": "عامًا من التاريخ", "ribbon": "الخط الزمني", "ribbonHint": "اضغط على سنة لتفتح حكايتها", "searchPh": "ابحث عن حكاية أو شخص أو مكان أو سنة", "searchAria": "البحث في الحكايات", "chipsAria": "اختر قسمًا", "sortAria": "الترتيب", "byCat": "حسب الأقسام", "byYear": "حسب العصور", "all": "الكل", "footer": "Zamanname · تستند الحكايات إلى مصادر موثوقة؛ أما المشاهد الافتتاحية فمتخيلة لأغراض السرد.", "contact": "للتواصل:", "copy": "نسخ", "copied": "تم النسخ", "toTop": "العودة إلى الأعلى", "seen": "✓ مقروءة", "read": "← اقرأ الحكاية", "min": "د", "lifeAria": "خط الحياة الزمني", "also": "أيضًا في الموقع", "special": "قسم خاص", "nStories": "{n} حكاية", "sub": "قسم فرعي", "eraNote": "{n} حكاية، من الأقدم إلى الأحدث.", "emptySec": "لا توجد حكايات في هذا القسم بعد.", "resTitle": "{n} حكاية عن «{q}»", "clear": "مسح البحث", "noRes": "لا توجد حكاية تطابق هذا البحث. جرّب اسم شخص (Barbaros) أو مكان (Efes) أو سنة (1453).", "results": "{n} نتيجة", "today": "في مثل هذا اليوم", "upcoming": "الذكرى القادمة · {d}", "resume": "تابع من حيث توقفت", "readPct": "قُرئ {p}%", "journey": "رحلتك في القراءة", "nOfRead": "قرأت {n} من {N} حكاية", "journeyY": "تُعلَّم الحكايات التي قرأتها على بطاقاتها.", "journeyN": "عندما تُنهي قراءة حكاية، تُعلَّم هنا.", "progressAria": "تقدّم القراءة", "sameSec": "القسم نفسه", "sameEra": "العصر نفسه: {x}", "samePlace": "المكان نفسه: {x}", "sameCountry": "البلد نفسه: {x}", "shared": "موضوع مشترك: {x}", "sameYear": "السنة نفسها", "yearsApart": "بفارق {n} عامًا", "similar": "موضوع مشابه", "related": "اقرأ أيضًا", "back": "جميع الحكايات →", "fsDown": "تصغير الخط", "fsUp": "تكبير الخط", "share": "نسخ الرابط", "linkCopied": "تم نسخ الرابط", "readMin": "{n} دقائق قراءة", "chrono": "التسلسل الزمني", "dyk": "هل تعلم؟", "sources": "المصادر", "prev": "السابق →", "next": "← التالي", "kbd": "تلميح: استخدم ← و → للتنقل بين الحكايات، وEsc للعودة إلى الصفحة الرئيسية.", "quiz": "اختبر نفسك", "quizLead": "{n} أسئلة. اختر إجابة؛ يظهر الشرح أسفلها مباشرة.", "q": "السؤال", "correct": "صحيح.", "correctIs": "الإجابة الصحيحة هي {x}.", "score": "{r} من {n} صحيحة.", "bravo": "أحسنت!", "retry": "يمكنك العودة إلى الحكاية والمحاولة مرة أخرى.", "bc": "{y} ق.م", "trOnly": "هذه الحكاية متاحة حاليًا باللغة التركية فقط.", "trOnlyHome": "الواجهة بالعربية؛ أما الحكايات نفسها فهي حاليًا باللغة التركية.", "langAria": "اللغة", "partial": "تتوفر حتى الآن {n} من {N} حكاية بالعربية، وتُعرض البقية بالتركية.", "privacy": "الخصوصية", "about": "من نحن", "contactPage": "اتصل بنا", "legalAria": "معلومات الموقع", "illus": "رسم توضيحي: {x}"}};
+const CAT_T={"en": {"ataturk": ["Atatürk", "From a childhood in Salonica to the Republic: the defining moments in the life of Mustafa Kemal Atatürk, based on documents."], "savaslar": ["Wars", "Battlefields that redrew the map; the decisions and people behind victory and defeat."], "savaslar/dunya-savaslari": ["World Wars", "1914–1918 and 1939–1945: turning points of the two wars that drew in every continent."], "liderler": ["Leaders", "People who shaped a nation's fate, and the turning points of their lives."], "buluslar": ["Great Discoveries", "How an idea, an experiment or an accident changed the world."], "antik": ["Ancient Civilizations", "Worlds buried in stone, clay and ash: from the first temples to imperial cities."], "gizemler": ["Mysteries of History", "Where legend and fact blur: what is known, what is debated and what was made up."], "kesifler": ["Explorations and Journeys", "Those who walked to the edge of the map: seas, deserts, ice and roads."], "gundelik": ["Everyday Life", "Ordinary days of ordinary people: what they ate, where they met, how they lived."], "felaketler": ["Great Disasters", "Destruction caused by nature and by people; the survivors and the lessons learned."], "spor": ["Sports", "Arenas, tracks and fields: moments sport wrote into history."]}, "de": {"ataturk": ["Atatürk", "Von einer Kindheit in Saloniki bis zur Republik: die entscheidenden Momente im Leben Mustafa Kemal Atatürks, gestützt auf Dokumente."], "savaslar": ["Kriege", "Schlachtfelder, die Landkarten veränderten; die Entscheidungen und Menschen hinter Sieg und Niederlage."], "savaslar/dunya-savaslari": ["Weltkriege", "1914–1918 und 1939–1945: Wendepunkte der beiden Kriege, die alle Kontinente erfassten."], "liderler": ["Führungspersönlichkeiten", "Menschen, die das Schicksal eines Volkes prägten, und die Wendepunkte ihres Lebens."], "buluslar": ["Große Entdeckungen", "Wie eine Idee, ein Experiment oder ein Zufall die Welt veränderte."], "antik": ["Antike Zivilisationen", "In Stein, Ton und Asche begrabene Welten: von den ersten Tempeln bis zu den Städten der Imperien."], "gizemler": ["Rätsel der Geschichte", "Wo Legende und Wirklichkeit verschwimmen: was bekannt, was umstritten und was erfunden ist."], "kesifler": ["Entdeckungen und Reisen", "Die bis an den Rand der Landkarte gingen: Meere, Wüsten, Eis und Straßen."], "gundelik": ["Alltagsleben", "Gewöhnliche Tage gewöhnlicher Menschen: was sie aßen, wo sie sich trafen, wie sie lebten."], "felaketler": ["Große Katastrophen", "Zerstörungen durch Natur und Mensch; die Überlebenden und die gezogenen Lehren."], "spor": ["Sport", "Arenen, Bahnen und Felder: Momente, die der Sport in die Geschichte schrieb."]}, "ar": {"ataturk": ["أتاتورك", "من طفولة في سالونيك إلى الجمهورية: اللحظات الحاسمة في حياة مصطفى كمال أتاتورك، استنادًا إلى الوثائق."], "savaslar": ["الحروب", "ميادين غيّرت الخرائط؛ والقرارات والناس وراء النصر والهزيمة."], "savaslar/dunya-savaslari": ["الحربان العالميتان", "1914–1918 و1939–1945: منعطفات الحربين اللتين شملتا القارات كلها."], "liderler": ["القادة", "أشخاص رسموا مصير شعوبهم، ولحظات التحول في حياتهم."], "buluslar": ["الاكتشافات الكبرى", "كيف غيّرت فكرة أو تجربة أو مصادفة العالم."], "antik": ["الحضارات القديمة", "عوالم مدفونة في الحجر والطين والرماد: من المعابد الأولى إلى مدن الإمبراطوريات."], "gizemler": ["ألغاز التاريخ", "حيث تختلط الأسطورة بالحقيقة: ما هو معروف، وما هو موضع جدل، وما هو مختلق."], "kesifler": ["الاستكشافات والرحلات", "من ساروا إلى حافة الخريطة: بحار وصحارى وجليد وطرق."], "gundelik": ["الحياة اليومية", "أيام عادية لأناس عاديين: ماذا أكلوا، وأين التقوا، وكيف عاشوا."], "felaketler": ["الكوارث الكبرى", "دمار سببته الطبيعة والبشر؛ والناجون والدروس المستفادة."], "spor": ["الرياضة", "حلبات ومضامير وملاعب: لحظات كتبتها الرياضة في التاريخ."]}};
+const ERA_T={"en": {"Antik Çağ": "Antiquity", "Orta Çağ": "Middle Ages", "Yeni Çağ": "Early Modern Era", "Yakın Çağ": "Late Modern Era", "Çağdaş Dönem": "Contemporary Era"}, "de": {"Antik Çağ": "Antike", "Orta Çağ": "Mittelalter", "Yeni Çağ": "Frühe Neuzeit", "Yakın Çağ": "Moderne", "Çağdaş Dönem": "Zeitgeschichte"}, "ar": {"Antik Çağ": "العصور القديمة", "Orta Çağ": "العصور الوسطى", "Yeni Çağ": "العصر الحديث المبكر", "Yakın Çağ": "العصر الحديث", "Çağdaş Dönem": "العصر المعاصر"}};
+const LANGS={tr:"Türkçe",en:"English",de:"Deutsch",ar:"العربية"};
+const LOC={tr:"tr-TR",en:"en-GB",de:"de-DE",ar:"ar"};
+const LSL=(()=>{let v=null;try{v=JSON.parse(localStorage.getItem("zi-dil"))}catch(e){}return v&&LANGS[v]?v:null})();
+const SSL=(()=>{let v=null;try{v=sessionStorage.getItem("zi-dil-s")}catch(e){}return v&&LANGS[v]?v:null})();
+// Sitede dil adresten gelir; Türkçe adreste (çevirisi olmayan hikâye) seçili dil korunur ve not gösterilir.
+// Türkçe adreste başka dil yalnızca çevirisi olmayan hikâyede kullanılır (çevirisi varsa sayfa başındaki betik o dile yönlendirir).
+const trUi=()=>{const L=LSL||SSL;return L&&L!=="tr"&&/\/h\/[a-z0-9-]+\/?$/.test(location.pathname)&&!document.querySelector('link[rel=alternate][hreflang="'+L+'"]')?L:"tr"};
+let LANG=PRE?"tr":SITE?(SITE.dil!=="tr"?SITE.dil:trUi()):(LSL||(()=>{const n=(navigator.language||"tr").slice(0,2);return LANGS[n]?n:"tr"})());
+const t=(k,vars)=>{if(vars&&+vars.n===1&&I18N[LANG]&&I18N[LANG][k+"1"])k=k+"1";let x=(I18N[LANG]&&I18N[LANG][k]!=null?I18N[LANG][k]:I18N.tr[k])??k;if(vars)for(const v in vars)x=x.split("{"+v+"}").join(vars[v]);return x};
+const nf=n=>Number(n).toLocaleString(LOC[LANG]);
+const eraName=e=>(ERA_T[LANG]&&ERA_T[LANG][e])||e;
+const catT=(key)=>CAT_T[LANG]&&CAT_T[LANG][key];
+const LA=h=>{const l=(h&&h._lang)||"tr";return `lang="${l}" dir="${l==="ar"?"rtl":"ltr"}"`};
+let CEV={};
+const FIELDS=["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","dk"];
+function applyLoc(h){const c=LANG!=="tr"&&(CEV[LANG]||{})[h.id];FIELDS.forEach(f=>{h[f]=(c&&f in c&&c[f]!==""&&c[f]!==undefined)?c[f]:h._tr[f]});h._lang=c?LANG:"tr"}
+function localize(){ALL.forEach(applyLoc);for(const k in HAY)delete HAY[k]}
+function testsFor(h){const base=TESTS[h.id];if(!base)return null;const c=h._lang!=="tr"&&(CEV[LANG]||{})[h.id];if(c&&Array.isArray(c.test)&&c.test.length===base.length)return base.map((q,i)=>Object.assign({},q,c.test[i],{dogru:q.dogru}));return base}
+const coverage=()=>{const C=CEV[LANG]||{};return ALL.filter(h=>C[h.id]).length};
+let TESTS = {};
+let ATA_EXTRA = new Set();
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let SEEN=new Set(store.get("zi-okunan",[]));
+const markSeen=id=>{if(!SEEN.has(id)){SEEN.add(id);store.set("zi-okunan",[...SEEN])}};
+const mins=h=>h.dk!=null?h.dk:Math.max(2,Math.round((h.bolumler||[]).reduce((n,b)=>n+String(b.metin).split(/\s+/).length,0)/190));
+let Q="",ARA=null,ARA_P=null;
+function loadAra(){if(!SITE||ARA||ARA_P)return;const u=SITE.ara&&SITE.ara[LANG];if(!u)return;
+  ARA_P=fetch(u).then(r=>r.ok?r.json():null).then(j=>{if(!j){ARA_P=null;return}ARA=j;for(const k in HAY)delete HAY[k];if(Q.trim())renderShelves()}).catch(()=>{ARA_P=null})}
+const fold=t=>String(t||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
+const HAY={};const hay=h=>HAY[h.id]||(HAY[h.id]={head:fold([h.baslik,h.altBaslik,h.yer,h.yilEtiketi,yearTxt(h.yil),catName(h),h.donem].join(" ")),body:fold([h.ozet,ARA?"":(h.bolumler||[]).map(b=>b.baslik+" "+b.metin).join(" "),(h.kronoloji||[]).map(k=>k.tarih+" "+k.olay).join(" ")].join(" "))+(ARA?" "+(ARA[h.id]||""):"")});
+function hl(text){if(!Q)return esc(text);const terms=Q.split(/\s+/).filter(t=>t.length>1);let out=esc(text);if(!terms.length)return out;
+  const src=String(text);const f=fold(src);let marks=[];terms.forEach(t=>{const ft=fold(t);let i=f.indexOf(ft);while(i>=0){marks.push([i,i+ft.length]);i=f.indexOf(ft,i+ft.length)}});
+  if(!marks.length)return out;marks.sort((a,b)=>a[0]-b[0]);let res="",pos=0;for(const [a,b] of marks){if(a<pos)continue;res+=esc(src.slice(pos,a))+"<mark>"+esc(src.slice(a,b))+"</mark>";pos=b}return res+esc(src.slice(pos))}
+function search(q){const terms=fold(q).split(/\s+/).filter(Boolean);if(!terms.length)return [];
+  return ALL.map(h=>{const x=hay(h);let sc=0;for(const t of terms){const a=x.head.includes(t),b=x.body.includes(t);if(!a&&!b)return null;sc+=a?3:1}return {h,sc}}).filter(Boolean).sort((a,b)=>b.sc-a.sc||a.h.yil-b.h.yil).map(x=>x.h)}
+const toast=t=>{const el=$("#toast");el.textContent=t;el.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(()=>el.hidden=true,2200)};
+const inFilter = h=> state.cat==="hepsi" || h.kategori===state.cat || (h.kategori+"/"+(h.altBolum||""))===state.cat;
+const ERAS = ["Antik Çağ","Orta Çağ","Yeni Çağ","Yakın Çağ","Çağdaş Dönem"];
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const yearTxt = y=> y<0 ? t("bc",{y:-y}) : String(y);
+const cc = k=>`--cc:var(--c-${k})`;
+const LP = l=>l==="tr"?"/":"/"+l+"/";
+const hasTr = (h,l)=>l==="tr"||(h.diller?h.diller.includes(l):!!(CEV[l]&&CEV[l][h.id]));
+const hrefOf = (h,l)=>{l=l||LANG;return PATHS?(hasTr(h,l)?LP(l):"/")+"h/"+h.id+"/":"#h-"+h.id};
+const homeHref = l=>PATHS?LP(l||LANG):"#";
+const LEGAL={tr:["/gizlilik/","/hakkimizda/","/iletisim/"],en:["/en/privacy/","/en/about/","/en/contact/"],de:["/de/datenschutz/","/de/ueber-uns/","/de/kontakt/"],ar:["/ar/privacy/","/ar/about/","/ar/contact/"]};
+const homeTitle = ()=>"Zamanname · "+t("brandTag");
+// Sunucuda (derlemede) yazılmış HTML aynıysa yeniden çizme: data-ssr = içerik özeti
+const fnv = s=>{let x=2166136261;for(let i=0;i<s.length;i++){x^=s.charCodeAt(i);x=Math.imul(x,16777619)}return (x>>>0).toString(36)};
+function put(el,html){if(el.dataset.ssr){const same=el.dataset.ssr===fnv(html);delete el.dataset.ssr;if(same)return false}el.innerHTML=html;return true}
+
+/* ---------- Sahne illüstrasyonları ---------- */
+const PAL = {
+  savaslar:["#2a0f12","#9a4630","#5b2420","#3a1716","#160909","#f4b56a"],
+  liderler:["#2a0e27","#8e3f7e","#552250","#391536","#190a17","#f2d9b8"],
+  buluslar:["#06221f","#33887a","#1c4f47","#11342f","#061614","#eaf2c8"],
+  spor:["#0f2008","#5e8a2e","#33591b","#223d12","#0b1706","#f3f0c8"],
+  ataturk:["#2a0b0d","#a3302b","#5e1a1a","#3d1112","#160607","#ffe9c9"],
+  antik:["#2e1d0e","#c4945a","#8a6236","#5a3d20","#22150a","#fff1cf"],
+  gizemler:["#1b0f2e","#6a4a9a","#3d2868","#271a45","#0e0719","#efe3ff"],
+  kesifler:["#07200f","#3f8a56","#25563a","#173a28","#07130c","#f4efd2"],
+  gundelik:["#2a0f1a","#b0587a","#6e2e48","#46192d","#180810","#ffe0b8"],
+  felaketler:["#161412","#6b625a","#443e38","#2b2723","#0e0c0b","#ff9a5a"]
+};
+function rng(str){let h=1779033703;for(const ch of str){h=Math.imul(h^ch.charCodeAt(0),3432918353);h=h<<13|h>>>19}
+  return ()=>{h=Math.imul(h^h>>>16,2246822507);h=Math.imul(h^h>>>13,3266489909);h^=h>>>16;return (h>>>0)/4294967296}}
+function hill(r,base,amp,n,W){let pts=[];for(let i=0;i<=n;i++)pts.push([i*W/n, base-r()*amp]);
+  let d=`M0 450 L0 ${pts[0][1].toFixed(1)}`;for(let i=0;i<n;i++){const [x1,y1]=pts[i],[x2,y2]=pts[i+1];d+=` Q${x1.toFixed(1)} ${y1.toFixed(1)} ${((x1+x2)/2).toFixed(1)} ${((y1+y2)/2).toFixed(1)}`}
+  return d+` L800 ${pts[n][1].toFixed(1)} L800 450 Z`}
+function motif(t,ink,sun,r){
+  const I=ink;
+  switch(t){
+  case "savas":{let s="";for(let i=0;i<34;i++){const x=20+i*23+r()*8,h=60+r()*50;s+=`<line x1="${x}" y1="${372}" x2="${x+4}" y2="${372-h}" stroke="${I}" stroke-width="3"/>`;if(r()<.3)s+=`<path d="M${x+4} ${372-h} l26 7 -26 8z" fill="${I}"/>`}
+    return s+`<g transform="translate(400 170)" fill="${I}"><g transform="rotate(38)"><rect x="-6" y="-120" width="12" height="190" rx="3"/><rect x="-34" y="52" width="68" height="10" rx="4"/><rect x="-5" y="62" width="10" height="34"/><path d="M-6 -120 L0 -140 L6 -120z"/></g><g transform="rotate(-38)"><rect x="-6" y="-120" width="12" height="190" rx="3"/><rect x="-34" y="52" width="68" height="10" rx="4"/><rect x="-5" y="62" width="10" height="34"/><path d="M-6 -120 L0 -140 L6 -120z"/></g></g>`}
+  case "kale":{let s=`<g fill="${I}"><rect x="150" y="250" width="500" height="140"/>`;for(let x=150;x<650;x+=28)s+=`<rect x="${x}" y="236" width="16" height="16"/>`;
+    for(const tx of [130,370,610]){s+=`<rect x="${tx}" y="${tx===370?150:200}" width="${tx===370?60:60}" height="${tx===370?240:190}"/>`;for(let k=0;k<4;k++)s+=`<rect x="${tx+k*16}" y="${(tx===370?150:200)-14}" width="10" height="14"/>`}
+    s+=`<path d="M375 150 L400 100 L425 150z"/></g><path d="M375 390 L375 330 Q400 300 425 330 L425 390z" fill="${sun}" opacity=".35"/>`;
+    for(let i=0;i<6;i++)s+=`<rect x="${170+i*80}" y="290" width="8" height="18" fill="${sun}" opacity=".5"/>`;return s}
+  case "deniz":{let s="";for(let i=0;i<7;i++){let y=330+i*18,d=`M0 ${y}`;for(let x=0;x<=800;x+=40)d+=` q20 ${-6-r()*4} 40 0`;s+=`<path d="${d}" stroke="${sun}" stroke-opacity="${.15+i*.06}" fill="none" stroke-width="2"/>`}
+    return s+`<g fill="${I}"><path d="M250 300 L560 300 L520 345 L290 345z"/><rect x="398" y="120" width="6" height="182"/><rect x="318" y="160" width="5" height="142"/><rect x="478" y="160" width="5" height="142"/><path d="M404 130 Q470 190 404 270z"/><path d="M323 170 Q370 215 323 270z"/><path d="M483 170 Q530 215 483 270z"/><path d="M398 120 l30 8 -30 8z"/></g>`}
+  case "tac":{let s="";for(let i=0;i<18;i++){const a=-Math.PI+i*Math.PI/17;s+=`<line x1="400" y1="250" x2="${400+Math.cos(a)*300}" y2="${250+Math.sin(a)*300}" stroke="${sun}" stroke-opacity=".18" stroke-width="2"/>`}
+    return s+`<g fill="${I}"><path d="M270 300 L250 160 L320 220 L360 130 L400 200 L440 130 L480 220 L550 160 L530 300z"/><rect x="262" y="300" width="276" height="34" rx="4"/></g>`+[250,360,440,550].map(x=>`<circle cx="${x}" cy="${x===250||x===550?150:120}" r="11" fill="${sun}"/>`).join("")+`<circle cx="400" cy="190" r="13" fill="${sun}"/>`+[300,350,400,450,500].map(x=>`<circle cx="${x}" cy="317" r="6" fill="${sun}" opacity=".8"/>`).join("")}
+  case "kitap":{let s=`<g fill="${I}"><path d="M400 330 Q300 290 180 310 L180 180 Q300 160 400 205z"/><path d="M400 330 Q500 290 620 310 L620 180 Q500 160 400 205z"/></g>`;
+    for(let i=0;i<6;i++){s+=`<path d="M210 ${205+i*17} Q300 ${190+i*17} 380 ${222+i*17}" stroke="${sun}" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 ${205+i*17} Q500 ${190+i*17} 420 ${222+i*17}" stroke="${sun}" stroke-opacity=".5" fill="none" stroke-width="2"/>`}
+    for(let i=0;i<14;i++)s+=`<circle cx="${300+r()*200}" cy="${70+r()*110}" r="${1+r()*2.5}" fill="${sun}"/>`;return s}
+  case "bilim":{let teeth="";for(let i=0;i<12;i++){const a=i*Math.PI/6;teeth+=`<rect x="-11" y="-92" width="22" height="26" rx="3" transform="rotate(${a*180/Math.PI})"/>`}
+    return `<ellipse cx="400" cy="210" rx="280" ry="70" fill="none" stroke="${sun}" stroke-opacity=".35" stroke-width="2" transform="rotate(-14 400 210)"/><g fill="${I}" transform="translate(300 230)">${teeth}<circle r="72"/></g><circle cx="300" cy="230" r="24" fill="${sun}" opacity=".7"/>
+      <g fill="${I}"><path d="M500 130 L540 130 L540 210 L600 330 Q605 345 590 345 L450 345 Q435 345 440 330 L500 210z"/></g><path d="M470 290 L570 290 L590 330 Q592 338 584 338 L456 338 Q448 338 450 330z" fill="${sun}" opacity=".55"/><circle cx="${660}" cy="130" r="9" fill="${sun}"/>`}
+  case "gokyuzu":{let s="";for(let i=0;i<70;i++)s+=`<circle cx="${r()*800}" cy="${r()*300}" r="${r()*1.8+.3}" fill="#fff" opacity="${.3+r()*.7}"/>`;
+    return s+`<circle cx="560" cy="150" r="90" fill="${sun}" opacity=".92"/><circle cx="530" cy="130" r="14" fill="${I}" opacity=".18"/><circle cx="590" cy="185" r="20" fill="${I}" opacity=".15"/><circle cx="575" cy="115" r="8" fill="${I}" opacity=".18"/>
+      <g fill="${I}" transform="translate(250 230) rotate(30)"><path d="M0 -110 Q24 -70 22 20 L-22 20 Q-24 -70 0 -110z"/><path d="M-22 -10 L-46 40 L-22 30z"/><path d="M22 -10 L46 40 L22 30z"/></g><path d="M220 300 Q170 360 120 430" stroke="${sun}" stroke-opacity=".35" stroke-width="10" fill="none" stroke-linecap="round"/>`}
+  case "stadyum":{let s="";for(let i=0;i<5;i++)s+=`<path d="M${60+i*18} ${380-i*30} Q400 ${250-i*36} ${740-i*18} ${380-i*30}" stroke="${I}" stroke-width="18" fill="none"/>`;
+    for(const x of [120,680]){s+=`<rect x="${x-3}" y="90" width="6" height="200" fill="${I}"/><rect x="${x-26}" y="80" width="52" height="24" fill="${I}"/>`;for(let k=0;k<4;k++)s+=`<circle cx="${x-18+k*12}" cy="92" r="4" fill="${sun}"/>`}
+    s+=`<ellipse cx="400" cy="400" rx="300" ry="34" fill="${sun}" opacity=".18"/>`;return s}
+  case "kosu":{let s="";for(let i=0;i<6;i++)s+=`<path d="M-20 ${380+i*14} Q400 ${300+i*10} 820 ${380+i*14}" stroke="${sun}" stroke-opacity=".35" fill="none" stroke-width="2"/>`;
+    return s+`<g stroke="${I}" stroke-width="16" stroke-linecap="round" fill="none"><path d="M410 170 L380 260"/><path d="M380 260 L430 300 L420 350"/><path d="M380 260 L330 290 L300 270"/><path d="M405 190 L460 210 L480 180"/><path d="M405 190 L350 220 L330 250"/></g><circle cx="420" cy="140" r="22" fill="${I}"/>`}
+  case "dag":{return `<path d="M60 390 L300 110 L420 260 L520 160 L760 390z" fill="${I}"/><path d="M300 110 L345 162 L320 152 L300 172 L278 150 L262 156z" fill="${sun}" opacity=".85"/><path d="M520 160 L556 202 L536 196 L520 210 L504 194 L488 198z" fill="${sun}" opacity=".7"/><path d="M300 110 L300 70 L330 80 L300 90" fill="${sun}" stroke="${I}" stroke-width="3"/>`}
+  case "sehir":{let s=`<g fill="${I}">`;let x=20;while(x<780){const w=40+r()*70,h=50+r()*90;s+=`<rect x="${x}" y="${380-h}" width="${w}" height="${h}"/>`;if(r()<.45)s+=`<path d="M${x} ${380-h} Q${x+w/2} ${380-h-w*.9} ${x+w} ${380-h}z"/>`;if(r()<.35){s+=`<rect x="${x+w+4}" y="${380-h-90}" width="9" height="${h+90}"/><path d="M${x+w+4} ${380-h-90} l4.5 -22 4.5 22z"/>`}x+=w+12}
+    s+=`<path d="M300 380 L300 230 Q400 120 500 230 L500 380z"/><rect x="396" y="130" width="8" height="20"/><circle cx="400" cy="126" r="7"/></g>`;
+    for(let i=0;i<40;i++)s+=`<rect x="${30+r()*740}" y="${260+r()*110}" width="4" height="6" fill="${sun}" opacity=".6"/>`;return s}
+  case "piramit":{let s=`<path d="M220 384 L400 150 L580 384z" fill="${I}"/><path d="M400 150 L580 384 L470 384z" fill="${sun}" opacity=".18"/><path d="M560 384 L660 250 L760 384z" fill="${I}"/><path d="M60 384 L140 280 L220 384z" fill="${I}" opacity=".85"/>`;
+    for(let i=1;i<9;i++){const y=150+i*26,w=(y-150)*180/234;s+=`<line x1="${400-w}" y1="${y}" x2="${400+w}" y2="${y}" stroke="${sun}" stroke-opacity=".12" stroke-width="2"/>`}
+    s+=`<g fill="${I}"><path d="M300 384 q6 -30 20 -32 l40 0 q10 0 10 12 l0 20z"/><rect x="306" y="342" width="22" height="12" rx="6"/></g>`;return s}
+  case "sutun":{let s=`<g fill="${I}"><rect x="140" y="360" width="520" height="24"/><rect x="160" y="344" width="480" height="18"/>`;
+    const H=[190,230,0,210,150,240];[190,270,350,430,510,590].forEach((x,i)=>{const h=H[i];if(!h){s+=`<rect x="${x}" y="320" width="34" height="24"/>`;return}
+      s+=`<rect x="${x}" y="${344-h}" width="34" height="${h}"/><rect x="${x-8}" y="${344-h-14}" width="50" height="14"/>`;for(let k=1;k<4;k++)s+=`<rect x="${x+k*8.5-1}" y="${344-h+4}" width="2" height="${h-8}" fill="${sun}" opacity=".18"/>`});
+    s+=`<path d="M182 ${344-190-14} L560 ${344-240-14+10} L560 ${344-240-14} L182 ${344-190-14-12}z"/></g>`;
+    s+=`<g fill="${I}" transform="translate(680 360) rotate(-8)"><rect x="-20" y="-60" width="34" height="60"/></g>`;return s}
+  case "siper":{let s="";
+    for(const [x,a] of [[150,-62],[640,-118]])s+=`<path d="M${x} 384 L${x+Math.cos(a*Math.PI/180)*520} ${384+Math.sin(a*Math.PI/180)*520} L${x+Math.cos((a+7)*Math.PI/180)*520} ${384+Math.sin((a+7)*Math.PI/180)*520}z" fill="${sun}" opacity=".13"/>`;
+    s+=`<path d="M0 384 L0 330 Q120 312 240 332 T480 326 T800 334 L800 384z" fill="${I}"/>`;
+    for(let x=30;x<800;x+=95){const h=50+r()*20;s+=`<g stroke="${I}" stroke-width="5" stroke-linecap="round"><line x1="${x}" y1="${330}" x2="${x+6}" y2="${330-h}"/><line x1="${x-14}" y1="${330-h*.3}" x2="${x+24}" y2="${330-h*.75}"/></g>`}
+    let w="";for(let x=0;x<=800;x+=24)w+=`<circle cx="${x+12}" cy="${290+Math.sin(x/37)*6}" r="11" fill="none" stroke="${I}" stroke-width="2.5"/>`;s+=w;
+    for(let i=0;i<5;i++){const x=180+i*110+r()*30;s+=`<path d="M${x-22} 342 Q${x} 316 ${x+22} 342z" fill="${I}"/><rect x="${x-26}" y="340" width="52" height="5" rx="2" fill="${I}"/>`}
+    return s}
+  case "meclis":{let s=`<g fill="${I}"><rect x="210" y="240" width="380" height="144"/><path d="M196 242 L400 196 L604 242z"/><rect x="200" y="236" width="400" height="10"/><rect x="360" y="300" width="80" height="84"/></g>`;
+    for(let row=0;row<2;row++)for(let k=0;k<7;k++){const x=232+k*50;if(row===1&&k>=3&&k<=3)continue;s+=`<path d="M${x} ${row?318:262} l0 26 l22 0 l0 -26 q-11 -12 -22 0z" fill="${sun}" opacity="${.55-row*.1}"/>`}
+    s+=`<path d="M372 384 L372 330 Q400 304 428 330 L428 384z" fill="${sun}" opacity=".3"/>`;
+    s+=`<rect x="398" y="70" width="5" height="128" fill="${I}"/><g transform="translate(403 74)"><path d="M0 0 Q36 -8 72 4 T140 6 L140 86 Q104 78 72 90 T0 84z" fill="#d7262b"/><circle cx="46" cy="44" r="21" fill="#fff"/><circle cx="52" cy="44" r="16.5" fill="#d7262b"/><path d="M74 44 l15.5 -5 l-9.6 13.2 l0 -16.4 l9.6 13.2z" fill="#fff"/></g>`;
+    return s}
+  case "harita": default:{let s=`<rect x="140" y="80" width="520" height="300" fill="${sun}" opacity=".85" rx="4" transform="rotate(-3 400 230)"/>`;
+    let d="M190 330";for(let i=1;i<=6;i++)d+=` Q${190+i*70-35} ${330-r()*200} ${190+i*70} ${180+r()*150}`;
+    s+=`<path d="${d}" stroke="${I}" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/><path d="M200 150 q40 -30 90 -10 q30 30 -10 60 q-60 20 -80 -50z" fill="${I}" opacity=".35"/><path d="M450 260 q60 -40 120 0 q10 50 -60 60 q-70 0 -60 -60z" fill="${I}" opacity=".35"/>`;
+    s+=`<g transform="translate(590 150)" fill="${I}"><path d="M0 -50 L10 0 L0 50 L-10 0z"/><path d="M-50 0 L0 -10 L50 0 L0 10z" opacity=".7"/><circle r="5" fill="${sun}"/></g><circle cx="610" cy="330" r="10" fill="none" stroke="${I}" stroke-width="4"/><path d="M603 323 l14 14 m0 -14 l-14 14" stroke="${I}" stroke-width="4"/>`;return s}
+  }
+}
+const sceneCache={};let sceneN=0,SCN_P="u",NOSCENE=false;
+const sceneScope=p=>{SCN_P=p;sceneN=0};
+function scene(h){
+  if(NOSCENE)return "";
+  const ck=h.id+"|"+LANG+"|"+h.baslik;
+  if(sceneCache[ck])return sceneCache[ck].replace(/__U__/g,SCN_P+(++sceneN));
+  const [s1,s2,f1,f2,ink,sun]=PAL[h.kategori]||PAL.buluslar, r=rng(h.id), uid="__U__";
+  const sx=120+r()*560, sy=90+r()*90;
+  let stars="";if(h.sahne!=="gokyuzu")for(let i=0;i<24;i++)stars+=`<circle cx="${r()*800}" cy="${r()*170}" r="${r()*1.3+.2}" fill="#fff" opacity="${r()*.5}"/>`;
+  const svg=`<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(t("illus",{x:h.baslik}))}" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s1}"/><stop offset="1" stop-color="${s2}"/></linearGradient>
+  <radialGradient id="${uid}s"><stop offset="0" stop-color="${sun}" stop-opacity=".55"/><stop offset="1" stop-color="${sun}" stop-opacity="0"/></radialGradient></defs>
+  <rect width="800" height="450" fill="url(#${uid})"/>${stars}
+  <circle cx="${sx}" cy="${sy}" r="170" fill="url(#${uid}s)"/><circle cx="${sx}" cy="${sy}" r="${34+r()*16}" fill="${sun}" opacity=".9"/>
+  <path d="${hill(r,300,70,7,800)}" fill="${f1}"/><path d="${hill(r,360,50,9,800)}" fill="${f2}"/>
+  ${motif(h.sahne,ink,sun,r)}
+  <rect y="384" width="800" height="66" fill="${ink}"/>
+  <rect width="800" height="450" fill="url(#${uid})" opacity=".08"/></svg>`;
+  sceneCache[ck]=svg;return svg.replace(/__U__/g,SCN_P+(++sceneN));
+}
+
+/* ---------- Ana sayfa ---------- */
+let state={cat:"hepsi",mode:"bolum"};
+try{const s=JSON.parse(localStorage.getItem("zi-state")||"null");if(s)state=Object.assign(state,s)}catch(e){}
+function save(){try{localStorage.setItem("zi-state",JSON.stringify(state))}catch(e){}}
+
+function statsHtml(){
+  const span2 = ALL.length? (ALL[ALL.length-1].yil-ALL[0].yil) : 0;
+  return `<div><strong>${ALL.length}</strong><span>${t("stStories")}</span></div><div><strong>${CATS.length}</strong><span>${t("stSections")}</span></div><div><strong>${nf(span2)}</strong><span>${t("stYears")}</span></div>`;
+}
+function renderStats(){put($("#stats"),statsHtml())}
+function renderRibbon(){put($("#ribbon"),ribbonHtml())}
+function ribbonHtml(){
+  const STEP=104, W=Math.max(ALL.length*STEP+60,600);
+  let html=`<div class="ribbon-track" style="width:${W}px"><div class="ribbon-line"></div>`;
+  let lastEra=null;
+  ALL.forEach((h,i)=>{const x=50+i*STEP;
+    if(h.donem!==lastEra){html+=`<div class="era" style="left:${x-46}px">${esc(eraName(h.donem))}</div>`;lastEra=h.donem}
+    html+=`<a class="tick" href="${hrefOf(h)}" style="left:${x}px;${cc(h.kategori)};animation-delay:${i*40}ms"><span class="y">${yearTxt(h.yil)}</span><span class="t" ${LA(h)}>${esc(h.baslik)}</span><span class="d"></span></a>`});
+  return html+"</div>";
+}
+function chipsHtml(){
+  const all=[{key:"hepsi",ad:t("all")}];
+  CATS.forEach(c=>{all.push(c);(c.altBolumler||[]).forEach(a=>{const k=c.key+"/"+a.key;if(ALL.some(h=>h.kategori===c.key&&h.altBolum===a.key))all.push({key:k,ad:catAd(a,k),ust:c.key})})});
+  return all.map(c=>{const col=c.key==='hepsi'?'':cc(c.ust||c.key);return `<button class="chip${c.ust?' sub':''}" data-k="${c.key}" aria-pressed="${state.cat===c.key}" style="${col}">${c.key==='hepsi'?'':(c.ust?'<i class="ring"></i>':'<i></i>')}${esc(c.key==='hepsi'||c.ust?c.ad:catAd(c))}</button>`}).join("");
+}
+function renderChips(){
+  put($("#chips"),chipsHtml());
+  $("#chips").querySelectorAll("button").forEach(b=>b.onclick=()=>{state.cat=b.dataset.k;save();renderChips();renderShelves()});
+  $("#m-bolum").setAttribute("aria-pressed",state.mode==="bolum");$("#m-yil").setAttribute("aria-pressed",state.mode==="yil");
+}
+function card(h,i,noLead){
+  return `<a class="card${i===0&&!noLead?" lead":""}" href="${hrefOf(h)}" style="${cc(h.kategori)}"><div class="pic">${scene(h)}<span class="yr">${yearTxt(h.yil)}</span>${SEEN.has(h.id)?`<span class="seen">${t("seen")}</span>`:""}</div>
+  <div class="meta"><span class="label">${esc(catName(h))}</span><span class="label" ${LA(h)} title="${esc(h.yer)}">${hl(String(h.yer||"").split(",")[0])}</span></div>
+  <h3 ${LA(h)}>${hl(h.baslik)}</h3><p ${LA(h)}>${hl(h.ozet)}</p><span class="go">${t("read")} <span class="mins">· ${mins(h)} ${t("min")}</span></span></a>`;
+}
+function ataturkBand(){
+  const own=ALL.filter(h=>h.kategori==="ataturk");if(!own.length)return "";
+  const others=ALL.filter(h=>ATA_EXTRA.has(h.id)&&h.kategori!=="ataturk");
+  const pts=own.concat(others).sort((a,b)=>a.yil-b.yil);
+  const STEP=118,W=Math.max(760,pts.length*STEP+40);
+  const dots=pts.map((h,i)=>{const x=60+i*STEP,flip=i%2===1;
+    return `<a class="life-pt${h.kategori!=="ataturk"?" other":""}${flip?" up":""}" href="${hrefOf(h)}" style="left:${x.toFixed(0)}px" title="${esc(h.baslik)}"><span class="y">${esc(h.yil)}</span><span class="d"></span><span class="t" ${LA(h)}>${esc(h.baslik)}</span></a>`}).join("");
+  const c=byKey.ataturk;
+  return `<section class="feature" id="ataturk"><div class="feature-head"><span class="label">${t("special")} · ${t("nStories",{n:own.length})}</span><h2>${esc(catAd(c))}<small>1881 – 1938</small></h2><p>${esc(catDesc(c))}</p></div>
+    <div class="life" aria-label="${t("lifeAria")}"><div class="life-track" style="width:${W}px"><div class="life-line"></div>${dots}</div></div>
+    <div class="grid">${own.map((h,i)=>card(h,i)).join("")}</div>
+    ${others.length?`<div class="also"><span class="label">${t("also")}</span>${others.map(h=>`<a ${LA(h)} href="${hrefOf(h)}">${esc(h.baslik)} · ${yearTxt(h.yil)}</a>`).join("")}</div>`:""}</section>`;
+}
+function renderShelves(){
+  if(Q.trim()){
+    sceneScope("s");loadAra();
+    const r=search(Q);
+    $("#shelves").innerHTML=`<section class="shelf" style="--cc:var(--accent)"><div class="res-head"><h2>${esc(t("resTitle",{q:Q.trim(),n:r.length}))}</h2><button type="button" id="clr">${t("clear")}</button></div>${r.length?`<div class="grid">${r.map((h,i)=>card(h,i,true)).join("")}</div>`:`<p class="empty">${t("noRes")}</p>`}</section>`;
+    $("#clr").onclick=()=>{Q="";$("#q").value="";renderShelves();$("#q").focus()};
+    $("#sr-count").textContent=t("results",{n:r.length});
+    return;
+  }
+  put($("#shelves"),shelvesHtml());
+}
+function shelvesHtml(){
+  sceneScope("s");
+  const list=ALL.filter(inFilter);
+  const span=items=>`${yearTxt(items[0].yil)} – ${yearTxt(items[items.length-1].yil)}`;
+  let html="";
+  if(state.mode==="bolum"){
+    if(state.cat==="hepsi"||state.cat==="ataturk")html+=ataturkBand();
+    for(const c of CATS){if(c.key==="ataturk")continue;const all=list.filter(h=>h.kategori===c.key);if(!all.length)continue;
+      const main=all.filter(h=>!h.altBolum);
+      let sub="";
+      for(const a of (c.altBolumler||[])){const items=all.filter(h=>h.altBolum===a.key);if(!items.length)continue;
+        sub+=`<div class="subshelf" id="${a.key}"><div class="subshelf-head"><span class="label">${t("sub")} · ${t("nStories",{n:items.length})} · ${span(items)}</span><h3>${esc(catAd(a,c.key+"/"+a.key))}</h3><p>${esc(catDesc(a,c.key+"/"+a.key))}</p></div><div class="grid">${items.map((h,i)=>card(h,i)).join("")}</div></div>`}
+      const head = main.length ? `<span class="label">${t("nStories",{n:all.length})} · ${span(all)}</span>` : `<span class="label">${t("nStories",{n:all.length})}</span>`;
+      html+=`<section class="shelf" style="${cc(c.key)}"><div class="shelf-head">${head}<h2>${esc(catAd(c))}</h2><p>${esc(catDesc(c))}</p></div>${main.length?`<div class="grid">${main.map((h,i)=>card(h,i)).join("")}</div>`:""}${sub}</section>`}
+  }else{
+    for(const e of ERAS.concat([...new Set(list.map(h=>h.donem))].filter(x=>!ERAS.includes(x)))){const items=list.filter(h=>h.donem===e);if(!items.length)continue;
+      html+=`<section class="shelf" style="--cc:var(--accent)"><div class="shelf-head"><span class="label">${yearTxt(items[0].yil)} – ${yearTxt(items[items.length-1].yil)}</span><h2>${esc(eraName(e))}</h2><p>${t("eraNote",{n:items.length})}</p></div><div class="grid">${items.map((h,i)=>card(h,i)).join("")}</div></section>`}
+  }
+  return html||`<p style="padding:40px 0;color:var(--muted)">${t("emptySec")}</p>`;
+}
+const AYLAR=["ocak","şubat","mart","nisan","mayıs","haziran","temmuz","ağustos","eylül","ekim","kasım","aralık"];
+function datedEvents(){const out=[];const re=new RegExp("(\\d{1,2})\\s+("+AYLAR.join("|")+")(?:\\s+(\\d{3,4}))?","gi");
+  ALL.forEach(h=>{const seen=new Set();const add=(txt,idx)=>{let m;re.lastIndex=0;while((m=re.exec(txt))){const d=+m[1],mo=AYLAR.indexOf(m[2].toLocaleLowerCase("tr"));const y=m[3]?+m[3]:null;const key=d+"-"+mo;if(d<1||d>31||seen.has(key))continue;seen.add(key);out.push({h,d,mo,y,idx})}};
+    add((h._tr||h).yilEtiketi||"",-1);((h._tr||h).kronoloji||[]).forEach((k,i)=>add(k.tarih,i))});return out}
+let EVENTS=null;
+function renderBands(){
+  EVENTS=EVENTS||datedEvents();const now=new Date(),d=now.getDate(),mo=now.getMonth();
+  let today=EVENTS.filter(e=>e.d===d&&e.mo===mo),title=t("today");
+  if(!today.length){const dist=e=>{const t=new Date(now.getFullYear(),e.mo,e.d);let x=(t-now)/864e5;if(x<-0.5)x+=365;return x};const up=EVENTS.slice().sort((a,b)=>dist(a)-dist(b));if(up.length){const first=up[0];today=up.filter(e=>e.d===first.d&&e.mo===first.mo);title=t("upcoming",{d:new Date(2000,first.mo,first.d).toLocaleDateString(LOC[LANG],{day:"numeric",month:"long"})})}}
+  const byStory=[];today.forEach(e=>{if(!byStory.some(x=>x.h.id===e.h.id))byStory.push(e)});
+  let html="";
+  const last=store.get("zi-son",null);const lh=last&&ALL.find(h=>h.id===last.id);
+  if(lh&&!SEEN.has(lh.id)&&last.p>0.03)html+=`<div class="band" style="${cc(lh.kategori)}"><span class="label">${t("resume")}</span><a href="${hrefOf(lh)}"><h3 ${LA(lh)}>${esc(lh.baslik)}</h3></a><div class="meter" aria-label="${t("progressAria")}"><i style="width:${Math.round(last.p*100)}%"></i></div><span style="color:var(--muted);font-size:14px">${t("readPct",{p:Math.round(last.p*100)})} · ${esc(catName(lh))}</span></div>`;
+  if(byStory.length)html+=`<div class="band"><span class="label">${esc(title)}</span><ul>${byStory.slice(0,3).map(e=>`<li style="${cc(e.h.kategori)}"><a href="${hrefOf(e.h)}"><b>${e.y?e.y:yearTxt(e.h.yil)}</b><span ${LA(e.h)}>${esc(e.h.baslik)}</span><small ${LA(e.h)}>${esc(e.idx<0?e.h.ozet:((e.h.kronoloji||[])[e.idx]||{}).olay||"")}</small></a></li>`).join("")}</ul></div>`;
+  const n=SEEN.size;html+=`<div class="band"><span class="label">${t("journey")}</span><h3>${t("nOfRead",{n,N:ALL.length})}</h3><div class="meter"><i style="width:${(n/ALL.length*100).toFixed(1)}%"></i></div><span style="color:var(--muted);font-size:14px">${n?t("journeyY"):t("journeyN")}</span></div>`;
+  $("#bands").innerHTML=html;
+}
+
+
+/* ---------- Bunu da okuyun ---------- */
+const STOP=new Set(["Bir","Bu","Ve","İle","Için","İçin","Ama","Daha","Sonra","Önce","Olarak","Kadar","Gibi","Antik","Çağ","Orta","Yeni","Yakın","Büyük","Ilk","İlk"]);
+const STOPB=new Set("ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık birinci ikinci üçüncü yirmi otuz kırk elli altmış yetmiş seksen doksan yüzyıl savaş savaşı dünya avrupa asya afrika türkiye sultan sultanı imparator imparatorluk kral kraliçe deniz kent şehir halk tarih tarihi tarihin batı doğu kuzey güney gece gün yıl bugün hikâye hikaye".split(" "));
+const norm=w=>w.toLocaleLowerCase("tr").replace(/['’].*$/,"");
+const PLACE={},KEYS={};
+const COUNTRY=new Set(["türkiye","yunanistan","italya","fransa","ingiltere","mısır","çin","rusya","abd","almanya","ispanya","portekiz","irak","iran","hindistan","japonya","belçika","bosna-hersek","endonezya"]);
+function placeTokens(h){if(PLACE[h.id])return PLACE[h.id];const m=new Map();
+  String((h._tr||h).yer||"").split(/[,()/;]+/).map(x=>x.trim()).filter(x=>x.length>2).forEach(x=>{const k=norm(x);if(!/['’]dan|['’]den|['’]a$|['’]e$/.test(x))m.set(k,x)});return PLACE[h.id]=m}
+function keyTokens(h){if(KEYS[h.id])return KEYS[h.id];const m=new Map();
+  ((((h._tr||h).baslik||"")+" "+((h._tr||h).ozet||"")+" "+((h._tr||h).altBaslik||"")).match(/[A-ZÇĞİÖŞÜ][a-zçğıöşüâîû]{3,}/g)||[]).forEach(w=>{const b=w.replace(/(nın|nin|nun|nün|ın|in|un|ün|da|de|ta|te|dan|den|tan|ten|ya|ye|yı|yi|yu|yü|a|e|ı|i|u|ü)$/,"");const k=norm(b);if(!STOP.has(w)&&b.length>=4&&!STOPB.has(k)&&!STOPB.has(norm(w)))m.set(k,w)});return KEYS[h.id]=m}
+function related(h,n=3){
+  const scored=ALL.filter(o=>o.id!==h.id).map(o=>{
+    let sc=0,why=[];
+    if(o.kategori===h.kategori){ if((o.altBolum||"")===(h.altBolum||"")){sc+=4;why.push([4,t("sameSec")])} else {sc+=3;why.push([3,t("sameSec")])} }
+    if(o.donem===h.donem){sc+=2;why.push([2,t("sameEra",{x:eraName(o.donem)})])}
+    const pa=placeTokens(h),pb=placeTokens(o);let city=null,country=null;
+    for(const [t,orig] of pa)if(pb.has(t)){if(COUNTRY.has(t))country=country||orig;else{city=city||orig}}
+    if(city){sc+=3.5;why.push([3.5,t("samePlace",{x:city})])}else if(country){sc+=1.2;why.push([1.2,t("sameCountry",{x:country})])}
+    const ka=keyTokens(h),kb=keyTokens(o);let shared=[];for(const [t,orig] of ka)if(kb.has(t)&&!pa.has(t))shared.push(orig);
+    if(shared.length){const v=Math.min(6,shared.length*2.5);sc+=v;const T0=h._tr||h;const txt=(T0.baslik||"")+" "+(T0.ozet||"")+" "+(T0.altBaslik||"");let lab=shared.slice(0,2);
+      if(lab.length===2){const a=lab[0].replace(/['’].*/,""),b2=lab[1].replace(/['’].*/,"");if(new RegExp(a+"\\s+"+b2).test(txt))lab=[a+" "+b2];else if(new RegExp(b2+"\\s+"+a).test(txt))lab=[b2+" "+a]}
+      why.push([v,t("shared",{x:lab.join(", ")})])}
+    const dy=Math.abs(o.yil-h.yil);const v=2.5*Math.exp(-dy/120);sc+=v;if(dy<=60)why.push([v+.5,dy===0?t("sameYear"):t("yearsApart",{n:dy})]);
+    why.sort((a,b)=>b[0]-a[0]);return {o,sc,why:why[0]?why[0][1]:t("similar")}});
+  scored.sort((a,b)=>b.sc-a.sc);
+  const pick=[];const add=x=>{if(x&&!pick.includes(x))pick.push(x)};
+  add(scored[0]);
+  add(scored.find(x=>x.o.kategori!==h.kategori));
+  for(const x of scored){if(pick.length>=n)break;if(pick.filter(p=>p.o.kategori===x.o.kategori).length<2)add(x)}
+  return pick.slice(0,n);
+}
+function relatedHtml(h){
+  const r=related(h);if(!r.length)return "";
+  return `<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">${t("related")}</h2><div class="rel-grid">${r.map(({o,why})=>`<a class="rel" href="${hrefOf(o)}" style="${cc(o.kategori)}"><div class="rel-pic">${scene(o)}<span>${yearTxt(o.yil)}</span>${SEEN.has(o.id)?'<b class="seen">✓</b>':""}</div><div class="rel-body"><span class="label rel-cat">${esc(catName(o))}</span><h3 ${LA(o)}>${esc(o.baslik)}</h3><span class="rel-why">${esc(why)}</span></div></a>`).join("")}</div></section>`;
+}
+/* ---------- Reklam alanları (AdSense) ----------
+   Kurallar: Atatürk hikâyelerinde, testte, ana sayfada ve ilk ekranda reklam yok; yapışkan/tam ekran reklam yok.
+   client boşken hiçbir reklam alanı çıkmaz. Yerleşimi görmek için adrese ?reklam=onizle ekleyin. */
+const ADS={client:"",inArticle:"",sidebar:""};
+const AD_PREV=/[?&]reklam=onizle/.test(location.search);
+const AD_LBL={tr:"Reklam",en:"Advertisement",de:"Anzeige",ar:"إعلان"};
+const adOk=h=>(ADS.client||AD_PREV)&&h.kategori!=="ataturk"&&!ATA_EXTRA.has(h.id);
+function adSlot(kind,slot){
+  const lbl=`<span class="ad-lbl">${AD_LBL[LANG]||AD_LBL.tr}</span>`;
+  if(!ADS.client)return `<div class="ad-slot ad-${kind} ad-prev" aria-hidden="true">${lbl}<div class="ad-box">${kind==="in"?"336×280 / duyarlı":"300×600"}</div></div>`;
+  return `<div class="ad-slot ad-${kind}">${lbl}<div class="ad-box"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="${ADS.client}" data-ad-slot="${slot}" data-ad-format="${kind==="in"?"fluid":"auto"}"${kind==="in"?' data-ad-layout="in-article"':""}></ins></div></div>`}
+function fillAds(){if(!ADS.client)return;
+  if(!window.__adsLoaded){window.__adsLoaded=1;const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADS.client;document.head.appendChild(sc)}
+  document.querySelectorAll("#reader ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(el=>{if(el.offsetParent===null)return;try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
+/* ---------- Okuma ---------- */
+const paras=t=>String(t||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("");
+let io=null;
+const BODY=["bolumler","alinti","biliyorMuydun","kaynaklar"],LOADED={};
+// Sitede hikâye gövdesi (bölümler, alıntı, bilgiler, kaynaklar, test) dil başına ayrı dosyada
+async function loadBody(h){const l=h._lang,k=l+"/"+h.id;if(LOADED[k])return;const f=D.files&&D.files[l]&&D.files[l][h.id];if(!f)throw new Error("gövde yok: "+k);
+  const r=await fetch("/assets/data/"+l+"/"+h.id+"."+f+".json");if(!r.ok)throw new Error(r.status+" "+k);const b=await r.json();
+  if(l==="tr")BODY.forEach(x=>h._tr[x]=b[x]);else{const c=CEV[l]=CEV[l]||{};c[h.id]=c[h.id]||{};BODY.forEach(x=>c[h.id][x]=b[x])}
+  if(b.test&&!TESTS[h.id])TESTS[h.id]=b.test;LOADED[k]=1;applyLoc(h);delete HAY[h.id]}
+let NAV=0,HYD=false,WANT=null;   // WANT: açılmakta olan hikâye (gövdesi yüklenirken klavye doğru yere gitsin)
+function readerHtml(h,prev,next,ssr){
+  const c={ad:catName(h)};
+  sceneScope("r");
+  const secs=(h.bolumler||[]).map((b,k)=>{
+    let s=`<section class="fade${ssr?"":" pre"}"><h2><small>${String(k+1).padStart(2,"0")} / ${String(h.bolumler.length).padStart(2,"0")}</small>${esc(b.baslik)}</h2>${paras(b.metin)}</section>`;
+    if(k===1&&h.alinti&&h.alinti.metin)s+=`<blockquote class="fade${ssr?"":" pre"}"><p>${esc(h.alinti.metin)}</p><cite class="label">${esc(h.alinti.kaynak)}</cite></blockquote>`;
+    if(k===2&&h.bolumler.length>=5&&adOk(h))s+=adSlot("in",ADS.inArticle);
+    return s}).join("");
+  return `<div style="${cc(h.kategori)}">
+   <div class="reader-top"><a class="back" id="back" href="${homeHref()}">${t("back")}</a><div class="rtools"><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="share">${t("share")}</button></div></div>
+   <div class="r-hero">${scene(h)}<span class="big">${yearTxt(h.yil)}</span></div>
+   <div class="r-head">${LANG!=="tr"&&h._lang==="tr"?`<p class="trnote">${t("trOnly")}</p>`:""}<span class="label">${esc(c.ad)} · ${esc(eraName(h.donem))}</span><h1 ${LA(h)}>${esc(h.baslik)}</h1>${h.altBaslik?`<p class="sub" ${LA(h)}>${esc(h.altBaslik)}</p>`:""}
+     <div class="facts"><span class="label" ${LA(h)}>${esc(h.yilEtiketi||yearTxt(h.yil))}</span><span class="label" ${LA(h)}>${esc(h.yer)}</span><span class="label">${t("readMin",{n:mins(h)})}</span></div></div>
+   <div class="r-body"><article ${LA(h)}>${secs}</article>
+   <aside>
+     ${h.kronoloji&&h.kronoloji.length?`<div><h4 class="label">${t("chrono")}</h4><ol class="chrono" ${LA(h)}>${h.kronoloji.map(k=>`<li><b>${esc(k.tarih)}</b>${esc(k.olay)}</li>`).join("")}</ol></div>`:""}
+     ${h.biliyorMuydun&&h.biliyorMuydun.length?`<div class="dyk"><h4 class="label" style="color:var(--cc)">${t("dyk")}</h4><ul ${LA(h)}>${h.biliyorMuydun.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+     ${h.kaynaklar&&h.kaynaklar.length?`<div><h4 class="label">${t("sources")}</h4><ul class="src" ${LA(h)}>${h.kaynaklar.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+     ${adOk(h)?adSlot("side",ADS.sidebar):""}
+   </aside></div>
+   ${quizHtml(h)}
+   ${relatedHtml(h)}
+   <nav class="pager">${prev?`<a href="${hrefOf(prev)}"><span class="label">${t("prev")} · ${yearTxt(prev.yil)}</span><span ${LA(prev)}>${esc(prev.baslik)}</span></a>`:"<span></span>"}${next?`<a href="${hrefOf(next)}"><span class="label">${yearTxt(next.yil)} · ${t("next")}</span><span ${LA(next)}>${esc(next.baslik)}</span></a>`:"<span></span>"}</nav><p class="kbdhint">${t("kbd")}</p></div>`;
+}
+async function openStory(id){
+  const i=ALL.findIndex(h=>h.id===id); if(i<0){showHome();return}
+  const h=ALL[i], prev=ALL[i-1], next=ALL[i+1], my=++NAV;WANT=id;
+  if(SITE){try{await loadBody(h)}catch(e){if(my===NAV&&!HYD)location.href=hrefOf(h);return}if(my!==NAV)return}
+  const hyd=HYD;HYD=false;
+  put($("#reader"),readerHtml(h,prev,next,hyd));
+  $("#home").hidden=true;$("#reader").hidden=false;$("#progress").hidden=false;
+  $("#back").onclick=e=>{e.preventDefault();goHome()};
+  if(PATHS)document.title=h.baslik+" | Zamanname";
+  CUR=h;applyFs();
+  $("#fsDown").onclick=()=>{FS=Math.max(.85,+(FS-.1).toFixed(2));store.set("zi-fs",FS);applyFs()};
+  $("#fsUp").onclick=()=>{FS=Math.min(1.4,+(FS+.1).toFixed(2));store.set("zi-fs",FS);applyFs()};
+  $("#share").onclick=()=>{const u=PATHS?location.origin+hrefOf(h):location.href.split("#")[0]+"#h-"+h.id;const done=()=>toast(t("linkCopied"));try{navigator.clipboard.writeText(u).then(done,()=>toast(u))}catch(e){toast(u)}};
+  bindQuiz(h);
+  if(!hyd)window.scrollTo(0,0);
+  fillAds();
+  if(io)io.disconnect();
+  if("IntersectionObserver" in window){io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+    document.querySelectorAll("#reader .fade").forEach(el=>io.observe(el));}
+  else document.querySelectorAll("#reader .fade").forEach(el=>el.classList.remove("pre"));
+  setTimeout(()=>document.querySelectorAll("#reader .fade.pre").forEach((el,k)=>{if(k<1)el.classList.remove("pre")}),50);
+}
+function showHome(){ CUR=null;NAV++;WANT=null;$("#reader").hidden=true;$("#home").hidden=false;$("#progress").hidden=true;renderBands();renderShelves();if(PATHS)document.title=homeTitle(); }
+function goHome(){if(PATHS){if(location.pathname!==homeHref())history.pushState(null,"",homeHref());route()}else{history.pushState("",document.title,location.pathname+location.search);showHome()}window.scrollTo(0,0)}
+let CUR=null,FS=store.get("zi-fs",1);
+function applyFs(){const a=document.querySelector("#reader article");if(a)a.style.setProperty("--rs",FS)}
+/* ---------- Kendini sına ---------- */
+function quizHtml(h){const qs=testsFor(h);if(!qs||!qs.length)return "";
+  return `<section class="quiz" id="quiz"><h2>${t("quiz")}</h2><p class="lead">${t("quizLead",{n:qs.length})}</p><div ${LA(h)}>${qs.map((q,k)=>`<div class="q" data-k="${k}"><h3><small>${t("q")} ${k+1}</small>${esc(q.soru)}</h3><div class="opts">${q.secenekler.map((o,j)=>`<button type="button" class="opt" data-j="${j}"><b>${"ABCD"[j]}</b><span>${esc(o)}</span></button>`).join("")}</div><p class="why" hidden></p></div>`).join("")}</div><p class="score" id="score" aria-live="polite"></p></section>`}
+function bindQuiz(h){const qs=testsFor(h);if(!qs)return;let right=0,done=0;
+  document.querySelectorAll("#quiz .q").forEach(box=>{const q=qs[+box.dataset.k];box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const j=+b.dataset.j;
+    box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.dogru)x.classList.add("ok")});if(j!==q.dogru)b.classList.add("no");else right++;done++;
+    const w=box.querySelector(".why");w.hidden=false;w.innerHTML=`<strong>${j===q.dogru?t("correct"):t("correctIs",{x:"ABCD"[q.dogru]})}</strong> ${esc(q.aciklama||"")}`;
+    if(done===qs.length){$("#score").textContent=`${t("score",{n:qs.length,r:right})} ${right===qs.length?t("bravo"):t("retry")}`;markSeen(h.id)}})})}
+let LASTPATH=null;
+function route(){
+  if(!PATHS){const m=location.hash.match(/^#h-(.+)$/); if(m)openStory(m[1]); else showHome(); return}
+  const old=location.hash.match(/^#h-([a-z0-9-]+)$/);const oh=old&&ALL.find(x=>x.id===old[1]);
+  if(oh)history.replaceState(null,"",hrefOf(oh));                      // eski #h-<id> bağlantıları
+  const p=location.pathname;if(p===LASTPATH)return;LASTPATH=p;          // yalnızca #çapa değiştiyse bir şey yapma
+  const m=p.match(/\/h\/([a-z0-9-]+)\/?(?:index\.html)?$/);
+  if(m)openStory(m[1]); else showHome();
+}
+// Sitede sayfa içi geçiş: aynı dildeki ana sayfa/hikâye adresleri history.pushState ile açılır
+function parsePath(p){const m=p.match(/^\/(?:(en|de|ar)\/)?(?:h\/([a-z0-9-]+)\/?)?(?:index\.html)?$/);return m?{lang:m[1]||"tr",id:m[2]||null}:null}
+function canSpa(u){if(u.origin!==location.origin)return false;const r=parsePath(u.pathname);if(!r)return false;
+  if(r.id&&!ALL.some(x=>x.id===r.id))return false;
+  if(r.lang===LANG)return true;
+  if(r.lang==="tr"&&r.id){const h=ALL.find(x=>x.id===r.id);return !hasTr(h,LANG)}return false}
+function go(url){if(!PATHS){location.hash=url.replace(/^#/,"");return}const u=new URL(url,location.href);
+  if(!canSpa(u)){location.href=u.href;return}if(u.pathname!==location.pathname)history.pushState(null,"",u.pathname);route()}
+let _sv=0;
+window.addEventListener("scroll",()=>{const d=document.documentElement;$("#toTop").hidden=d.scrollTop<900;if($("#reader").hidden||!CUR)return;const p=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight);$("#progress").style.width=(p*100).toFixed(1)+"%";
+  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.92)markSeen(CUR.id);
+  const t=Date.now();if(t-_sv>800){_sv=t;store.set("zi-son",{id:CUR.id,p:+pr.toFixed(2)})}}},{passive:true});
+$("#toTop").onclick=()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+function bindUi(){
+$("#m-bolum").onclick=()=>{state.mode="bolum";save();renderChips();renderShelves()};
+$("#m-yil").onclick=()=>{state.mode="yil";save();renderChips();renderShelves()};
+$("#q").addEventListener("input",e=>{Q=e.target.value;renderShelves()});
+$("#q").addEventListener("focus",loadAra);
+$("#q").addEventListener("keydown",e=>{if(e.key==="Escape"){Q="";e.target.value="";renderShelves()}});
+$("#rnd").onclick=()=>{const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;go(hrefOf(list[Math.floor(Math.random()*list.length)]))};
+$("#go-ata").onclick=e=>{e.preventDefault();if(!$("#reader").hidden)goHome();Q="";$("#q").value="";if(state.cat!=="hepsi"&&state.cat!=="ataturk"){state.cat="hepsi";renderChips()}if(state.mode!=="bolum"){state.mode="bolum";renderChips()}renderShelves();setTimeout(()=>{const el=document.getElementById("ataturk");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},30)};
+document.addEventListener("keydown",e=>{const tag=(e.target.tagName||"").toLowerCase();if(tag==="input"||tag==="textarea"||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key==="/"&&$("#reader").hidden){e.preventDefault();$("#q").focus();return}
+  if($("#reader").hidden||!CUR)return;const i=ALL.findIndex(x=>x.id===(WANT||CUR.id));
+  if(e.key==="ArrowRight"&&ALL[i+1])go(hrefOf(ALL[i+1]));else if(e.key==="ArrowLeft"&&ALL[i-1])go(hrefOf(ALL[i-1]));else if(e.key==="Escape")goHome()});
+$("#lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?" selected":""}>${v}</option>`).join("");
+$("#lang").onchange=e=>{const L=e.target.value;store.set("zi-dil",L);try{sessionStorage.setItem("zi-dil-s",L)}catch(x){}
+  if(SITE){location.href=CUR?hrefOf(CUR,L):homeHref(L);return}
+  LANG=L;localize();applyLang();renderStats();renderRibbon();renderChips();renderBands();renderShelves();if(CUR){const y=scrollY;openStory(CUR.id);scrollTo(0,y)}};
+if(PATHS)window.addEventListener("popstate",route);else window.addEventListener("hashchange",route);
+if(SITE)document.addEventListener("click",e=>{if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  const a=e.target.closest&&e.target.closest("a[href]");if(!a||a.target||a.hasAttribute("download"))return;
+  const u=new URL(a.href,location.href);if(u.hash&&u.pathname===location.pathname)return;
+  if(!canSpa(u))return;e.preventDefault();
+  if(u.pathname===location.pathname){if(!CUR)window.scrollTo(0,0);return}
+  history.pushState(null,"",u.pathname);route()});
+}
+
+$("#copy").onclick=()=>{const m=$("#mail").textContent;const ok=()=>{$("#copy").textContent=t("copied")};
+  try{navigator.clipboard.writeText(m).then(ok,()=>{selectMail()})}catch(e){selectMail()}};
+function selectMail(){const r=document.createRange();r.selectNodeContents($("#mail"));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+
+
+function applyLang(){
+  const R=document.documentElement;R.lang=LANG;R.dir=LANG==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=t(el.dataset.i18n));
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>el.innerHTML=t(el.dataset.i18nHtml));
+  $("#q").placeholder=t("searchPh");$("#q").setAttribute("aria-label",t("searchAria"));
+  $("#chips").setAttribute("aria-label",t("chipsAria"));document.querySelector(".modes").setAttribute("aria-label",t("sortAria"));
+  $("#toTop").setAttribute("aria-label",t("toTop"));$("#rnd").setAttribute("aria-label",t("rnd"));$("#rnd").title=t("rnd");$("#lang").setAttribute("aria-label",t("langAria"));
+  const n=$("#trnote");n.textContent=homeNote();n.hidden=!n.textContent;
+  document.querySelectorAll("[data-legal]").forEach(a=>a.setAttribute("href",(LEGAL[LANG]||LEGAL.tr)[+a.dataset.legal]));
+  const lg=document.querySelector("footer .legal");if(lg)lg.setAttribute("aria-label",t("legalAria"));
+  if(PATHS){document.querySelector(".brand").setAttribute("href",homeHref());$("#go-ata").setAttribute("href",homeHref()+"#ataturk")}
+}
+function homeNote(){const cv=coverage();return LANG==="tr"?"":(cv>=ALL.length?"":(cv?t("partial",{n:cv,N:ALL.length}):t("trOnlyHome")))}
+async function boot(){
+  let d;
+  if(SITE){
+    const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(r.status+" "+u);return r.json()});
+    const [idx,ov]=await Promise.all([get(SITE.idx),LANG!=="tr"&&SITE.ov&&SITE.ov[LANG]?get(SITE.ov[LANG]):null]);
+    d=idx;d.ceviri={};if(ov)d.ceviri[LANG]=ov;d.testler={};
+  }else d=window.__DATA__||{kategoriler:[],hikayeler:[]};
+  initData(d);
+  HYD=!!$("#reader").dataset.ssr;
+  bindUi();
+  localize();applyLang();
+  renderStats();renderRibbon();renderChips();
+  if(!PRE)route();
+}
+boot();
+if(PRE)window.__ZN_API={
+  lang(l){LANG=l;localize();applyLang();return LANG},
+  t:(k,v)=>t(k,v),
+  home(){NOSCENE=true;const o={stats:statsHtml(),ribbon:ribbonHtml(),chips:chipsHtml(),shelves:shelvesHtml()};NOSCENE=false;const r={};for(const k in o)r[k]={html:o[k],h:fnv(o[k])};r.trnote=homeNote();return r},
+  story(id){const i=ALL.findIndex(h=>h.id===id),h=ALL[i];const html=readerHtml(h,ALL[i-1],ALL[i+1],true);return {html,h:fnv(html),baslik:h.baslik,ozet:h.ozet,lang:h._lang,cat:catName(h),era:eraName(h.donem),year:yearTxt(h.yil)}},
+  scene(o){sceneScope("og");return scene(typeof o==="string"?ALL.find(h=>h.id===o):o)},
+  dk(){const r={};ALL.forEach(h=>r[h.id]=mins(h));return r},
+  words(){const r={};ALL.forEach(h=>{const w=new Set(fold((h.bolumler||[]).map(b=>b.baslik+" "+b.metin).join(" ")).split(/\s+/).filter(Boolean));r[h.id]=[...w].join(" ")});return r},
+  ids(){return ALL.map(h=>h.id)}
+};
+})();
