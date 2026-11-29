@@ -115,7 +115,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* Okuma */
 .progress{position:fixed;left:0;top:0;height:3px;background:var(--accent);width:0;z-index:20;margin-top:env(safe-area-inset-top,0px)}
 .reader-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}
-.back{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;font-family:var(--f-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.back{display:inline-block;text-decoration:none;background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;font-family:var(--f-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
 .r-hero{position:relative;border-radius:3px;overflow:hidden;aspect-ratio:21/9;max-width:100%}
 .r-hero svg{display:block;width:100%;height:100%}
 .r-hero .big{position:absolute;right:20px;bottom:6px;font-family:var(--f-display);font-size:clamp(56px,12vw,150px);line-height:1;color:#fff8e8;opacity:.9;font-variant-numeric:tabular-nums;text-shadow:0 4px 30px rgba(0,0,0,.45)}
@@ -163,7 +163,7 @@ aside h4{margin:0 0 10px;color:var(--muted)}
 .rel-pic .seen{position:absolute;right:8px;top:8px}
 .rel-pic span{position:absolute;left:10px;bottom:6px;font-family:var(--f-display);font-size:24px;color:#fff8e8;text-shadow:0 2px 10px rgba(0,0,0,.5);font-variant-numeric:tabular-nums}
 .rel-body{display:flex;flex-direction:column;gap:6px;min-width:0}
-.rel-cat{color:var(--cc)}
+.rel-cat{color:var(--cc);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rel h3{font-size:21px;line-height:1.15}
 .rel-why{align-self:flex-start;font-family:var(--f-label);font-weight:500;font-size:12.5px;letter-spacing:.04em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);padding-block:28px 10px}
@@ -173,6 +173,9 @@ aside h4{margin:0 0 10px;color:var(--muted)}
 .pager span:last-child{font-family:var(--f-display);font-size:22px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding-block:26px 34px;display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;color:var(--muted);font-size:15px}
 footer .mail{user-select:all;color:var(--fg)}
+footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .legal a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+footer .legal a:hover{text-decoration-color:currentColor}
 .copy{background:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px;cursor:pointer;font-family:var(--f-label);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-left:8px}
 
 /* Araçlar */
@@ -285,6 +288,9 @@ article p{font-size:calc(18.5px * var(--rs))!important}
 @media (max-width:860px){ .feature-head{grid-template-columns:minmax(0,1fr)} }
 @media (max-width:520px){ .langsel select{width:74px;padding-inline:10px 22px;text-overflow:ellipsis} [dir="rtl"] .langsel select{padding-inline:10px 22px} header.top .brand{min-width:0} .tools{flex-wrap:nowrap;gap:6px} header.top{gap:10px} .tbtn .txt{display:none} .tbtn{padding:7px 11px} .brand b{font-size:22px} }
 @media (max-width:560px){ .search{flex-basis:100%;max-width:none} .search kbd{display:none} .kbdhint{display:none} }
+/* Dar telefonlarda başlıktaki "Zamanname" yazısı dil seçicinin altına girmesin */
+@media (max-width:420px){ header.top{gap:8px} .tools{gap:5px} .brand b{font-size:20px} .tbtn{padding:7px 9px} .langsel select{width:66px;padding-inline:9px 20px} [dir="rtl"] .langsel select{padding-inline:9px 20px} }
+@media (max-width:380px){ .brand b{font-size:18px} .langsel select{width:56px} }
 
 @media (max-width:860px){
   .rel-grid{grid-template-columns:1fr 1fr}
@@ -345,6 +351,7 @@ article p{font-size:calc(18.5px * var(--rs))!important}
 
   <footer>
     <span data-i18n="footer">Zamanname · Hikâyeler güvenilir kaynaklara dayanır; anlatım için kurulan sahneler kurgusaldır.</span>
+    <nav class="legal" aria-label="Site bilgileri"><a data-legal="0" href="/gizlilik/" data-i18n="privacy">Gizlilik</a><a data-legal="1" href="/hakkimizda/" data-i18n="about">Hakkımızda</a><a data-legal="2" href="/iletisim/" data-i18n="contactPage">İletişim</a></nav>
     <span><span data-i18n="contact">İletişim:</span> <span class="mail" id="mail">nilkaren.tuncay.demir@gmail.com</span><button class="copy" id="copy" data-i18n="copy">Kopyala</button></span>
   </footer>
 </div>
@@ -358,40 +365,58 @@ window.__DATA__ = /*DATA*/null;
 </script>
 <script>
 (function(){
-const D = window.__DATA__ || {kategoriler:[],hikayeler:[]};
-const CATS = D.kategoriler.filter(c=>D.hikayeler.some(h=>h.kategori===c.key));               // [{key,ad,aciklama}]
-const ALL = D.hikayeler.slice().sort((a,b)=>a.yil-b.yil);
-const byKey = Object.fromEntries(CATS.map(c=>[c.key,c]));
-const SUBS = {}; CATS.forEach(c=>(c.altBolumler||[]).forEach(a=>{SUBS[c.key+"/"+a.key]=Object.assign({ust:c.key},a)}));
+/* Çalışma kipleri:
+   - tek dosya (build.py → index.html): veri gömülü, adresler #h-<id>
+   - çok sayfalı site (build_site.py → dist/): window.__ZN ayarı; veri JSON dosyalarından fetch edilir, adresler /h/<id>/ ve /<dil>/h/<id>/
+   - derleme sırasında sayfa üretimi (window.__ZN_PRERENDER): veri gömülü, adresler gerçek; window.__ZN_API ile HTML parçaları alınır */
+const SITE = window.__ZN || null;
+const PRE = !!window.__ZN_PRERENDER;
+const PATHS = !!(SITE||PRE);
+let D = {kategoriler:[],hikayeler:[]}, CATS = [], ALL = [], byKey = {}, SUBS = {};
+function initData(d){
+  D=d; CATS=D.kategoriler.filter(c=>D.hikayeler.some(h=>h.kategori===c.key));               // [{key,ad,aciklama}]
+  ALL=D.hikayeler.slice().sort((a,b)=>a.yil-b.yil);
+  byKey=Object.fromEntries(CATS.map(c=>[c.key,c]));
+  SUBS={}; CATS.forEach(c=>(c.altBolumler||[]).forEach(a=>{SUBS[c.key+"/"+a.key]=Object.assign({ust:c.key},a)}));
+  CEV=D.ceviri||{}; TESTS=D.testler||{}; ATA_EXTRA=new Set(D.ataturkIlgili||[]);
+  ALL.forEach(h=>{h._tr={};FIELDS.forEach(f=>h._tr[f]=h[f]);h._lang="tr"});
+}
 const subOf = h=> h.altBolum ? SUBS[h.kategori+"/"+h.altBolum] : null;
 const catName = h=>{const k=h.altBolum?h.kategori+"/"+h.altBolum:h.kategori;const x=catT(k);return x?x[0]:(subOf(h)||byKey[h.kategori]||{ad:h.kategori}).ad};
 const catAd=(c,key)=>{const x=catT(key||c.key);return x?x[0]:c.ad};const catDesc=(c,key)=>{const x=catT(key||c.key);return x?x[1]:c.aciklama};
-const I18N={"tr": {"brandTag": "Tarih, hikâye gibi", "ata": "Atatürk", "rnd": "Rastgele hikâye", "heroH": "Tarihi <em>oradaymış</em> gibi oku.", "heroP": "Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.", "stStories": "hikâye", "stSections": "bölüm", "stYears": "yıllık yolculuk", "ribbon": "Zaman şeridi", "ribbonHint": "Bir yıla dokun, hikâyeyi aç", "searchPh": "Hikâye, kişi, yer ya da yıl ara", "searchAria": "Hikâyelerde ara", "chipsAria": "Bölüm seç", "sortAria": "Sıralama", "byCat": "Bölümlere göre", "byYear": "Yıllara göre", "all": "Tümü", "footer": "Zamanname · Hikâyeler güvenilir kaynaklara dayanır; anlatım için kurulan sahneler kurgusaldır.", "contact": "İletişim:", "copy": "Kopyala", "copied": "Kopyalandı", "toTop": "Sayfanın başına dön", "seen": "✓ Okundu", "read": "Hikâyeyi oku →", "min": "dk", "lifeAria": "Hayat çizelgesi", "also": "Sitede ayrıca", "special": "Özel bölüm", "nStories": "{n} hikâye", "sub": "Alt bölüm", "eraNote": "{n} hikâye, eskiden yeniye.", "emptySec": "Bu bölümde henüz hikâye yok.", "resTitle": "“{q}” için {n} hikâye", "clear": "Aramayı temizle", "noRes": "Bu aramayla eşleşen hikâye yok. Bir kişi adı (Barbaros), bir yer (Efes) ya da bir yıl (1453) deneyin.", "results": "{n} sonuç", "today": "Bugün tarihte", "upcoming": "Yaklaşan yıl dönümü · {d}", "resume": "Kaldığın yerden devam et", "readPct": "%{p} okundu", "journey": "Okuma yolculuğun", "nOfRead": "{n} / {N} hikâye okundu", "journeyY": "Okuduğun hikâyeler kartlarda işaretlenir.", "journeyN": "Bir hikâyeyi sonuna kadar okuduğunda burada işaretlenir.", "progressAria": "Okuma ilerlemesi", "sameSec": "Aynı bölüm", "sameEra": "Aynı dönem: {x}", "samePlace": "Aynı yer: {x}", "sameCountry": "Aynı ülke: {x}", "shared": "Ortak konu: {x}", "sameYear": "Aynı yıl", "yearsApart": "{n} yıl arayla", "similar": "Benzer konu", "related": "Bunu da okuyun", "back": "← Tüm hikâyeler", "fsDown": "Yazıyı küçült", "fsUp": "Yazıyı büyüt", "share": "Bağlantıyı kopyala", "linkCopied": "Bağlantı kopyalandı", "readMin": "{n} dk okuma", "chrono": "Kronoloji", "dyk": "Biliyor muydun?", "sources": "Kaynaklar", "prev": "← Önceki", "next": "Sonraki →", "kbd": "İpucu: ← ve → tuşlarıyla hikâyeler arasında geçebilir, Esc ile ana sayfaya dönebilirsin.", "quiz": "Kendini sına", "quizLead": "{n} soru. Cevabını seç; açıklama hemen altında çıkar.", "q": "SORU", "correct": "Doğru.", "correctIs": "Doğru cevap {x}.", "score": "{n} sorudan {r} doğru.", "bravo": "Tebrikler!", "retry": "Hikâyeye dönüp yeniden bakabilirsin.", "bc": "MÖ {y}", "trOnly": "", "trOnlyHome": "", "langAria": "Dil", "partial": ""}, "en": {"brandTag": "History, told as stories", "ata": "Atatürk", "rnd": "Random story", "heroH": "Read history as if <em>you were there</em>.", "heroP": "From battlefields to laboratories, from thrones to stadiums: humanity's turning points, told through the eyes of the people who lived them.", "stStories": "stories", "stSections": "sections", "stYears": "years of history", "ribbon": "Timeline", "ribbonHint": "Tap a year to open its story", "searchPh": "Search stories, people, places or years", "searchAria": "Search the stories", "chipsAria": "Choose a section", "sortAria": "Sort", "byCat": "By section", "byYear": "By era", "all": "All", "footer": "Zamanname · The stories are based on reliable sources; the opening scenes are imagined for the telling.", "contact": "Contact:", "copy": "Copy", "copied": "Copied", "toTop": "Back to top", "seen": "✓ Read", "read": "Read the story →", "min": "min", "lifeAria": "Life timeline", "also": "Also on the site", "special": "Special section", "nStories": "{n} stories", "sub": "Subsection", "eraNote": "{n} stories, oldest first.", "emptySec": "No stories in this section yet.", "resTitle": "{n} stories for “{q}”", "clear": "Clear search", "noRes": "No stories match this search. Try a person (Barbaros), a place (Ephesus) or a year (1453).", "results": "{n} results", "today": "On this day", "upcoming": "Coming anniversary · {d}", "resume": "Continue where you left off", "readPct": "{p}% read", "journey": "Your reading journey", "nOfRead": "{n} / {N} stories read", "journeyY": "Stories you have read are marked on their cards.", "journeyN": "When you finish a story, it is marked here.", "progressAria": "Reading progress", "sameSec": "Same section", "sameEra": "Same era: {x}", "samePlace": "Same place: {x}", "sameCountry": "Same country: {x}", "shared": "Shared topic: {x}", "sameYear": "Same year", "yearsApart": "{n} years apart", "similar": "Similar topic", "related": "Read next", "back": "← All stories", "fsDown": "Smaller text", "fsUp": "Larger text", "share": "Copy link", "linkCopied": "Link copied", "readMin": "{n} min read", "chrono": "Timeline", "dyk": "Did you know?", "sources": "Sources", "prev": "← Previous", "next": "Next →", "kbd": "Tip: use ← and → to move between stories, and Esc to return home.", "quiz": "Test yourself", "quizLead": "{n} questions. Pick an answer; the explanation appears right below.", "q": "QUESTION", "correct": "Correct.", "correctIs": "The correct answer is {x}.", "score": "{r} of {n} correct.", "bravo": "Well done!", "retry": "You can look back at the story and try again.", "bc": "{y} BC", "trOnly": "This story is currently available in Turkish only.", "trOnlyHome": "The interface is in English; the stories themselves are currently in Turkish.", "langAria": "Language", "partial": "{n} of {N} stories are available in English so far; the rest are shown in Turkish.", "nStories1": "1 story", "resTitle1": "1 story for “{q}”", "results1": "1 result", "eraNote1": "1 story."}, "de": {"brandTag": "Geschichte, erzählt wie eine Geschichte", "ata": "Atatürk", "rnd": "Zufällige Geschichte", "heroH": "Lies Geschichte, als wärst du <em>dabei gewesen</em>.", "heroP": "Von Schlachtfeldern bis zu Laboren, von Thronen bis zu Stadien: die Wendepunkte der Menschheit, erzählt aus der Sicht derer, die sie erlebten.", "stStories": "Geschichten", "stSections": "Bereiche", "stYears": "Jahre Geschichte", "ribbon": "Zeitleiste", "ribbonHint": "Tippe auf ein Jahr, um die Geschichte zu öffnen", "searchPh": "Geschichten, Personen, Orte oder Jahre suchen", "searchAria": "In den Geschichten suchen", "chipsAria": "Bereich wählen", "sortAria": "Sortierung", "byCat": "Nach Bereichen", "byYear": "Nach Epochen", "all": "Alle", "footer": "Zamanname · Die Geschichten stützen sich auf verlässliche Quellen; die Eingangsszenen sind für die Erzählung erdacht.", "contact": "Kontakt:", "copy": "Kopieren", "copied": "Kopiert", "toTop": "Nach oben", "seen": "✓ Gelesen", "read": "Geschichte lesen →", "min": "Min.", "lifeAria": "Lebenszeitleiste", "also": "Außerdem auf der Seite", "special": "Sonderbereich", "nStories": "{n} Geschichten", "sub": "Unterbereich", "eraNote": "{n} Geschichten, die ältesten zuerst.", "emptySec": "In diesem Bereich gibt es noch keine Geschichten.", "resTitle": "{n} Geschichten zu „{q}“", "clear": "Suche löschen", "noRes": "Keine Geschichte passt zu dieser Suche. Versuche eine Person (Barbaros), einen Ort (Ephesos) oder ein Jahr (1453).", "results": "{n} Ergebnisse", "today": "Heute in der Geschichte", "upcoming": "Nächster Jahrestag · {d}", "resume": "Weiterlesen, wo du aufgehört hast", "readPct": "{p} % gelesen", "journey": "Deine Lesereise", "nOfRead": "{n} / {N} Geschichten gelesen", "journeyY": "Gelesene Geschichten werden auf ihren Karten markiert.", "journeyN": "Wenn du eine Geschichte zu Ende liest, wird sie hier markiert.", "progressAria": "Lesefortschritt", "sameSec": "Gleicher Bereich", "sameEra": "Gleiche Epoche: {x}", "samePlace": "Gleicher Ort: {x}", "sameCountry": "Gleiches Land: {x}", "shared": "Gemeinsames Thema: {x}", "sameYear": "Gleiches Jahr", "yearsApart": "{n} Jahre auseinander", "similar": "Ähnliches Thema", "related": "Lies auch", "back": "← Alle Geschichten", "fsDown": "Schrift verkleinern", "fsUp": "Schrift vergrößern", "share": "Link kopieren", "linkCopied": "Link kopiert", "readMin": "{n} Min. Lesezeit", "chrono": "Zeittafel", "dyk": "Wusstest du?", "sources": "Quellen", "prev": "← Zurück", "next": "Weiter →", "kbd": "Tipp: Mit ← und → wechselst du zwischen Geschichten, mit Esc kommst du zur Startseite.", "quiz": "Teste dich", "quizLead": "{n} Fragen. Wähle eine Antwort; die Erklärung erscheint direkt darunter.", "q": "FRAGE", "correct": "Richtig.", "correctIs": "Richtig ist {x}.", "score": "{r} von {n} richtig.", "bravo": "Glückwunsch!", "retry": "Du kannst in der Geschichte nachlesen und es noch einmal versuchen.", "bc": "{y} v. Chr.", "trOnly": "Diese Geschichte gibt es derzeit nur auf Türkisch.", "trOnlyHome": "Die Oberfläche ist auf Deutsch; die Geschichten selbst sind derzeit auf Türkisch.", "langAria": "Sprache", "partial": "{n} von {N} Geschichten gibt es bisher auf Deutsch; die übrigen werden auf Türkisch angezeigt.", "nStories1": "1 Geschichte", "resTitle1": "1 Geschichte zu „{q}“", "results1": "1 Ergebnis", "eraNote1": "1 Geschichte."}, "ar": {"brandTag": "التاريخ كما تُروى الحكايات", "ata": "أتاتورك", "rnd": "حكاية عشوائية", "heroH": "اقرأ التاريخ كأنك <em>كنت هناك</em>.", "heroP": "من ساحات المعارك إلى المختبرات، ومن العروش إلى الملاعب: منعطفات البشرية كما رآها من عاشوها.", "stStories": "حكاية", "stSections": "قسمًا", "stYears": "عامًا من التاريخ", "ribbon": "الخط الزمني", "ribbonHint": "اضغط على سنة لتفتح حكايتها", "searchPh": "ابحث عن حكاية أو شخص أو مكان أو سنة", "searchAria": "البحث في الحكايات", "chipsAria": "اختر قسمًا", "sortAria": "الترتيب", "byCat": "حسب الأقسام", "byYear": "حسب العصور", "all": "الكل", "footer": "Zamanname · تستند الحكايات إلى مصادر موثوقة؛ أما المشاهد الافتتاحية فمتخيلة لأغراض السرد.", "contact": "للتواصل:", "copy": "نسخ", "copied": "تم النسخ", "toTop": "العودة إلى الأعلى", "seen": "✓ مقروءة", "read": "← اقرأ الحكاية", "min": "د", "lifeAria": "خط الحياة الزمني", "also": "أيضًا في الموقع", "special": "قسم خاص", "nStories": "{n} حكاية", "sub": "قسم فرعي", "eraNote": "{n} حكاية، من الأقدم إلى الأحدث.", "emptySec": "لا توجد حكايات في هذا القسم بعد.", "resTitle": "{n} حكاية عن «{q}»", "clear": "مسح البحث", "noRes": "لا توجد حكاية تطابق هذا البحث. جرّب اسم شخص (Barbaros) أو مكان (Efes) أو سنة (1453).", "results": "{n} نتيجة", "today": "في مثل هذا اليوم", "upcoming": "الذكرى القادمة · {d}", "resume": "تابع من حيث توقفت", "readPct": "قُرئ {p}%", "journey": "رحلتك في القراءة", "nOfRead": "قرأت {n} من {N} حكاية", "journeyY": "تُعلَّم الحكايات التي قرأتها على بطاقاتها.", "journeyN": "عندما تُنهي قراءة حكاية، تُعلَّم هنا.", "progressAria": "تقدّم القراءة", "sameSec": "القسم نفسه", "sameEra": "العصر نفسه: {x}", "samePlace": "المكان نفسه: {x}", "sameCountry": "البلد نفسه: {x}", "shared": "موضوع مشترك: {x}", "sameYear": "السنة نفسها", "yearsApart": "بفارق {n} عامًا", "similar": "موضوع مشابه", "related": "اقرأ أيضًا", "back": "جميع الحكايات →", "fsDown": "تصغير الخط", "fsUp": "تكبير الخط", "share": "نسخ الرابط", "linkCopied": "تم نسخ الرابط", "readMin": "{n} دقائق قراءة", "chrono": "التسلسل الزمني", "dyk": "هل تعلم؟", "sources": "المصادر", "prev": "السابق →", "next": "← التالي", "kbd": "تلميح: استخدم ← و → للتنقل بين الحكايات، وEsc للعودة إلى الصفحة الرئيسية.", "quiz": "اختبر نفسك", "quizLead": "{n} أسئلة. اختر إجابة؛ يظهر الشرح أسفلها مباشرة.", "q": "السؤال", "correct": "صحيح.", "correctIs": "الإجابة الصحيحة هي {x}.", "score": "{r} من {n} صحيحة.", "bravo": "أحسنت!", "retry": "يمكنك العودة إلى الحكاية والمحاولة مرة أخرى.", "bc": "{y} ق.م", "trOnly": "هذه الحكاية متاحة حاليًا باللغة التركية فقط.", "trOnlyHome": "الواجهة بالعربية؛ أما الحكايات نفسها فهي حاليًا باللغة التركية.", "langAria": "اللغة", "partial": "تتوفر حتى الآن {n} من {N} حكاية بالعربية، وتُعرض البقية بالتركية."}};
+const I18N={"tr": {"brandTag": "Tarih, hikâye gibi", "ata": "Atatürk", "rnd": "Rastgele hikâye", "heroH": "Tarihi <em>oradaymış</em> gibi oku.", "heroP": "Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.", "stStories": "hikâye", "stSections": "bölüm", "stYears": "yıllık yolculuk", "ribbon": "Zaman şeridi", "ribbonHint": "Bir yıla dokun, hikâyeyi aç", "searchPh": "Hikâye, kişi, yer ya da yıl ara", "searchAria": "Hikâyelerde ara", "chipsAria": "Bölüm seç", "sortAria": "Sıralama", "byCat": "Bölümlere göre", "byYear": "Yıllara göre", "all": "Tümü", "footer": "Zamanname · Hikâyeler güvenilir kaynaklara dayanır; anlatım için kurulan sahneler kurgusaldır.", "contact": "İletişim:", "copy": "Kopyala", "copied": "Kopyalandı", "toTop": "Sayfanın başına dön", "seen": "✓ Okundu", "read": "Hikâyeyi oku →", "min": "dk", "lifeAria": "Hayat çizelgesi", "also": "Sitede ayrıca", "special": "Özel bölüm", "nStories": "{n} hikâye", "sub": "Alt bölüm", "eraNote": "{n} hikâye, eskiden yeniye.", "emptySec": "Bu bölümde henüz hikâye yok.", "resTitle": "“{q}” için {n} hikâye", "clear": "Aramayı temizle", "noRes": "Bu aramayla eşleşen hikâye yok. Bir kişi adı (Barbaros), bir yer (Efes) ya da bir yıl (1453) deneyin.", "results": "{n} sonuç", "today": "Bugün tarihte", "upcoming": "Yaklaşan yıl dönümü · {d}", "resume": "Kaldığın yerden devam et", "readPct": "%{p} okundu", "journey": "Okuma yolculuğun", "nOfRead": "{n} / {N} hikâye okundu", "journeyY": "Okuduğun hikâyeler kartlarda işaretlenir.", "journeyN": "Bir hikâyeyi sonuna kadar okuduğunda burada işaretlenir.", "progressAria": "Okuma ilerlemesi", "sameSec": "Aynı bölüm", "sameEra": "Aynı dönem: {x}", "samePlace": "Aynı yer: {x}", "sameCountry": "Aynı ülke: {x}", "shared": "Ortak konu: {x}", "sameYear": "Aynı yıl", "yearsApart": "{n} yıl arayla", "similar": "Benzer konu", "related": "Bunu da okuyun", "back": "← Tüm hikâyeler", "fsDown": "Yazıyı küçült", "fsUp": "Yazıyı büyüt", "share": "Bağlantıyı kopyala", "linkCopied": "Bağlantı kopyalandı", "readMin": "{n} dk okuma", "chrono": "Kronoloji", "dyk": "Biliyor muydun?", "sources": "Kaynaklar", "prev": "← Önceki", "next": "Sonraki →", "kbd": "İpucu: ← ve → tuşlarıyla hikâyeler arasında geçebilir, Esc ile ana sayfaya dönebilirsin.", "quiz": "Kendini sına", "quizLead": "{n} soru. Cevabını seç; açıklama hemen altında çıkar.", "q": "SORU", "correct": "Doğru.", "correctIs": "Doğru cevap {x}.", "score": "{n} sorudan {r} doğru.", "bravo": "Tebrikler!", "retry": "Hikâyeye dönüp yeniden bakabilirsin.", "bc": "MÖ {y}", "trOnly": "", "trOnlyHome": "", "langAria": "Dil", "partial": "", "privacy": "Gizlilik", "about": "Hakkımızda", "contactPage": "İletişim", "legalAria": "Site bilgileri", "illus": "{x} için illüstrasyon"}, "en": {"brandTag": "History, told as stories", "ata": "Atatürk", "rnd": "Random story", "heroH": "Read history as if <em>you were there</em>.", "heroP": "From battlefields to laboratories, from thrones to stadiums: humanity's turning points, told through the eyes of the people who lived them.", "stStories": "stories", "stSections": "sections", "stYears": "years of history", "ribbon": "Timeline", "ribbonHint": "Tap a year to open its story", "searchPh": "Search stories, people, places or years", "searchAria": "Search the stories", "chipsAria": "Choose a section", "sortAria": "Sort", "byCat": "By section", "byYear": "By era", "all": "All", "footer": "Zamanname · The stories are based on reliable sources; the opening scenes are imagined for the telling.", "contact": "Contact:", "copy": "Copy", "copied": "Copied", "toTop": "Back to top", "seen": "✓ Read", "read": "Read the story →", "min": "min", "lifeAria": "Life timeline", "also": "Also on the site", "special": "Special section", "nStories": "{n} stories", "sub": "Subsection", "eraNote": "{n} stories, oldest first.", "emptySec": "No stories in this section yet.", "resTitle": "{n} stories for “{q}”", "clear": "Clear search", "noRes": "No stories match this search. Try a person (Barbaros), a place (Ephesus) or a year (1453).", "results": "{n} results", "today": "On this day", "upcoming": "Coming anniversary · {d}", "resume": "Continue where you left off", "readPct": "{p}% read", "journey": "Your reading journey", "nOfRead": "{n} / {N} stories read", "journeyY": "Stories you have read are marked on their cards.", "journeyN": "When you finish a story, it is marked here.", "progressAria": "Reading progress", "sameSec": "Same section", "sameEra": "Same era: {x}", "samePlace": "Same place: {x}", "sameCountry": "Same country: {x}", "shared": "Shared topic: {x}", "sameYear": "Same year", "yearsApart": "{n} years apart", "similar": "Similar topic", "related": "Read next", "back": "← All stories", "fsDown": "Smaller text", "fsUp": "Larger text", "share": "Copy link", "linkCopied": "Link copied", "readMin": "{n} min read", "chrono": "Timeline", "dyk": "Did you know?", "sources": "Sources", "prev": "← Previous", "next": "Next →", "kbd": "Tip: use ← and → to move between stories, and Esc to return home.", "quiz": "Test yourself", "quizLead": "{n} questions. Pick an answer; the explanation appears right below.", "q": "QUESTION", "correct": "Correct.", "correctIs": "The correct answer is {x}.", "score": "{r} of {n} correct.", "bravo": "Well done!", "retry": "You can look back at the story and try again.", "bc": "{y} BC", "trOnly": "This story is currently available in Turkish only.", "trOnlyHome": "The interface is in English; the stories themselves are currently in Turkish.", "langAria": "Language", "partial": "{n} of {N} stories are available in English so far; the rest are shown in Turkish.", "nStories1": "1 story", "resTitle1": "1 story for “{q}”", "results1": "1 result", "eraNote1": "1 story.", "privacy": "Privacy", "about": "About", "contactPage": "Contact", "legalAria": "Site information", "illus": "Illustration for {x}"}, "de": {"brandTag": "Geschichte, erzählt wie eine Geschichte", "ata": "Atatürk", "rnd": "Zufällige Geschichte", "heroH": "Lies Geschichte, als wärst du <em>dabei gewesen</em>.", "heroP": "Von Schlachtfeldern bis zu Laboren, von Thronen bis zu Stadien: die Wendepunkte der Menschheit, erzählt aus der Sicht derer, die sie erlebten.", "stStories": "Geschichten", "stSections": "Bereiche", "stYears": "Jahre Geschichte", "ribbon": "Zeitleiste", "ribbonHint": "Tippe auf ein Jahr, um die Geschichte zu öffnen", "searchPh": "Geschichten, Personen, Orte oder Jahre suchen", "searchAria": "In den Geschichten suchen", "chipsAria": "Bereich wählen", "sortAria": "Sortierung", "byCat": "Nach Bereichen", "byYear": "Nach Epochen", "all": "Alle", "footer": "Zamanname · Die Geschichten stützen sich auf verlässliche Quellen; die Eingangsszenen sind für die Erzählung erdacht.", "contact": "Kontakt:", "copy": "Kopieren", "copied": "Kopiert", "toTop": "Nach oben", "seen": "✓ Gelesen", "read": "Geschichte lesen →", "min": "Min.", "lifeAria": "Lebenszeitleiste", "also": "Außerdem auf der Seite", "special": "Sonderbereich", "nStories": "{n} Geschichten", "sub": "Unterbereich", "eraNote": "{n} Geschichten, die ältesten zuerst.", "emptySec": "In diesem Bereich gibt es noch keine Geschichten.", "resTitle": "{n} Geschichten zu „{q}“", "clear": "Suche löschen", "noRes": "Keine Geschichte passt zu dieser Suche. Versuche eine Person (Barbaros), einen Ort (Ephesos) oder ein Jahr (1453).", "results": "{n} Ergebnisse", "today": "Heute in der Geschichte", "upcoming": "Nächster Jahrestag · {d}", "resume": "Weiterlesen, wo du aufgehört hast", "readPct": "{p} % gelesen", "journey": "Deine Lesereise", "nOfRead": "{n} / {N} Geschichten gelesen", "journeyY": "Gelesene Geschichten werden auf ihren Karten markiert.", "journeyN": "Wenn du eine Geschichte zu Ende liest, wird sie hier markiert.", "progressAria": "Lesefortschritt", "sameSec": "Gleicher Bereich", "sameEra": "Gleiche Epoche: {x}", "samePlace": "Gleicher Ort: {x}", "sameCountry": "Gleiches Land: {x}", "shared": "Gemeinsames Thema: {x}", "sameYear": "Gleiches Jahr", "yearsApart": "{n} Jahre auseinander", "similar": "Ähnliches Thema", "related": "Lies auch", "back": "← Alle Geschichten", "fsDown": "Schrift verkleinern", "fsUp": "Schrift vergrößern", "share": "Link kopieren", "linkCopied": "Link kopiert", "readMin": "{n} Min. Lesezeit", "chrono": "Zeittafel", "dyk": "Wusstest du?", "sources": "Quellen", "prev": "← Zurück", "next": "Weiter →", "kbd": "Tipp: Mit ← und → wechselst du zwischen Geschichten, mit Esc kommst du zur Startseite.", "quiz": "Teste dich", "quizLead": "{n} Fragen. Wähle eine Antwort; die Erklärung erscheint direkt darunter.", "q": "FRAGE", "correct": "Richtig.", "correctIs": "Richtig ist {x}.", "score": "{r} von {n} richtig.", "bravo": "Glückwunsch!", "retry": "Du kannst in der Geschichte nachlesen und es noch einmal versuchen.", "bc": "{y} v. Chr.", "trOnly": "Diese Geschichte gibt es derzeit nur auf Türkisch.", "trOnlyHome": "Die Oberfläche ist auf Deutsch; die Geschichten selbst sind derzeit auf Türkisch.", "langAria": "Sprache", "partial": "{n} von {N} Geschichten gibt es bisher auf Deutsch; die übrigen werden auf Türkisch angezeigt.", "nStories1": "1 Geschichte", "resTitle1": "1 Geschichte zu „{q}“", "results1": "1 Ergebnis", "eraNote1": "1 Geschichte.", "privacy": "Datenschutz", "about": "Über uns", "contactPage": "Kontakt", "legalAria": "Informationen zur Website", "illus": "Illustration zu {x}"}, "ar": {"brandTag": "التاريخ كما تُروى الحكايات", "ata": "أتاتورك", "rnd": "حكاية عشوائية", "heroH": "اقرأ التاريخ كأنك <em>كنت هناك</em>.", "heroP": "من ساحات المعارك إلى المختبرات، ومن العروش إلى الملاعب: منعطفات البشرية كما رآها من عاشوها.", "stStories": "حكاية", "stSections": "قسمًا", "stYears": "عامًا من التاريخ", "ribbon": "الخط الزمني", "ribbonHint": "اضغط على سنة لتفتح حكايتها", "searchPh": "ابحث عن حكاية أو شخص أو مكان أو سنة", "searchAria": "البحث في الحكايات", "chipsAria": "اختر قسمًا", "sortAria": "الترتيب", "byCat": "حسب الأقسام", "byYear": "حسب العصور", "all": "الكل", "footer": "Zamanname · تستند الحكايات إلى مصادر موثوقة؛ أما المشاهد الافتتاحية فمتخيلة لأغراض السرد.", "contact": "للتواصل:", "copy": "نسخ", "copied": "تم النسخ", "toTop": "العودة إلى الأعلى", "seen": "✓ مقروءة", "read": "← اقرأ الحكاية", "min": "د", "lifeAria": "خط الحياة الزمني", "also": "أيضًا في الموقع", "special": "قسم خاص", "nStories": "{n} حكاية", "sub": "قسم فرعي", "eraNote": "{n} حكاية، من الأقدم إلى الأحدث.", "emptySec": "لا توجد حكايات في هذا القسم بعد.", "resTitle": "{n} حكاية عن «{q}»", "clear": "مسح البحث", "noRes": "لا توجد حكاية تطابق هذا البحث. جرّب اسم شخص (Barbaros) أو مكان (Efes) أو سنة (1453).", "results": "{n} نتيجة", "today": "في مثل هذا اليوم", "upcoming": "الذكرى القادمة · {d}", "resume": "تابع من حيث توقفت", "readPct": "قُرئ {p}%", "journey": "رحلتك في القراءة", "nOfRead": "قرأت {n} من {N} حكاية", "journeyY": "تُعلَّم الحكايات التي قرأتها على بطاقاتها.", "journeyN": "عندما تُنهي قراءة حكاية، تُعلَّم هنا.", "progressAria": "تقدّم القراءة", "sameSec": "القسم نفسه", "sameEra": "العصر نفسه: {x}", "samePlace": "المكان نفسه: {x}", "sameCountry": "البلد نفسه: {x}", "shared": "موضوع مشترك: {x}", "sameYear": "السنة نفسها", "yearsApart": "بفارق {n} عامًا", "similar": "موضوع مشابه", "related": "اقرأ أيضًا", "back": "جميع الحكايات →", "fsDown": "تصغير الخط", "fsUp": "تكبير الخط", "share": "نسخ الرابط", "linkCopied": "تم نسخ الرابط", "readMin": "{n} دقائق قراءة", "chrono": "التسلسل الزمني", "dyk": "هل تعلم؟", "sources": "المصادر", "prev": "السابق →", "next": "← التالي", "kbd": "تلميح: استخدم ← و → للتنقل بين الحكايات، وEsc للعودة إلى الصفحة الرئيسية.", "quiz": "اختبر نفسك", "quizLead": "{n} أسئلة. اختر إجابة؛ يظهر الشرح أسفلها مباشرة.", "q": "السؤال", "correct": "صحيح.", "correctIs": "الإجابة الصحيحة هي {x}.", "score": "{r} من {n} صحيحة.", "bravo": "أحسنت!", "retry": "يمكنك العودة إلى الحكاية والمحاولة مرة أخرى.", "bc": "{y} ق.م", "trOnly": "هذه الحكاية متاحة حاليًا باللغة التركية فقط.", "trOnlyHome": "الواجهة بالعربية؛ أما الحكايات نفسها فهي حاليًا باللغة التركية.", "langAria": "اللغة", "partial": "تتوفر حتى الآن {n} من {N} حكاية بالعربية، وتُعرض البقية بالتركية.", "privacy": "الخصوصية", "about": "من نحن", "contactPage": "اتصل بنا", "legalAria": "معلومات الموقع", "illus": "رسم توضيحي: {x}"}};
 const CAT_T={"en": {"ataturk": ["Atatürk", "From a childhood in Salonica to the Republic: the defining moments in the life of Mustafa Kemal Atatürk, based on documents."], "savaslar": ["Wars", "Battlefields that redrew the map; the decisions and people behind victory and defeat."], "savaslar/dunya-savaslari": ["World Wars", "1914–1918 and 1939–1945: turning points of the two wars that drew in every continent."], "liderler": ["Leaders", "People who shaped a nation's fate, and the turning points of their lives."], "buluslar": ["Great Discoveries", "How an idea, an experiment or an accident changed the world."], "antik": ["Ancient Civilizations", "Worlds buried in stone, clay and ash: from the first temples to imperial cities."], "gizemler": ["Mysteries of History", "Where legend and fact blur: what is known, what is debated and what was made up."], "kesifler": ["Explorations and Journeys", "Those who walked to the edge of the map: seas, deserts, ice and roads."], "gundelik": ["Everyday Life", "Ordinary days of ordinary people: what they ate, where they met, how they lived."], "felaketler": ["Great Disasters", "Destruction caused by nature and by people; the survivors and the lessons learned."], "spor": ["Sports", "Arenas, tracks and fields: moments sport wrote into history."]}, "de": {"ataturk": ["Atatürk", "Von einer Kindheit in Saloniki bis zur Republik: die entscheidenden Momente im Leben Mustafa Kemal Atatürks, gestützt auf Dokumente."], "savaslar": ["Kriege", "Schlachtfelder, die Landkarten veränderten; die Entscheidungen und Menschen hinter Sieg und Niederlage."], "savaslar/dunya-savaslari": ["Weltkriege", "1914–1918 und 1939–1945: Wendepunkte der beiden Kriege, die alle Kontinente erfassten."], "liderler": ["Führungspersönlichkeiten", "Menschen, die das Schicksal eines Volkes prägten, und die Wendepunkte ihres Lebens."], "buluslar": ["Große Entdeckungen", "Wie eine Idee, ein Experiment oder ein Zufall die Welt veränderte."], "antik": ["Antike Zivilisationen", "In Stein, Ton und Asche begrabene Welten: von den ersten Tempeln bis zu den Städten der Imperien."], "gizemler": ["Rätsel der Geschichte", "Wo Legende und Wirklichkeit verschwimmen: was bekannt, was umstritten und was erfunden ist."], "kesifler": ["Entdeckungen und Reisen", "Die bis an den Rand der Landkarte gingen: Meere, Wüsten, Eis und Straßen."], "gundelik": ["Alltagsleben", "Gewöhnliche Tage gewöhnlicher Menschen: was sie aßen, wo sie sich trafen, wie sie lebten."], "felaketler": ["Große Katastrophen", "Zerstörungen durch Natur und Mensch; die Überlebenden und die gezogenen Lehren."], "spor": ["Sport", "Arenen, Bahnen und Felder: Momente, die der Sport in die Geschichte schrieb."]}, "ar": {"ataturk": ["أتاتورك", "من طفولة في سالونيك إلى الجمهورية: اللحظات الحاسمة في حياة مصطفى كمال أتاتورك، استنادًا إلى الوثائق."], "savaslar": ["الحروب", "ميادين غيّرت الخرائط؛ والقرارات والناس وراء النصر والهزيمة."], "savaslar/dunya-savaslari": ["الحربان العالميتان", "1914–1918 و1939–1945: منعطفات الحربين اللتين شملتا القارات كلها."], "liderler": ["القادة", "أشخاص رسموا مصير شعوبهم، ولحظات التحول في حياتهم."], "buluslar": ["الاكتشافات الكبرى", "كيف غيّرت فكرة أو تجربة أو مصادفة العالم."], "antik": ["الحضارات القديمة", "عوالم مدفونة في الحجر والطين والرماد: من المعابد الأولى إلى مدن الإمبراطوريات."], "gizemler": ["ألغاز التاريخ", "حيث تختلط الأسطورة بالحقيقة: ما هو معروف، وما هو موضع جدل، وما هو مختلق."], "kesifler": ["الاستكشافات والرحلات", "من ساروا إلى حافة الخريطة: بحار وصحارى وجليد وطرق."], "gundelik": ["الحياة اليومية", "أيام عادية لأناس عاديين: ماذا أكلوا، وأين التقوا، وكيف عاشوا."], "felaketler": ["الكوارث الكبرى", "دمار سببته الطبيعة والبشر؛ والناجون والدروس المستفادة."], "spor": ["الرياضة", "حلبات ومضامير وملاعب: لحظات كتبتها الرياضة في التاريخ."]}};
 const ERA_T={"en": {"Antik Çağ": "Antiquity", "Orta Çağ": "Middle Ages", "Yeni Çağ": "Early Modern Era", "Yakın Çağ": "Late Modern Era", "Çağdaş Dönem": "Contemporary Era"}, "de": {"Antik Çağ": "Antike", "Orta Çağ": "Mittelalter", "Yeni Çağ": "Frühe Neuzeit", "Yakın Çağ": "Moderne", "Çağdaş Dönem": "Zeitgeschichte"}, "ar": {"Antik Çağ": "العصور القديمة", "Orta Çağ": "العصور الوسطى", "Yeni Çağ": "العصر الحديث المبكر", "Yakın Çağ": "العصر الحديث", "Çağdaş Dönem": "العصر المعاصر"}};
 const LANGS={tr:"Türkçe",en:"English",de:"Deutsch",ar:"العربية"};
 const LOC={tr:"tr-TR",en:"en-GB",de:"de-DE",ar:"ar"};
-let LANG=(()=>{let v=null;try{v=JSON.parse(localStorage.getItem("zi-dil"))}catch(e){}if(v&&LANGS[v])return v;const n=(navigator.language||"tr").slice(0,2);return LANGS[n]?n:"tr"})();
+const LSL=(()=>{let v=null;try{v=JSON.parse(localStorage.getItem("zi-dil"))}catch(e){}return v&&LANGS[v]?v:null})();
+const SSL=(()=>{let v=null;try{v=sessionStorage.getItem("zi-dil-s")}catch(e){}return v&&LANGS[v]?v:null})();
+// Sitede dil adresten gelir; Türkçe adreste (çevirisi olmayan hikâye) seçili dil korunur ve not gösterilir.
+// Türkçe adreste başka dil yalnızca çevirisi olmayan hikâyede kullanılır (çevirisi varsa sayfa başındaki betik o dile yönlendirir).
+const trUi=()=>{const L=LSL||SSL;return L&&L!=="tr"&&/\/h\/[a-z0-9-]+\/?$/.test(location.pathname)&&!document.querySelector('link[rel=alternate][hreflang="'+L+'"]')?L:"tr"};
+let LANG=PRE?"tr":SITE?(SITE.dil!=="tr"?SITE.dil:trUi()):(LSL||(()=>{const n=(navigator.language||"tr").slice(0,2);return LANGS[n]?n:"tr"})());
 const t=(k,vars)=>{if(vars&&+vars.n===1&&I18N[LANG]&&I18N[LANG][k+"1"])k=k+"1";let x=(I18N[LANG]&&I18N[LANG][k]!=null?I18N[LANG][k]:I18N.tr[k])??k;if(vars)for(const v in vars)x=x.split("{"+v+"}").join(vars[v]);return x};
 const nf=n=>Number(n).toLocaleString(LOC[LANG]);
 const eraName=e=>(ERA_T[LANG]&&ERA_T[LANG][e])||e;
 const catT=(key)=>CAT_T[LANG]&&CAT_T[LANG][key];
 const LA=h=>{const l=(h&&h._lang)||"tr";return `lang="${l}" dir="${l==="ar"?"rtl":"ltr"}"`};
-const CEV=D.ceviri||{};
-const FIELDS=["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar"];
-ALL.forEach(h=>{h._tr={};FIELDS.forEach(f=>h._tr[f]=h[f]);h._lang="tr"});
-function localize(){const C=CEV[LANG]||{};ALL.forEach(h=>{const c=LANG!=="tr"&&C[h.id];FIELDS.forEach(f=>{h[f]=(c&&f in c&&c[f]!==""&&c[f]!==undefined)?c[f]:h._tr[f]});h._lang=c?LANG:"tr"});for(const k in HAY)delete HAY[k]}
+let CEV={};
+const FIELDS=["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","dk"];
+function applyLoc(h){const c=LANG!=="tr"&&(CEV[LANG]||{})[h.id];FIELDS.forEach(f=>{h[f]=(c&&f in c&&c[f]!==""&&c[f]!==undefined)?c[f]:h._tr[f]});h._lang=c?LANG:"tr"}
+function localize(){ALL.forEach(applyLoc);for(const k in HAY)delete HAY[k]}
 function testsFor(h){const base=TESTS[h.id];if(!base)return null;const c=h._lang!=="tr"&&(CEV[LANG]||{})[h.id];if(c&&Array.isArray(c.test)&&c.test.length===base.length)return base.map((q,i)=>Object.assign({},q,c.test[i],{dogru:q.dogru}));return base}
 const coverage=()=>{const C=CEV[LANG]||{};return ALL.filter(h=>C[h.id]).length};
-const TESTS = D.testler||{};
-const ATA_EXTRA = new Set(D.ataturkIlgili||[]);
+let TESTS = {};
+let ATA_EXTRA = new Set();
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let SEEN=new Set(store.get("zi-okunan",[]));
 const markSeen=id=>{if(!SEEN.has(id)){SEEN.add(id);store.set("zi-okunan",[...SEEN])}};
-const mins=h=>Math.max(2,Math.round((h.bolumler||[]).reduce((n,b)=>n+String(b.metin).split(/\s+/).length,0)/190));
-let Q="";
+const mins=h=>h.dk!=null?h.dk:Math.max(2,Math.round((h.bolumler||[]).reduce((n,b)=>n+String(b.metin).split(/\s+/).length,0)/190));
+let Q="",ARA=null,ARA_P=null;
+function loadAra(){if(!SITE||ARA||ARA_P)return;const u=SITE.ara&&SITE.ara[LANG];if(!u)return;
+  ARA_P=fetch(u).then(r=>r.ok?r.json():null).then(j=>{if(!j){ARA_P=null;return}ARA=j;for(const k in HAY)delete HAY[k];if(Q.trim())renderShelves()}).catch(()=>{ARA_P=null})}
 const fold=t=>String(t||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
-const HAY={};const hay=h=>HAY[h.id]||(HAY[h.id]={head:fold([h.baslik,h.altBaslik,h.yer,h.yilEtiketi,yearTxt(h.yil),catName(h),h.donem].join(" ")),body:fold([h.ozet,(h.bolumler||[]).map(b=>b.baslik+" "+b.metin).join(" "),(h.kronoloji||[]).map(k=>k.tarih+" "+k.olay).join(" ")].join(" "))});
+const HAY={};const hay=h=>HAY[h.id]||(HAY[h.id]={head:fold([h.baslik,h.altBaslik,h.yer,h.yilEtiketi,yearTxt(h.yil),catName(h),h.donem].join(" ")),body:fold([h.ozet,ARA?"":(h.bolumler||[]).map(b=>b.baslik+" "+b.metin).join(" "),(h.kronoloji||[]).map(k=>k.tarih+" "+k.olay).join(" ")].join(" "))+(ARA?" "+(ARA[h.id]||""):"")});
 function hl(text){if(!Q)return esc(text);const terms=Q.split(/\s+/).filter(t=>t.length>1);let out=esc(text);if(!terms.length)return out;
   const src=String(text);const f=fold(src);let marks=[];terms.forEach(t=>{const ft=fold(t);let i=f.indexOf(ft);while(i>=0){marks.push([i,i+ft.length]);i=f.indexOf(ft,i+ft.length)}});
   if(!marks.length)return out;marks.sort((a,b)=>a[0]-b[0]);let res="",pos=0;for(const [a,b] of marks){if(a<pos)continue;res+=esc(src.slice(pos,a))+"<mark>"+esc(src.slice(a,b))+"</mark>";pos=b}return res+esc(src.slice(pos))}
@@ -404,6 +429,15 @@ const $ = s=>document.querySelector(s);
 const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const yearTxt = y=> y<0 ? t("bc",{y:-y}) : String(y);
 const cc = k=>`--cc:var(--c-${k})`;
+const LP = l=>l==="tr"?"/":"/"+l+"/";
+const hasTr = (h,l)=>l==="tr"||(h.diller?h.diller.includes(l):!!(CEV[l]&&CEV[l][h.id]));
+const hrefOf = (h,l)=>{l=l||LANG;return PATHS?(hasTr(h,l)?LP(l):"/")+"h/"+h.id+"/":"#h-"+h.id};
+const homeHref = l=>PATHS?LP(l||LANG):"#";
+const LEGAL={tr:["/gizlilik/","/hakkimizda/","/iletisim/"],en:["/en/privacy/","/en/about/","/en/contact/"],de:["/de/datenschutz/","/de/ueber-uns/","/de/kontakt/"],ar:["/ar/privacy/","/ar/about/","/ar/contact/"]};
+const homeTitle = ()=>"Zamanname · "+t("brandTag");
+// Sunucuda (derlemede) yazılmış HTML aynıysa yeniden çizme: data-ssr = içerik özeti
+const fnv = s=>{let x=2166136261;for(let i=0;i<s.length;i++){x^=s.charCodeAt(i);x=Math.imul(x,16777619)}return (x>>>0).toString(36)};
+function put(el,html){if(el.dataset.ssr){const same=el.dataset.ssr===fnv(html);delete el.dataset.ssr;if(same)return false}el.innerHTML=html;return true}
 
 /* ---------- Sahne illüstrasyonları ---------- */
 const PAL = {
@@ -480,13 +514,16 @@ function motif(t,ink,sun,r){
     s+=`<g transform="translate(590 150)" fill="${I}"><path d="M0 -50 L10 0 L0 50 L-10 0z"/><path d="M-50 0 L0 -10 L50 0 L0 10z" opacity=".7"/><circle r="5" fill="${sun}"/></g><circle cx="610" cy="330" r="10" fill="none" stroke="${I}" stroke-width="4"/><path d="M603 323 l14 14 m0 -14 l-14 14" stroke="${I}" stroke-width="4"/>`;return s}
   }
 }
-const sceneCache={};let sceneN=0;
+const sceneCache={};let sceneN=0,SCN_P="u",NOSCENE=false;
+const sceneScope=p=>{SCN_P=p;sceneN=0};
 function scene(h){
-  if(sceneCache[h.id])return sceneCache[h.id].replace(/__U__/g,"u"+(++sceneN));
+  if(NOSCENE)return "";
+  const ck=h.id+"|"+LANG+"|"+h.baslik;
+  if(sceneCache[ck])return sceneCache[ck].replace(/__U__/g,SCN_P+(++sceneN));
   const [s1,s2,f1,f2,ink,sun]=PAL[h.kategori]||PAL.buluslar, r=rng(h.id), uid="__U__";
   const sx=120+r()*560, sy=90+r()*90;
   let stars="";if(h.sahne!=="gokyuzu")for(let i=0;i<24;i++)stars+=`<circle cx="${r()*800}" cy="${r()*170}" r="${r()*1.3+.2}" fill="#fff" opacity="${r()*.5}"/>`;
-  const svg=`<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(h.baslik)} için illüstrasyon" xmlns="http://www.w3.org/2000/svg">
+  const svg=`<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(t("illus",{x:h.baslik}))}" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s1}"/><stop offset="1" stop-color="${s2}"/></linearGradient>
   <radialGradient id="${uid}s"><stop offset="0" stop-color="${sun}" stop-opacity=".55"/><stop offset="1" stop-color="${sun}" stop-opacity="0"/></radialGradient></defs>
   <rect width="800" height="450" fill="url(#${uid})"/>${stars}
@@ -495,7 +532,7 @@ function scene(h){
   ${motif(h.sahne,ink,sun,r)}
   <rect y="384" width="800" height="66" fill="${ink}"/>
   <rect width="800" height="450" fill="url(#${uid})" opacity=".08"/></svg>`;
-  sceneCache[h.id]=svg;return svg.replace(/__U__/g,"u"+(++sceneN));
+  sceneCache[ck]=svg;return svg.replace(/__U__/g,SCN_P+(++sceneN));
 }
 
 /* ---------- Ana sayfa ---------- */
@@ -503,29 +540,33 @@ let state={cat:"hepsi",mode:"bolum"};
 try{const s=JSON.parse(localStorage.getItem("zi-state")||"null");if(s)state=Object.assign(state,s)}catch(e){}
 function save(){try{localStorage.setItem("zi-state",JSON.stringify(state))}catch(e){}}
 
-function renderStats(){
-  const span = ALL.length? (yearTxt(ALL[0].yil)+" – "+yearTxt(ALL[ALL.length-1].yil)) : "—";
+function statsHtml(){
   const span2 = ALL.length? (ALL[ALL.length-1].yil-ALL[0].yil) : 0;
-  $("#stats").innerHTML=`<div><strong>${ALL.length}</strong><span>${t("stStories")}</span></div><div><strong>${CATS.length}</strong><span>${t("stSections")}</span></div><div><strong>${nf(span2)}</strong><span>${t("stYears")}</span></div>`;
+  return `<div><strong>${ALL.length}</strong><span>${t("stStories")}</span></div><div><strong>${CATS.length}</strong><span>${t("stSections")}</span></div><div><strong>${nf(span2)}</strong><span>${t("stYears")}</span></div>`;
 }
-function renderRibbon(){
+function renderStats(){put($("#stats"),statsHtml())}
+function renderRibbon(){put($("#ribbon"),ribbonHtml())}
+function ribbonHtml(){
   const STEP=104, W=Math.max(ALL.length*STEP+60,600);
   let html=`<div class="ribbon-track" style="width:${W}px"><div class="ribbon-line"></div>`;
   let lastEra=null;
   ALL.forEach((h,i)=>{const x=50+i*STEP;
     if(h.donem!==lastEra){html+=`<div class="era" style="left:${x-46}px">${esc(eraName(h.donem))}</div>`;lastEra=h.donem}
-    html+=`<a class="tick" href="#h-${h.id}" style="left:${x}px;${cc(h.kategori)};animation-delay:${i*40}ms"><span class="y">${yearTxt(h.yil)}</span><span class="t" ${LA(h)}>${esc(h.baslik)}</span><span class="d"></span></a>`});
-  $("#ribbon").innerHTML=html+"</div>";
+    html+=`<a class="tick" href="${hrefOf(h)}" style="left:${x}px;${cc(h.kategori)};animation-delay:${i*40}ms"><span class="y">${yearTxt(h.yil)}</span><span class="t" ${LA(h)}>${esc(h.baslik)}</span><span class="d"></span></a>`});
+  return html+"</div>";
 }
-function renderChips(){
+function chipsHtml(){
   const all=[{key:"hepsi",ad:t("all")}];
   CATS.forEach(c=>{all.push(c);(c.altBolumler||[]).forEach(a=>{const k=c.key+"/"+a.key;if(ALL.some(h=>h.kategori===c.key&&h.altBolum===a.key))all.push({key:k,ad:catAd(a,k),ust:c.key})})});
-  $("#chips").innerHTML=all.map(c=>{const col=c.key==='hepsi'?'':cc(c.ust||c.key);return `<button class="chip${c.ust?' sub':''}" data-k="${c.key}" aria-pressed="${state.cat===c.key}" style="${col}">${c.key==='hepsi'?'':(c.ust?'<i class="ring"></i>':'<i></i>')}${esc(c.key==='hepsi'||c.ust?c.ad:catAd(c))}</button>`}).join("");
+  return all.map(c=>{const col=c.key==='hepsi'?'':cc(c.ust||c.key);return `<button class="chip${c.ust?' sub':''}" data-k="${c.key}" aria-pressed="${state.cat===c.key}" style="${col}">${c.key==='hepsi'?'':(c.ust?'<i class="ring"></i>':'<i></i>')}${esc(c.key==='hepsi'||c.ust?c.ad:catAd(c))}</button>`}).join("");
+}
+function renderChips(){
+  put($("#chips"),chipsHtml());
   $("#chips").querySelectorAll("button").forEach(b=>b.onclick=()=>{state.cat=b.dataset.k;save();renderChips();renderShelves()});
   $("#m-bolum").setAttribute("aria-pressed",state.mode==="bolum");$("#m-yil").setAttribute("aria-pressed",state.mode==="yil");
 }
 function card(h,i,noLead){
-  return `<a class="card${i===0&&!noLead?" lead":""}" href="#h-${h.id}" style="${cc(h.kategori)}"><div class="pic">${scene(h)}<span class="yr">${yearTxt(h.yil)}</span>${SEEN.has(h.id)?'<span class="seen">${t("seen")}</span>':""}</div>
+  return `<a class="card${i===0&&!noLead?" lead":""}" href="${hrefOf(h)}" style="${cc(h.kategori)}"><div class="pic">${scene(h)}<span class="yr">${yearTxt(h.yil)}</span>${SEEN.has(h.id)?`<span class="seen">${t("seen")}</span>`:""}</div>
   <div class="meta"><span class="label">${esc(catName(h))}</span><span class="label" ${LA(h)} title="${esc(h.yer)}">${hl(String(h.yer||"").split(",")[0])}</span></div>
   <h3 ${LA(h)}>${hl(h.baslik)}</h3><p ${LA(h)}>${hl(h.ozet)}</p><span class="go">${t("read")} <span class="mins">· ${mins(h)} ${t("min")}</span></span></a>`;
 }
@@ -535,21 +576,26 @@ function ataturkBand(){
   const pts=own.concat(others).sort((a,b)=>a.yil-b.yil);
   const STEP=118,W=Math.max(760,pts.length*STEP+40);
   const dots=pts.map((h,i)=>{const x=60+i*STEP,flip=i%2===1;
-    return `<a class="life-pt${h.kategori!=="ataturk"?" other":""}${flip?" up":""}" href="#h-${h.id}" style="left:${x.toFixed(0)}px" title="${esc(h.baslik)}"><span class="y">${esc(h.yil)}</span><span class="d"></span><span class="t" ${LA(h)}>${esc(h.baslik)}</span></a>`}).join("");
+    return `<a class="life-pt${h.kategori!=="ataturk"?" other":""}${flip?" up":""}" href="${hrefOf(h)}" style="left:${x.toFixed(0)}px" title="${esc(h.baslik)}"><span class="y">${esc(h.yil)}</span><span class="d"></span><span class="t" ${LA(h)}>${esc(h.baslik)}</span></a>`}).join("");
   const c=byKey.ataturk;
   return `<section class="feature" id="ataturk"><div class="feature-head"><span class="label">${t("special")} · ${t("nStories",{n:own.length})}</span><h2>${esc(catAd(c))}<small>1881 – 1938</small></h2><p>${esc(catDesc(c))}</p></div>
     <div class="life" aria-label="${t("lifeAria")}"><div class="life-track" style="width:${W}px"><div class="life-line"></div>${dots}</div></div>
     <div class="grid">${own.map((h,i)=>card(h,i)).join("")}</div>
-    ${others.length?`<div class="also"><span class="label">${t("also")}</span>${others.map(h=>`<a ${LA(h)} href="#h-${h.id}">${esc(h.baslik)} · ${yearTxt(h.yil)}</a>`).join("")}</div>`:""}</section>`;
+    ${others.length?`<div class="also"><span class="label">${t("also")}</span>${others.map(h=>`<a ${LA(h)} href="${hrefOf(h)}">${esc(h.baslik)} · ${yearTxt(h.yil)}</a>`).join("")}</div>`:""}</section>`;
 }
 function renderShelves(){
   if(Q.trim()){
+    sceneScope("s");loadAra();
     const r=search(Q);
     $("#shelves").innerHTML=`<section class="shelf" style="--cc:var(--accent)"><div class="res-head"><h2>${esc(t("resTitle",{q:Q.trim(),n:r.length}))}</h2><button type="button" id="clr">${t("clear")}</button></div>${r.length?`<div class="grid">${r.map((h,i)=>card(h,i,true)).join("")}</div>`:`<p class="empty">${t("noRes")}</p>`}</section>`;
     $("#clr").onclick=()=>{Q="";$("#q").value="";renderShelves();$("#q").focus()};
     $("#sr-count").textContent=t("results",{n:r.length});
     return;
   }
+  put($("#shelves"),shelvesHtml());
+}
+function shelvesHtml(){
+  sceneScope("s");
   const list=ALL.filter(inFilter);
   const span=items=>`${yearTxt(items[0].yil)} – ${yearTxt(items[items.length-1].yil)}`;
   let html="";
@@ -566,7 +612,7 @@ function renderShelves(){
     for(const e of ERAS.concat([...new Set(list.map(h=>h.donem))].filter(x=>!ERAS.includes(x)))){const items=list.filter(h=>h.donem===e);if(!items.length)continue;
       html+=`<section class="shelf" style="--cc:var(--accent)"><div class="shelf-head"><span class="label">${yearTxt(items[0].yil)} – ${yearTxt(items[items.length-1].yil)}</span><h2>${esc(eraName(e))}</h2><p>${t("eraNote",{n:items.length})}</p></div><div class="grid">${items.map((h,i)=>card(h,i)).join("")}</div></section>`}
   }
-  $("#shelves").innerHTML=html||`<p style="padding:40px 0;color:var(--muted)">${t("emptySec")}</p>`;
+  return html||`<p style="padding:40px 0;color:var(--muted)">${t("emptySec")}</p>`;
 }
 const AYLAR=["ocak","şubat","mart","nisan","mayıs","haziran","temmuz","ağustos","eylül","ekim","kasım","aralık"];
 function datedEvents(){const out=[];const re=new RegExp("(\\d{1,2})\\s+("+AYLAR.join("|")+")(?:\\s+(\\d{3,4}))?","gi");
@@ -580,13 +626,11 @@ function renderBands(){
   const byStory=[];today.forEach(e=>{if(!byStory.some(x=>x.h.id===e.h.id))byStory.push(e)});
   let html="";
   const last=store.get("zi-son",null);const lh=last&&ALL.find(h=>h.id===last.id);
-  if(lh&&!SEEN.has(lh.id)&&last.p>0.03)html+=`<div class="band" style="${cc(lh.kategori)}"><span class="label">${t("resume")}</span><a href="#h-${lh.id}"><h3 ${LA(lh)}>${esc(lh.baslik)}</h3></a><div class="meter" aria-label="${t("progressAria")}"><i style="width:${Math.round(last.p*100)}%"></i></div><span style="color:var(--muted);font-size:14px">${t("readPct",{p:Math.round(last.p*100)})} · ${esc(catName(lh))}</span></div>`;
-  if(byStory.length)html+=`<div class="band"><span class="label">${esc(title)}</span><ul>${byStory.slice(0,3).map(e=>`<li style="${cc(e.h.kategori)}"><a href="#h-${e.h.id}"><b>${e.y?e.y:yearTxt(e.h.yil)}</b><span ${LA(e.h)}>${esc(e.h.baslik)}</span><small ${LA(e.h)}>${esc(e.idx<0?e.h.ozet:((e.h.kronoloji||[])[e.idx]||{}).olay||"")}</small></a></li>`).join("")}</ul></div>`;
+  if(lh&&!SEEN.has(lh.id)&&last.p>0.03)html+=`<div class="band" style="${cc(lh.kategori)}"><span class="label">${t("resume")}</span><a href="${hrefOf(lh)}"><h3 ${LA(lh)}>${esc(lh.baslik)}</h3></a><div class="meter" aria-label="${t("progressAria")}"><i style="width:${Math.round(last.p*100)}%"></i></div><span style="color:var(--muted);font-size:14px">${t("readPct",{p:Math.round(last.p*100)})} · ${esc(catName(lh))}</span></div>`;
+  if(byStory.length)html+=`<div class="band"><span class="label">${esc(title)}</span><ul>${byStory.slice(0,3).map(e=>`<li style="${cc(e.h.kategori)}"><a href="${hrefOf(e.h)}"><b>${e.y?e.y:yearTxt(e.h.yil)}</b><span ${LA(e.h)}>${esc(e.h.baslik)}</span><small ${LA(e.h)}>${esc(e.idx<0?e.h.ozet:((e.h.kronoloji||[])[e.idx]||{}).olay||"")}</small></a></li>`).join("")}</ul></div>`;
   const n=SEEN.size;html+=`<div class="band"><span class="label">${t("journey")}</span><h3>${t("nOfRead",{n,N:ALL.length})}</h3><div class="meter"><i style="width:${(n/ALL.length*100).toFixed(1)}%"></i></div><span style="color:var(--muted);font-size:14px">${n?t("journeyY"):t("journeyN")}</span></div>`;
   $("#bands").innerHTML=html;
 }
-$("#m-bolum").onclick=()=>{state.mode="bolum";save();renderChips();renderShelves()};
-$("#m-yil").onclick=()=>{state.mode="yil";save();renderChips();renderShelves()};
 
 
 /* ---------- Bunu da okuyun ---------- */
@@ -622,7 +666,7 @@ function related(h,n=3){
 }
 function relatedHtml(h){
   const r=related(h);if(!r.length)return "";
-  return `<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">${t("related")}</h2><div class="rel-grid">${r.map(({o,why})=>`<a class="rel" href="#h-${o.id}" style="${cc(o.kategori)}"><div class="rel-pic">${scene(o)}<span>${yearTxt(o.yil)}</span>${SEEN.has(o.id)?'<b class="seen">✓</b>':""}</div><div class="rel-body"><span class="label rel-cat">${esc(catName(o))}</span><h3 ${LA(o)}>${esc(o.baslik)}</h3><span class="rel-why">${esc(why)}</span></div></a>`).join("")}</div></section>`;
+  return `<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">${t("related")}</h2><div class="rel-grid">${r.map(({o,why})=>`<a class="rel" href="${hrefOf(o)}" style="${cc(o.kategori)}"><div class="rel-pic">${scene(o)}<span>${yearTxt(o.yil)}</span>${SEEN.has(o.id)?'<b class="seen">✓</b>':""}</div><div class="rel-body"><span class="label rel-cat">${esc(catName(o))}</span><h3 ${LA(o)}>${esc(o.baslik)}</h3><span class="rel-why">${esc(why)}</span></div></a>`).join("")}</div></section>`;
 }
 /* ---------- Reklam alanları (AdSense) ----------
    Kurallar: Atatürk hikâyelerinde, testte, ana sayfada ve ilk ekranda reklam yok; yapışkan/tam ekran reklam yok.
@@ -641,16 +685,23 @@ function fillAds(){if(!ADS.client)return;
 /* ---------- Okuma ---------- */
 const paras=t=>String(t||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("");
 let io=null;
-function openStory(id){
-  const i=ALL.findIndex(h=>h.id===id); if(i<0){showHome();return}
-  const h=ALL[i], c={ad:catName(h)}, prev=ALL[i-1], next=ALL[i+1];
+const BODY=["bolumler","alinti","biliyorMuydun","kaynaklar"],LOADED={};
+// Sitede hikâye gövdesi (bölümler, alıntı, bilgiler, kaynaklar, test) dil başına ayrı dosyada
+async function loadBody(h){const l=h._lang,k=l+"/"+h.id;if(LOADED[k])return;const f=D.files&&D.files[l]&&D.files[l][h.id];if(!f)throw new Error("gövde yok: "+k);
+  const r=await fetch("/assets/data/"+l+"/"+h.id+"."+f+".json");if(!r.ok)throw new Error(r.status+" "+k);const b=await r.json();
+  if(l==="tr")BODY.forEach(x=>h._tr[x]=b[x]);else{const c=CEV[l]=CEV[l]||{};c[h.id]=c[h.id]||{};BODY.forEach(x=>c[h.id][x]=b[x])}
+  if(b.test&&!TESTS[h.id])TESTS[h.id]=b.test;LOADED[k]=1;applyLoc(h);delete HAY[h.id]}
+let NAV=0,HYD=false,WANT=null;   // WANT: açılmakta olan hikâye (gövdesi yüklenirken klavye doğru yere gitsin)
+function readerHtml(h,prev,next,ssr){
+  const c={ad:catName(h)};
+  sceneScope("r");
   const secs=(h.bolumler||[]).map((b,k)=>{
-    let s=`<section class="fade pre"><h2><small>${String(k+1).padStart(2,"0")} / ${String(h.bolumler.length).padStart(2,"0")}</small>${esc(b.baslik)}</h2>${paras(b.metin)}</section>`;
-    if(k===1&&h.alinti&&h.alinti.metin)s+=`<blockquote class="fade pre"><p>${esc(h.alinti.metin)}</p><cite class="label">${esc(h.alinti.kaynak)}</cite></blockquote>`;
+    let s=`<section class="fade${ssr?"":" pre"}"><h2><small>${String(k+1).padStart(2,"0")} / ${String(h.bolumler.length).padStart(2,"0")}</small>${esc(b.baslik)}</h2>${paras(b.metin)}</section>`;
+    if(k===1&&h.alinti&&h.alinti.metin)s+=`<blockquote class="fade${ssr?"":" pre"}"><p>${esc(h.alinti.metin)}</p><cite class="label">${esc(h.alinti.kaynak)}</cite></blockquote>`;
     if(k===2&&h.bolumler.length>=5&&adOk(h))s+=adSlot("in",ADS.inArticle);
     return s}).join("");
-  $("#reader").innerHTML=`<div style="${cc(h.kategori)}">
-   <div class="reader-top"><button class="back" id="back">${t("back")}</button><div class="rtools"><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="share">${t("share")}</button></div></div>
+  return `<div style="${cc(h.kategori)}">
+   <div class="reader-top"><a class="back" id="back" href="${homeHref()}">${t("back")}</a><div class="rtools"><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="share">${t("share")}</button></div></div>
    <div class="r-hero">${scene(h)}<span class="big">${yearTxt(h.yil)}</span></div>
    <div class="r-head">${LANG!=="tr"&&h._lang==="tr"?`<p class="trnote">${t("trOnly")}</p>`:""}<span class="label">${esc(c.ad)} · ${esc(eraName(h.donem))}</span><h1 ${LA(h)}>${esc(h.baslik)}</h1>${h.altBaslik?`<p class="sub" ${LA(h)}>${esc(h.altBaslik)}</p>`:""}
      <div class="facts"><span class="label" ${LA(h)}>${esc(h.yilEtiketi||yearTxt(h.yil))}</span><span class="label" ${LA(h)}>${esc(h.yer)}</span><span class="label">${t("readMin",{n:mins(h)})}</span></div></div>
@@ -663,15 +714,23 @@ function openStory(id){
    </aside></div>
    ${quizHtml(h)}
    ${relatedHtml(h)}
-   <nav class="pager">${prev?`<a href="#h-${prev.id}"><span class="label">${t("prev")} · ${yearTxt(prev.yil)}</span><span ${LA(prev)}>${esc(prev.baslik)}</span></a>`:"<span></span>"}${next?`<a href="#h-${next.id}"><span class="label">${yearTxt(next.yil)} · ${t("next")}</span><span ${LA(next)}>${esc(next.baslik)}</span></a>`:"<span></span>"}</nav><p class="kbdhint">${t("kbd")}</p></div>`;
+   <nav class="pager">${prev?`<a href="${hrefOf(prev)}"><span class="label">${t("prev")} · ${yearTxt(prev.yil)}</span><span ${LA(prev)}>${esc(prev.baslik)}</span></a>`:"<span></span>"}${next?`<a href="${hrefOf(next)}"><span class="label">${yearTxt(next.yil)} · ${t("next")}</span><span ${LA(next)}>${esc(next.baslik)}</span></a>`:"<span></span>"}</nav><p class="kbdhint">${t("kbd")}</p></div>`;
+}
+async function openStory(id){
+  const i=ALL.findIndex(h=>h.id===id); if(i<0){showHome();return}
+  const h=ALL[i], prev=ALL[i-1], next=ALL[i+1], my=++NAV;WANT=id;
+  if(SITE){try{await loadBody(h)}catch(e){if(my===NAV&&!HYD)location.href=hrefOf(h);return}if(my!==NAV)return}
+  const hyd=HYD;HYD=false;
+  put($("#reader"),readerHtml(h,prev,next,hyd));
   $("#home").hidden=true;$("#reader").hidden=false;$("#progress").hidden=false;
-  $("#back").onclick=goHome;
+  $("#back").onclick=e=>{e.preventDefault();goHome()};
+  if(PATHS)document.title=h.baslik+" | Zamanname";
   CUR=h;applyFs();
   $("#fsDown").onclick=()=>{FS=Math.max(.85,+(FS-.1).toFixed(2));store.set("zi-fs",FS);applyFs()};
   $("#fsUp").onclick=()=>{FS=Math.min(1.4,+(FS+.1).toFixed(2));store.set("zi-fs",FS);applyFs()};
-  $("#share").onclick=()=>{const u=location.href.split("#")[0]+"#h-"+h.id;const done=()=>toast(t("linkCopied"));try{navigator.clipboard.writeText(u).then(done,()=>toast(u))}catch(e){toast(u)}};
+  $("#share").onclick=()=>{const u=PATHS?location.origin+hrefOf(h):location.href.split("#")[0]+"#h-"+h.id;const done=()=>toast(t("linkCopied"));try{navigator.clipboard.writeText(u).then(done,()=>toast(u))}catch(e){toast(u)}};
   bindQuiz(h);
-  window.scrollTo(0,0);
+  if(!hyd)window.scrollTo(0,0);
   fillAds();
   if(io)io.disconnect();
   if("IntersectionObserver" in window){io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
@@ -679,8 +738,8 @@ function openStory(id){
   else document.querySelectorAll("#reader .fade").forEach(el=>el.classList.remove("pre"));
   setTimeout(()=>document.querySelectorAll("#reader .fade.pre").forEach((el,k)=>{if(k<1)el.classList.remove("pre")}),50);
 }
-function showHome(){ CUR=null;$("#reader").hidden=true;$("#home").hidden=false;$("#progress").hidden=true;renderBands();renderShelves(); }
-function goHome(){history.pushState("",document.title,location.pathname+location.search);showHome();window.scrollTo(0,0)}
+function showHome(){ CUR=null;NAV++;WANT=null;$("#reader").hidden=true;$("#home").hidden=false;$("#progress").hidden=true;renderBands();renderShelves();if(PATHS)document.title=homeTitle(); }
+function goHome(){if(PATHS){if(location.pathname!==homeHref())history.pushState(null,"",homeHref());route()}else{history.pushState("",document.title,location.pathname+location.search);showHome()}window.scrollTo(0,0)}
 let CUR=null,FS=store.get("zi-fs",1);
 function applyFs(){const a=document.querySelector("#reader article");if(a)a.style.setProperty("--rs",FS)}
 /* ---------- Kendini sına ---------- */
@@ -691,24 +750,55 @@ function bindQuiz(h){const qs=testsFor(h);if(!qs)return;let right=0,done=0;
     box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.dogru)x.classList.add("ok")});if(j!==q.dogru)b.classList.add("no");else right++;done++;
     const w=box.querySelector(".why");w.hidden=false;w.innerHTML=`<strong>${j===q.dogru?t("correct"):t("correctIs",{x:"ABCD"[q.dogru]})}</strong> ${esc(q.aciklama||"")}`;
     if(done===qs.length){$("#score").textContent=`${t("score",{n:qs.length,r:right})} ${right===qs.length?t("bravo"):t("retry")}`;markSeen(h.id)}})})}
-function route(){const m=location.hash.match(/^#h-(.+)$/); if(m)openStory(m[1]); else showHome();}
-window.addEventListener("hashchange",route);
+let LASTPATH=null;
+function route(){
+  if(!PATHS){const m=location.hash.match(/^#h-(.+)$/); if(m)openStory(m[1]); else showHome(); return}
+  const old=location.hash.match(/^#h-([a-z0-9-]+)$/);const oh=old&&ALL.find(x=>x.id===old[1]);
+  if(oh)history.replaceState(null,"",hrefOf(oh));                      // eski #h-<id> bağlantıları
+  const p=location.pathname;if(p===LASTPATH)return;LASTPATH=p;          // yalnızca #çapa değiştiyse bir şey yapma
+  const m=p.match(/\/h\/([a-z0-9-]+)\/?(?:index\.html)?$/);
+  if(m)openStory(m[1]); else showHome();
+}
+// Sitede sayfa içi geçiş: aynı dildeki ana sayfa/hikâye adresleri history.pushState ile açılır
+function parsePath(p){const m=p.match(/^\/(?:(en|de|ar)\/)?(?:h\/([a-z0-9-]+)\/?)?(?:index\.html)?$/);return m?{lang:m[1]||"tr",id:m[2]||null}:null}
+function canSpa(u){if(u.origin!==location.origin)return false;const r=parsePath(u.pathname);if(!r)return false;
+  if(r.id&&!ALL.some(x=>x.id===r.id))return false;
+  if(r.lang===LANG)return true;
+  if(r.lang==="tr"&&r.id){const h=ALL.find(x=>x.id===r.id);return !hasTr(h,LANG)}return false}
+function go(url){if(!PATHS){location.hash=url.replace(/^#/,"");return}const u=new URL(url,location.href);
+  if(!canSpa(u)){location.href=u.href;return}if(u.pathname!==location.pathname)history.pushState(null,"",u.pathname);route()}
 let _sv=0;
 window.addEventListener("scroll",()=>{const d=document.documentElement;$("#toTop").hidden=d.scrollTop<900;if($("#reader").hidden||!CUR)return;const p=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight);$("#progress").style.width=(p*100).toFixed(1)+"%";
   const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.92)markSeen(CUR.id);
   const t=Date.now();if(t-_sv>800){_sv=t;store.set("zi-son",{id:CUR.id,p:+pr.toFixed(2)})}}},{passive:true});
 $("#toTop").onclick=()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+function bindUi(){
+$("#m-bolum").onclick=()=>{state.mode="bolum";save();renderChips();renderShelves()};
+$("#m-yil").onclick=()=>{state.mode="yil";save();renderChips();renderShelves()};
 $("#q").addEventListener("input",e=>{Q=e.target.value;renderShelves()});
+$("#q").addEventListener("focus",loadAra);
 $("#q").addEventListener("keydown",e=>{if(e.key==="Escape"){Q="";e.target.value="";renderShelves()}});
-$("#rnd").onclick=()=>{const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;location.hash="h-"+list[Math.floor(Math.random()*list.length)].id};
+$("#rnd").onclick=()=>{const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;go(hrefOf(list[Math.floor(Math.random()*list.length)]))};
 $("#go-ata").onclick=e=>{e.preventDefault();if(!$("#reader").hidden)goHome();Q="";$("#q").value="";if(state.cat!=="hepsi"&&state.cat!=="ataturk"){state.cat="hepsi";renderChips()}if(state.mode!=="bolum"){state.mode="bolum";renderChips()}renderShelves();setTimeout(()=>{const el=document.getElementById("ataturk");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},30)};
 document.addEventListener("keydown",e=>{const tag=(e.target.tagName||"").toLowerCase();if(tag==="input"||tag==="textarea"||e.metaKey||e.ctrlKey||e.altKey)return;
   if(e.key==="/"&&$("#reader").hidden){e.preventDefault();$("#q").focus();return}
-  if($("#reader").hidden||!CUR)return;const i=ALL.findIndex(x=>x.id===CUR.id);
-  if(e.key==="ArrowRight"&&ALL[i+1])location.hash="h-"+ALL[i+1].id;else if(e.key==="ArrowLeft"&&ALL[i-1])location.hash="h-"+ALL[i-1].id;else if(e.key==="Escape")goHome()});
+  if($("#reader").hidden||!CUR)return;const i=ALL.findIndex(x=>x.id===(WANT||CUR.id));
+  if(e.key==="ArrowRight"&&ALL[i+1])go(hrefOf(ALL[i+1]));else if(e.key==="ArrowLeft"&&ALL[i-1])go(hrefOf(ALL[i-1]));else if(e.key==="Escape")goHome()});
+$("#lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?" selected":""}>${v}</option>`).join("");
+$("#lang").onchange=e=>{const L=e.target.value;store.set("zi-dil",L);try{sessionStorage.setItem("zi-dil-s",L)}catch(x){}
+  if(SITE){location.href=CUR?hrefOf(CUR,L):homeHref(L);return}
+  LANG=L;localize();applyLang();renderStats();renderRibbon();renderChips();renderBands();renderShelves();if(CUR){const y=scrollY;openStory(CUR.id);scrollTo(0,y)}};
+if(PATHS)window.addEventListener("popstate",route);else window.addEventListener("hashchange",route);
+if(SITE)document.addEventListener("click",e=>{if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  const a=e.target.closest&&e.target.closest("a[href]");if(!a||a.target||a.hasAttribute("download"))return;
+  const u=new URL(a.href,location.href);if(u.hash&&u.pathname===location.pathname)return;
+  if(!canSpa(u))return;e.preventDefault();
+  if(u.pathname===location.pathname){if(!CUR)window.scrollTo(0,0);return}
+  history.pushState(null,"",u.pathname);route()});
+}
 
-$("#copy").onclick=()=>{const t=$("#mail").textContent;const ok=()=>{$("#copy").textContent=t("copied")};
-  try{navigator.clipboard.writeText(t).then(ok,()=>{selectMail()})}catch(e){selectMail()}};
+$("#copy").onclick=()=>{const m=$("#mail").textContent;const ok=()=>{$("#copy").textContent=t("copied")};
+  try{navigator.clipboard.writeText(m).then(ok,()=>{selectMail()})}catch(e){selectMail()}};
 function selectMail(){const r=document.createRange();r.selectNodeContents($("#mail"));const s=getSelection();s.removeAllRanges();s.addRange(r)}
 
 
@@ -719,12 +809,37 @@ function applyLang(){
   $("#q").placeholder=t("searchPh");$("#q").setAttribute("aria-label",t("searchAria"));
   $("#chips").setAttribute("aria-label",t("chipsAria"));document.querySelector(".modes").setAttribute("aria-label",t("sortAria"));
   $("#toTop").setAttribute("aria-label",t("toTop"));$("#rnd").setAttribute("aria-label",t("rnd"));$("#rnd").title=t("rnd");$("#lang").setAttribute("aria-label",t("langAria"));
-  const n=$("#trnote");const cv=coverage();n.textContent=LANG==="tr"?"":(cv>=ALL.length?"":(cv?t("partial",{n:cv,N:ALL.length}):t("trOnlyHome")));n.hidden=!n.textContent;
+  const n=$("#trnote");n.textContent=homeNote();n.hidden=!n.textContent;
+  document.querySelectorAll("[data-legal]").forEach(a=>a.setAttribute("href",(LEGAL[LANG]||LEGAL.tr)[+a.dataset.legal]));
+  const lg=document.querySelector("footer .legal");if(lg)lg.setAttribute("aria-label",t("legalAria"));
+  if(PATHS){document.querySelector(".brand").setAttribute("href",homeHref());$("#go-ata").setAttribute("href",homeHref()+"#ataturk")}
 }
-$("#lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?" selected":""}>${v}</option>`).join("");
-$("#lang").onchange=e=>{LANG=e.target.value;store.set("zi-dil",LANG);localize();applyLang();renderStats();renderRibbon();renderChips();renderBands();renderShelves();if(CUR){const y=scrollY;openStory(CUR.id);scrollTo(0,y)}};
-localize();applyLang();
-renderStats();renderRibbon();renderChips();renderBands();renderShelves();route();
+function homeNote(){const cv=coverage();return LANG==="tr"?"":(cv>=ALL.length?"":(cv?t("partial",{n:cv,N:ALL.length}):t("trOnlyHome")))}
+async function boot(){
+  let d;
+  if(SITE){
+    const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(r.status+" "+u);return r.json()});
+    const [idx,ov]=await Promise.all([get(SITE.idx),LANG!=="tr"&&SITE.ov&&SITE.ov[LANG]?get(SITE.ov[LANG]):null]);
+    d=idx;d.ceviri={};if(ov)d.ceviri[LANG]=ov;d.testler={};
+  }else d=window.__DATA__||{kategoriler:[],hikayeler:[]};
+  initData(d);
+  HYD=!!$("#reader").dataset.ssr;
+  bindUi();
+  localize();applyLang();
+  renderStats();renderRibbon();renderChips();
+  if(!PRE)route();
+}
+boot();
+if(PRE)window.__ZN_API={
+  lang(l){LANG=l;localize();applyLang();return LANG},
+  t:(k,v)=>t(k,v),
+  home(){NOSCENE=true;const o={stats:statsHtml(),ribbon:ribbonHtml(),chips:chipsHtml(),shelves:shelvesHtml()};NOSCENE=false;const r={};for(const k in o)r[k]={html:o[k],h:fnv(o[k])};r.trnote=homeNote();return r},
+  story(id){const i=ALL.findIndex(h=>h.id===id),h=ALL[i];const html=readerHtml(h,ALL[i-1],ALL[i+1],true);return {html,h:fnv(html),baslik:h.baslik,ozet:h.ozet,lang:h._lang,cat:catName(h),era:eraName(h.donem),year:yearTxt(h.yil)}},
+  scene(o){sceneScope("og");return scene(typeof o==="string"?ALL.find(h=>h.id===o):o)},
+  dk(){const r={};ALL.forEach(h=>r[h.id]=mins(h));return r},
+  words(){const r={};ALL.forEach(h=>{const w=new Set(fold((h.bolumler||[]).map(b=>b.baslik+" "+b.metin).join(" ")).split(/\s+/).filter(Boolean));r[h.id]=[...w].join(" ")});return r},
+  ids(){return ALL.map(h=>h.id)}
+};
 })();
 </script>
 
