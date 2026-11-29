@@ -1,0 +1,854 @@
+{
+ "buyuk-piramit-yapimi-mo-2560": {
+  "baslik": "Builders of the Stone Mountain: The Great Pyramid",
+  "altBaslik": "Raised for the pharaoh Khufu, the monument stood for thousands of years as the tallest structure ever built by human hands. But who built it, and how?",
+  "ozet": "Built as the tomb of the pharaoh Khufu over a span of more than 20 years, the Great Pyramid is made of millions of stone blocks. Papyri discovered in 2013 have handed down to us the daily records of one of its builders.",
+  "yer": "Giza, near Cairo, Egypt",
+  "yilEtiketi": "c. 2560 BC (completion)",
+  "bolumler": [
+   {
+    "baslik": "When the Nile floods",
+    "metin": "Late summer. The Nile has burst its banks and the fields lie beneath a wide sheet of water. Across the surface, laden boats can be seen moving slowly west, toward the edge of the desert. In the boats are blocks of gleaming white limestone. In the distance, on the Giza plateau, a colossal structure, half risen, shines in the sun.\n\nThis scene feels less like fiction than like something lifted from a document, because we actually hold records, written some 4,500 years ago, that describe exactly this kind of journey. But first, let us look at the pyramid itself."
+   },
+   {
+    "baslik": "One pharaoh, one tomb",
+    "metin": "The Great Pyramid was built in Egypt's Old Kingdom for Khufu (known by his Greek name, Cheops), a pharaoh of the 4th Dynasty. Khufu's reign is usually dated to roughly 2589–2566 BC, although dates for this early period of Egyptian history can shift by decades. The construction is thought to have taken some 20 to 27 years and to have been completed around 2560 BC.\n\nThe numbers are dizzying. The pyramid's original height was about 146.6 metres; today it stands at about 138.5 metres, because most of the outer casing stones were stripped away in later centuries and reused in other buildings. Each side of its base measures about 230 metres. It is estimated to contain some 2,300,000 stone blocks. The core is mostly local limestone; the outer casing was fine white limestone from the quarries of Tura on the opposite bank of the Nile; and the granite in the King's Chamber was brought from Aswan, about 800 kilometres to the south along the Nile. Its sides are aligned with the cardinal directions almost perfectly, with an average deviation of about one-tenth of a degree.\n\nInside the pyramid there are three main chambers: an unfinished underground chamber cut into the bedrock, and two within the structure itself. The uppermost, the King's Chamber, is built of granite blocks and contains a granite sarcophagus with no lid. It is reached by the Grand Gallery, a passage about 8.6 metres high with a corbelled ceiling. Some of the granite beams above the King's Chamber are calculated to weigh dozens of tons."
+   },
+   {
+    "baslik": "Merer's logbook",
+    "metin": "In 2013, the French archaeologist Pierre Tallet and his team found fragments of papyrus at the ancient harbour of Wadi al-Jarf on the Red Sea coast. Dated to around the 26th or 27th year of Khufu's reign, these texts are among the oldest inscribed papyri known.\n\nSome of the papyri are, in effect, the logbook of an inspector named Merer. He commands a crew of a few dozen boatmen (sources give widely differing figures for the size of the crew, from roughly 40 to 200 people) and, with his crew, transports limestone from the Tura quarries to Giza. According to the records, the blocks were brought by boat to the vicinity of the pyramid along canals and basins opened up during the Nile flood. The texts also mention a name: Ankhhaf, Khufu's half-brother. Ankhhaf is named as the senior official in charge of this work. Thus, for the first time, we learned from documents who directed part of a pyramid's construction.\n\nWadi al-Jarf lies far from Giza, on the shore of the Red Sea. Exactly why Merer's crew left the papyri there is not known. The most common interpretation is that, after hauling stone for the pyramid, the crew was sent to the harbour on a mission to the copper mines of the Sinai Peninsula, and left its records there. It shows how methodically the Old Kingdom state shifted its work crews from one end of the country to the other."
+   },
+   {
+    "baslik": "Workers, not slaves",
+    "metin": "The ancient Greek historian Herodotus, writing about two thousand years after the pyramid was built, reports that 100,000 people worked on its construction. This figure was repeated for a long time, but it is hearsay. The idea that slaves built the pyramids also became widespread in popular culture.\n\nThe archaeological finds paint a different picture. At Giza, a settlement where the workers lived was found, along with bakeries, storehouses and large quantities of cattle, sheep and goat bones. Since 1990, workers' tombs have been uncovered near the pyramids; some of the skeletons show healed fractures and traces of medical treatment. The interpretation drawn from these finds is this: the construction was carried out by well-fed workers organized in teams, most of them paid or bound by a labour obligation to the state. Estimates of the total workforce vary; one engineering study proposes an average of 13,000 people, and around 40,000 at the busiest period."
+   },
+   {
+    "baslik": "What remains unresolved",
+    "metin": "Exactly how the blocks were raised to the upper levels of the pyramid is still debated. Proposals include straight ramps, ramps spiralling around the pyramid, internal ramps and systems of levers; none has been conclusively proved. In 2017, the ScanPyramids project, using scans with muon particles from cosmic rays, detected a large void above the Grand Gallery. What this void was for is unknown.\n\nIn pits along the pyramid's south side, a large wooden boat was found in 1954, buried in disassembled form. Known as “Khufu's Boat,” it was reassembled from thousands of pieces.\n\nWhy the pyramid was given this shape is also a matter of interpretation. For the Egyptians, the pharaoh would unite with the sun god after his death and ascend to the sky. Some researchers interpret the pyramid shape as a symbol of the sun's rays striking the earth, or of the primordial mound of the creation myth. Because Egyptian texts offer no direct explanation on this point, none of these interpretations is certain."
+   },
+   {
+    "baslik": "Its legacy: A mirror of a state",
+    "metin": "The Great Pyramid is the only one of the Seven Wonders of the Ancient World still standing today. For thousands of years it remained the tallest structure built by human hands. But what makes it truly impressive is less the size of the stones than the organization behind it: quarries, boats, canals, bakeries, scribes, master surveyors. The pyramid is proof that a state could direct people, resources and knowledge toward a single goal for many years.\n\nMerer's plain records remind us of this too: the great monuments of history rise through the daily labour of thousands of people whose names are, more often than not, forgotten."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "c. 2589 BC",
+    "olay": "Khufu comes to the throne (approximate date)."
+   },
+   {
+    "tarih": "c. 2560 BC",
+    "olay": "The Great Pyramid is thought to have been largely completed."
+   },
+   {
+    "tarih": "5th century BC",
+    "olay": "Herodotus records accounts of how the pyramid was built."
+   },
+   {
+    "tarih": "1954",
+    "olay": "Khufu's Boat is found south of the pyramid."
+   },
+   {
+    "tarih": "2013",
+    "olay": "Merer's papyri are found at Wadi al-Jarf."
+   },
+   {
+    "tarih": "2017",
+    "olay": "The ScanPyramids project detects a large void inside the pyramid."
+   }
+  ],
+  "biliyorMuydun": [
+   "The pyramid looks grey-brown today because its casing of gleaming white Tura limestone has been largely stripped away.",
+   "Merer's papyri are among the oldest inscribed papyri known.",
+   "The Great Pyramid is the only one of the Seven Wonders of the Ancient World that still stands today."
+  ],
+  "kaynaklar": [
+   "Mark Lehner, The Complete Pyramids (Thames & Hudson)",
+   "Pierre Tallet ve Mark Lehner, The Red Sea Scrolls (Thames & Hudson)",
+   "Encyclopaedia Britannica, “Pyramids of Giza” maddesi"
+  ],
+  "test": [
+   {
+    "soru": "What did Merer's papyri, found at Wadi al-Jarf, teach us about the construction of the pyramid?",
+    "secenekler": [
+     "That the blocks were raised to the upper levels by a ramp spiralling around the pyramid",
+     "That limestone blocks were carried by boat from the Tura quarries to Giza along canals opened up during the flood season",
+     "That 100,000 slaves worked on the construction",
+     "That the granite in the King's Chamber was brought from the Tura quarries"
+    ],
+    "aciklama": "According to Merer's logbook, his crew carried limestone from Tura to Giza, and the blocks were brought by boat along canals and basins opened up during the Nile flood. How the blocks were raised, however, is still debated."
+   },
+   {
+    "soru": "On what finds do researchers base their conclusion that the pyramid was built by workers rather than slaves?",
+    "secenekler": [
+     "Herodotus writing that no slaves worked on the construction",
+     "The workers' names being written on the walls of the King's Chamber",
+     "A workers' settlement, bakeries, plentiful animal bones, and workers' tombs with healed fractures and traces of medical treatment",
+     "The pyramid having been completed in only a few years"
+    ],
+    "aciklama": "The text describes how a workers' settlement, bakeries, storehouses, cattle, sheep and goat bones, and tombs holding skeletons with traces of medical treatment were found at Giza. These finds point to well-fed, organized workers."
+   },
+   {
+    "soru": "Why does the Great Pyramid look grey-brown today rather than gleaming white?",
+    "secenekler": [
+     "Because the granite brought from Aswan darkened over time",
+     "Because Nile floods wore down the outer surface over the centuries",
+     "Because the pyramid was only ever covered with dark local stone",
+     "Because most of the outer casing, made of gleaming white Tura limestone, was stripped away in later centuries"
+    ],
+    "aciklama": "According to the text, most of the casing stones were removed and used in other buildings. As a result, the pyramid both lost height and looks grey-brown today."
+   }
+  ]
+ },
+ "vezuv-pompeii-ms-79": {
+  "baslik": "The Cloud That Darkened the Sky: Vesuvius and Pompeii",
+  "altBaslik": "A Roman city was buried under ash within two days, while the letters of a 17-year-old boy have left us an account of those days.",
+  "ozet": "In AD 79 Mount Vesuvius erupted, and Pompeii, Herculaneum and the surrounding settlements were buried under ash and flows of hot gas. The disaster also produced the most vivid snapshot of Roman daily life to have reached us.",
+  "yer": "Pompeii and Herculaneum, Campania, Italy",
+  "yilEtiketi": "AD 79 (traditional date 24 August; autumn is also debated)",
+  "bolumler": [
+   {
+    "baslik": "The young man watching from Misenum",
+    "metin": "At Misenum, at the northern tip of the Bay of Naples, the base of the Roman fleet, it is an ordinary day. Around midday a woman tells her brother that a strange cloud is rising on the far side of the bay. Her son, the 17-year-old Gaius Plinius Caecilius Secundus, whom history calls Pliny the Younger, watches the cloud. At first it rises straight up, then branches out at the top.\n\nYears later, in a letter to the historian Tacitus, Pliny the Younger would compare this cloud to a pine tree. Today volcanologists, inspired by his name, call eruptions of this kind “Plinian eruptions.”"
+   },
+   {
+    "baslik": "The sleeping giant",
+    "metin": "In the eyes of the Romans, Vesuvius was an ordinary mountain. There were vineyards on its slopes, and the volcanic soil was fertile. The cities around it, Pompeii and Herculaneum, flourished, with their rich villas, baths, theatres and lively marketplaces.\n\nStill, there had been warnings. In AD 62 or 63 a violent earthquake shook the region, and many buildings in Pompeii were damaged. The fact that buildings in the city were still under repair at the moment of the disaster confirms this. But the Romans did not link earthquakes with volcanic activity.\n\nPompeii was a bustling trading city with a population estimated at between about 10,000 and 20,000. Herculaneum, which was smaller, was known for the seaside villas of wealthy Romans. The people who lived in these cities could not, of course, have known that a few generations later their names would be spoken among the most famous archaeological sites in the world."
+   },
+   {
+    "baslik": "A disaster of two days",
+    "metin": "In the first phase of the eruption, a giant column of ash and pumice rose for kilometres. The wind carried this material south-east, over Pompeii. For hours pumice rained down; roofs began to collapse under the weight. Those who could flee did so. Those who stayed took shelter in their homes.\n\nThe next morning the eruption entered a new phase. When the column collapsed, clouds of extremely hot gas and ash, known as pyroclastic flows, rushed down the mountain's slopes at great speed. Herculaneum was buried under a deposit of material that in places exceeded 20 metres. The final flows at Pompeii left almost none of those who remained in the city a chance to escape.\n\nPliny the Elder, the uncle of Pliny the Younger, was commander of the fleet at Misenum. First out of scientific curiosity, then to carry out a rescue, he crossed the bay with ships. He went ashore at Stabiae and died there. The cause of death is not known for certain. His nephew blames poisonous gases; but because those with him were not affected, a medical problem such as a heart attack or a stroke is also considered possible today.\n\nPliny the Younger had chosen not to heed his uncle's call and stayed at Misenum. The next day he too, together with his mother, was forced to flee. In his letter he describes the ground shaking, the sea drawing back from the shore, and the sky turning pitch dark in the middle of the day. He writes that among the fleeing crowd some people begged the gods for help, while others believed there were no gods left at all. He and his mother survived; his account became the only eyewitness source to bring us those hours at first hand."
+   },
+   {
+    "baslik": "Which day?",
+    "metin": "In school textbooks the date of the eruption is usually given as 24 August AD 79. This date rests on the surviving manuscript copies of Pliny the Younger's letter; but the copies differ among themselves. Autumn fruits, braziers and heavy clothing found in the excavations led some researchers to think the eruption took place in autumn. In 2018 an inscription written in charcoal on a wall in Pompeii was found, thought to point to 17 October. But it is not certain that this inscription refers to the date of the eruption. Whether the inscription is older than a year is also debated, because it is regarded with suspicion that a charcoal inscription would have survived unerased for so long. Today many experts lean toward an autumn date (around late October); but there are also those who defend 24 August, and the debate continues.\n\nThis debate may seem like a minor detail, but it shows how the writing of history works: the written source we have is a text multiplied by hand-copying over centuries. A small mistake by a copyist can shift a date by months. Archaeological finds sometimes support the written source and sometimes contradict it. That is why in this story we treat only the year, AD 79, as certain."
+   },
+   {
+    "baslik": "What emerged from under the ash",
+    "metin": "The cities were forgotten for centuries. Regular excavations began at Herculaneum in 1738 and at Pompeii in 1748. In 1863 the Italian archaeologist Giuseppe Fiorelli, who had taken charge of the excavations, hit on the idea of pouring plaster into the cavities left in the hardened ash by decaying bodies. This method revealed the postures of people in their final moments; these plaster casts are Pompeii's most striking witnesses today.\n\nArchaeological finds have uncovered the remains of more than 1,500 people at Pompeii and Herculaneum; the total number of dead is unknown. Since 1980, about 300 skeletons have been found in the boat sheds on the shore at Herculaneum: people who waited there hoping to be rescued by sea. In the cities, bakeries, graffiti, election notices, frescoes and mosaics offer a unique window onto the lives of ordinary Romans.\n\nThe history of the excavations is part of the story too. In the early period the aim was often not scientific; it was to find valuable objects and carry them off to royal collections. For this reason the findspots of many objects were not recorded and information was lost. In the 19th century methods changed: the city began to be documented street by street, building by building. Today about a third of Pompeii remains unexcavated, and new work brings to light new frescoes, rooms and finds every year."
+   },
+   {
+    "baslik": "Its legacy: Time stopped",
+    "metin": "For historians, Pompeii is a unique archive as much as it is a disaster. While other ancient cities were torn down and rebuilt over the centuries, Pompeii froze in a single moment. That is why it has let us learn not about the great events of Rome but about ordinary people's meals, shopping, jokes and election arguments.\n\nThere is also a scientific legacy: the letters of Pliny the Younger are the earliest known detailed eyewitness account of a volcanic eruption. The archaeological areas of Pompeii, Herculaneum and Torre Annunziata were added to the UNESCO World Heritage List in 1997. Vesuvius, for its part, is still an active volcano, and is closely monitored for the hundreds of thousands of people who live around it today."
+   }
+  ],
+  "alinti": {
+   "metin": "I cannot give you a more exact description of its appearance than by comparing it to a pine tree. For it shot up to a great height in the form of a very tall trunk, which spread out at the top into a sort of branches.",
+   "kaynak": "Pliny the Younger, letter to Tacitus (Letters VI.16), early 2nd century AD"
+  },
+  "kronoloji": [
+   {
+    "tarih": "AD 62/63",
+    "olay": "A violent earthquake causes major damage in Pompeii."
+   },
+   {
+    "tarih": "AD 79",
+    "olay": "Vesuvius erupts; Pompeii, Herculaneum and Stabiae are buried."
+   },
+   {
+    "tarih": "c. AD 106–107",
+    "olay": "Pliny the Younger describes the eruption in two letters to Tacitus."
+   },
+   {
+    "tarih": "1738",
+    "olay": "Regular excavations begin at Herculaneum."
+   },
+   {
+    "tarih": "1748",
+    "olay": "Excavations begin at Pompeii."
+   },
+   {
+    "tarih": "1863",
+    "olay": "Giuseppe Fiorelli begins applying the plaster-cast method."
+   },
+   {
+    "tarih": "1997",
+    "olay": "Pompeii and Herculaneum are added to the UNESCO World Heritage List."
+   }
+  ],
+  "biliyorMuydun": [
+   "Volcanologists call eruptions with such tall ash columns “Plinian eruptions” in memory of Pliny the Younger.",
+   "At Herculaneum some papyrus scrolls were preserved by being carbonized; today attempts are being made to read these scrolls without unrolling them.",
+   "On Pompeii's walls, hundreds of graffiti have been found, including election notices and everyday jokes."
+  ],
+  "kaynaklar": [
+   "Mary Beard, Pompeii: The Life of a Roman Town (Profile Books)",
+   "Genç Plinius, Mektuplar (VI.16 ve VI.20)",
+   "Encyclopaedia Britannica, “Pompeii” ve “Mount Vesuvius” maddeleri"
+  ],
+  "test": [
+   {
+    "soru": "The story treats only the year of the eruption (AD 79) as certain. What is the reason?",
+    "secenekler": [
+     "Pliny the Younger's letter gives no date at all",
+     "The manuscript copies of Pliny's letter differ among themselves, and some archaeological finds point to autumn",
+     "The inscription found in 2018 conclusively proves that the eruption took place on 17 October",
+     "The Romans did not use a calendar with months and days"
+    ],
+    "aciklama": "The text explains that the date of 24 August rests on manuscript copies that differ from one another, while finds such as autumn fruits and heavy clothing suggest autumn. It also stresses that the 2018 inscription is not conclusive proof either."
+   },
+   {
+    "soru": "What did the method applied by Giuseppe Fiorelli reveal?",
+    "secenekler": [
+     "That carbonized papyrus scrolls could be read without unrolling them",
+     "The postures of people in their final moments, by pouring plaster into the cavities left by bodies in the hardened ash",
+     "The day on which the eruption took place",
+     "Hidden passages in the boat sheds of Herculaneum"
+    ],
+    "aciklama": "According to the text, after taking charge of the excavations in 1863, Fiorelli hit on the idea of pouring plaster into the cavities left by decaying bodies in the ash, and in this way the postures of people in their final moments were revealed."
+   },
+   {
+    "soru": "Why is Pompeii regarded as a unique archive for historians?",
+    "secenekler": [
+     "Because it was the most populous city of the Roman Empire",
+     "Because the excavations were carried out from the very beginning with scientific methods, recording every find",
+     "Because it froze in a single moment, without being torn down and rebuilt over the centuries, and preserved the daily life of ordinary people",
+     "Because all the emperors' official records were kept in this city"
+    ],
+    "aciklama": "The text explains that while other ancient cities were torn down and rebuilt, Pompeii froze in a single moment, which is how we can learn about ordinary people's meals, shopping and election arguments. It notes that the first excavations were not scientific."
+   }
+  ]
+ },
+ "efes-celsus-kutuphanesi-ms-117": {
+  "baslik": "A Son's Gift: The Library of Celsus at Ephesus",
+  "altBaslik": "Built in memory of a Roman governor, this library was both a house of books and a funerary monument.",
+  "ozet": "At Ephesus, the son of the Roman governor Celsus had a magnificent library built in his father's memory. The building, which is estimated to have held 12,000 scrolls, was raised again piece by piece centuries later.",
+  "yer": "Ephesus, Selçuk, İzmir, Turkey",
+  "yilEtiketi": "Early 2nd century AD (roughly between AD 114 and 135)",
+  "bolumler": [
+   {
+    "baslik": "At the end of the marble street",
+    "metin": "Early morning on the marble-paved street of Ephesus. Merchants are opening their shops, and the smell of the sea drifts up from the direction of the harbour. At the lower end of the street, a two-storey, columned facade rises. In the niches on either side of the steps stand four statues of women, each representing a virtue. Inside, papyrus scrolls are stacked in niches lined along the walls. A student carefully unrolls a scroll and begins to read.\n\nThis morning is fiction. But the building is real: the Library of Celsus at Ephesus, one of the largest cities of the Roman Empire's province of Asia, is today one of the most photographed ancient buildings in Turkey.\n\nIn this period Ephesus was more than a harbour town. It was famous for the Temple of Artemis; with its great theatre, baths and agoras, it was one of the most populous cities in the eastern Roman Empire. The library was placed at the point where the city's two main streets intersect, a spot people passed through all day long. This choice was no accident: the building was designed for everyone to see."
+   },
+   {
+    "baslik": "Who was Celsus?",
+    "metin": "Tiberius Julius Celsus Polemaeanus came from a Greek-speaking family of Anatolian origin; he is thought to have been from Sardis or Ephesus. He served in the Roman army, entered the Senate and in AD 92 became consul in Rome. He is mentioned as one of the first Easterners to rise to the consulship in Rome; but whether he was truly the “first” is debated among historians. Later, in AD 105–106, he served as governor (proconsul) of the province of Asia, whose capital was Ephesus.\n\nCelsus died before AD 117, most likely around 114 and in his seventies; the exact year of his death is not known. His son Tiberius Julius Aquila Polemaeanus decided to have a library built in the heart of Ephesus to keep his father's memory alive.\n\nAquila, like his father, had risen to high positions in Rome and had served as consul. The library thus proclaimed to the city both a son's respect for his father and the success of a family that had come out of Anatolia and reached the highest ranks of the empire. The inscriptions on the facade set out Celsus's career in Latin and Greek; this bilingual arrangement is also a reflection of the multicultural life of the Roman East."
+   },
+   {
+    "baslik": "House of books and tomb",
+    "metin": "Begun in the 110s, the library was completed after Aquila's death by his heirs, in the reign of the emperor Hadrian. The exact year of completion is not known; researchers suggest a date between AD 117 and 135. According to the dedicatory inscription, an endowment of 25,000 denarii was also left for the purchase of books and for upkeep.\n\nThe library's most unusual feature is that it was also a funerary monument. The Romans generally buried their dead outside the city walls; to be buried inside the city was a great honour. Celsus's sarcophagus was placed in a burial chamber beneath the library's floor. In the excavations, this marble sarcophagus and the lead coffin inside it were found.\n\nThe library is estimated to have held about 12,000 scrolls. It is often said to have ranked third among the largest libraries of the ancient world, after Alexandria and Pergamon. The scrolls were kept in niches in the walls and were mostly read on the spot. To protect them from damp, a gap was left between the inner and outer walls.\n\nThe architects used clever tricks to make the facade look larger than it was. The central columns and capitals were made slightly bigger than those at the sides; as a result, someone looking from below got the impression that the facade was deep and wide. The facade, in fact, rose in front of a building squeezed onto a narrow plot. This optical arrangement is a fine example of how much importance Roman architecture gave to visual effect."
+   },
+   {
+    "baslik": "Fire, earthquake and silence",
+    "metin": "In AD 262 a fire destroyed the library's interior and its scrolls. The cause of the fire is not certain: sources mention both Gothic raids on the region in those years and an earthquake. The front facade remained standing and was used for other purposes in later centuries. But an earthquake in the 10th or 11th century brought down the facade too.\n\nEphesus itself also lost its importance over time. Alluvium carried by the Küçük Menderes (Little Meander) river filled in the harbour, the coastline moved away, and the city was gradually abandoned. The marble fragments of the Library of Celsus lay beneath the earth for centuries."
+   },
+   {
+    "baslik": "Piece by piece, once more",
+    "metin": "Austrian archaeologists have been excavating at Ephesus since the late 19th century. The remains of the library were uncovered in 1903–1904. The facade's original statues and some architectural pieces were taken to Vienna at that time; the statues of the virtues standing in place today are copies.\n\nBetween 1970 and 1978, under the leadership of the archaeologist Volker Michael Strocka, the facade was raised again using the original pieces found on site. Missing pieces were either completed with copies or left blank. This method is known in archaeology as anastylosis, that is, rebuilding a collapsed structure from its own parts. The facade we see today is the product of this painstaking puzzle; only the front of the building was reconstructed, and the interior is still in ruins.\n\nThe restoration was not easy. The team examined and measured, one by one, hundreds of marble fragments scattered on the ground, matched broken surfaces and determined the place of each piece in the structure. Modern materials were used for reinforcement in the load-bearing sections. The resulting facade has become the symbol of Ephesus today."
+   },
+   {
+    "baslik": "Its legacy: A monument raised to knowledge",
+    "metin": "The Library of Celsus is special because a family turned its grief and honour into a building dedicated to knowledge. In the Roman period wealthy families donated baths, theatres or fountains to their cities; Aquila chose a library for his father. This choice shows how much reading and education were respected in the eastern cities of the Roman world.\n\nThe names of the four statues on the facade sum up this outlook: Sophia (wisdom), Arete (virtue), Ennoia (thought) and Episteme (knowledge). Ephesus was added to the UNESCO World Heritage List in 2015. This facade, which still greets visitors two thousand years later, is the memory of a father and a city's respect for knowledge, written in stone."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "AD 92",
+    "olay": "Celsus becomes consul in Rome."
+   },
+   {
+    "tarih": "AD 105–106",
+    "olay": "Celsus serves as governor of the province of Asia."
+   },
+   {
+    "tarih": "c. AD 114 (before 117)",
+    "olay": "Celsus dies; his son Aquila begins construction of the library."
+   },
+   {
+    "tarih": "c. AD 117–135",
+    "olay": "The library is completed in Hadrian's reign."
+   },
+   {
+    "tarih": "AD 262",
+    "olay": "A fire destroys the library's interior and its scrolls."
+   },
+   {
+    "tarih": "1903–1904",
+    "olay": "Austrian archaeologists uncover the remains of the library."
+   },
+   {
+    "tarih": "1970–1978",
+    "olay": "The facade is raised again with its original pieces."
+   }
+  ],
+  "biliyorMuydun": [
+   "The Library of Celsus is also a tomb: Celsus's sarcophagus was found in a chamber beneath the floor.",
+   "A statue of Celsus in armour is displayed today in the Istanbul Archaeology Museums.",
+   "To protect the scrolls from damp, an air gap was left between the inner and outer walls."
+  ],
+  "kaynaklar": [
+   "Friedrich Hueber ve Volker Michael Strocka, “Die Bibliothek des Celsus”, Antike Welt 6 (1975)",
+   "Encyclopaedia Britannica, “Ephesus” maddesi",
+   "UNESCO Dünya Mirası Merkezi, Efes kayıt dosyası (2015)"
+  ],
+  "test": [
+   {
+    "soru": "What is one of the features that sets the Library of Celsus apart from an ordinary library?",
+    "secenekler": [
+     "Being the largest library of the ancient world",
+     "Books being lent out and taken to people's homes",
+     "Being built outside the city walls, in a deserted place",
+     "Also being a funerary monument, with Celsus's sarcophagus placed in a chamber beneath the floor"
+    ],
+    "aciklama": "According to the text, Celsus's sarcophagus was placed in a burial chamber beneath the library's floor. Because the Romans generally buried their dead outside the walls, burial inside the city was a great honour."
+   },
+   {
+    "soru": "Why did the architects make the columns and capitals in the middle of the facade slightly larger than those at the sides?",
+    "secenekler": [
+     "So that the facade on a narrow plot would look deeper and wider to someone looking from below",
+     "Because the central columns carried the entire load of the roof",
+     "To make the facade more resistant to earthquakes",
+     "To fit inscriptions about Celsus's career on the central columns"
+    ],
+    "aciklama": "The text explains that this was an optical arrangement: with the central elements enlarged, someone looking from below got the impression that the facade was deep and wide, although the building was squeezed onto a narrow plot."
+   },
+   {
+    "soru": "How did the library facade we see at Ephesus today come about?",
+    "secenekler": [
+     "It survived from the Roman period to today without ever collapsing",
+     "In 1970–1978 it was raised again using the original pieces found on site",
+     "The facade taken to Vienna was brought back in the 1970s and put in place",
+     "It was built as a copy made entirely of new marble"
+    ],
+    "aciklama": "According to the text, the facade was brought down by an earthquake in the 10th or 11th century; in 1970–1978, under Strocka's leadership, it was rebuilt from the original pieces by the method of anastylosis."
+   }
+  ]
+ },
+ "catalhoyuk-mo-7400": {
+  "baslik": "The Town You Walked Across on Rooftops: Çatalhöyük",
+  "altBaslik": "With no streets, and houses entered by ladder through a hole in the ceiling, this Neolithic settlement shows how people lived side by side nine thousand years ago.",
+  "ozet": "On the Konya Plain, some nine thousand years ago, hundreds, perhaps thousands, of people lived in a settlement without streets. They entered their houses from the roof, buried their dead beneath the house floor, and decorated the walls with bulls' heads and paintings.",
+  "yer": "Küçükköy, Çumra, Konya, Turkey",
+  "yilEtiketi": "c. 7400–6200 BC (c. 7100–5950 BC according to newer dating)",
+  "bolumler": [
+   {
+    "baslik": "An evening on the rooftops",
+    "metin": "The sun is sinking over the Konya Plain. The silhouettes of the mountains on the horizon turn purple. On the flat roofs of mud-brick houses leaning against one another, people move about: a woman gathers wild herbs she had left to dry, two children leap from one roof to the next, a man holds an obsidian blade up to the sun to check its edge. Down below there is no street. Anyone who wants to go home steps onto the wooden ladder that extends from an opening in the roof and climbs down inside.\n\nThis scene is fiction; we do not know the names, the language or the conversations of the people who lived through that evening. But the excavations show that the houses really were built this tightly together, that there were no streets between them, and that they were most likely entered from the roof. This is Çatalhöyük: a mound rising near Küçükköy, about 48 kilometres south-east of the centre of Konya and about 10 kilometres east of Çumra."
+   },
+   {
+    "baslik": "One mound, two hills",
+    "metin": "A “höyük” (tell) is an artificial hill formed by the accumulation, one on top of another, of structures built and torn down in the same place over centuries. At Çatalhöyük there are two hills: the East Mound, where the Neolithic settlement lies, and the West Mound, which dates to a somewhat later period. The name is thought to come from this forked appearance.\n\nThe British archaeologist James Mellaart noticed the site in 1958 and dug it over four seasons between 1961 and 1965. His finds, full of wall paintings and clay figurines, soon made him world-famous. After a long interval, excavations resumed in 1993 under Ian Hodder and continued with an international team until 2017.\n\nThe period of use of the East Mound is given differently depending on the method and research. While the UNESCO listing gives the range of roughly 7400–6200 BC, more recent studies in which the radiocarbon dates were statistically re-modelled suggest roughly 7100–5950 BC. In either case it is a span of more than a thousand years. The West Mound is dated to roughly 6200–5200 BC, to the Chalcolithic period. The first estimates for the population spoke of figures such as 5,000–7,000 people; a more recent assessment, however, suggests that in the middle phase of the settlement an average of 600–800 people may have lived there in a given year. No firm figure is known."
+   },
+   {
+    "baslik": "Houses without doors",
+    "metin": "The most surprising thing about Çatalhöyük is its plan. The rectangular mud-brick houses were built leaning against one another, each with its own wall. Between them there are no streets, squares, or wall surrounding the settlement. The thick mud-brick walls were supported by wooden posts, and the roofs were covered with reeds and clay. For this reason researchers think the roofs were used as roads and also as places for work and gathering.\n\nThe interiors of the houses follow a similar layout: a main room, one or two small storerooms, ovens and hearths for baking bread and for warmth, and raised platforms for sitting and sleeping. Walls and floors were replastered again and again with thin white clay; hundreds of layers of plaster have been counted on some walls. When a house grew old it was torn down, filled in, and a new one was built right on top, often keeping to the same plan. It was this repeated building that raised the mound.\n\nAnother finding is that the dead were buried inside the house, beneath the floor and the platforms. That is, families slept and cooked above their relatives. In some graves, grave goods such as beads, tools or red pigment were found. Whether this was to keep up ties with the dead or arose from some other belief is a matter of interpretation."
+   },
+   {
+    "baslik": "Bulls on the walls, women in clay",
+    "metin": "On the walls of some houses, wild cattle horns embedded in plaster, animal heads modelled in clay relief, and paintings made with red, black and yellow pigments were found. The paintings show hunting scenes, vultures and human figures. One of them is especially famous: a two-peaked mountain behind a series of rectangles. Many researchers interpreted this as a picture of the houses and, behind them, of Mount Hasan, the two-peaked volcano some 140 kilometres from the settlement, that is, as the oldest known “map” or landscape painting. Some researchers, however, argue that the same picture shows a leopard skin or a decorative pattern. The find is there; its meaning is disputed.\n\nA terracotta figurine found in 1961 and displayed today in the Museum of Anatolian Civilizations in Ankara shows a large seated woman with animals resembling big cats on either side (the figurine's present head and one of its armrests are modern restorations). On the basis of figures of this kind, Mellaart proposed that there was a “Mother Goddess” cult at Çatalhöyük. The idea became very widespread; but later researchers stress that it cannot be known for certain whether the figures are goddesses, respected elderly women, or something else."
+   },
+   {
+    "baslik": "What did they eat, and who were they?",
+    "metin": "Plant and animal remains show that the people of Çatalhöyük grew several kinds of wheat, barley and legumes such as peas, kept sheep and goats, and also hunted wild cattle, deer and birds. A significant part of their tools was made of obsidian, that is, natural volcanic glass, brought from the volcanic mountains of Cappadocia. This points to regular contact with distant regions.\n\nThe excavations found no palace, no temple, and no house clearly larger than the others. Examination of the bones shows that women and men ate similar diets. For this reason Çatalhöyük is often described as a relatively egalitarian society; however, some studies have also found that over time differences arose between houses in resources such as storage and grinding stones.\n\nAn ancient DNA study published in the journal Science in 2025 examined the genetic kinship relations of 131 individuals buried beneath house floors. In the early periods, those buried in the same house were mostly close relatives; in later periods, those buried in the same house often had no genetic link, but were seen to have eaten similar diets. In all periods, genetic ties within a house passed more through the maternal line than the paternal; grave goods were also left more often in the graves of girls than of boys. These findings point to an order of kinship and descent; they should not be taken as evidence of a “matriarchal” society politically ruled by women."
+   },
+   {
+    "baslik": "Its legacy: One of the first rehearsals of living together",
+    "metin": "Çatalhöyük was added to the UNESCO World Heritage List in 2012. Its importance comes less from its size than from the questions it puts to us: How did thousands of people live together without a ruling class or a street plan? What did it mean to build one's house on top of one's ancestor? How did daily life change as people moved from hunting to farming?\n\nArchaeologists can answer some of these questions with finds, while others they can approach only through careful interpretation. Perhaps this is the real lesson of Çatalhöyük: the people who walked on those rooftops left us nothing in writing; we are learning, patiently, to read them from traces of mud brick, bone and pigment."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "c. 7400 BC",
+    "olay": "Settlement begins on the East Mound (c. 7100 BC according to newer dating)."
+   },
+   {
+    "tarih": "c. 6200–5950 BC",
+    "olay": "The East Mound is abandoned; life continues on the West Mound until about 5200 BC."
+   },
+   {
+    "tarih": "1958",
+    "olay": "James Mellaart notices the site."
+   },
+   {
+    "tarih": "1961–1965",
+    "olay": "Mellaart's excavations; wall paintings and figurines are found."
+   },
+   {
+    "tarih": "1993–2017",
+    "olay": "International excavation and research project under Ian Hodder."
+   },
+   {
+    "tarih": "2012",
+    "olay": "Çatalhöyük is added to the UNESCO World Heritage List."
+   },
+   {
+    "tarih": "2025",
+    "olay": "131 individuals buried in houses are analysed in an ancient DNA study, which shows that genetic ties within houses passed more through the maternal line."
+   }
+  ],
+  "biliyorMuydun": [
+   "Because there were no streets at Çatalhöyük, the roofs were used as the settlement's roads and meeting places.",
+   "Hundreds of thin plaster layers were counted on some house walls; the houses were regularly whitewashed anew.",
+   "The head and one of the armrests seen today on the famous seated-woman figurine are modern restorations made after it was found."
+  ],
+  "kaynaklar": [
+   "Ian Hodder, The Leopard's Tale: Revealing the Mysteries of Çatalhöyük (Thames & Hudson, 2006; Türkçesi: Çatalhöyük: Leoparın Öyküsü, çev. Dilek Şendil, Yapı Kredi Yayınları)",
+   "UNESCO Dünya Mirası Merkezi, Neolithic Site of Çatalhöyük kayıt dosyası (2012)",
+   "Eren Yüncü ve diğerleri, “Female lineages and changing kinship patterns in Neolithic Çatalhöyük”, Science (2025)",
+   "James Mellaart, Çatal Hüyük: A Neolithic Town in Anatolia (Thames & Hudson, 1967)"
+  ],
+  "test": [
+   {
+    "soru": "Why do researchers think that the roofs at Çatalhöyük were used as roads and meeting places?",
+    "secenekler": [
+     "Because the floors of the houses were constantly flooded",
+     "Because a high wall surrounding the settlement made the streets unusable",
+     "Because religious rules forbade people from walking on the ground",
+     "Because the houses were built attached to one another with no streets or squares between them"
+    ],
+    "aciklama": "According to the text, the rectangular mud-brick houses were built leaning against one another; there were no streets, squares or walls between them. For this reason they were most likely entered from the roof, and the roofs were used as roads."
+   },
+   {
+    "soru": "What conclusion does the text draw about the obsidian the people of Çatalhöyük used in their tools?",
+    "secenekler": [
+     "That because it was brought from the volcanic mountains of Cappadocia, it points to regular contact with distant regions",
+     "That it was quarried from a pit right beneath the mound",
+     "That it was a status symbol that only rulers could use",
+     "That it was bought from merchants coming from Mesopotamia"
+    ],
+    "aciklama": "The text says that a significant part of the tools was made of obsidian brought from the volcanic mountains of Cappadocia, and that this points to regular contact with distant regions."
+   },
+   {
+    "soru": "Which of the following about the findings of the 2025 ancient DNA study is correct according to the text?",
+    "secenekler": [
+     "In all periods, everyone buried in the same house was a close relative",
+     "The study proved that Çatalhöyük was a matriarchal society ruled by women",
+     "Grave goods were left more often in the graves of boys than of girls",
+     "Genetic ties within a house passed more through the maternal line than the paternal, but this should not be taken as evidence of a society politically ruled by women"
+    ],
+    "aciklama": "According to the text, genetic ties within houses passed more through the maternal line and gifts were left more often for girls. But the text stresses that this points to an order of descent and should not be taken as evidence of matriarchal rule."
+   }
+  ]
+ },
+ "uruk-yazinin-dogusu-mo-3200": {
+  "baslik": "From Barley Accounts to Epic: The Birth of Writing at Uruk",
+  "altBaslik": "When scribes in southern Mesopotamia made the first marks in wet clay, their aim was not to write poetry but to count barley and sheep.",
+  "ozet": "Around 3200 BC at Uruk, scribes began pressing marks into clay tablets to keep the accounts of the temple storehouses. This accounting tool grew over time into cuneiform and into works of literature such as the Epic of Gilgamesh.",
+  "yer": "Uruk (modern Warka), Muthanna, Iraq",
+  "yilEtiketi": "c. 3200 BC",
+  "bolumler": [
+   {
+    "baslik": "The scribe's reed",
+    "metin": "In the city on the bank of a branch of the Euphrates, the morning coolness has not yet lifted. Donkeys are bringing sacks of barley into the temple courtyard. A scribe sitting in the shade smooths a piece of soft clay that fits in his palm. With a reed whose tip has been sharpened, he first presses in a few round and elongated dents: these are numbers. Next to them he draws the sign of an ear of grain, and then a sign indicating the title of the official receiving the barley. When the tablet dries in the sun, this account will be preserved without anyone having to trust their memory.\n\nThis scene is fiction; we do not know that scribe's name or on which day he worked. But the thousands of tablets found at Uruk, known today in Iraq as Warka, show that writing was first used in exactly this way, for keeping accounts."
+   },
+   {
+    "baslik": "The largest city of its age",
+    "metin": "In the second half of the 4th millennium BC, Uruk became the largest settlement in southern Mesopotamia. It is estimated that at its greatest extent it spread over an area of several square kilometres and was home to tens of thousands of people; researchers regard it as one of the world's first true cities.\n\nAt the heart of the city were two great sacred precincts. One was the Eanna district, dedicated to Inanna, goddess of love and war; the other, the district associated with the sky god Anu, where the “White Temple” stood on a high terrace. The temples were not merely places of worship but also great economic centres: land, herds, workers and storehouses were attached to these institutions. Keeping track of so many goods and so much labour was more than human memory could bear.\n\nGerman teams excavated at Uruk in 1912–1913 and then for many years from 1928. The great majority of the early tablets were found in the Eanna district. An interesting detail: a significant part of these tablets had been thrown away because they were no longer useful and used as foundation fill in new buildings."
+   },
+   {
+    "baslik": "From tokens to tablets",
+    "metin": "Even thousands of years before writing, people in Mesopotamia kept accounts with small clay tokens, that is, “counters” that were conical, spherical or disc-shaped. From the middle of the 4th millennium BC, these tokens were sometimes placed inside hollow clay balls, envelopes known as “bullae,” and sealed. The impressions of the tokens inside were pressed onto the outside of the envelope. Later, flat clay tablets appeared, impressed only with number signs.\n\nThe archaeologist Denise Schmandt-Besserat proposed a line of development running from tokens to envelopes, from there to numerical tablets and finally to writing. This explanation is widely accepted, but its details are still debated; it is also known that not every token was used for accounting. What is certain is that writing was not invented in a single moment but was born step by step out of a long tradition of record keeping."
+   },
+   {
+    "baslik": "What do the tablets tell us?",
+    "metin": "In this first system, which specialists call “proto-cuneiform,” the signs at first mostly resembled drawn pictures: an ear of grain, a sheep's head, a vessel. Over the centuries the reed began to be pressed into the clay instead of drawn across it, and the signs turned into the wedge-shaped, or cuneiform, strokes that gave the script its name.\n\nAbout 85 percent of Uruk's early tablets are administrative records: distributions of barley and beer, counts of animals, land measurements, lists of workers. For numbers, different counting systems were used for different goods; one of them was the base-60 system that lies at the root of why we still count 60 minutes in an hour today. The remaining tablets are word lists used in the training of scribes; for example, lists enumerating professions and titles.\n\nThe number of early tablets that came out of the Eanna district exceeds five thousand. Specialists were able to decipher the number systems largely through work beginning in the 1970s; however, the meaning of many signs is still disputed. This earliest writing recorded the spoken language not sentence by sentence, but mostly through key words and numbers. The language behind the tablets is thought most probably to be Sumerian, but this too has not been firmly established.\n\nSome tablets also contain personal names or titles. For example, one tablet records a thirty-seven-month barley account together with a name whose reading is given as “Kushim.” Whether Kushim was a person or an official title is not certain."
+   },
+   {
+    "baslik": "King Gilgamesh and the walls of Uruk",
+    "metin": "Uruk is famous in Mesopotamian tradition for another reason too: as the city of King Gilgamesh. The Sumerian King List counts Gilgamesh among the early rulers of Uruk. Researchers think that, if he was a real person, he may have lived around the 2700s BC; but most of what is told about him is legend.\n\nThe Sumerian poems recounting Gilgamesh's adventures go back to around 2100 BC. The Akkadian Old Babylonian version dates to about the 18th century BC; the twelve-tablet “Standard” version, which took shape around the 13th–11th centuries BC, is traditionally attributed to a scribe named Sîn-lēqi-unninni. The best-known copies of this version came from the library of the Assyrian king Ashurbanipal at Nineveh in the 7th century BC. In 1872, when George Smith announced that he had read the Flood story on one of these tablets, it caused a great stir.\n\nThe epic is a story about friendship, loss and mortality. Gilgamesh seeks immortality, does not find it, and in the end returns to the walls of his own city. At Uruk, excavations found a wall calculated to be about 9 kilometres long; the epic attributes the building of this wall to Gilgamesh."
+   },
+   {
+    "baslik": "Its legacy: From accounts to memory",
+    "metin": "Writing appeared in Egypt at roughly the same time, and in later ages developed independently in China and Mesoamerica. What is special about Uruk is that we can follow the first steps of this process across thousands of tablets. Cuneiform was used for three thousand years to record many languages, such as Sumerian, Akkadian and Hittite. Then it was forgotten, and only in the 19th century, thanks to multilingual texts such as the Behistun inscription in Iran, did it become readable again.\n\nUruk was added to the UNESCO World Heritage List in 2016, together with the wetlands of southern Iraq. The lesson it leaves is simple but powerful: one of humanity's greatest inventions began with a storehouse clerk's search for a lasting answer to the question “who received how much barley?” In time, the same signs carried laws, letters and the story of Gilgamesh."
+   }
+  ],
+  "alinti": {
+   "metin": "Climb Uruk's wall and walk back and forth! Survey its foundations, examine its brickwork!",
+   "kaynak": "The Epic of Gilgamesh (Gılgamış Destanı), Standard Babylonian version, Tablet I; the same lines are repeated at the end of Tablet XI (adapted from A. R. George's translation)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "c. 3500 BC",
+    "olay": "Clay envelopes and numerical tablets are used for accounting."
+   },
+   {
+    "tarih": "c. 3200 BC",
+    "olay": "The first administrative tablets in proto-cuneiform are written at Uruk."
+   },
+   {
+    "tarih": "c. 2700 BC",
+    "olay": "According to tradition, Gilgamesh rules at Uruk."
+   },
+   {
+    "tarih": "c. 2100 BC",
+    "olay": "Sumerian poems about Gilgamesh are committed to writing."
+   },
+   {
+    "tarih": "7th century BC",
+    "olay": "Copies of the epic are kept in Ashurbanipal's library at Nineveh."
+   },
+   {
+    "tarih": "1872",
+    "olay": "George Smith announces the Flood story in the epic."
+   },
+   {
+    "tarih": "2016",
+    "olay": "Uruk is added to the UNESCO World Heritage List."
+   }
+  ],
+  "biliyorMuydun": [
+   "About 85 percent of Uruk's early tablets are administrative records, not poetry or history.",
+   "Our counting of 60 minutes in an hour and 60 seconds in a minute goes back to Mesopotamia's base-60 number system.",
+   "A significant part of the early tablets was found used as foundation fill in new buildings after they had become obsolete."
+  ],
+  "kaynaklar": [
+   "Hans J. Nissen, Peter Damerow, Robert K. Englund, Archaic Bookkeeping (University of Chicago Press, 1993)",
+   "Denise Schmandt-Besserat, How Writing Came About (University of Texas Press, 1996)",
+   "A. R. George, The Epic of Gilgamesh (Penguin Classics, 1999)",
+   "Cuneiform Digital Library Initiative (CDLI) proje yayınları"
+  ],
+  "test": [
+   {
+    "soru": "What was the main reason for the need for writing at Uruk?",
+    "secenekler": [
+     "The wish to pass the Epic of Gilgamesh on to future generations",
+     "That keeping track of the land, herds, workers and storehouses attached to the temples exceeded human memory",
+     "The need to sign peace treaties with neighbouring kingdoms",
+     "The wish to proclaim the kings' laws to the people"
+    ],
+    "aciklama": "The text explains that the temples were great economic centres and that keeping track of so many goods and so much labour was more than human memory could bear. About 85 percent of the early tablets are also administrative records."
+   },
+   {
+    "soru": "According to the text, what is certain about the emergence of writing?",
+    "secenekler": [
+     "That writing was not invented in a single moment but was born step by step out of a long tradition of record keeping",
+     "That writing was invented by a single scribe, Kushim",
+     "That the language of the first tablets was definitely Sumerian",
+     "That every clay token was used only for accounting"
+    ],
+    "aciklama": "The text says that the details of Schmandt-Besserat's line of development are debated, but that it is certain writing was born step by step out of a long tradition of record keeping. That the language was Sumerian, and who Kushim was, are not certain."
+   },
+   {
+    "soru": "Which counting system in Uruk's early tablets lies at the root of why we divide an hour into 60 minutes today?",
+    "secenekler": [
+     "The base-10 system",
+     "The base-12 system",
+     "The base-60 system",
+     "The base-20 system"
+    ],
+    "aciklama": "According to the text, different counting systems were used for different goods; one of them was the base-60 system that lies at the root of why we count 60 minutes in an hour today."
+   }
+  ]
+ },
+ "hammurabi-kanunlari-mo-1754": {
+  "baslik": "Justice Carved in Stone: The Code of Hammurabi",
+  "altBaslik": "The Babylonian king Hammurabi had his laws inscribed on a stone more than two metres high; some 3,600 years later that stone came out of the ground in an entirely different country.",
+  "ozet": "Late in his reign, the Babylonian king Hammurabi had his laws, about 280 provisions in all, inscribed on a basalt stele. The stone, which stands today in the Louvre Museum, is one of the most famous legal texts in history.",
+  "yer": "Kingdom of Babylon, Mesopotamia (modern Iraq); the stele was found at Susa (modern Iran)",
+  "yilEtiketi": "c. 1754 BC",
+  "bolumler": [
+   {
+    "baslik": "Before the stone",
+    "metin": "A temple courtyard. In the midday heat a dark stone, taller than a man, rises up. At its top is a relief of a king standing before a god seated on his throne. Beneath it, row upon row of small cuneiform signs wrap the stone from top to bottom. A man, perhaps a farmer who has had a dispute over a field with his neighbour, looks to the scribe beside him, since he cannot read. Running his finger over the signs, the scribe reads aloud: what will happen if a man, while irrigating another's field, breaks down its embankment; who will be held responsible if a wall collapses.\n\nThis scene is fiction; we do not know exactly where the stele stood or how people used it. But the text itself states plainly that it wished any wronged person to have this writing read out to him and to learn about his case from it."
+   },
+   {
+    "baslik": "From a small kingdom to an empire",
+    "metin": "According to the widely accepted “middle chronology,” Hammurabi ruled in Babylon from about 1792 to 1750 BC. When he came to the throne, Babylon was just one of several powerful kingdoms in Mesopotamia; there were rivals such as Larsa in the south, Mari in the north-west and Elam in the east.\n\nOver his long reign Hammurabi formed alliances, broke alliances, and through wars brought these kingdoms under his sway one by one. Around 1763 BC he took Larsa; shortly afterwards he also seized Mari, once his ally. Toward the end of his reign most of southern Mesopotamia had come under Babylon's rule.\n\nA significant part of our knowledge of this period comes from correspondence. The palace archive of thousands of tablets found in the 1930s at Mari on the Euphrates lets us follow the diplomacy of the age step by step through ambassadors' reports. Hammurabi's own letters also show that he personally concerned himself with many everyday matters, from canal maintenance to tax disputes. His having his laws carved in stone was likewise a product of this period, the final years of his reign."
+   },
+   {
+    "baslik": "The stele",
+    "metin": "The stele, displayed today in the Louvre Museum in Paris, is a basalt stone about 2.25 metres high. In the relief at its top, Hammurabi stands before Shamash, god of the sun and of justice. The text is written in Akkadian, the language of the time, in cuneiform.\n\nThe inscription consists of three parts. In the prologue Hammurabi explains that the gods chose him to bring justice to the land. In the middle come the provisions, which were later numbered by modern researchers and run up to 282. In the epilogue the king asks those who come after him to abide by these laws. On the front of the stone, seven columns of writing were deliberately erased in antiquity; for this reason the text of some provisions is missing from this stone, although some of them can be restored from other copies.\n\nThe provisions are generally framed as “If a man does this, then this shall happen.” That is, instead of abstract principles, concrete example cases are listed. In the prologue Hammurabi names, one by one, many of the cities under his rule and their gods; the laws thus become part of the king's claim that he dispenses justice to the whole of a broad land."
+   },
+   {
+    "baslik": "An eye for an eye, but not for everyone",
+    "metin": "What first comes to mind with the Code of Hammurabi is the principle of “an eye for an eye, a tooth for a tooth.” Indeed, provision 196 prescribes that the eye of anyone who blinds the eye of another free man be put out, and provision 200 prescribes that the tooth of anyone who breaks a tooth be broken. But when the same harm is done to a member of a different layer of society, the penalty usually turns into compensation paid in silver.\n\nThe text recognizes three main social groups: free persons called “awilum,” most probably indicating the upper class; persons called “mushkenum,” thought to indicate ordinary people; and slaves. Penalties and compensation vary according to who harms whom.\n\nThe laws touch every area of life: rent, debt, marriage, inheritance, agriculture, trade. In a country that depended on irrigation, water is also an important subject: a person who neglects the embankment of his field and floods his neighbour's crop must make good the damaged crop. For example, the fee a physician is to receive for a successful operation is fixed; if a builder constructs a house that collapses and the owner dies, the text says the builder shall be put to death. Indeed, the very first provision concerns the penalty for a person who accuses someone of murder and cannot prove it; that is, the text also guards against false accusation. By today's standards some penalties are very harsh; but the text stands out for fixing in advance, and in writing, which offence leads to which consequence."
+   },
+   {
+    "baslik": "The discovery at Susa",
+    "metin": "The stele was found not in Babylon but in the ancient city of Susa in what is now south-western Iran. A French archaeological mission led by Jacques de Morgan brought the stone to light in three pieces between December 1901 and January 1902. Jean-Vincent Scheil was the first to publish the text.\n\nWhere the stone originally stood is not certain; it has been suggested that it may have been set up in the Shamash temple at Sippar, north of Babylon. According to the most common view of how it reached Susa, the Elamite king Shutruk-Nahhunte, who campaigned in Mesopotamia in the 12th century BC, brought it back as booty. It has also been suggested that the erased columns on the front were prepared so that the king could have his own inscription added there; but no new inscription was ever added. These are plausible interpretations but have not been confirmed by firm evidence."
+   },
+   {
+    "baslik": "Its legacy: Not the first, but the most famous",
+    "metin": "The Code of Hammurabi is often called the “first written laws”; this is not true. The laws attributed to Ur-Nammu, king of Ur, the Laws of Lipit-Ishtar and the Laws of Eshnunna are older. But Hammurabi's text won fame because it is the longest, the best preserved, and the first example to be found. It was copied in scribal schools in Mesopotamia for centuries; today more than fifty copies or fragments of it are known.\n\nResearchers still debate whether these laws were actually applied in the courts. In the thousands of case records from the period the text is not explicitly cited, and some rulings do not agree with its provisions. For this reason some specialists see the text less as a binding code than as a collection of model judgements demonstrating the king's justice. Today, replicas of the stele are also displayed at the United Nations building in New York and at the Peace Palace in The Hague. In any case, the stele has remained one of the most powerful symbols of the idea that law should be put in writing and placed where everyone can see it."
+   }
+  ],
+  "alinti": {
+   "metin": "That the strong might not oppress the weak.",
+   "kaynak": "Code of Hammurabi (Hammurabi Kanunları), Prologue (English rendering after Martha T. Roth's translation)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "c. 1792 BC",
+    "olay": "Hammurabi ascends the throne of Babylon."
+   },
+   {
+    "tarih": "c. 1763 BC",
+    "olay": "Babylon conquers the rival kingdom of Larsa in the south."
+   },
+   {
+    "tarih": "c. 1754 BC",
+    "olay": "The laws are thought to have been carved on the stele."
+   },
+   {
+    "tarih": "c. 1750 BC",
+    "olay": "Hammurabi dies."
+   },
+   {
+    "tarih": "12th century BC",
+    "olay": "The stele is thought to have been taken to Susa by the Elamites."
+   },
+   {
+    "tarih": "1901–1902",
+    "olay": "A French mission finds the stele at Susa."
+   }
+  ],
+  "biliyorMuydun": [
+   "It was not Hammurabi but the modern researchers who published the text who numbered the provisions from 1 to 282.",
+   "In the relief at the top of the stele, Hammurabi stands before Shamash, god of justice.",
+   "The Code of Hammurabi is not the oldest known legal text; the Laws of Ur-Nammu are more than three centuries older."
+  ],
+  "kaynaklar": [
+   "Martha T. Roth, Law Collections from Mesopotamia and Asia Minor (Scholars Press, 1995)",
+   "Marc Van De Mieroop, King Hammurabi of Babylon: A Biography (Blackwell, 2005)",
+   "Louvre Müzesi, Hammurabi Kanunu dikilitaşı eser kaydı"
+  ],
+  "test": [
+   {
+    "soru": "What does the text say about the principle of \"an eye for an eye\" in the Code of Hammurabi?",
+    "secenekler": [
+     "It was applied in the same way to everyone, slaves included",
+     "The principle applied to harm done to a free man; when harm was done to another social group, the penalty usually turned into compensation in silver",
+     "It does not appear in the text at all; it is a saying invented later",
+     "It was applied only to crimes committed against the king himself"
+    ],
+    "aciklama": "The text explains that provisions 196 and 200 regulate harm between free men, and that when the same harm was done to a different layer of society, the penalty usually turned into compensation in silver."
+   },
+   {
+    "soru": "Why is it not correct to call the Code of Hammurabi the \"first written laws\"?",
+    "secenekler": [
+     "The laws of Ur-Nammu, Lipit-Ishtar and Eshnunna are older than it",
+     "The laws were actually written by the Elamite king Shutruk-Nahhunte",
+     "The text was written on papyrus, not on stone",
+     "The provisions were added by the Persians after Hammurabi"
+    ],
+    "aciklama": "According to the text, the laws attributed to Ur-Nammu, and the laws of Lipit-Ishtar and Eshnunna, are older. Hammurabi's text won fame because it is the longest, the best preserved and the first example to be found."
+   },
+   {
+    "soru": "In which city was the Hammurabi stele found?",
+    "secenekler": [
+     "Babylon",
+     "Susa",
+     "Sippar",
+     "Mari"
+    ],
+    "aciklama": "The text states that the stele was found not in Babylon but at Susa, in what is now south-western Iran, by a French mission in 1901–1902."
+   }
+  ]
+ },
+ "lidya-ilk-sikke-mo-600": {
+  "baslik": "A Lion in the Palm: The First Coins of Lydia",
+  "altBaslik": "Small stamped pieces of metal, born on the banks of Sardis's gold-bearing stream, changed the language of trade for thousands of years.",
+  "ozet": "The Kingdom of Lydia in western Anatolia struck stamped coins of electrum, a natural alloy of gold and silver, in the late 7th century BC. Under King Croesus, it moved on to coins of pure gold and silver.",
+  "yer": "Sardis (Sart), Salihli, Manisa, Turkey",
+  "yilEtiketi": "Late 7th century BC – mid 6th century BC",
+  "bolumler": [
+   {
+    "baslik": "On the banks of the Pactolus",
+    "metin": "The stream running down from the slopes of Bozdağ murmurs past Sardis. On its bank a few men, knee-deep in the water, swirl sand in shallow pans. At the bottom of the sand, pale yellow grains as small as grains of rice sometimes glint. In a workshop inside the city, meanwhile, a craftsman sets a small lump of metal, measured and weighed, into the die on the anvil and brings a hammer down in a single blow. When he lifts it, the head of a lion with open jaws has appeared on the surface of the metal.\n\nThis scene is fiction; we do not know who the craftsman in the workshop was. But the Pactolus stream, which ancient writers called famous for its gold and which today bears the name Sart Çayı, really did flow past Sardis, the Lydian capital. And lion-head coins stand today in many of the world's museums."
+   },
+   {
+    "baslik": "Lydia and Sardis",
+    "metin": "Lydia was a kingdom founded in western Anatolia, in and around present-day Manisa. Its capital, Sardis, spread at the foot of a rocky acropolis in the village of Sart near Salihli. The kingdom's most brilliant period coincides with the Mermnad dynasty, which began with Gyges in the early 7th century BC. Among the kings who followed Gyges were Alyattes (c. 610–560 BC) and his son Croesus (c. 560–547 BC).\n\nLydia was a bridge between the Ionian cities on the Aegean coast and inland Anatolia. The kings built close ties with the Greek world; according to Herodotus, Croesus donated some of the columns of the great Temple of Artemis at Ephesus and sent rich offerings to Delphi. The giant tumuli, that is, earthen burial mounds, at Bin Tepe near Sardis, still visible today, show the power of the Lydian kings. The largest of them is thought to belong to Alyattes; Herodotus also mentions this tomb as the greatest work he had seen after the monuments of Egypt and Babylon. An important source of Lydia's wealth was electrum: a pale yellow metal, found naturally in the region's streams and mines, made of a mixture of gold and silver."
+   },
+   {
+    "baslik": "The electrum problem, the stamp solution",
+    "metin": "Even before coins, precious metals were used as a means of payment; but they had to be weighed every time. Electrum had an additional problem: because the ratio of gold to silver changed from piece to piece, it was hard to know the true value of a lump.\n\nThe solution was to stamp an authority's mark onto pieces of metal whose weight had been adjusted to set standards. The stamp said who stood behind the value of the piece. The oldest known coins emerged in this way in western Anatolia in the late 7th century BC. One of the strongest pieces of evidence for this is the 93 electrum coins found left as offerings in the excavation of the foundations of the Temple of Artemis at Ephesus in 1904–1905.\n\nSome of the lion-head coins, regarded as royal coinage, bear the word “Walwet” in the Lydian language; many researchers think this is the name of King Alyattes. Laboratory analyses show that although the region's natural electrum contains about 70 percent gold on average, these coins contain about 54 percent gold, that is, the alloy was deliberately adjusted; many researchers interpret this as the state's profit margin."
+   },
+   {
+    "baslik": "Croesus's gold and silver",
+    "metin": "The ancient Greek historian Herodotus writes that the Lydians were the first people to strike and use coins of gold and silver, and also the first retail traders. It is hard to accept this claim as it stands; but the archaeological finds are consistent with the view that the coin was indeed born in and around Lydia. The strongest confirmation of this statement comes in Croesus's reign. Toward the middle of the 6th century BC, electrum coins were replaced by coins struck in pure gold and pure silver, bearing the foreparts of a lion and a bull facing one another. The gold ones are today called “Croeseids.”\n\nWhether these coins truly belong to Croesus's reign was long debated; some specialists dated them to the Persian period. In 2002, the discovery in an excavation at the walls of Sardis of two small examples of these new coins (one gold, one silver) beneath the destruction debris from the city's capture by the Persians strengthened the view that the reform began, at the very least, in Croesus's reign.\n\nIn the excavations that Harvard and Cornell universities have carried out at Sardis since 1958, the remains of a refinery workshop used in the first half of the 6th century BC to separate gold from silver were also found in 1968–1969, outside the city walls and near the Pactolus stream, at an excavation area called “Pactolus North” (PN). This find helps us understand how a pure gold coin was technically possible."
+   },
+   {
+    "baslik": "The oracle's answer",
+    "metin": "Croesus's name is remembered for his fall as much as for his wealth. According to Herodotus, before setting out on a campaign against Cyrus, the rising Persian king in the east, Croesus consulted the oracle of Apollo at Delphi. The answer he received was that if he attacked the Persians, he would destroy a great empire. Croesus took this as a herald of victory. With his army he crossed the Halys, that is, today's Kızılırmak, regarded as the border between the two kingdoms. According to Herodotus, the battle fought in Cappadocia was inconclusive; Croesus went back to Sardis to spend the winter, but Cyrus unexpectedly followed him. Yet the one that fell was his own kingdom: Cyrus took Sardis and Lydia came under Persian rule. The year of this event is traditionally given as 547 or 546 BC, but the exact date is disputed.\n\nThe accounts of Croesus's end do not agree with one another either. Herodotus writes that Cyrus wanted to burn him, but that rain sent by Apollo put out the fire; other ancient accounts give different endings. These are stories closer to legend than to history."
+   },
+   {
+    "baslik": "Its legacy: Lydia in our pockets",
+    "metin": "The Kingdom of Lydia fell, but its invention lived on. That Lydian coins quickly reached Gordion, the old Phrygian capital, is shown by a hoard of about 45 lion-head coins found there in 1963. The Persians, too, continued for a time to strike gold and silver coins with lion and bull at Sardis. Greek cities soon issued their own coins, and the idea spread from the Mediterranean to India. In China, a similar monetary tradition developed by a separate route.\n\nThe coin's real innovation was not the metal itself but the stamp on it: an authority saying “I vouch for the value of this piece.” The coins, banknotes and even digital payments we use today rest on the same idea of trust. That in English, and in many other European languages, a very rich person is still called “rich as Croesus” also shows Lydia's place in memory."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "Early 7th century BC",
+    "olay": "The Mermnad dynasty begins in Lydia with Gyges."
+   },
+   {
+    "tarih": "Late 7th century BC",
+    "olay": "The first electrum coins are struck in western Anatolia."
+   },
+   {
+    "tarih": "c. 610–560 BC",
+    "olay": "Reign of Alyattes; lion-head royal coins."
+   },
+   {
+    "tarih": "c. 560 BC",
+    "olay": "Croesus comes to the throne; under him the switch to pure gold and silver coins takes place."
+   },
+   {
+    "tarih": "c. 547–546 BC",
+    "olay": "The Persian king Cyrus captures Sardis (exact year disputed)."
+   },
+   {
+    "tarih": "1904–1905",
+    "olay": "93 early electrum coins are found in the foundations of the Temple of Artemis at Ephesus."
+   },
+   {
+    "tarih": "2002",
+    "olay": "Early Croeseid coins are found in the excavation at the walls of Sardis."
+   }
+  ],
+  "biliyorMuydun": [
+   "Electrum is an alloy of gold and silver that forms naturally in nature; its colour is paler than pure gold.",
+   "Some of the smallest Lydian electrum coins weigh even less than half a gram.",
+   "Laboratory analyses revealed that Lydian royal coins contain less gold than natural electrum, because the state adjusted the alloy."
+  ],
+  "kaynaklar": [
+   "Herodotos, Tarih, I. Kitap",
+   "Nicholas D. Cahill (ed.), Lidyalılar ve Dünyaları / The Lydians and Their World, sergi kataloğu (İstanbul: Yapı Kredi Yayınları, 2010)",
+   "Sardis Expedition (Harvard Art Museums / Cornell University) yayınları",
+   "Andrew Ramage ve Paul Craddock, King Croesus' Gold: Excavations at Sardis and the History of Gold Refining (British Museum Press, 2000)"
+  ],
+  "test": [
+   {
+    "soru": "What problem did stamping an authority's mark onto electrum solve?",
+    "secenekler": [
+     "Electrum easily rusting and spoiling",
+     "Gold not being found in the Pactolus stream",
+     "The difficulty of knowing a lump's true value because the ratio of gold to silver varied from piece to piece",
+     "Coins being too heavy to carry"
+    ],
+    "aciklama": "According to the text, because the ratio of gold to silver in electrum varied, its value was hard to judge. The stamp, impressed on pieces of standard weight, showed who stood behind the value."
+   },
+   {
+    "soru": "What did laboratory analyses show about the lion-head Lydian royal coins?",
+    "secenekler": [
+     "That they were struck in pure gold",
+     "That they contained more gold than natural electrum",
+     "That they were mixed with silver brought from Egypt",
+     "That they contained less gold than natural electrum, that is, the alloy was deliberately adjusted"
+    ],
+    "aciklama": "The text states that the region's natural electrum contains about 70 percent gold on average, while these coins contain about 54 percent gold; that is, the alloy was deliberately adjusted."
+   },
+   {
+    "soru": "According to Herodotus's account, what was the result of Croesus's attack on the Persians?",
+    "secenekler": [
+     "Croesus destroyed the Persian Empire and took Cyrus prisoner",
+     "The two kings signed a peace treaty and fixed the border at the Halys",
+     "Cyrus took Sardis, and the empire the oracle spoke of as being destroyed turned out to be Croesus's own kingdom",
+     "After defeating the Persians, Lydia campaigned against Egypt"
+    ],
+    "aciklama": "According to the text, Croesus took the oracle's answer as a herald of victory; but Cyrus took Sardis and Lydia came under Persian rule. The great empire that fell was Croesus's own kingdom."
+   }
+  ]
+ },
+ "terrakota-ordusu-mo-210": {
+  "baslik": "The Army Beneath the Earth: Qin Shi Huang and the Terracotta Warriors",
+  "altBaslik": "Thousands of fired-clay soldiers guarded the tomb of the ruler who first united China into a single empire, silently, for more than two thousand years.",
+  "ozet": "In 1974, villagers digging a well came upon pits belonging to the tomb complex of Qin Shi Huang, China's first emperor. More than 8,000 life-sized terracotta soldiers, by estimate, had been buried to protect the emperor in the afterlife.",
+  "yer": "Lintong, Xi'an, Shaanxi, China",
+  "yilEtiketi": "210 BC (death of the emperor); discovery 29 March 1974",
+  "bolumler": [
+   {
+    "baslik": "A well, a clay head",
+    "metin": "Spring 1974. East of the city of Xi'an, near Lintong, a drought has cracked the fields. Yang Zhifa and his brothers, together with their neighbour Wang Puzhi, are digging a well in the hope of finding water. A few metres down, the shovels strike something hard and red. First fragments of broken pottery come out of the soil, then a head made of clay.\n\nThere are different accounts of the details of the dig and of what the villagers felt at that moment; but what is certain is that this well, whose digging began on 29 March 1974, became the door to one of the greatest archaeological discoveries of the twentieth century. The news reached the authorities, and soon archaeologists came to the area."
+   },
+   {
+    "baslik": "From seven states to a single empire",
+    "metin": "The owner of the tomb was the ruler born as Ying Zheng, who came to the throne of the state of Qin in 246 BC, while still a child. At this time China was divided into several large states that had long been at war with one another; historians call this age the “Warring States period.” Through years of campaigns, Qin defeated its rivals one by one, and in 221 BC China was united under a single government for the first time.\n\nYing Zheng then chose a new title for himself: Qin Shi Huang, that is, “the First Emperor of Qin.” During his rule weights and measures, currency and writing were standardized, roads and canals were built, and some of the defensive walls in the north were joined together. These reforms formed the foundation of later Chinese states. The same period is also remembered for heavy taxes, forced labour and harsh punishments. The emperor died in 210 BC during a journey."
+   },
+   {
+    "baslik": "A palace for the afterlife",
+    "metin": "Construction of the tomb complex began around 246 BC, when Ying Zheng came to the throne, and continued until his death. The great Chinese historian Sima Qian, writing more than a century later, says that 700,000 people were put to work on it and that rivers and seas of flowing mercury were made in the burial chamber. How accurate this figure and these details are is not known.\n\nThe actual tomb still lies unopened beneath an earthen mound today. Chinese officials state that the excavation has not yet been carried out so as not to damage the artefacts and remains inside. However, measurements of the soil of the mound found unusually high mercury readings; this suggests that Sima Qian's account may contain a measure of truth.\n\nAn interesting detail: Sima Qian, when describing the tomb, does not mention the terracotta army. The soldiers were buried in separate pits about 1.5 kilometres east of the mound."
+   },
+   {
+    "baslik": "The army in the pits",
+    "metin": "Four main pits have been found so far; the fourth is empty and may have been left unfinished. The largest, Pit 1, is about 230 metres long and holds thousands of infantry soldiers. Pit 2 contains archers, cavalry and chariots, while the small Pit 3 has an arrangement thought to be a command post. Although they have not yet been fully excavated, the pits are estimated to hold more than 8,000 soldiers, 130 chariots and hundreds of horse figures.\n\nThe soldiers were made by assembling body parts prepared in moulds; clay was then added by hand to the faces and hair to give each one a distinct appearance. For this reason it is said that no two soldiers are identical. Clothing, armour and hairstyles also vary by rank and duty: kneeling archers, standing infantrymen and officers in long armour can be told apart. The soldiers' height is generally between 1.75 and 2 metres. The figures were originally painted in vivid colours; but once exposed in an excavation, the paint flakes off quickly in the dry air. Tens of thousands of bronze weapon fragments were also found in the pits. For a long time the good preservation of some of these was thought to come from a deliberate chromium coating; new research shows that the chromium was transferred from nearby polished wood and that the main factor was the nature of the soil."
+   },
+   {
+    "baslik": "Fire and silence",
+    "metin": "The Qin dynasty lasted only a few years after its founder's death; it fell in 206 BC as a result of rebellions and was replaced by the Han dynasty. The burnt roof beams found in the pits and the traces of fire on some figures are interpreted as showing that the pits were looted and set on fire in this turbulent period. Ancient sources associate this with the rebel commander Xiang Yu; but who started the fire is not archaeologically certain. It should also be remembered that most of the written information about the Qin period was written under the Han dynasty that succeeded Qin; these accounts may have made Qin appear harsher than it was.\n\nThe collapsing roofs and the earth that piled up over them shattered the soldiers but at the same time hid them for more than two thousand years. Most of the rows of soldiers visitors see today have been patiently reassembled from thousands of fragments.\n\nThe excavations have revealed not only the soldiers but a broad complex around the tomb. In December 1980, west of the burial mound, two bronze chariots about half life-size were found, together with their horses and drivers. In other pits, stone armour, bronze bird figures and figures thought to be artists or acrobats were found. All of this suggests that the tomb was designed to carry into the afterlife not only an army but a palace and its daily life."
+   },
+   {
+    "baslik": "Its legacy: A mirror of an empire",
+    "metin": "The museum built on the site of the discovery opened to visitors on 1 October 1979. Qin Shi Huang's tomb complex was added to the UNESCO World Heritage List in 1987. The Terracotta Army shows not only a ruler's desire for immortality but also a state's power of organization: clay pits, kilns, craftsmen, bronze founders and a bureaucracy directing them. It is also known that some figures bear the names of the workshops or craftsmen who made them.\n\nResearch is still continuing. Archaeologists are looking for ways to preserve the paint and trying to understand the secrets of the unopened mound without destroying them. The shovels of a few villagers who went into the earth to dig a well opened the door of a museum that millions of people visit every year."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "259 BC",
+    "olay": "Ying Zheng is born."
+   },
+   {
+    "tarih": "246 BC",
+    "olay": "He comes to the throne of Qin; construction of the tomb complex begins."
+   },
+   {
+    "tarih": "221 BC",
+    "olay": "China is united for the first time; Ying Zheng takes the title “First Emperor.”"
+   },
+   {
+    "tarih": "210 BC",
+    "olay": "Qin Shi Huang dies and is buried."
+   },
+   {
+    "tarih": "206 BC",
+    "olay": "The Qin dynasty falls."
+   },
+   {
+    "tarih": "29 March 1974",
+    "olay": "Villagers digging a well come across the first figure fragments."
+   },
+   {
+    "tarih": "1987",
+    "olay": "The tomb complex is added to the UNESCO World Heritage List."
+   }
+  ],
+  "biliyorMuydun": [
+   "The emperor's actual tomb has never been opened; unusually high mercury readings have been measured in the soil of the mound.",
+   "The terracotta soldiers were originally coloured; but once exposed in an excavation, their paint flakes off quickly in the dry air.",
+   "Sima Qian gives detailed information about the tomb but never mentions the terracotta army."
+  ],
+  "kaynaklar": [
+   "Sima Qian, Shiji (Tarihçinin Kayıtları), “Qin Shi Huang'ın Temel Kayıtları” bölümü",
+   "Jane Portal (ed.), The First Emperor: China's Terracotta Army (British Museum Press, 2007)",
+   "UNESCO Dünya Mirası Merkezi, Mausoleum of the First Qin Emperor kayıt dosyası (1987)"
+  ],
+  "test": [
+   {
+    "soru": "Why has Qin Shi Huang's actual tomb not been opened to this day?",
+    "secenekler": [
+     "Because the location of the tomb is still unknown",
+     "Chinese officials have not yet carried out the excavation, so as not to damage the artefacts and remains inside",
+     "Because the tomb was completely looted in the Han dynasty",
+     "Because the burial mound collapsed when the well was being dug in 1974"
+    ],
+    "aciklama": "The text explains that the actual tomb lies unopened beneath an earthen mound and that officials say the excavation has not yet been carried out so as not to damage what is inside."
+   },
+   {
+    "soru": "Why is it said that no two terracotta soldiers are identical?",
+    "secenekler": [
+     "Because clay was added by hand to the faces and hair of the mould-made bodies, giving each one a distinct appearance",
+     "Because each soldier was carved in a single piece, without the use of moulds",
+     "Because each was made in a different city, from a different clay",
+     "Because their faces were reworked in the Han dynasty"
+    ],
+    "aciklama": "According to the text, the body parts were prepared in moulds and assembled, and then clay was added by hand to the faces and hair, giving each soldier a distinct appearance."
+   },
+   {
+    "soru": "In which year did Ying Zheng unite China under a single government for the first time and take the title \"First Emperor\"?",
+    "secenekler": [
+     "246 BC",
+     "210 BC",
+     "221 BC",
+     "206 BC"
+    ],
+    "aciklama": "According to the chronology, 246 BC is the accession, 221 BC the unification and the title, 210 BC the death, and 206 BC the year the Qin dynasty fell."
+   }
+  ]
+ }
+}

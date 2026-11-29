@@ -1,0 +1,1060 @@
+{
+ "arsimet-kaldirma-kuvveti-mo-250": {
+  "baslik": "A Cry from the Bathhouse: Archimedes and the Secret of Water",
+  "altBaslik": "A king's crown, a mathematician's stubbornness, and an \"I've found it!\" story that has been told for centuries.",
+  "ozet": "Archimedes, the greatest mathematician of the ancient world, worked out why objects immersed in water seem to grow lighter. The tale of him running naked from the bathhouse may be a legend, but the principle he discovered still keeps ships afloat today.",
+  "yer": "Syracuse (Syrakusai), Sicily",
+  "yilEtiketi": "3rd century BC (c. 250 BC, estimated)",
+  "bolumler": [
+   {
+    "baslik": "The Overflowing Water",
+    "metin": "Imagine a hot afternoon in Sicily. Steam rises in the public baths of Syracuse, and the sound of water echoes off the marble floor. A thin, absent-minded man slowly lowers himself into a tub filled to the brim and watches the water spill over the sides. The deeper he sinks, the more water pours out. He stops. His eyes light up.\n\nAccording to the story, the man, Archimedes, leapt up at that very moment and dashed into the street, running toward home and shouting \"Eureka! Eureka!\", meaning \"I have found it! I have found it!\" This scene has been told for two thousand years. But before we get to the story, let us say one thing up front: Archimedes himself never recounts this episode anywhere. The one who passes it down to us is the Roman architect Vitruvius, who lived about two centuries later."
+   },
+   {
+    "baslik": "The King's Suspicion",
+    "metin": "Archimedes was born in Syracuse, probably around 287 BC. We learn from his own writings that his father was an astronomer. He spent most of his life under Hieron II, the ruler of the city; some ancient writers even say he was a relative of the king.\n\nAccording to Vitruvius, Hieron gave a goldsmith gold to make a crown to be dedicated in a temple. When the crown was finished, its weight matched the gold supplied exactly. But a rumor reached the king's ears: the goldsmith might have swapped some of the gold for silver. The king wanted to learn the truth without damaging the crown, and he entrusted the task to Archimedes.\n\nThe problem was a hard one. Silver is a lighter metal than gold; the same weight of silver takes up more space. So an alloyed crown would have a slightly greater volume than a crown of pure gold. But how do you measure the volume of an ornate crown full of nooks and curves?\n\nIt was no surprise that Archimedes was called upon for a problem like this. In Syracuse he was known not only as a mathematician but also as an inventor who solved practical problems. Ancient writers credit him with a spiral screw that lifts water from below to above, with pulleys that raise heavy loads, and with lever mechanisms. His work on the lever is among the first texts to explain mathematically how a force can be multiplied."
+   },
+   {
+    "baslik": "Legend or Method?",
+    "metin": "According to Vitruvius, the solution came in the bathhouse: when a body is immersed in water, it displaces a volume of water equal to its own volume. Archimedes is said to have immersed the crown and an equal weight of pure gold, one after the other, in a vessel filled to the brim, and compared the water that overflowed. When the crown made more water spill over, the fraud was exposed.\n\nHistorians approach this story with caution. First, the source dates from much later and does not appear in Archimedes' own works. Second, the method is weak in practice: the difference in volume between a gold-silver alloy and pure gold is so small that the difference in overflowing water would amount to a few drops. In 1586 the young Galileo, in a short essay called \"The Little Balance\" (La Bilancetta), argued that a genius like Archimedes must have used not this crude approach but a subtler one: balance the crown and the pure gold on the two pans of a scale, then immerse both in water at once. Because the body of greater volume is buoyed up more strongly in water, its pan would rise, and the scale would tip at once toward the side holding the pure gold.\n\nIn short: the scene of running naked from the bathhouse is most likely an embellished anecdote. But the science behind it is real."
+   },
+   {
+    "baslik": "The Real Discovery: On Floating Bodies",
+    "metin": "What is documented is this: Archimedes wrote a work called \"On Floating Bodies\" and set out mathematically the rule we now call \"Archimedes' principle.\" According to this principle, a body immersed in a fluid is pushed upward with a force equal to the weight of the fluid it displaces. This upward push is called \"buoyancy.\"\n\nThis single sentence explains a great deal. An iron nail sinks because the weight of the small amount of water it displaces is less than the nail's own weight. A broad-hulled ship made of the same iron floats, because its hull displaces an enormous volume of water. Archimedes did not stop at stating this rule; using geometry, he studied how bodies of different shapes rest in balance in water, and when they capsize and when they right themselves. This was less a matter of trial and error than of patient thought and proof.\n\nArchimedes' life ended in 212 BC, when the Romans took Syracuse after a long siege. Ancient writers report that he was killed in the chaos by a Roman soldier; the details vary from one narrator to the next.\n\nArchimedes' method was unusual even in his own day. To the scholars of Alexandria, with whom he corresponded, he would first send his results as a problem and share the solution later. In one letter he explains that he first sensed a result through a mechanical thought experiment and then proved it rigorously with geometry. For him, in other words, intuition was the starting point and proof was the destination."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "Today's giant tankers crossing the ocean, submarines diving and surfacing, hot-air balloons, and even the water that carries us in a swimming lesson all rest on the same principle. When naval engineers calculate how much cargo a vessel can carry, they use a modern version of the idea Archimedes wrote down two thousand two hundred years ago.\n\nThe story holds one more lesson. The word \"Eureka\" is now used in many of the world's languages for a moment of sudden illumination. Yet Archimedes' true achievement lay not in a single flash of inspiration but in the meticulous work of testing and proving that inspiration. The legend tells us about the bright moment; the documents show the labor behind it.\n\nBehind many of the formulas we learn at school lies a similar path: first an observation, then a question, then years of testing, and finally a rule that anyone can use."
+   }
+  ],
+  "alinti": {
+   "metin": "Eureka! Eureka! (I have found it! I have found it!)",
+   "kaynak": "Words attributed to Archimedes by Vitruvius, De Architectura (On Architecture), Book IX, 1st century BC"
+  },
+  "kronoloji": [
+   {
+    "tarih": "287 BC (estimated)",
+    "olay": "Archimedes is born in Syracuse."
+   },
+   {
+    "tarih": "c. 270-265 BC",
+    "olay": "Hieron II comes to power in Syracuse."
+   },
+   {
+    "tarih": "3rd century BC",
+    "olay": "Archimedes writes his work \"On Floating Bodies.\""
+   },
+   {
+    "tarih": "212 BC",
+    "olay": "The Romans capture Syracuse; Archimedes dies."
+   },
+   {
+    "tarih": "1st century BC",
+    "olay": "Vitruvius writes down the story of the crown and the bathhouse."
+   },
+   {
+    "tarih": "1586",
+    "olay": "Galileo writes his essay arguing that Archimedes may have used a balance."
+   },
+   {
+    "tarih": "1906",
+    "olay": "A parchment containing Archimedes' works, later overwritten with a prayer book, is examined."
+   }
+  ],
+  "biliyorMuydun": [
+   "The only known Greek copy of \"On Floating Bodies\" survived hidden in a parchment that was scraped clean in the Middle Ages and overwritten with prayer texts. This document is called the \"Archimedes Palimpsest.\"",
+   "Archimedes had asked that his tombstone carry a drawing of a sphere set inside a cylinder. Cicero writes that in 75 BC he found this tomb in Syracuse.",
+   "In the bathhouse story, Archimedes is said to have used not buoyancy but only the overflow of water to measure volume. The true principle of buoyancy appears in his own work."
+  ],
+  "kaynaklar": [
+   "Vitruvius, Mimarlık Üzerine (De Architectura), IX. kitap",
+   "Arşimet, Yüzen Cisimler Üzerine (T. L. Heath, The Works of Archimedes, 1897)",
+   "Reviel Netz ve William Noel, The Archimedes Codex (2007)",
+   "Encyclopaedia Britannica, 'Archimedes' maddesi"
+  ],
+  "test": [
+   {
+    "soru": "Why do historians treat the bathhouse and crown story with caution?",
+    "secenekler": [
+     "Archimedes' rivals made it up to humiliate him",
+     "There was no public bathhouse in Syracuse at that time",
+     "There is no record at all that King Hieron had a crown made",
+     "The story comes from a very late source, does not appear in Archimedes' own works, and the method it describes is weak in practice"
+    ],
+    "aciklama": "According to the text, Vitruvius passes the story down about two centuries later and it does not appear in Archimedes' works; moreover, the volume difference in a gold-silver alloy would make only a few drops of difference in the overflowing water."
+   },
+   {
+    "soru": "According to Archimedes' principle, how strongly is a body immersed in a fluid pushed upward?",
+    "secenekler": [
+     "With a force equal to the weight of the fluid it displaces",
+     "With a force equal to half its own weight",
+     "With a force equal to the depth of the fluid",
+     "With a force equal to the body's surface area"
+    ],
+    "aciklama": "According to the text, Archimedes' principle says that a body immersed in a fluid is pushed upward with a force equal to the weight of the fluid it displaces; this push is called buoyancy."
+   },
+   {
+    "soru": "Why does an iron nail sink while a broad-hulled ship made of the same iron floats?",
+    "secenekler": [
+     "The iron in the ship is a lighter iron than the nail",
+     "The ship's hull displaces an enormous volume of water",
+     "The ship never sinks because it is constantly moving",
+     "Seawater is colder than the water the nail sinks in"
+    ],
+    "aciklama": "According to the text, the weight of the small amount of water the nail displaces is less than its own weight; the broad-hulled ship floats because it displaces an enormous volume of water."
+   }
+  ]
+ },
+ "el-cezeri-otomatlar-1206": {
+  "baslik": "A Palace Run by Water: Al-Jazari's Ingenious Machines",
+  "altBaslik": "A master craftsman who experimented for a quarter of a century at the Artuqid court, and the book he wrote \"so that it could be built.\"",
+  "ozet": "Ismail ibn al-Razzaz al-Jazari, who worked at the Artuqid court in Diyarbakir, designed water-powered clocks, automata and pumps. His book, in which he drew and described step by step how to build these machines, is counted among the masterpieces of engineering history.",
+  "yer": "Amid (Diyarbakir), Anatolia",
+  "yilEtiketi": "AH 602 (1205-1206)",
+  "bolumler": [
+   {
+    "baslik": "The Moment the Clock Strikes",
+    "metin": "Picture a palace hall in the city of Amid on the banks of the Tigris, ringed by walls of black basalt. Guests are chatting after the meal. In a corner stands a statue of an elephant carrying an ornate pavilion on its back. Suddenly a bell rings: a small bird atop the pavilion turns, a figure moves the pen in its hand, a ball drops into the mouth of a coiled dragon. Half an hour has passed.\n\nThis is the famous \"elephant clock\" that al-Jazari describes in his book. Inside is a mechanism driven by water filling and emptying, and no one winds the machine by hand; the water does its own work. The scene is an imagined atmosphere, but the clock is real: how to build it has survived to this day, together with al-Jazari's drawings."
+   },
+   {
+    "baslik": "The Palace's Master Craftsman",
+    "metin": "His full name is Abu al-Izz Ismail ibn al-Razzaz al-Jazari. The nickname \"al-Jazari\" indicates that he came from the Jazira region between the Tigris and the Euphrates; he is widely accepted to have been from around present-day Cizre. Almost everything we know about his life comes from the preface of his own book.\n\nAccording to what he says there, he worked for about a quarter of a century in the service of the Artuqid dynasty, which ruled Diyarbakir, serving several rulers in turn. The Artuqids were a Turkmen principality that held sway in southeastern Anatolia in the 12th century. The last ruler he served, Nasir al-Din Mahmud, asked him to collect the machines he had built into a book. Al-Jazari completed this work in the year 602 of the Hijri calendar. In the Gregorian calendar this year falls between August 1205 and August 1206; that is why both 1205 and 1206 appear in the sources, and 1206 is generally the one used.\n\nArtuqid Diyarbakir was a lively center of crafts and trade in the 12th century. The city's walls, bridges and mosques are known for their skillful stonework; metalwork and coins from the Artuqid period are also on display in museums today. In such an environment, al-Jazari worked as an engineer who built devices for the palace that were both entertaining and useful. In his preface he presents himself as someone who busied himself with such work and wished to share his experience."
+   },
+   {
+    "baslik": "An Engineer Who Learned by Experiment",
+    "metin": "The title of the book can be roughly translated into English as \"The Book of Knowledge of Ingenious Mechanical Devices.\" Its longer title is a meaningful one: \"The work that joins knowledge with useful practice.\" Al-Jazari saw himself not as a theorist but as a craftsman who worked with his own hands.\n\nThe work consists of six parts and fifty machines: water clocks and candle clocks, vessels that serve drinks at feasts, devices for ablution and hand washing, fountains and automatic musical instruments, water-raising machines and assorted devices. He describes each with drawings, the dimensions of the parts and the order of construction. In the preface he says that he studied the descriptions left by earlier masters, for example the Banu Musa brothers of Baghdad and works attributed to ancient Greek authors, that some of them were incomplete, and that he tested and improved on them.\n\nNo single \"eureka\" moment of al-Jazari's is recorded. His is more a story of patient trial and error: building a mechanism, finding where it fails, fixing it, and finally writing down every step so that others could build it too.\n\nThe book's drawings are part of this approach as well. For each machine, al-Jazari drew diagrams with the parts marked by letters and referred to those letters in the text. The reader could thus follow which pipe was connected to which vessel and which float pushed which lever. This is something like an early example of today's technical drawings and assembly manuals. In copies made in later centuries, these drawings turned into colorful miniature paintings, and the book also gained value as a work of art."
+   },
+   {
+    "baslik": "The Peacock Basin and the Water Pump",
+    "metin": "Some of the machines in the book are for amusement. For example, a boat floating on a lake, with musician figures playing instruments inside, was designed to astonish guests during palace gatherings. In another device, when a person who wants to wash their hands pulls a lever, water flows from a peacock-shaped vessel, and then a small servant figure holds out first soap and then a towel.\n\nBut some machines are far more practical. In a pump he designed to lift water, the rotary motion of the water wheel is converted into back-and-forth motion with the help of a gear and a slotted lever; this motion drives two opposing pistons. The historian of science Donald R. Hill counts the suction pipes and the double-acting principle of this mechanism among the earliest known examples.\n\nToday al-Jazari is often called the \"father of robotics.\" This is a figure of speech, not a historical title. His automata were not computer-controlled robots in the modern sense; but the idea of machines moving by themselves in a pre-arranged sequence is counted among the ancestors of today's automation."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "Al-Jazari's book was copied over the centuries; more than a dozen manuscript copies are known today, some preserved in the Topkapi Palace and Suleymaniye libraries in Istanbul, others in European collections such as the Bodleian Library in Oxford. In 1974 Donald R. Hill translated the book into English, and al-Jazari's name was heard again in the world history of science.\n\nHis greatest legacy may be an attitude: instead of hiding knowledge, sharing it in detail \"so that it could be built.\" Because he described fifty machines with drawings and dimensions, modern researchers have been able to rebuild some of these mechanisms. A book written in Diyarbakir eight hundred years ago can still be read today like an instruction manual.\n\nToday many schools, science centers and technology competitions in Turkey bear his name; this shows that the curiosity of the master at the Artuqid court continues to reach new generations."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "1102",
+    "olay": "The Artuqid dynasty begins to rule in Hasankeyf and its surroundings."
+   },
+   {
+    "tarih": "1183",
+    "olay": "The Artuqids take Amid (Diyarbakir)."
+   },
+   {
+    "tarih": "Late 12th century",
+    "olay": "Al-Jazari enters the service of the Artuqid court; he works there for about 25 years."
+   },
+   {
+    "tarih": "1200-1201",
+    "olay": "Nasir al-Din Mahmud ascends the Artuqid throne."
+   },
+   {
+    "tarih": "AH 602 (1205-1206)",
+    "olay": "At the ruler's request, al-Jazari completes his book."
+   },
+   {
+    "tarih": "1974",
+    "olay": "Donald R. Hill publishes an English translation of the book."
+   }
+  ],
+  "biliyorMuydun": [
+   "Al-Jazari's elephant clock brings together elements from different cultures, such as the elephant, the pavilion, dragons and a phoenix-like bird; modern commentators see this as a symbol of the cross-cultural exchange of the period.",
+   "Some of the machines described in the book have been rebuilt and set running in modern times by following al-Jazari's drawings.",
+   "Al-Jazari openly names the masters who came before him; he says he improved a water clock by comparing it with a description \"attributed to Archimedes.\""
+  ],
+  "kaynaklar": [
+   "Donald R. Hill (çev.), The Book of Knowledge of Ingenious Mechanical Devices (1974)",
+   "TDV İslâm Ansiklopedisi, 'Cezerî, İsmâil b. Rezzâz' maddesi",
+   "Donald R. Hill, Islamic Science and Engineering (1993)"
+  ],
+  "test": [
+   {
+    "soru": "How were modern researchers able to rebuild some of al-Jazari's machines?",
+    "secenekler": [
+     "Because al-Jazari described fifty machines in detail, with drawings, part dimensions and the order of construction",
+     "Because the original machines were found intact in Diyarbakir",
+     "Because photographs of the machines were found in the Artuqid palace records",
+     "Because al-Jazari's students kept producing the machines for centuries"
+    ],
+    "aciklama": "According to the text, al-Jazari described fifty machines with drawings and dimensions; this is how modern researchers were able to rebuild some of the mechanisms."
+   },
+   {
+    "soru": "Into what was the rotary motion of the water wheel converted in al-Jazari's water-raising pump?",
+    "secenekler": [
+     "Up-and-down motion that rang a bell",
+     "The motion that turned the bird on the elephant clock",
+     "Back-and-forth motion that drove two opposing pistons",
+     "A spark that lit a candle clock"
+    ],
+    "aciklama": "According to the text, in the pump the wheel's rotary motion is converted into back-and-forth motion with the help of a gear and a slotted lever, and this motion drives two opposing pistons."
+   },
+   {
+    "soru": "According to the text, how should the phrase \"father of robotics,\" used for al-Jazari, be understood?",
+    "secenekler": [
+     "It is an official title given to him by the Artuqid ruler",
+     "It is a name he gave himself in his own book",
+     "It is a historical title showing that he built the first computer-controlled robot",
+     "It is a figure of speech; his automata were not computer-controlled robots in the modern sense"
+    ],
+    "aciklama": "According to the text, the phrase is a figure of speech, not a historical title; however, the idea of machines moving by themselves in a pre-arranged sequence is counted among the ancestors of today's automation."
+   }
+  ]
+ },
+ "hezarfen-ahmed-celebi-ucus-1632": {
+  "baslik": "From Galata to Uskudar: The Wings of Hezarfen",
+  "altBaslik": "The story of the man who glided across the Bosphorus, handed down to us from a traveler's pen.",
+  "ozet": "According to Evliya Celebi, Hezarfen Ahmed Celebi leapt from the Galata Tower on wings of his own making, crossed the Bosphorus and landed in Uskudar. Evliya is the only source to tell of the event; the story is therefore not a document but a powerful legend.",
+  "yer": "Istanbul, Ottoman Empire",
+  "yilEtiketi": "Reign of Murad IV, 1630s (legend; exact year unknown)",
+  "bolumler": [
+   {
+    "baslik": "At the Top of the Tower",
+    "metin": "The southwesterly lodos wind is blowing. The waters of the Bosphorus are leaden, and the gulls seem to hang in place against the wind. At the top of the Galata Tower, a man with a contraption like eagle's wings strapped to his back looks down. Across the water he can see the domes of Sarayburnu, and farther on, the houses of Uskudar. The man waits for a while, as if gauging the wind, and then lets himself go into the void.\n\nThis scene is an imagined opening to one of the most frequently told stories in Turkish history. But let us be honest from the start: there is no official record, no archival document, and no second eyewitness account showing that this flight took place. The whole story rests on a single source: Evliya Celebi's Seyahatname (Book of Travels)."
+   },
+   {
+    "baslik": "The Man of a Thousand Sciences",
+    "metin": "In Persian, \"Hezarfen\" means \"of a thousand skills,\" that is, one who knows a thousand sciences and arts. In the section where he describes Istanbul's craftsmen and scholars, Evliya Celebi refers to Ahmed Celebi by this nickname. We know almost nothing else about his life; his dates of birth and death, his family and his education are unknown.\n\nAccording to Evliya's account, Hezarfen did not start out by suddenly jumping from the tower. He first tried out his wings repeatedly at Okmeydani, according to the strength of the wind. From these trials he concluded that flying against a strong wind could keep him aloft. This is the most interesting side of the legend: as told, Hezarfen is not a daredevil but a curious mind who learns by experiment.\n\nTo judge this legend properly, we also need to know its narrator. Evliya Celebi was born in Istanbul in 1611 and spent most of his life traveling in Ottoman lands and beyond. His ten-volume Seyahatname is a unique treasure for the world of the 17th century: cities, foods, languages, customs, craft guilds. But Evliya was not an archive clerk; he was a storyteller. He likes to astonish and entertain his reader, and he sometimes interweaves what he heard, what he saw and what he imagined.\n\nThe story of Hezarfen also appears in the first volume of the Seyahatname, which describes Istanbul, in a section where he lists the city's extraordinary people. In other words, Evliya's aim is not to document a scientific event but to show how full of talented people Istanbul is."
+   },
+   {
+    "baslik": "The Flight as Evliya Tells It",
+    "metin": "According to the account in the Seyahatname, Hezarfen took off from the top of the Galata Tower on a day of lodos wind, crossed the Bosphorus and landed at the Doganci Square in Uskudar. As the crow flies, this is a distance of more than three kilometers. According to Evliya, Sultan Murad IV watched the flight from the Sinan Pasha Pavilion at Sarayburnu.\n\nThe sultan first rewarded Hezarfen with a purse of gold. But here the story takes an interesting turn. According to Evliya's account, Murad thought that someone who could do whatever he wished like this might be dangerous, and he exiled Hezarfen to Algiers. Evliya adds that he died there.\n\nIn popular sources the year given for the flight is often 1632 or 1638; the 1632 used on this site to place the story on the timeline is likewise such an estimate. Evliya gives no exact date; these years are later guesses. The only thing we can say for certain is that the account is set in the reign of Murad IV (1623-1640).\n\nThe detail of the exile in the account is also striking. Murad IV was a sultan known for his harsh rule and his strict enforcement of the rules. In the scene Evliya builds, the sultan both rewards talent and fears the danger it might create. This dilemma gives the story a dramatic ending; but we should not forget that this too is known only from Evliya's account."
+   },
+   {
+    "baslik": "Telling Legend from Document",
+    "metin": "Why do historians approach this story with caution? First, the source is single. Evliya Celebi is a valuable observer, but his Seyahatname is known to include exaggerated, entertaining, even fairy-tale-like accounts. Second, Evliya wrote his work decades after the event, and he does not clearly say that he saw the flight with his own eyes. Third, it is striking that such an extraordinary event left no trace in palace records or in the reports of foreign envoys.\n\nThere are also question marks from a scientific point of view. It is not possible for a human to cross this distance by flapping wings like a bird; human muscles are not up to it. Some modern assessments suggest that such a flight could be imagined only with a device that took advantage of height and wind and glided like a simple glider. This too is not firm proof, only a possibility.\n\nIn short: Hezarfen's flight is not a proven fact; but it is not a proven falsehood either. It is a powerful legend living in the memory of Istanbul."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "Hezarfen's real legacy is less the few minutes spent in the air than the space he opened in people's imagination. The story of someone in 17th-century Istanbul who looked at the sky and said \"why not?\" became, over generations, a symbol of curiosity and courage. Today an airport in Istanbul bears his name; there is also a commemoration of him at the Galata Tower.\n\nThis story also teaches us an important habit about history: questioning a narrative we love does not mean giving it up. Knowing a legend as a legend and loving it is the most honest way of respecting both history and the curiosity Hezarfen represents.\n\nDuring the Republican period, Hezarfen's story was told often, especially in publications commemorating the pioneers of aviation. Films, comic books and children's books portrayed him as a hero. These works kept the story alive; but most of them presented the legend as established fact. The reader's next step is to ask what the source is while enjoying these accounts.\n\nPerhaps the best part is this: even if we do not know whether Hezarfen really flew, the fact that people have wanted to imagine him flying for centuries is a historical fact in itself."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "1611",
+    "olay": "Evliya Celebi is born in Istanbul."
+   },
+   {
+    "tarih": "1623",
+    "olay": "Murad IV ascends the Ottoman throne."
+   },
+   {
+    "tarih": "1630s (legend)",
+    "olay": "According to Evliya, Hezarfen flies from the Galata Tower to Uskudar."
+   },
+   {
+    "tarih": "1640",
+    "olay": "Murad IV dies."
+   },
+   {
+    "tarih": "1680s",
+    "olay": "Evliya Celebi completes his Seyahatname; it is the only source for the event."
+   }
+  ],
+  "biliyorMuydun": [
+   "In the same section, Evliya Celebi also tells how Lagari Hasan Celebi took off in a rocket packed with gunpowder and landed in the sea; this account too appears only in the Seyahatname.",
+   "\"Hezarfen\" is not a surname but a nickname, and it means \"one who knows a thousand sciences.\"",
+   "Similar tower and wing experiments are told of in Europe too; for example, the English monk Eilmer of Malmesbury is said to have glided from a tower in the 11th century."
+  ],
+  "kaynaklar": [
+   "Evliya Çelebi, Seyahatnâme, I. Kitap (Yapı Kredi Yayınları, haz. R. Dankoff, S. A. Kahraman, Y. Dağlı)",
+   "TDV İslâm Ansiklopedisi, 'Hezarfen Ahmed Çelebi' maddesi",
+   "Robert Dankoff, An Ottoman Mentality: The World of Evliya Çelebi (2004)"
+  ],
+  "test": [
+   {
+    "soru": "Why do historians treat the story of Hezarfen's flight with caution?",
+    "secenekler": [
+     "The only source is Evliya Celebi; he wrote decades after the event, did not say he saw the flight, and there is no trace in palace records",
+     "The reports of the foreign envoys who watched the flight contradict one another",
+     "Murad IV had banned the flight in a written decree",
+     "The Galata Tower had not yet been built in those years"
+    ],
+    "aciklama": "According to the text, the source is single; Evliya wrote his work decades after the event, did not clearly say he saw the flight with his own eyes, and it is striking that such an event left no trace in palace records or envoys' reports."
+   },
+   {
+    "soru": "What does the nickname \"Hezarfen\" mean?",
+    "secenekler": [
+     "Eagle-winged",
+     "Conqueror of the wind",
+     "Master of the sky",
+     "One who knows a thousand skills, that is, a thousand sciences and arts"
+    ],
+    "aciklama": "According to the text, \"Hezarfen\" means \"of a thousand skills\" in Persian, that is, one who knows a thousand sciences and arts."
+   },
+   {
+    "soru": "What was Evliya Celebi's real aim in the section where he tells of Hezarfen?",
+    "secenekler": [
+     "To document a scientific event with its date and witnesses",
+     "To criticize Murad IV's harsh rule",
+     "To show how full of talented people Istanbul was",
+     "To write a textbook on aviation"
+    ],
+    "aciklama": "According to the text, the story appears in a section of the Seyahatname that lists the city's extraordinary people; Evliya's aim is not to document a scientific event but to show that Istanbul is full of talented people."
+   }
+  ]
+ },
+ "fleming-penisilin-1928": {
+  "baslik": "The Miracle on a Messy Bench: Fleming and Penicillin",
+  "altBaslik": "A scientist back from vacation saw the future of medicine in a petri dish that was about to be thrown away.",
+  "ozet": "In 1928, Alexander Fleming noticed that a mold growing in a forgotten bacteria dish was killing bacteria. But it took the stubborn work of a team at Oxford a decade later to turn penicillin into a medicine.",
+  "yer": "London, England",
+  "yilEtiketi": "September 1928",
+  "bolumler": [
+   {
+    "baslik": "Back from Vacation",
+    "metin": "A small, cluttered laboratory on the second floor of St. Mary's Hospital in London. It is early September 1928. The noise of the street below drifts in through the window. A short, quiet Scottish scientist, just back from his summer holiday, is going through the glass dishes piled up on his bench one by one. These are the bacterial cultures he left behind before going away; most of them are now useless.\n\nHe picks up one dish and stops. In one corner of it there is a bluish-green patch of mold. What is truly astonishing is the area around the mold: the bacteria there have vanished, as if an invisible ring had been drawn. We do not know for certain what Alexander Fleming thought at that moment, but we know what he did: he did not throw the dish away.\n\nAccording to what his lab colleagues later reported, Fleming said something calmly to the colleague he showed the dish to, along the lines of \"That's funny, isn't it?\" Accounts differ on exactly how the remark was phrased; but they all point to the same thing: Fleming had seen an interesting question in something that anyone else would have thrown in the trash."
+   },
+   {
+    "baslik": "A Prepared Mind",
+    "metin": "Fleming was born in Scotland in 1881 into a farming family. In the First World War he worked in military hospitals and saw soldiers with infected wounds who could not be saved despite the antiseptics of the day. Since then he had been looking for a substance that could kill germs without harming the body.\n\nIn 1922 he had discovered \"lysozyme,\" a substance found in tears and saliva that dissolves some bacteria. So he may have looked at the mold in 1928 by chance, but over the years he had built up the knowledge to understand what that mold might mean. An idea often repeated in the history of science is seen here in concrete form: chance favors the prepared mind."
+   },
+   {
+    "baslik": "The Mold Juice Experiments",
+    "metin": "Fleming isolated the mold and grew it up. It was a mold of the genus Penicillium, and he named the bacteria-killing substance it produced \"penicillin.\" Then a period of trial and error began. He found that a filtrate of the mold grown in a liquid medium acted on many bacteria, such as staphylococcus, streptococcus, pneumococcus and the diphtheria bacillus, while leaving some untouched, such as the typhoid bacillus and Haemophilus influenzae, which was then thought to be the cause of influenza. There was another important finding: this filtrate did not harm white blood cells.\n\nFleming published his results in a scientific journal in 1929. But he ran into a major obstacle. Penicillin was very unstable and spoiled quickly, and his team lacked the chemistry knowledge needed to obtain it in pure, concentrated form. After a few attempts, Fleming went on using penicillin mostly in the laboratory to weed out unwanted bacteria. The discovery sat almost on the shelf for about ten years.\n\nIt would be unfair to put this wait down to Fleming's indifference. At that time, cooperation between microbiology and chemistry was not as developed as it is today, and purifying penicillin was a genuinely hard chemistry problem. Stuart Craddock and Frederick Ridley, the young researchers in Fleming's laboratory, tried to concentrate the substance and partly succeeded, but the result was not stable enough to be used as a drug. Fleming nevertheless kept the mold culture and went on sending it to colleagues who asked for it. The mold the Oxford team had also ultimately came from this lineage."
+   },
+   {
+    "baslik": "The Oxford Team and the First Patients",
+    "metin": "The second half of the story was written in Oxford. In 1939 the Australian pathologist Howard Florey and the biochemist Ernst Chain, who had fled Germany, took up Fleming's old paper again. Norman Heatley, on the team, found ways to produce the mold in large quantities and to purify penicillin using setups built from laboratory bottles, milk churns and even hospital bedpans.\n\nIn May 1940 an experiment was carried out on mice given lethal doses of bacteria: those given penicillin survived, and those not given it died. In February 1941 a police officer named Albert Alexander, battling a severe infection, became one of the first patients treated with penicillin. His condition improved dramatically, but when the available supply of the drug ran out the treatment could not be continued, and he died. This painful outcome showed that the real problem was now production. During the Second World War, mass production began in the United States, and penicillin saved thousands of lives."
+   },
+   {
+    "baslik": "Legends and Facts",
+    "metin": "Many legends have grown up around this discovery. The best known is that the mold spores flew in through an open window. Fleming's former colleagues, however, pointed out that the laboratory window was rarely opened; most researchers think the spore may have come from the mold laboratory downstairs. Another widespread legend holds that Fleming's father saved Winston Churchill from drowning when Churchill was a child, and that Churchill's family in return paid for Fleming's education. This story has no documentary basis whatsoever.\n\nWhat is documented is this: the 1945 Nobel Prize in Physiology or Medicine was awarded jointly to Fleming, Florey and Chain. In other words, penicillin is the product not of a single \"eureka\" moment but of an observation and the years of teamwork that turned it into a medicine."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "Penicillin began the age of antibiotics. Pneumonia, blood poisoning and wound infections, once deadly, can now often be cured with a few days of treatment. Modern surgery, organ transplants and many cancer treatments are unthinkable without antibiotics that can keep infections under control.\n\nIn his Nobel lecture, Fleming also issued a warning for the future: the wrong and inadequate use of the drug could cause bacteria to become resistant. Today antibiotic resistance is regarded as one of the world's most serious health problems. A story that began on a messy bench reminds us both of the power of curiosity and of the responsibility that comes with a discovery.\n\nThat is why doctors today advise us to take antibiotics only when necessary and for the full length of the course."
+   }
+  ],
+  "alinti": {
+   "metin": "The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily under-dose himself and by exposing his microbes to non-lethal quantities of the drug make them resistant.",
+   "kaynak": "Alexander Fleming, Nobel lecture, 11 December 1945 (original English text)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "1881",
+    "olay": "Alexander Fleming is born in Scotland."
+   },
+   {
+    "tarih": "1922",
+    "olay": "Fleming discovers lysozyme."
+   },
+   {
+    "tarih": "September 1928",
+    "olay": "He notices the effect of penicillin in a bacteria dish contaminated with mold."
+   },
+   {
+    "tarih": "1929",
+    "olay": "He publishes his findings in a scientific paper."
+   },
+   {
+    "tarih": "1940",
+    "olay": "The Oxford team shows that penicillin is effective in mice."
+   },
+   {
+    "tarih": "1941",
+    "olay": "Penicillin is used for the first time to treat patients."
+   },
+   {
+    "tarih": "1945",
+    "olay": "Fleming, Florey and Chain share the Nobel Prize."
+   }
+  ],
+  "biliyorMuydun": [
+   "Searching for a more productive mold for mass production, American researchers obtained one of the best strains in 1943 from a moldy cantaloupe found at a market in Illinois.",
+   "Samples of Fleming's original 1928 mold culture are still kept today in museums and collections.",
+   "Penicillin was so valuable in the war years that there were times when it was recovered from the urine of treated patients and used again."
+  ],
+  "kaynaklar": [
+   "Alexander Fleming, 'On the Antibacterial Action of Cultures of a Penicillium', British Journal of Experimental Pathology (1929)",
+   "Nobel Prize Outreach, Alexander Fleming Nobel konuşması (1945), nobelprize.org",
+   "Gwyn Macfarlane, Alexander Fleming: The Man and the Myth (1984)",
+   "Ronald Hare, The Birth of Penicillin (1970)"
+  ],
+  "test": [
+   {
+    "soru": "Why did Fleming's discovery sit almost on the shelf for about ten years?",
+    "secenekler": [
+     "No one heard of it because Fleming never published his discovery",
+     "Penicillin was considered dangerous because it harmed white blood cells",
+     "The experiments could not continue because the mold culture was lost",
+     "Penicillin was very unstable, and the team lacked the chemistry knowledge needed to obtain it in pure, concentrated form"
+    ],
+    "aciklama": "According to the text, penicillin spoiled quickly and the team lacked the chemistry knowledge needed to purify it; that is why the discovery waited about ten years."
+   },
+   {
+    "soru": "What did the outcome of police officer Albert Alexander's treatment show?",
+    "secenekler": [
+     "That penicillin was not effective in humans at all",
+     "That the real problem was now the production of penicillin",
+     "That penicillin worked only in mice",
+     "That the drug had serious side effects"
+    ],
+    "aciklama": "According to the text, Alexander's condition improved dramatically, but when the drug ran out the treatment could not be continued and he died; this painful outcome showed that the real problem was production."
+   },
+   {
+    "soru": "According to the text, what enabled Fleming to recognize the importance of the mold in 1928?",
+    "secenekler": [
+     "Having previously studied spores entering through the laboratory window",
+     "The Oxford team having sent him the mold beforehand",
+     "The knowledge he had built up over the years from seeing infected wounds in the war and discovering lysozyme",
+     "Having just finished a textbook about molds"
+    ],
+    "aciklama": "According to the text, Fleming had seen infected wounds in the First World War and had discovered lysozyme in 1922; over the years he had built up the knowledge to grasp what the mold meant."
+   }
+  ]
+ },
+ "apollo-11-aya-inis-1969": {
+  "baslik": "The Eagle Has Landed: Humanity's First Step on the Moon",
+  "altBaslik": "An engineer's stubborn idea, the trial and error of thousands of people, and a landing that raced against the seconds.",
+  "ozet": "With Apollo 11, Neil Armstrong and Buzz Aldrin became the first humans to set foot on the surface of the Moon. This achievement was the product not of a single genius but of a process of trial and error full of painful losses, and of a bold engineering idea.",
+  "yer": "Sea of Tranquility, the Moon (Houston and Cape Kennedy, USA)",
+  "yilEtiketi": "20 July 1969",
+  "bolumler": [
+   {
+    "baslik": "The Final Meters",
+    "metin": "A few hundred meters above the lunar surface, two men stand inside the landing craft called \"Eagle.\" There are no seats; they were removed to save weight. A yellow warning light is flashing on the computer panel: \"1202.\" Looking out the window, Neil Armstrong sees that the automatic system is about to set them down inside a crater strewn with boulders. He takes the controls and flies the craft forward, looking for a flatter spot.\n\nIn the mission control room in Houston, everyone is holding their breath, watching the fuel gauge. Then a calm voice comes over the radio: \"Houston, Tranquility Base here. The Eagle has landed.\" The date is 20 July 1969."
+   },
+   {
+    "baslik": "A Race and a Promise",
+    "metin": "The roots of this journey go back to the Cold War space race. In 1957 the Soviet Union placed the first artificial satellite, Sputnik, into orbit; in 1961 Yuri Gagarin became the first human in space. On 25 May of the same year, US President John F. Kennedy, in a speech to Congress, announced the goal of landing a man on the Moon and returning him safely before the decade was out.\n\nOn that day, America's spaceflight experience amounted to a single crewed suborbital flight lasting just fifteen minutes. The goal was audacious, and no one knew exactly how it would be achieved.\n\nA massive mobilization began to reach the goal. NASA's budget grew rapidly; in the peak years, the program is estimated to have employed about 400,000 people, counting NASA staff and contractor companies. Most of these people never went into space. They were welders, technicians laying cable, mathematicians calculating trajectories, and seamstresses who sewed the spacesuits."
+   },
+   {
+    "baslik": "Houbolt's Idea",
+    "metin": "The biggest question was this: how would they get to the Moon? The first approach that came to mind was for a giant rocket to land directly on the Moon and take off again. But this would have required a rocket of unimaginable size.\n\nJohn Houbolt, an engineer at NASA's Langley research center, argued for a different path: \"lunar orbit rendezvous.\" Under this plan, while the main spacecraft circled the Moon, a small, light landing craft would separate and descend to the surface, then lift off and rendezvous again with the main craft in orbit. This method required far less fuel and a smaller rocket. At first many experts found the idea too risky; Houbolt stuck to his calculations and, at the end of 1961, wrote directly to NASA's management in a letter. In 1962 NASA chose this method. This was perhaps the \"eureka\" moment of the lunar landing plan: instead of one giant rocket, vehicles that separate and join again."
+   },
+   {
+    "baslik": "Trial, Error and Loss",
+    "metin": "The following years were a learning process tested step by step. In the Gemini program, astronauts tried out rendezvous and docking of two craft in space, spacewalks, and staying in space for days. Each flight revealed a new problem, and each problem gave rise to a new solution.\n\nThe heaviest lesson came on 27 January 1967. During a test on the launch pad, a fire in the Apollo 1 capsule killed three astronauts, Virgil Grissom, Edward White and Roger Chaffee. The program was halted; the capsule was redesigned, the hatch was made quicker to open, and flammable materials were replaced. In December 1968, Apollo 8 became the first crewed spacecraft to orbit the Moon. Apollo 9 and 10 tested the lunar module in space and in lunar orbit. Only after that did it come time for a landing attempt.\n\nThe \"1202\" alarm during the landing also showed the value of this preparation. The computer was overloaded, but the software written by the team led by Margaret Hamilton had been designed to give priority to the most important tasks. Mission control, drawing on its experience from simulations, decided the landing could continue."
+   },
+   {
+    "baslik": "In the Sea of Tranquility",
+    "metin": "Eagle had touched down on the Moon at 20:17 UTC on 20 July. About six and a half hours after the landing, Armstrong climbed down the ladder and stepped onto the lunar surface; clocks in the United States still showed 20 July, while at Greenwich it was 21 July. Buzz Aldrin followed. The pair stayed on the surface for about two and a half hours; they collected rock and soil samples, set up scientific instruments and planted a flag. The third astronaut, Michael Collins, waited for them in lunar orbit aboard the main craft, \"Columbia.\" On 24 July the three astronauts splashed down safely in the Pacific Ocean. Kennedy's goal had been achieved about six years after his death.\n\nClaims that the Moon landing was faked come up from time to time. Yet the samples that were brought back were examined in independent laboratories around the world, and the mirror arrays the astronauts left on the Moon still reflect laser beams sent from Earth today.\n\nThe end of the mission was a final test of trial and error as well. After the astronauts returned to Earth, they were kept in quarantine for about three weeks in case an unknown microbe had been brought back from the Moon. The same procedure was continued on Apollo 12 and 14; when it became clear the precaution was unnecessary, it was dropped from Apollo 15 onward."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "Between 1969 and 1972, six Apollo missions landed on the Moon and a total of twelve people walked on its surface. The roughly 382 kilograms of samples brought back from these journeys radically changed what we know about how the Moon formed.\n\nBut Apollo's greatest legacy may be an idea: a very large goal becomes reachable when it is broken down into solving thousands of small problems. Innovations in many fields, from computer software to materials science, were born from the effort to reach this goal. And the photographs of the blue Earth, hanging in dark space, taken from the Moon showed people with fresh eyes how small and precious their planet is.\n\nToday's projects aiming to return to the Moon are built on the experience Apollo left behind."
+   }
+  ],
+  "alinti": {
+   "metin": "That's one small step for man, one giant leap for mankind.",
+   "kaynak": "Neil Armstrong, as he took his first step onto the lunar surface; 20 July 1969, 10:56 p.m. US Eastern time (UTC: 21 July, 02:56)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "4 October 1957",
+    "olay": "The Soviet Union launches Sputnik."
+   },
+   {
+    "tarih": "12 April 1961",
+    "olay": "Yuri Gagarin becomes the first human in space."
+   },
+   {
+    "tarih": "25 May 1961",
+    "olay": "Kennedy announces the goal of landing a man on the Moon within ten years."
+   },
+   {
+    "tarih": "1962",
+    "olay": "NASA chooses the \"lunar orbit rendezvous\" method."
+   },
+   {
+    "tarih": "27 January 1967",
+    "olay": "Three astronauts die in the Apollo 1 fire."
+   },
+   {
+    "tarih": "December 1968",
+    "olay": "Apollo 8 becomes the first crewed spacecraft to orbit the Moon."
+   },
+   {
+    "tarih": "20 July 1969",
+    "olay": "Apollo 11's lunar module Eagle lands in the Sea of Tranquility."
+   }
+  ],
+  "biliyorMuydun": [
+   "Armstrong later said he had meant to say \"for a man,\" but that the word \"a\" cannot be heard on the recording; the debate continues today.",
+   "The working memory of Apollo's guidance computer was only a few kilobytes; next to the memory of a present-day smartphone, it was extremely small.",
+   "Because there is no wind on the Moon, the astronauts' footprints could remain in place for millions of years unless something else disturbs them."
+  ],
+  "kaynaklar": [
+   "NASA History Office, Apollo Expeditions to the Moon (ed. Edgar M. Cortright, 1975)",
+   "Andrew Chaikin, A Man on the Moon (1994)",
+   "James R. Hansen, First Man: The Life of Neil A. Armstrong (2005)",
+   "James R. Hansen, Enchanted Rendezvous: John C. Houbolt and the Genesis of the Lunar-Orbit Rendezvous Concept (NASA, 1995)"
+  ],
+  "test": [
+   {
+    "soru": "Why did Neil Armstrong take control of the craft in the last meters of the descent?",
+    "secenekler": [
+     "The automatic system was about to set them down inside a crater strewn with boulders",
+     "The computer had shut down completely and the craft had begun to fall",
+     "An order to abort the landing had come from Houston",
+     "The link with Columbia had been lost"
+    ],
+    "aciklama": "According to the text, Armstrong saw through the window that the automatic system was about to set them down in a crater strewn with boulders, and he took control to look for a flatter spot."
+   },
+   {
+    "soru": "Why was the \"lunar orbit rendezvous\" method advocated by John Houbolt chosen?",
+    "secenekler": [
+     "It allowed the astronauts to stay longer on the Moon",
+     "It required far less fuel and a smaller rocket",
+     "All the experts supported it from the start because it was not considered risky",
+     "The Soviet Union had succeeded with the same method"
+    ],
+    "aciklama": "According to the text, compared with a giant rocket landing directly on the Moon and taking off again, this method required far less fuel and a smaller rocket; NASA chose it in 1962."
+   },
+   {
+    "soru": "Why could the mission continue despite the \"1202\" alarm during the landing?",
+    "secenekler": [
+     "The alarm was only an unimportant light indicating that the fuel had run out",
+     "Aldrin switched the computer off and restarted it",
+     "Michael Collins flew the craft remotely from Columbia",
+     "The software had been designed to give priority to the most important tasks, and mission control, drawing on simulation experience, decided the landing could continue"
+    ],
+    "aciklama": "According to the text, the computer was overloaded, but the software of Margaret Hamilton's team gave priority to the most important tasks; mission control also decided, from its experience in simulations, that the landing could continue."
+   }
+  ]
+ },
+ "ibn-sina-kanun-1025": {
+  "baslik": "The Book Read Forty Times: Ibn Sina and al-Qanun",
+  "altBaslik": "The determination of a young physician from Bukhara became a medical book that was taught for six centuries.",
+  "ozet": "Ibn Sina (Avicenna) gathered scattered medical knowledge into an orderly encyclopedia in five books. After it was translated into Latin, al-Qanun fi'l-Tibb (The Canon of Medicine) stayed in the hands of physicians in Europe too for centuries.",
+  "yer": "Gurgan (Jurjan), Hamadan and Isfahan, Iran",
+  "yilEtiketi": "Begun in 1012, completed around 1025 (estimated)",
+  "bolumler": [
+   {
+    "baslik": "A Physician by Lamplight",
+    "metin": "The scene below is imagined, but its details are based on what Ibn Sina told his student. A night in Hamadan. A man who has seen patients all day and spent the afternoon on affairs of state takes up his pen once his students have gathered around him. The lines set down on paper in the flickering light of the lamp describe the beating of the pulse, the course of a fever, and which illness a given plant is good for.\n\nAccording to his student al-Juzjani, Ibn Sina gave lessons at night, and he wrote his books mostly like this, amid journeys, court intrigues and even imprisonment in a fortress. The most lasting product of this exhausting life was al-Qanun fi'l-Tibb, whose name means \"The Canon of Medicine.\""
+   },
+   {
+    "baslik": "A Curious Child in Bukhara",
+    "metin": "Abu Ali al-Husayn ibn Sina was born in 980 in the village of Afshana near Bukhara. His father was an official in the service of the Samanid state. He himself told the first half of his life to his student al-Juzjani in his old age; this short autobiography is our most important source. But let us note one thing up front: the extraordinary details here come to us not from another witness but from Ibn Sina himself.\n\nAccording to what he says, by the age of ten he had memorized the Quran and many literary texts. He learned logic and geometry, then turned to medicine, and says he \"did not find it difficult.\" The real difficulty lay elsewhere: he admits that he read Aristotle's Metaphysics forty times, almost memorizing it, yet could not understand it. One day in the market a bookseller sold him a cheap book for three dirhams. It was a short commentary on the Metaphysics written by al-Farabi. As soon as he got home he read it, and the knot he had been unable to untie for years suddenly came loose. He says that in his joy he distributed alms to the poor the next day.\n\nThis small story sums up his style of discovery well: first stubborn repetition, then a sudden illumination that comes with the right key."
+   },
+   {
+    "baslik": "From the Palace Library to the Road",
+    "metin": "When he was only about seventeen, the Samanid ruler Nuh ibn Mansur fell ill. When the court physicians could find no cure, the young Ibn Sina was summoned and took part in the treatment. As a reward, what he asked for was not gold but permission to enter the palace library. He writes that there he read works whose names he had never even heard.\n\nBut the calm did not last long. In 999 the Samanid state fell, and a few years later his father died. Ibn Sina spent the next thirty years passing from one court to another: Gurganj in Khwarazm, Jurjan on the shore of the Caspian, then Rayy, Hamadan and Isfahan. In Hamadan he became vizier to the Buyid emir Shams al-Dawla; he was removed from office after a mutiny of the soldiers; and after Shams al-Dawla's death he was imprisoned for a time in the fortress of Fardajan. Even amid this turmoil he did not stop writing.\n\nHe began the Qanun around 1012 in Jurjan. Over the following decade and more, the work expanded in Hamadan and Isfahan. The year it was completed is not known for certain; the sources generally give around 1025."
+   },
+   {
+    "baslik": "A World of Medicine in Five Books",
+    "metin": "The strength of the Qanun comes less from the discovery of any new disease than from its order. Ibn Sina combined Greek medicine descending from Hippocrates and Galen, Indian and Iranian learning, and his own observations in a single system. The work consists of five books. The first sets out the general principles of medicine, anatomy, the causes of disease and the ways of preserving health. The second presents nearly 800 \"simple drugs,\" that is, plant, mineral and animal substances used on their own. The third deals with diseases organ by organ, the fourth with conditions that affect the whole body, such as fevers and poisonings. The fifth is a book of prescriptions giving the recipes of about 650 compound drugs.\n\nOne of the most striking features of the work is the conditions he set for testing the effect of a drug. Ibn Sina writes that the drug should be pure, that it should be tried on a single, simple disease, that its effect should be seen the same way again and again, and that an animal experiment should not by itself be considered sufficient for humans. These are of course not the same as today's rules of clinical research, but they come close to the idea of systematic experiment.\n\nThe Qanun also had its errors. Ibn Sina adopted the old theory that the body is kept in balance by four \"humors\": blood, phlegm, yellow bile and black bile. This theory is no longer valid today. Yet he showed that even inside a mistaken theory, careful observations, detailed descriptions of diseases and a useful classification could be produced."
+   },
+   {
+    "baslik": "Legend and Document",
+    "metin": "It was inevitable that legends would multiply around such a famous physician. The best known is told in the 12th century in Nizami-i Arudi's Chahar Maqala (Four Discourses): while taking the pulse of a young man whose illness had no discoverable cause, Ibn Sina had someone recite the names of streets and houses; from the pulse quickening at a particular name, he understood that the young man was in love and with whom. This is a literary anecdote written more than a century after Ibn Sina's death; there is no document showing that it really happened.\n\nAnother contested matter is his identity. Today Turkey, Iran, Uzbekistan and Tajikistan all count him as part of their own cultural heritage. What is documented is this: he was born in Central Asia, and he wrote most of his works in Arabic, the scientific language of the time, and some in Persian. The question of which people he belonged to was not asked in his day in the sense it is today.\n\nIn 1037, while accompanying a campaign of Ala al-Dawla, Ibn Sina fell ill and died in Hamadan. His tomb is still there today."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "In the 12th century, the translator Gerard of Cremona, working in Toledo, translated the Qanun into Latin. Ibn Sina, known in the West as \"Avicenna,\" soon saw his book become one of the basic texts of European medical schools. After the invention of printing, the Latin translation was first printed in Milan in 1473; it is known to have gone through dozens of editions in the 15th and 16th centuries. The Arabic text was printed in Rome in 1593. At some European universities it was taught as a textbook until the 17th century.\n\nThe Qanun's real legacy may be a way of thinking: gathering scattered knowledge, classifying it, testing it against observation and making it teachable. The child who did not give up in front of a book he could not understand after reading it forty times had, in the end, written a book that others would read for centuries."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "980",
+    "olay": "Ibn Sina is born in Afshana, near Bukhara."
+   },
+   {
+    "tarih": "c. 997",
+    "olay": "He takes part in the treatment of the Samanid ruler Nuh ibn Mansur and obtains permission to enter the palace library."
+   },
+   {
+    "tarih": "999",
+    "olay": "The Samanid state falls; Ibn Sina's long journeys begin."
+   },
+   {
+    "tarih": "c. 1012",
+    "olay": "He begins writing al-Qanun fi'l-Tibb in Jurjan."
+   },
+   {
+    "tarih": "c. 1025",
+    "olay": "The Qanun is completed during his Hamadan and Isfahan years (exact year unknown)."
+   },
+   {
+    "tarih": "1037",
+    "olay": "Ibn Sina dies in Hamadan."
+   },
+   {
+    "tarih": "12th century",
+    "olay": "Gerard of Cremona translates the Qanun into Latin in Toledo."
+   }
+  ],
+  "biliyorMuydun": [
+   "Most of what we know about the first half of Ibn Sina's life rests on a short autobiography he told to his student al-Juzjani in his own words.",
+   "The second book of the Qanun alone describes nearly 800 simple drugs.",
+   "Ibn Sina's Danishnama-yi Ala'i is counted among the first major works to treat philosophy and science in Persian."
+  ],
+  "kaynaklar": [
+   "William E. Gohlman, The Life of Ibn Sina: A Critical Edition and Annotated Translation (1974)",
+   "TDV İslâm Ansiklopedisi, 'İbn Sînâ' ve 'el-Kānûn fi't-tıb' maddeleri",
+   "Encyclopaedia Iranica, 'Avicenna' maddesi",
+   "Nizâmî-i Arûzî, Çehar Makale"
+  ],
+  "test": [
+   {
+    "soru": "When evaluating the extraordinary details of Ibn Sina's childhood, what does the text remind us?",
+    "secenekler": [
+     "These details were invented by European translators",
+     "These details were told to his student by Ibn Sina himself, not by another witness",
+     "All of the details have been confirmed by palace records",
+     "This information appears only in Nizami-i Arudi's work"
+    ],
+    "aciklama": "According to the text, he told the first half of his life to his student al-Juzjani in his old age; the extraordinary details come not from another witness but from Ibn Sina himself."
+   },
+   {
+    "soru": "According to the text, where does the strength of the Qanun come from most?",
+    "secenekler": [
+     "From its discovering many previously unknown diseases for the first time",
+     "From its refuting the theory of the four humors",
+     "From its combining Greek, Indian and Iranian medicine with his own observations and presenting them in a single order",
+     "From its describing only surgical operations"
+    ],
+    "aciklama": "According to the text, the strength of the Qanun comes less from the discovery of a new disease than from its order; Ibn Sina combined different bodies of medical knowledge and his own observations in a single system."
+   },
+   {
+    "soru": "Which of the following is one of the conditions Ibn Sina set for testing the effect of a drug?",
+    "secenekler": [
+     "That an animal experiment should not by itself be considered sufficient for humans",
+     "That the drug be tried on many different diseases at once",
+     "That it be enough for the drug to be tried only once",
+     "That the drug be given mixed with other substances"
+    ],
+    "aciklama": "According to the text, Ibn Sina writes that the drug should be pure, tried on a single, simple disease, its effect seen again and again, and that an animal experiment should not by itself be considered sufficient for humans."
+   }
+  ]
+ },
+ "gutenberg-matbaa-1455": {
+  "baslik": "Letters of Lead: Gutenberg and the 42-Line Bible",
+  "altBaslik": "A debt-ridden craftsman from Mainz built a system that changed the fate of the book, but lost his workshop.",
+  "ozet": "Johannes Gutenberg found a practical way to print by setting text from individually cast metal pieces of type. The 42-line Bible was the first great product of this system; the inventor, whose name appears in no book, lost a lawsuit and had to leave his workshop.",
+  "yer": "Mainz, Germany",
+  "yilEtiketi": "Around 1450-1455",
+  "bolumler": [
+   {
+    "baslik": "A Workshop in Mainz That Smelled of Lead",
+    "metin": "This opening scene is imagined. A workshop in a courtyard in Mainz in the early 1450s. The sharp smell of metal melting in the furnace, the creak of a wooden press, rolls of damp paper. A worker pours molten metal into a small mold he holds in his palm; a few seconds later he opens the mold, and out comes a single gleaming, reversed letter. In the case beside him sit thousands of such letters.\n\nUntil that day in Europe, a book was reproduced either by being copied out by hand or by being printed from single-piece wooden blocks. In this workshop, however, the text was set from small metal letters that could be used again and again. The man who set up this system was Johannes Gutenberg."
+   },
+   {
+    "baslik": "The Secret Business in Strasbourg",
+    "metin": "Gutenberg was born in Mainz around 1400, the son of a family considered noble. Even his year of birth is not certain; most of what we know of his life comes from dry documents such as court records, promissory notes and tax lists. Because of political conflicts in the city, he settled in Strasbourg in the 1430s.\n\nIn Strasbourg, together with partners, he made his first venture: producing small metal mirrors for the great pilgrimage to Aachen. Pilgrims carried these mirrors with them to \"catch\" the light of the holy relics. When the pilgrimage was postponed by a year, the partners went into another, secret business. When one of the partners, Andreas Dritzehn, died at the end of 1438, his brothers sued Gutenberg. In the 1439 court records, witnesses speak of a press, of lead, of \"forms,\" and of parts that were not to be shown to anyone. What was being made is not clearly stated; most historians think these were printing experiments, but that is an inference."
+   },
+   {
+    "baslik": "Not a Single Invention but a System",
+    "metin": "Gutenberg's invention is often summed up as \"the printing press,\" but the press was already known: screw presses were used in making wine, olive oil and paper. The real innovation was the working together of several interlinked solutions.\n\nThe first was the hand mold: an adjustable casting tool that could cast the same letter, at the same height, again and again within minutes. The second was a metal alloy that melted easily but was hard enough to withstand printing; this alloy is known to have consisted mostly of lead. The third was an oil-based ink that clung to the metal surface; the water-based inks used by scribes would slide off metal type. The fourth was the adaptation of the press to this work.\n\nThe road was full of trial and error. Gutenberg wanted his book not to look inferior to hand-copied manuscripts. For that reason the typeface, with its ligatures and abbreviations, consisted of about 290 different characters. The first pages of the Bible were set at 40 lines, then the line spacing was narrowed and the page moved to 42 lines; paper was saved this way. Printing headings in red ink on the first pages of some copies was also tried, but this laborious method was soon abandoned."
+   },
+   {
+    "baslik": "Debt, Partnership and 42 Lines",
+    "metin": "From documents we know that in 1448 Gutenberg was back in Mainz. A great undertaking required a great deal of money. Around 1450 he borrowed 800 gold guilders from the Mainz merchant Johann Fust; a few years later, another 800. Among those working in the workshop was Peter Schoffer, who would later become a famous printer.\n\nAlongside the big project, the workshop also printed small jobs: Latin grammar booklets used as school books, and indulgence certificates distributed in 1454-1455 to raise money for the defense of Cyprus against the Ottomans.\n\nThe big project, though, was the Bible. A complete copy runs to 1,288 pages and is usually bound in two volumes. In March 1455, Enea Silvio Piccolomini, the future Pope Pius II, wrote in a letter that he had seen pages of this Bible in Frankfurt in 1454. He described the letters as very clean, readable without spectacles, and passed on what he had heard about 158 or 180 copies being printed. Today researchers estimate that between 160 and 185 copies were printed, about three quarters of them on paper and the rest on parchment."
+   },
+   {
+    "baslik": "The Lawsuit's Loser and the Legends",
+    "metin": "Around the time the Bible was completed, Fust demanded his money back. A notarial document dated November 1455 shows that Gutenberg lost the suit. At least part of the workshop's equipment passed to Fust. In 1457 Fust and Schoffer published the Mainz Psalter, one of the first books to give the names of its printers and the date. Gutenberg worked on for a while on a smaller scale, was granted a pension by the archbishop of Mainz in 1465, and died in 1468. His name appears in none of the books he printed.\n\nSuch a quiet life left plenty of room for legends. The story that Gutenberg got his idea while watching a wine press at the grape harvest has no documentary basis. In the Netherlands it was long claimed that Laurens Coster of Haarlem had printed before him; this claim too could not be proven. On the other hand, Gutenberg was not the \"first\" to invent movable type. The Chinese craftsman Bi Sheng is recorded as having made type of baked clay in the 11th century; a book printed with metal type in Korea in 1377, the Jikji, survives to this day. Gutenberg's difference was that he built a fast, cheap and scalable production system for languages written with an alphabet."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "The break with Fust, ironically, sped up the spread of the invention. When Mainz was sacked in 1462, printers who left the city carried the technique to other towns. By the end of the 15th century, presses had been set up in more than two hundred cities in Europe.\n\nAs books grew cheaper, knowledge escaped the monopoly of the few centers that produced manuscripts. Thousands of identical copies of the same text made it easier for scholars to correct one another's mistakes, for ideas to be debated quickly, and for literacy to grow. Many great changes, from the Reformation to the scientific revolution, rose on these small metal letters.\n\nToday 49 copies of the 42-line Bible are known in which at least a substantial part survives; the number of complete ones varies between 21 and 25 depending on the source, and of many copies only fragments remain. Each is a silent witness to the determination of a debt-ridden craftsman.\n\nIn the Ottoman world, by contrast, printing books in Turkish and in Arabic script began much later: the press of Ibrahim Muteferrika in Istanbul published its first book in 1729. The reasons for this delay, from the tradition of calligraphy to economic conditions, are a separate and debated story."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "c. 1400",
+    "olay": "Johannes Gutenberg is born in Mainz."
+   },
+   {
+    "tarih": "1439",
+    "olay": "Court records in Strasbourg mention a secret partnership business and a press."
+   },
+   {
+    "tarih": "1448",
+    "olay": "Gutenberg is documented as being back in Mainz."
+   },
+   {
+    "tarih": "c. 1450",
+    "olay": "He takes his first large loan from Johann Fust."
+   },
+   {
+    "tarih": "March 1455",
+    "olay": "Piccolomini writes that he has seen pages of the Bible in Frankfurt."
+   },
+   {
+    "tarih": "November 1455",
+    "olay": "Gutenberg loses the lawsuit brought by Fust."
+   },
+   {
+    "tarih": "1468",
+    "olay": "Gutenberg dies in Mainz."
+   }
+  ],
+  "biliyorMuydun": [
+   "Gutenberg's name appears in none of the books he printed; the works attributed to him have been identified through later documents and studies of the type.",
+   "The first pages of the 42-line Bible are in fact set at 40 lines; the number of lines was increased later to save paper.",
+   "Some of the first dated items printed by Gutenberg's workshop were indulgences distributed to raise money for the defense of Cyprus against the Ottomans."
+  ],
+  "kaynaklar": [
+   "Albert Kapr, Johann Gutenberg: The Man and His Invention",
+   "John Man, The Gutenberg Revolution (2002)",
+   "Elizabeth L. Eisenstein, The Printing Press as an Agent of Change (1979)",
+   "Encyclopaedia Britannica, 'Johannes Gutenberg' maddesi"
+  ],
+  "test": [
+   {
+    "soru": "According to the text, what was Gutenberg's real innovation?",
+    "secenekler": [
+     "Inventing the screw press for the first time in the world",
+     "Being the first in the world to invent movable type",
+     "Bringing paper to Europe for the first time",
+     "Building a system in which the hand mold, a metal alloy, oil-based ink and an adapted press worked together"
+    ],
+    "aciklama": "According to the text, the press was already known, and Gutenberg was not the first to invent movable type; the real innovation was the working together of several interlinked solutions."
+   },
+   {
+    "soru": "Why did Gutenberg use an oil-based ink?",
+    "secenekler": [
+     "Oil-based ink made it easier to print in red",
+     "The water-based inks used by scribes slid off metal type",
+     "The Church had banned the use of water-based ink",
+     "Oil-based ink saved paper"
+    ],
+    "aciklama": "According to the text, an oil-based ink that clung to the metal surface was needed, because the water-based inks used by scribes would slide off metal type."
+   },
+   {
+    "soru": "Why did the Bible move from 40 lines to 42 lines after its first pages were set?",
+    "secenekler": [
+     "To save paper by narrowing the line spacing",
+     "So that the letters would look larger",
+     "At Fust's written request",
+     "So that the parchment copies would be more durable"
+    ],
+    "aciklama": "According to the text, the first pages were set at 40 lines, then the line spacing was narrowed and the page moved to 42 lines, and paper was saved this way."
+   }
+  ]
+ },
+ "takiyuddin-istanbul-rasathanesi-1577": {
+  "baslik": "The Man Who Measured the Sky on the Heights of Tophane: Taqi al-Din",
+  "altBaslik": "One of the most advanced observatories of its age was built in Istanbul and torn down three years later. Why it was destroyed is still debated.",
+  "ozet": "Taqi al-Din, the chief astronomer (müneccimbaşı), built an observatory on the heights of Tophane with the permission of Murad III and measured the sky with instruments of his own design. The observatory was demolished on 22 January 1580 by the sultan's order; historians offer different interpretations of the reason.",
+  "yer": "Tophane, Istanbul",
+  "yilEtiketi": "1577-1580",
+  "bolumler": [
+   {
+    "baslik": "The Night of the Comet",
+    "metin": "This opening scene is imagined, but the event in the sky is real. November 1577, Istanbul. On the ridge above Tophane, on the roof of a newly finished building, a few men shiver in the cold as they look at the western horizon. There, with its long, bright tail, a comet hangs in the sky. One of the men slowly turns the arm of a huge quadrant made of wood; another reads the dial of the clock beside him and takes notes.\n\nThe great comet of 1577 was seen from many places, from Europe to Asia. In those same weeks, Tycho Brahe was observing it on the island of Ven in Denmark. In Istanbul the observers were led by the Ottoman chief astronomer (müneccimbaşı), Taqi al-Din al-Rasid."
+   },
+   {
+    "baslik": "A Scholar from Damascus to Istanbul",
+    "metin": "Taqi al-Din Muhammad ibn Ma'ruf was born in Damascus on 14 June 1526. Although some older sources give his birthplace as Cairo, this is now considered incorrect. In Damascus and Cairo he studied mathematics and astronomy alongside the religious sciences; in Egypt and Syria he served as a teacher at religious colleges and as a judge.\n\nWhat made him special was his eagerness to turn theoretical knowledge into instruments. In 1559 he wrote a work on the construction of mechanical clocks, al-Kawakib al-durriyya (The Pearly Stars). For him the clock was not merely a curiosity; it was one of the keys to measuring the sky, because to calculate a star's position correctly, one must also know exactly at what moment the observation was made.\n\nHe came to Istanbul in 1570 and a year later became müneccimbaşı, that is, the palace astronomer. This post covered both the calculation of calendars and prayer times and, according to the outlook of the time, the interpretations drawn from the stars. Taqi al-Din began his observations at first in the Galata Tower. But serious work required a permanent site and large instruments."
+   },
+   {
+    "baslik": "The Observatory and Its Instruments",
+    "metin": "Taqi al-Din's most important supporters were the grand vizier Sokollu Mehmed Pasha and the sultan's tutor, Hoca Sadeddin Efendi. With the permission of Murad III, who had come to the throne in 1574, the observatory was built on the heights of Tophane from 1577. Besides observation areas, the complex included a library and quarters for the staff.\n\nThe aim was clear: to correct the gaps and errors in the star tables prepared in the 15th century at Ulugh Beg's observatory in Samarkand. At the observatory, alongside old instruments such as the astrolabe and the armillary sphere, instruments of Taqi al-Din's own design were also used. One of the most striking was the \"observational clock.\" With this clock, Taqi al-Din tried to measure the positions of celestial bodies.\n\nFrom his observations and calculations came a zij, that is, a book of astronomical tables, called Sidrat muntaha al-afkar (The Lote Tree of the Utmost Reach of Thoughts). Historians regard this observatory, despite its short life, as comparable in standing to Tycho Brahe's Uraniborg, founded in the same years.\n\nTaqi al-Din's innovations on the calculation side are also noteworthy. In his second zij, Jaridat al-durar wa kharidat al-fikar, except for the table of fixed stars, he prepared the tables with decimal fractions instead of the sexagesimal fractions then common; he also gave the trigonometric functions in decimal fractions. Decimal fractions were not entirely new in the Islamic world; in the 15th century Ghiyath al-Din Jamshid al-Kashi had used them too. But Taqi al-Din's zij is the earliest known example of their being used so systematically in astronomical tables. The book that popularized decimal fractions in Europe, by Simon Stevin, was published in 1585. He made his observations not alone but with a group of assistants; the observatory was the workplace not of one person but of a team."
+   },
+   {
+    "baslik": "A Prophecy and Bad Years",
+    "metin": "The fate of the observatory may have been affected by the comet of 1577. A Persian verse source surviving from the palace circles of the time reports that Taqi al-Din interpreted the comet as a favorable sign for the Ottoman army. We do not know for certain exactly what this interpretation said or how the sultan took it. It must also be remembered that in that period, both in the Ottoman Empire and in Europe, court astronomers were expected to interpret the stars; Tycho Brahe too wrote an interpretation of the same comet for his ruler.\n\nWhat we do know is this: the following years were hard. The Safavid war that began in 1578 was long and costly. In some regions there was epidemic disease, and some of the state's leading figures died. Sokollu Mehmed Pasha, Taqi al-Din's most powerful patron, was assassinated in October 1579. The balance of power in the palace was shifting."
+   },
+   {
+    "baslik": "22 January 1580: The Demolition and the Different Interpretations",
+    "metin": "The documented event is this: the observatory was demolished together with its instruments on 4 Dhu al-Hijja 987, that is, 22 January 1580, by the imperial decree (hatt-ı hümâyun) of Murad III. The sources report that behind this decision lay a fatwa of the Shaykh al-Islam, Kadizade Ahmed Semseddin Efendi, to the effect that observatories bring disaster upon the countries in which they stand. The real debate is over why the decision was taken.\n\nA widespread narrative sees the event as the victory of religion over science. Many historians find this too simple, because Hoca Sadeddin, one of Taqi al-Din's most important supporters, was himself a religious scholar. A second interpretation puts palace politics in the foreground: according to the TDV Islam Ansiklopedisi (the Turkish Religious Foundation's Encyclopedia of Islam), the observatory fell victim to political rivalries aimed at Taqi al-Din and his patrons, and these rivalries were given a religious justification. The demolition, coming a few months after Sokollu's death, strengthens this reading. A third interpretation stresses the disappointment created by a prophecy that did not come true, by the epidemic and by the war. Some researchers also point to personal grievances, drawing on the chronicler Gelibolulu Ali's Kunh al-akhbar, which says Taqi al-Din had a difficult temperament.\n\nThese interpretations do not have to be mutually exclusive. The available sources are not enough to say with certainty which factor weighed most; most likely several causes came together. Taqi al-Din did not stop writing, and he died in Istanbul in 1585."
+   },
+   {
+    "baslik": "His Legacy",
+    "metin": "Not a single stone of the Istanbul Observatory stands today. We know it most vividly from the famous miniature in Seyyid Lokman's Shahanshahnama, which narrates the reign of Murad III: astronomers calculating at tables, taking measurements with instruments, working beside clocks and globes. This manuscript is kept today in the Rare Works Library of Istanbul University (FY 1404).\n\nAstronomy and timekeeping continued in the Ottoman world after 1580, but for a long time no state-supported observatory on this scale was founded. A permanent observatory appeared in Istanbul again only in 1868, with the Rasathane-i Amire (Imperial Observatory), established for meteorological and astronomical observations; the origins of today's Kandilli Observatory also go back to this institution. Taqi al-Din's story reminds us that science needs not only geniuses but also the institutions that support them. And one more thing: it is easy to pin a destruction on a single bad character, but history is often more complicated."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "14 June 1526",
+    "olay": "Taqi al-Din is born in Damascus."
+   },
+   {
+    "tarih": "1559",
+    "olay": "He writes al-Kawakib al-durriyya on mechanical clocks."
+   },
+   {
+    "tarih": "1571",
+    "olay": "He becomes müneccimbaşı; begins observations in the Galata Tower."
+   },
+   {
+    "tarih": "1577",
+    "olay": "The observatory is built on the heights of Tophane; the great comet is observed."
+   },
+   {
+    "tarih": "October 1579",
+    "olay": "His patron Sokollu Mehmed Pasha is assassinated."
+   },
+   {
+    "tarih": "22 January 1580",
+    "olay": "The observatory is demolished by order of Murad III."
+   },
+   {
+    "tarih": "1585",
+    "olay": "Taqi al-Din dies in Istanbul."
+   }
+  ],
+  "biliyorMuydun": [
+   "The great comet of 1577 was observed both by Taqi al-Din in Istanbul and by Tycho Brahe in Denmark.",
+   "About twenty years before founding the observatory, Taqi al-Din had written a book on the construction of mechanical clocks.",
+   "The best-known image of the Istanbul Observatory today is a miniature in the Shahanshahnama; the manuscript is kept in the Rare Works Library of Istanbul University."
+  ],
+  "kaynaklar": [
+   "TDV İslâm Ansiklopedisi, 'Takıyyüddin er-Râsıd' maddesi",
+   "Aydın Sayılı, The Observatory in Islam and Its Place in the General History of the Observatory (1960)",
+   "Helaine Selin (ed.), Encyclopaedia of the History of Science, Technology, and Medicine in Non-Western Cultures"
+  ],
+  "test": [
+   {
+    "soru": "Why was the clock one of the keys to measuring the sky for Taqi al-Din?",
+    "secenekler": [
+     "Clocks foretold the future of comets",
+     "The palace wanted observations to be made only at midnight",
+     "The sound of the clock kept the observers awake",
+     "To calculate a star's position correctly, one had to know exactly at what moment the observation was made"
+    ],
+    "aciklama": "According to the text, to calculate a star's position correctly one must also know exactly at what moment the observation was made; that is why the clock was one of the keys to measurement for him."
+   },
+   {
+    "soru": "What was the aim in founding the Istanbul Observatory?",
+    "secenekler": [
+     "To correct the gaps and errors in the star tables prepared by Ulugh Beg in Samarkand",
+     "To translate Tycho Brahe's observations into Turkish",
+     "To prepare sea charts for the Ottoman navy",
+     "To make star interpretations only for the sultan"
+    ],
+    "aciklama": "According to the text, the aim was to correct the gaps and errors in the star tables prepared in the 15th century at Ulugh Beg's observatory in Samarkand."
+   },
+   {
+    "soru": "According to the text, what can be said about the reasons for the observatory's demolition in 1580?",
+    "secenekler": [
+     "The only reason was a victory of religion over science",
+     "The observatory was never rebuilt because it was destroyed in an earthquake",
+     "There are different interpretations; the sources are not enough to say with certainty which factor weighed most, and most likely several causes came together",
+     "Taqi al-Din closed the observatory of his own accord"
+    ],
+    "aciklama": "According to the text, there are different interpretations stressing religious, political and personal reasons; these are not mutually exclusive, and the available sources are not enough to say with certainty which weighed most."
+   }
+  ]
+ },
+ "curie-polonyum-radyum-1898": {
+  "baslik": "Tubes Glowing in the Dark: The Curies and Radium",
+  "altBaslik": "Marie and Pierre Curie found two new elements in a mining waste and gave a name to invisible rays.",
+  "ozet": "Measuring the strange rays given off by uranium, Marie Curie noticed that some ores were far more active than expected. Together with Pierre Curie she announced polonium and radium in 1898; to prove it, they spent years processing tons of ore.",
+  "yer": "Paris, France",
+  "yilEtiketi": "18 July and 26 December 1898",
+  "bolumler": [
+   {
+    "baslik": "Lights in the Shed",
+    "metin": "This opening scene is a recreation based on memoirs Marie Curie wrote years later. Paris, rue Lhomond. In a school courtyard, an old shed whose glass roof let in the rain. Icy inside in winter, stifling in summer. By day, ore is boiled here in great cauldrons, and steam and the smell of chemicals fill the place.\n\nWhen evening comes, two people return to the shed even though their work is done. They do not turn on the lights. From small glass vessels standing on shelves and tables comes a faint, bluish glow. Marie would later remember these moments among the happiest of their lives. That light came from a substance humanity had not known until then."
+   },
+   {
+    "baslik": "From Warsaw to Paris",
+    "metin": "Maria Sklodowska was born on 7 November 1867 in Warsaw, then under Russian rule. In an environment where women could not enter university, she studied at an underground school called the \"Flying University,\" which taught in secret. For years she worked as a governess and saved money, first supporting her older sister's medical studies.\n\nIn 1891 she came to Paris and enrolled at the Sorbonne. She earned her degrees in physics and mathematics with distinction. She married the physicist Pierre Curie, whom she had met in 1894, in 1895; their first daughter, Irene, was born in 1897. Marie carried on her laboratory work while also caring for a small baby. Pierre, together with his brother Jacques, had discovered that certain crystals produce electricity under pressure, the phenomenon called \"piezoelectricity.\" A few years later, this discovery would become a very important measuring tool in Marie's hands."
+   },
+   {
+    "baslik": "The Invisible Rays of Uranium",
+    "metin": "In 1896 the French physicist Henri Becquerel had noticed that uranium salts emit invisible rays spontaneously, without any outside stimulus. These rays darkened photographic plates and made the air around them conduct electricity. In those days, when X-rays were the talk of the world, this discovery attracted little interest. At the end of 1897, Marie chose exactly these rays as her doctoral topic.\n\nBecquerel's method was crude. Marie, using an electrometer developed by Pierre and Jacques and a piezoelectric quartz arrangement, measured with precision the very weak electric currents the rays created in the air. The result was simple but profound: the intensity of the rays depended only on the amount of uranium in the material; it made no difference whether the compound was wet or dry, powder or solid. So this property came not from chemical reactions but from the atom itself. Soon afterward she found that thorium also emitted similar rays.\n\nThe real surprise, however, was in two uranium minerals. Pitchblende (uraninite) and chalcolite gave off far stronger rays than the uranium they contained would explain. If Marie's measurements were right, a highly active element that no one yet knew must be hidden in the ore. Pierre set aside his own research and joined the work."
+   },
+   {
+    "baslik": "Two New Elements",
+    "metin": "The couple separated the pitchblende piece by piece with chemical methods and measured how much radiation each fraction gave off. The activity was concentrated in certain fractions. In their notes presented to the French Academy of Sciences on 18 July 1898, they announced that they had found a new element separated along with bismuth, and named it \"polonium,\" inspired by Marie's homeland, Poland. In those years there was no independent state called Poland on the map; this name was as much a longing for a homeland as a scientific name. In works published the same year, the word \"radioactive\" also began to be used.\n\nOn 26 December 1898 came a second announcement, made together with the chemist Gustave Bemont. In the fraction separated along with barium there was another new element. To this substance, whose activity rose to hundreds of times that of uranium, they gave the name \"radium,\" from the Latin word \"radius,\" meaning ray. The spectroscopist Eugene Demarcay supported the finding by detecting a spectral line in the sample that had never been seen before."
+   },
+   {
+    "baslik": "Tons of Ore, One Decigram",
+    "metin": "Even so, many chemists were not yet convinced. To accept the existence of an element, they wanted to see it in pure form and to have its atomic weight measured. But radium was extremely scarce in the ore. The Curies had tons of pitchblende waste brought from the mines of Sankt Joachimsthal in Bohemia (today Jachymov in the Czech Republic). Marie writes that she stirred the mixture boiling in the cauldrons with an iron rod nearly as tall as herself.\n\nIn 1902 she obtained about a decigram, that is, a tenth of a gram, of pure radium chloride and measured radium's atomic weight. The skeptics fell silent. Polonium, however, they could not isolate in pure form; this element decayed very quickly.\n\nIn this story we must separate legend from fact. Marie Curie did not discover radioactivity; Becquerel was the first to notice the phenomenon. Marie's contribution was to make it measurable, to show that it was an atomic property, and to track down the new elements. It is also an exaggeration that radium tubes glowed like a bright lamp; the glow was only faint enough to be seen in the dark. A documented fact, however, is this: the Curies did not fully grasp the danger of radium. Burns appeared on their fingers. Pierre, to understand the effect of radium on living tissue, deliberately kept a sample on his arm for hours and then followed and reported the healing of the resulting wound over weeks; Marie's notebooks are reported to be still radioactive today and to be kept under special protection."
+   },
+   {
+    "baslik": "Their Legacy",
+    "metin": "In 1903 Marie defended her doctoral thesis. In the same year the Nobel Prize in Physics was awarded jointly to Becquerel and the Curies. Pierre died in Paris on 19 April 1906, run over by a horse-drawn carriage. Marie took over his chair at the Sorbonne, becoming the first woman professor to teach there, and in 1911 she received the Nobel Prize in Chemistry, this time alone. In 1934 she died of a blood disease most likely caused by long-term exposure to radiation.\n\nThe Curies took out no patent on the method of producing radium; they wanted the knowledge to remain open to everyone. The path they opened led to the understanding that the atom is not indivisible, to the use of radiation in cancer treatment, and finally to the nuclear age. The question in Pierre's Nobel lecture therefore remains timely today."
+   }
+  ],
+  "alinti": {
+   "metin": "It can even be thought that radium could become very dangerous in criminal hands, and here the question arises whether mankind benefits by knowing the secrets of Nature, whether it is ready to profit by it or whether this knowledge will not be harmful for it.",
+   "kaynak": "Pierre Curie, Nobel lecture, Stockholm, 6 June 1905 (original French text; standard English translation)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "7 November 1867",
+    "olay": "Maria Sklodowska is born in Warsaw."
+   },
+   {
+    "tarih": "1891",
+    "olay": "She comes to Paris and enrolls at the Sorbonne."
+   },
+   {
+    "tarih": "1896",
+    "olay": "Henri Becquerel discovers that uranium emits rays spontaneously."
+   },
+   {
+    "tarih": "18 July 1898",
+    "olay": "The Curies announce the discovery of polonium."
+   },
+   {
+    "tarih": "26 December 1898",
+    "olay": "The Curies and Gustave Bemont announce the discovery of radium."
+   },
+   {
+    "tarih": "1902",
+    "olay": "Marie obtains about a decigram of pure radium chloride."
+   },
+   {
+    "tarih": "1903 and 1911",
+    "olay": "Marie Curie receives the Nobel Prize, first in physics, then in chemistry."
+   }
+  ],
+  "biliyorMuydun": [
+   "Marie Curie is the first person, and still the only one, to win Nobel Prizes in two different scientific fields.",
+   "Polonium is cited as the first element named after a country in order to send a political message; in those years there was no independent Polish state.",
+   "The Curies' daughter Irene Joliot-Curie also received the Nobel Prize in Chemistry, together with her husband, in 1935."
+  ],
+  "kaynaklar": [
+   "Marie Curie, Pierre Curie (1923)",
+   "Ève Curie, Madame Curie (1937)",
+   "Susan Quinn, Marie Curie: A Life (1995)",
+   "Nobel Prize Outreach, Pierre Curie Nobel konuşması (1905), nobelprize.org"
+  ],
+  "test": [
+   {
+    "soru": "What did Marie Curie's measurements show about the intensity of the rays, and why did it matter?",
+    "secenekler": [
+     "The intensity depended only on the amount of uranium; this property came not from chemical reactions but from the atom itself",
+     "The intensity varied according to whether the compound was wet or dry",
+     "The rays appeared only under sunlight",
+     "The rays could be measured only near an X-ray device"
+    ],
+    "aciklama": "According to the text, the intensity of the rays depended only on the amount of uranium in the material, whatever the state of the compound; so this property came from the atom itself."
+   },
+   {
+    "soru": "What conclusion did pitchblende's giving off far stronger rays than its uranium would explain lead Marie to?",
+    "secenekler": [
+     "That the measuring instrument was faulty",
+     "That uranium in fact gave off no rays at all",
+     "That a highly active element that no one yet knew must be hidden in the ore",
+     "That pitchblende consisted of pure uranium"
+    ],
+    "aciklama": "According to the text, if the measurements were right, a highly active element that no one yet knew must be hidden in the ore; Pierre then joined the work."
+   },
+   {
+    "soru": "Why did the Curies name the first new element they found \"polonium\"?",
+    "secenekler": [
+     "Because the element was first found in mines in Poland",
+     "They were inspired by Marie's homeland, Poland; in those years there was no independent Polish state",
+     "Because it was derived from the Latin word meaning \"ray\"",
+     "Because the chemist who supported the finding was Polish"
+    ],
+    "aciklama": "According to the text, the name was inspired by Marie's homeland, Poland; since there was no independent Poland on the map, the name was a longing for a homeland. The name derived from the Latin word for \"ray\" is radium."
+   }
+  ]
+ },
+ "wright-kardesler-kitty-hawk-1903": {
+  "baslik": "Twelve Seconds: The Wright Brothers and Kitty Hawk",
+  "altBaslik": "Two bicycle makers, drawing on what they learned from birds, cardboard boxes and tables that turned out to be wrong, got a powered airplane to stay in the air.",
+  "ozet": "After four years of experiments, Wilbur and Orville Wright flew a powered, piloted and controllable airplane on 17 December 1903. The first flight lasted 12 seconds; the last flight of the day, 59 seconds.",
+  "yer": "Kill Devil Hills, near Kitty Hawk, North Carolina, USA",
+  "yilEtiketi": "17 December 1903",
+  "bolumler": [
+   {
+    "baslik": "A Frozen Morning",
+    "metin": "The details of this scene are based on the brothers' diaries and on witnesses. 17 December 1903, on the North Carolina coast, at Kill Devil Hills a few kilometers south of the village of Kitty Hawk. Puddles from the night's rain have frozen over. A harsh wind blows from the north; according to the records its speed is between 20 and 27 miles per hour, that is, roughly 32 to 43 kilometers. A wooden rail about 18 meters long has been laid on the sand. At the head of the rail stands a strange machine with two cloth-covered wings and a noisy engine.\n\nA few men from the nearby lifesaving station rub their hands against the cold. One of them, John T. Daniels, has been given the job of pressing the shutter of the camera Orville set up and aimed beforehand; by the account, he had never taken a photograph before. At 10:35, Orville Wright lies face down on the lower wing of the machine. His older brother Wilbur runs beside him, holding the wingtip. The machine leaves the rail and takes off."
+   },
+   {
+    "baslik": "The Bicycle Shop in Dayton",
+    "metin": "Wilbur was born in 1867 and Orville in 1871. Their father, Milton Wright, was a church bishop. According to what Orville said later, a small toy helicopter their father brought home when they were children, driven by a twisted rubber band, was the first spark of their curiosity about flight. Neither finished college. In Dayton, Ohio, they opened first a print shop, and in the early 1890s a shop that sold and repaired bicycles and later built bicycles of its own. This business gave them both mechanical skill and the money to finance their experiments.\n\nIn 1896 the German glider pioneer Otto Lilienthal died in a flying accident. The news deeply affected the brothers. On 30 May 1899, Wilbur wrote to the Smithsonian Institution asking them to send whatever had been published on flight. As they read, they realized one thing: much work had been done on the problems of wings and engines, but keeping a machine balanced in the air, that is, the problem of control, had not been solved."
+   },
+   {
+    "baslik": "Bending the Wings",
+    "metin": "The brothers watched birds and concluded that birds keep their balance by changing the angle of their wingtips. According to the account, Wilbur saw the solution while twisting an empty cardboard box in his hands in the shop: if the two tips of the wings were twisted in opposite directions, one side would produce more lift and the other less, and the machine could be banked in the desired direction. This method was called \"wing warping.\"\n\nThey first tried the idea on a kite. Then they looked for a testing ground. Studying the US Weather Bureau's wind data, they chose Kitty Hawk, with its steady winds, soft sand and distance from prying eyes. The first glider they brought in 1900 they flew mostly like a kite, on a rope. It produced far less lift than they had calculated."
+   },
+   {
+    "baslik": "The Tables That Were Wrong and the Wind Tunnel",
+    "metin": "In 1901 they returned with a larger glider, but the result was disappointment again. In a speech in France in 1908, Wilbur would admit that in 1901 he had told his brother that man would not fly in fifty years.\n\nThis defeat led to their most important discoveries. In their calculations they had trusted the lift tables published by earlier researchers. They suspected that these tables might be wrong. In the autumn of 1901, in the shop, they built a wooden tunnel about two meters long through which a fan blew air, and with small metal plates they made themselves they tested about 200 different wing shapes. Their own data was the result.\n\nThe glider of 1902, designed from this data, met expectations. The brothers made hundreds of glides and added a movable vertical rudder at the back. In this way they built a system in which the aircraft could be controlled in three axes, that is, in its up-and-down pitching, its left-right rolling and its left-right turning. This is still the basic logic of aircraft control today."
+   },
+   {
+    "baslik": "The Engine, the Propeller and a Coin Toss",
+    "metin": "Next came the engine. Unable to find a ready-made engine of suitable weight, Charlie Taylor, the machinist who worked in the shop, built an engine of about 12 horsepower from scratch in a few weeks. For propellers there was no ready knowledge; the brothers thought of the propeller as a rotating wing and calculated it themselves.\n\nIn those months the favorite in the race was someone else. Samuel Langley, the head of the Smithsonian Institution, tried to launch his powered \"Aerodrome,\" built with the support of the US Army, from a boat on the Potomac River on 7 October and 8 December 1903. Both times the machine fell into the water. What the Wrights had spent was very small by comparison.\n\nOn 14 December 1903 they decided by a coin toss who would fly. Wilbur won, but right after takeoff the machine reared up and struck the sand; in the attempt it managed to stay in the air for about three and a half seconds. Repairs and waiting for suitable wind took three days.\n\nIn the first flight on 17 December, Orville stayed in the air for 12 seconds and covered about 36 meters. The brothers made three more flights in turn. In the last flight of the day, Wilbur flew about 260 meters in 59 seconds. Soon afterward a strong wind overturned the machine on the ground and damaged it so badly that it never flew again. Orville sent his father a telegram the same day. Through a telegrapher's error, the duration of the longest flight was transmitted as 57 seconds instead of 59."
+   },
+   {
+    "baslik": "Legend, Dispute and Legacy",
+    "metin": "Some of the first newspaper reports after the event were full of wrong details, and most newspapers did not take the story seriously. The Wrights presented the airplane to the public in 1908, with demonstration flights in France and in the United States. This delay laid the ground for arguments over \"who flew first?\" In Brazil, many people regard Alberto Santos-Dumont, who took off under his own power in Paris in 1906, as the pioneer, since the Wrights had used a rail and a headwind. Claims that Gustave Whitehead flew in 1901 are not supported by reliable documents. The Smithsonian Institution, for its part, long maintained that the machine of its former head Samuel Langley, which failed twice in 1903, was capable of flight. For this reason Orville sent the airplane to the Science Museum in London in 1928; it returned to the United States in 1948, after the Smithsonian corrected its position in 1942.\n\nThe 1903 Flyer, displayed today in the National Air and Space Museum in Washington, is also a summary of how an invention is made: careful observation, admitting error, and the courage to make one's own measurements. Sixty-six years after the first flight, when Neil Armstrong went to the Moon, he carried with him small pieces of this aircraft's wing fabric and of the wood of its propeller."
+   }
+  ],
+  "alinti": {
+   "metin": "Success four flights Thursday morning all against twenty-one mile wind started from level with engine power alone average speed through air thirty-one miles longest 57 seconds inform Press home for Christmas.",
+   "kaynak": "Telegram from Orville Wright to his father, Milton Wright, 17 December 1903 (original English text; because of transmission errors the telegram gives 59 seconds as 57, and the signature as \"Orevelle\")"
+  },
+  "kronoloji": [
+   {
+    "tarih": "30 May 1899",
+    "olay": "Wilbur asks the Smithsonian Institution for publications on flight."
+   },
+   {
+    "tarih": "1900",
+    "olay": "The first glider is tested at Kitty Hawk."
+   },
+   {
+    "tarih": "Autumn 1901",
+    "olay": "The brothers test about 200 wing shapes in a wind tunnel."
+   },
+   {
+    "tarih": "1902",
+    "olay": "The glider controllable in three axes flies successfully."
+   },
+   {
+    "tarih": "14 December 1903",
+    "olay": "Wilbur's first powered attempt ends in a short hop."
+   },
+   {
+    "tarih": "17 December 1903",
+    "olay": "Four powered flights; the first lasts 12 seconds, the last 59."
+   },
+   {
+    "tarih": "1908",
+    "olay": "The Wrights give public demonstration flights in France and the United States."
+   }
+  ],
+  "biliyorMuydun": [
+   "The distance of the first flight on 17 December 1903 was shorter than the wingspan of today's large passenger airliners.",
+   "The famous photograph of the first flight was taken by John T. Daniels, the lifesaver who pressed the shutter of the camera Orville had set up in advance; by the account, Daniels had never taken a photograph before.",
+   "When Neil Armstrong went to the Moon in 1969, he carried small pieces of the 1903 Flyer's wing fabric and propeller."
+  ],
+  "kaynaklar": [
+   "David McCullough, The Wright Brothers (2015)",
+   "Tom D. Crouch, The Bishop's Boys: A Life of Wilbur and Orville Wright (1989)",
+   "Fred C. Kelly (ed.), Miracle at Kitty Hawk: The Letters of Wilbur and Orville Wright (1951)",
+   "U.S. National Park Service, Wright Brothers National Memorial, 'The First Flight'"
+  ],
+  "test": [
+   {
+    "soru": "Why did the Wright brothers choose Kitty Hawk as their testing ground?",
+    "secenekler": [
+     "Because it was the coast nearest their shop in Dayton",
+     "Because the Smithsonian Institution had reserved it for them",
+     "Because Langley also did his experiments there",
+     "Because it had steady winds, soft sand and was far from prying eyes"
+    ],
+    "aciklama": "According to the text, studying the Weather Bureau's wind data, the brothers chose Kitty Hawk for its steady winds, soft sand and distance from prying eyes."
+   },
+   {
+    "soru": "After the disappointment of 1901, why did the brothers build their own wind tunnel?",
+    "secenekler": [
+     "Because they needed an enclosed space to test their engine",
+     "Because they suspected that the lift tables of earlier researchers, which they had trusted, might be wrong",
+     "Because the wind at Kitty Hawk had stopped completely",
+     "Because they were not allowed to use Langley's tunnel"
+    ],
+    "aciklama": "According to the text, in their calculations they had trusted earlier researchers' lift tables; suspecting these might be wrong, they tested about 200 wing shapes in the tunnel and obtained their own data."
+   },
+   {
+    "soru": "What did the \"wing warping\" method make possible?",
+    "secenekler": [
+     "The engine using less fuel",
+     "The airplane taking off from the rail faster",
+     "When the wingtips were twisted in opposite directions, one side produced more lift and the machine could be banked in the desired direction",
+     "The wings not breaking in the wind"
+    ],
+    "aciklama": "According to the text, if the two tips of the wings were twisted in opposite directions, one side produced more lift and the other less, and the machine could be banked in the desired direction; this was the solution to the control problem."
+   }
+  ]
+ }
+}
