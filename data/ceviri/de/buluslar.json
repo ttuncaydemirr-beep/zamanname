@@ -1,0 +1,1060 @@
+{
+  "arsimet-kaldirma-kuvveti-mo-250": {
+    "baslik": "Der Ruf aus dem Badehaus: Archimedes und das Geheimnis des Wassers",
+    "altBaslik": "Die Krone eines Königs, der Eigensinn eines Mathematikers und ein „Ich hab’s gefunden!“, das seit Jahrhunderten erzählt wird.",
+    "ozet": "Archimedes, der größte Mathematiker der Antike, klärte, warum Körper im Wasser scheinbar leichter werden. Die Geschichte vom nackten Lauf aus dem Badehaus mag eine Legende sein, doch das Prinzip, das er fand, lässt noch heute Schiffe schwimmen.",
+    "yer": "Syrakus (Syrakusai), Sizilien",
+    "yilEtiketi": "3. Jahrhundert v. Chr. (vermutlich um 250 v. Chr.)",
+    "bolumler": [
+      {
+        "baslik": "Das überlaufende Wasser",
+        "metin": "Stellen wir uns einen heißen Nachmittag auf Sizilien vor. Im öffentlichen Badehaus von Syrakus steigt Dampf auf, auf dem Marmorboden hallt das Plätschern des Wassers wider. Ein hagerer, gedankenverlorener Mann steigt langsam in eine randvolle Wanne und sieht zu, wie das Wasser über die Ränder läuft. Je tiefer er eintaucht, desto mehr Wasser fließt hinaus. Er hält inne. Seine Augen leuchten auf.\n\nDer Überlieferung zufolge sprang der Mann, Archimedes, in diesem Augenblick auf, stürmte auf die Straße und rief auf dem Heimweg „Heureka! Heureka!“, das heißt: „Ich hab’s gefunden! Ich hab’s gefunden!“ Diese Szene wird seit zweitausend Jahren erzählt. Doch bevor wir zur Geschichte kommen, sei eines vorweg gesagt: Archimedes selbst erzählt dieses Ereignis nirgends. Überliefert hat es uns der römische Baumeister Vitruv, der etwa zwei Jahrhunderte später lebte."
+      },
+      {
+        "baslik": "Der Verdacht des Königs",
+        "metin": "Archimedes wurde vermutlich um 287 v. Chr. in Syrakus geboren. Aus seinen eigenen Schriften wissen wir, dass sein Vater Astronom war. Den größten Teil seines Lebens verbrachte er unter Hieron II., dem Herrscher der Stadt; einige antike Autoren sagen auch, er sei mit dem König verwandt gewesen.\n\nVitruv zufolge gab Hieron einem Goldschmied Gold, damit er daraus eine Krone fertige, die einem Tempel geweiht werden sollte. Als die Krone fertig war, entsprach ihr Gewicht genau dem gelieferten Gold. Doch dem König kam ein Gerücht zu Ohren: Der Goldschmied könnte einen Teil des Goldes durch Silber ersetzt haben. Der König wollte die Wahrheit erfahren, ohne die Krone zu beschädigen, und übertrug die Aufgabe Archimedes.\n\nDas Problem war schwierig. Silber ist leichter als Gold; bei gleichem Gewicht nimmt Silber mehr Raum ein. Eine Krone aus einer Legierung hätte also ein etwas größeres Volumen als eine Krone aus reinem Gold. Aber wie misst man das Volumen einer verzierten Krone mit all ihren Vorsprüngen und Vertiefungen?\n\nDass man Archimedes mit einer solchen Frage betraute, war nicht verwunderlich. In Syrakus war er nicht nur als Mathematiker bekannt, sondern auch als Erfinder, der praktische Probleme löste. Antike Autoren schreiben ihm eine Schraube zu, die Wasser von unten nach oben befördert, außerdem Flaschenzüge zum Heben schwerer Lasten und Hebelvorrichtungen. Seine Schrift über den Hebel gehört zu den ersten Texten, die mathematisch erklären, wie sich eine Kraft vervielfachen lässt."
+      },
+      {
+        "baslik": "Legende oder Methode?",
+        "metin": "Vitruv zufolge kam die Lösung im Badehaus: Ein Körper verdrängt beim Eintauchen so viel Wasser, wie sein eigenes Volumen beträgt. Archimedes soll die Krone und eine gleich schwere Menge reinen Goldes nacheinander in ein randvolles Gefäß getaucht und das übergelaufene Wasser verglichen haben. Als die Krone mehr Wasser verdrängte, sei der Betrug ans Licht gekommen.\n\nHistoriker begegnen dieser Geschichte mit Vorsicht. Erstens ist die Quelle sehr spät und taucht in Archimedes’ eigenen Werken nicht auf. Zweitens ist die Methode in der Praxis schwach: Der Volumenunterschied zwischen einer Gold-Silber-Legierung und reinem Gold ist so klein, dass sich im übergelaufenen Wasser nur wenige Tropfen unterscheiden würden. Der junge Galileo vertrat 1586 in seiner kurzen Schrift „Die kleine Waage“ (La Bilancetta) die Ansicht, ein Genie wie Archimedes müsse nicht diesen groben, sondern einen feineren Weg gewählt haben: die Krone und das reine Gold auf den beiden Schalen einer Waage ins Gleichgewicht zu bringen und beide dann gemeinsam unter Wasser zu tauchen. Weil der Körper mit dem größeren Volumen im Wasser stärker getragen würde, hebe sich seine Schale, und die Waage neige sich sofort zur Seite des reinen Goldes.\n\nKurzum: Der nackte Lauf aus dem Badehaus ist höchstwahrscheinlich eine ausgeschmückte Anekdote. Die Wissenschaft dahinter aber ist real."
+      },
+      {
+        "baslik": "Die eigentliche Entdeckung: Über schwimmende Körper",
+        "metin": "Belegt ist Folgendes: Archimedes schrieb ein Werk mit dem Titel „Über schwimmende Körper“ und formulierte darin mathematisch die Regel, die wir heute das „archimedische Prinzip“ nennen. Danach erfährt ein in eine Flüssigkeit getauchter Körper eine Kraft nach oben, die dem Gewicht der von ihm verdrängten Flüssigkeit entspricht. Diese Kraft nach oben heißt „Auftrieb“.\n\nDieser eine Satz erklärt vieles. Ein eiserner Nagel geht unter, denn das Gewicht der wenigen Wassermenge, die er verdrängt, ist geringer als sein eigenes. Ein breitbauchiges Schiff aus demselben Eisen dagegen schwimmt, denn sein Rumpf verdrängt eine sehr große Wassermenge. Archimedes begnügte sich nicht damit, diese Regel auszusprechen; mit Hilfe der Geometrie untersuchte er, wie Körper unterschiedlicher Form im Wasser im Gleichgewicht liegen, wann sie kentern und wann sie sich wieder aufrichten. Das war weniger eine Sache von Versuch und Irrtum als von geduldigem Denken und Beweisen.\n\nArchimedes’ Leben endete im Jahr 212 v. Chr., als die Römer Syrakus nach langer Belagerung eroberten. Antike Autoren berichten, er sei in diesem Durcheinander von einem römischen Soldaten getötet worden; die Einzelheiten variieren von Erzähler zu Erzähler.\n\nArchimedes’ Vorgehen war schon zu seiner Zeit ungewöhnlich. Den Gelehrten in Alexandria, mit denen er Briefe wechselte, schickte er seine Ergebnisse zunächst als Aufgabe und teilte die Lösung erst später mit. In einem seiner Briefe erzählt er, dass er ein Ergebnis zuerst in einem mechanischen Gedankenexperiment erahnt und es dann mit der Geometrie streng bewiesen habe. Für ihn war die Eingebung also der Anfang, der Beweis das Ziel."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Dass riesige Tanker den Ozean überqueren, dass U-Boote abtauchen und wieder auftauchen, dass Heißluftballons steigen und dass uns im Schwimmunterricht das Wasser trägt, beruht auf demselben Prinzip. Wenn Schiffbauingenieure berechnen, wie viel Last ein Boot tragen kann, verwenden sie eine moderne Fassung der Idee, die Archimedes vor 2.200 Jahren niederschrieb.\n\nDie Geschichte enthält noch eine weitere Lehre. Das Wort „Heureka“ steht heute in vielen Sprachen der Welt für einen Augenblick plötzlicher Erleuchtung. Doch Archimedes’ wahre Leistung lag nicht in einem einzigen Moment der Eingebung, sondern in der gewissenhaften Arbeit, mit der er diese Eingebung prüfte und bewies. Die Legende erzählt uns vom leuchtenden Augenblick; die Quellen zeigen uns die Mühe, die dahinter steht.\n\nHinter vielen Formeln, die wir in der Schule lernen, steht ein ähnlicher Weg: zuerst eine Beobachtung, dann eine Frage, danach jahrelanges Prüfen und am Ende eine Regel, die jeder anwenden kann."
+      }
+    ],
+    "alinti": {
+      "metin": "Heureka! Heureka! (Ich hab’s gefunden! Ich hab’s gefunden!)",
+      "kaynak": "Ausruf, den Vitruv Archimedes zuschreibt, Mimarlık Üzerine (De Architectura), Buch IX, 1. Jahrhundert v. Chr."
+    },
+    "kronoloji": [
+      {
+        "tarih": "287 v. Chr. (vermutet)",
+        "olay": "Archimedes wird in Syrakus geboren."
+      },
+      {
+        "tarih": "Um 270–265 v. Chr.",
+        "olay": "Hieron II. kommt in Syrakus an die Macht."
+      },
+      {
+        "tarih": "3. Jahrhundert v. Chr.",
+        "olay": "Archimedes verfasst sein Werk „Über schwimmende Körper“."
+      },
+      {
+        "tarih": "212 v. Chr.",
+        "olay": "Die Römer erobern Syrakus; Archimedes kommt ums Leben."
+      },
+      {
+        "tarih": "1. Jahrhundert v. Chr.",
+        "olay": "Vitruv schreibt die Geschichte von Krone und Badehaus nieder."
+      },
+      {
+        "tarih": "1586",
+        "olay": "Galileo verfasst seine Schrift, in der er die Ansicht vertritt, Archimedes könnte eine Waage benutzt haben."
+      },
+      {
+        "tarih": "1906",
+        "olay": "Ein Pergament mit Werken des Archimedes, das später mit einem Gebetbuch überschrieben wurde, wird untersucht."
+      }
+    ],
+    "biliyorMuydun": [
+      "Die einzige bekannte griechische Abschrift des Werks „Über schwimmende Körper“ blieb auf einem Pergament erhalten, das im Mittelalter abgeschabt und mit einem Gebetstext überschrieben wurde. Dieses Dokument heißt „Archimedes-Palimpsest“.",
+      "Archimedes hatte sich gewünscht, dass auf seinem Grabstein eine in einen Zylinder eingeschriebene Kugel abgebildet wird. Cicero schreibt, er habe dieses Grab 75 v. Chr. in Syrakus gefunden.",
+      "In der Badehaus-Geschichte soll Archimedes nicht den Auftrieb genutzt haben, sondern nur die Volumenmessung über das überlaufende Wasser. Das eigentliche Auftriebsprinzip findet sich dagegen in seinem eigenen Werk."
+    ],
+    "kaynaklar": [
+      "Vitruvius, Mimarlık Üzerine (De Architectura), Buch IX",
+      "Arşimet, Yüzen Cisimler Üzerine (T. L. Heath, The Works of Archimedes, 1897)",
+      "Reviel Netz und William Noel, The Archimedes Codex (2007)",
+      "Encyclopaedia Britannica, Artikel „Archimedes“"
+    ],
+    "test": [
+      {
+        "soru": "Warum begegnen Historiker der Geschichte von Badehaus und Krone mit Vorsicht?",
+        "secenekler": [
+          "Die Geschichte haben Archimedes’ Rivalen erfunden, um ihn zu blamieren",
+          "In Syrakus gab es zu jener Zeit kein öffentliches Badehaus",
+          "Es gibt keinerlei Beleg dafür, dass König Hieron eine Krone anfertigen ließ",
+          "Die Geschichte stammt aus einer sehr späten Quelle, kommt in Archimedes’ eigenen Werken nicht vor, und die beschriebene Methode ist in der Praxis schwach"
+        ],
+        "aciklama": "Laut Text überliefert die Geschichte erst etwa zwei Jahrhunderte später Vitruv, in Archimedes’ Werken kommt sie nicht vor; außerdem hätte der Volumenunterschied bei einer Gold-Silber-Legierung im übergelaufenen Wasser nur einen Unterschied von wenigen Tropfen ergeben."
+      },
+      {
+        "soru": "Mit welcher Kraft wird ein in eine Flüssigkeit getauchter Körper nach dem archimedischen Prinzip nach oben gedrückt?",
+        "secenekler": [
+          "Mit dem Gewicht der von ihm verdrängten Flüssigkeit",
+          "Mit der Hälfte seines eigenen Gewichts",
+          "Mit der Tiefe der Flüssigkeit",
+          "Mit der Größe der Oberfläche des Körpers"
+        ],
+        "aciklama": "Laut Text besagt das archimedische Prinzip, dass ein in eine Flüssigkeit getauchter Körper mit dem Gewicht der von ihm verdrängten Flüssigkeit nach oben gedrückt wird; diese Kraft heißt Auftrieb."
+      },
+      {
+        "soru": "Warum schwimmt ein breitbauchiges Schiff aus demselben Eisen, während ein eiserner Nagel untergeht?",
+        "secenekler": [
+          "Das Eisen des Schiffes ist leichter als das des Nagels",
+          "Der Rumpf des Schiffes verdrängt eine sehr große Wassermenge",
+          "Das Schiff geht nicht unter, weil es sich ständig bewegt",
+          "Das Meerwasser ist kälter als das Wasser, in dem der Nagel versinkt"
+        ],
+        "aciklama": "Laut Text ist das Gewicht der wenigen Wassermenge, die der Nagel verdrängt, geringer als sein eigenes Gewicht; das breitbauchige Schiff dagegen schwimmt, weil es eine sehr große Wassermenge verdrängt."
+      }
+    ]
+  },
+  "el-cezeri-otomatlar-1206": {
+    "baslik": "Der Palast, den das Wasser antrieb: die klugen Maschinen des al-Dschazarī",
+    "altBaslik": "Ein Meister experimentierte ein Vierteljahrhundert am Hof der Artukiden und schrieb ein Buch, damit man seine Werke nachbauen kann.",
+    "ozet": "Ismail ibn ar-Razzaz al-Dschazarī (al-Jazari), der am Artukidenhof in Diyarbakır arbeitete, entwarf wasserbetriebene Uhren, Automaten und Pumpen. Sein Buch, in dem er Schritt für Schritt zeichnet und erklärt, wie man sie baut, gilt als eines der Meisterwerke der Technikgeschichte.",
+    "yer": "Āmid (Diyarbakır), Anatolien",
+    "yilEtiketi": "Hidschra-Jahr 602 (1205–1206)",
+    "bolumler": [
+      {
+        "baslik": "Der Augenblick, in dem die Uhr schlägt",
+        "metin": "Stellen wir uns einen Palastsaal in der Stadt Āmid vor, die am Ufer des Tigris liegt und von schwarzen Basaltmauern umgeben ist. Nach dem Essen unterhalten sich die Gäste. In der Ecke steht die Statue eines Elefanten, der auf dem Rücken einen verzierten Pavillon trägt. Plötzlich ertönt ein Glockenklang: Ein kleiner Vogel auf dem Dach des Pavillons dreht sich, eine Figur bewegt den Stift in ihrer Hand, eine Kugel fällt einem zusammengerollten Drachen ins Maul. Eine halbe Stunde ist vergangen.\n\nDas ist die berühmte „Elefantenuhr“, die al-Dschazarī in seinem Buch beschreibt. In ihrem Inneren arbeitet ein Mechanismus, den das Füllen und Leerlaufen von Wasser antreibt; niemand muss die Maschine von Hand aufziehen, das Wasser erledigt das selbst. Diese Szene ist eine ausgemalte Stimmung, doch die Uhr ist real: Wie man sie baut, ist samt al-Dschazarīs Zeichnungen bis heute überliefert."
+      },
+      {
+        "baslik": "Der Meister des Hofes",
+        "metin": "Sein vollständiger Name lautet Abu l-Izz Ismail ibn ar-Razzaz al-Dschazarī. Der Beiname „al-Dschazarī“ deutet darauf hin, dass er aus der Region Dschazira zwischen Tigris und Euphrat stammte; weithin wird angenommen, dass er aus der Gegend des heutigen Cizre kam. Fast alles, was wir über sein Leben wissen, stammt aus dem Vorwort seines eigenen Buches.\n\nDort berichtet er, dass er etwa ein Vierteljahrhundert im Dienst der Artukiden-Dynastie stand, die Diyarbakır regierte, und nacheinander mehreren Herrschern diente. Die Artukiden waren ein turkmenisches Fürstentum, das im 12. Jahrhundert in Südostanatolien herrschte. Der letzte Herrscher, dem er diente, Nasir ad-Din Mahmud, bat ihn, die von ihm gebauten Maschinen in einem Buch zusammenzufassen. Al-Dschazarī vollendete diese Arbeit im Hidschra-Jahr 602. Dieses Jahr entspricht im christlichen Kalender dem Zeitraum zwischen August 1205 und August 1206; deshalb finden sich in den Quellen sowohl das Jahr 1205 als auch 1206, und meist verwendet man 1206.\n\nDas artukidische Diyarbakır war im 12. Jahrhundert ein lebendiges Zentrum von Handwerk und Handel. Die Mauern, Brücken und Moscheen der Stadt sind für ihre meisterhafte Steinmetzarbeit bekannt; auch Metallwaren und Münzen aus der Artukidenzeit sind heute in Museen ausgestellt. In einem solchen Umfeld arbeitete al-Dschazarī als Ingenieur, der für den Palast sowohl unterhaltsame als auch nützliche Geräte baute. In seinem Vorwort stellt er sich als jemanden vor, der sich mit diesen Dingen beschäftigt und seine Erfahrung weitergeben möchte."
+      },
+      {
+        "baslik": "Ein Ingenieur, der durch Ausprobieren lernte",
+        "metin": "Der Titel des Buches lässt sich ins Deutsche ungefähr als „Buch des Wissens über sinnreiche mechanische Vorrichtungen“ übertragen. Der längere Titel ist aufschlussreich: „Das Werk, das Wissen und nützliche Anwendung verbindet.“ Al-Dschazarī sah sich nicht als Theoretiker, sondern als Meister, der mit seinen eigenen Händen baut.\n\nDas Werk besteht aus sechs Teilen und fünfzig Maschinen: Wasseruhren und Kerzenuhren, Gefäße, die bei Festmählern Getränke ausschenken, Vorrichtungen für die rituelle Waschung und das Händewaschen, Springbrunnen und automatische Musikinstrumente, Maschinen zum Heben von Wasser und verschiedene weitere Geräte. Jede beschreibt er mit Zeichnungen, mit den Maßen der Teile und in der Reihenfolge des Baus. Im Vorwort erzählt er, er habe die Beschreibungen früherer Meister geprüft, etwa der Brüder Banu Musa aus Bagdad und von Werken, die altgriechischen Autoren zugeschrieben werden; manche davon seien unvollständig gewesen, er selbst habe sie erprobt und verbessert.\n\nVon al-Dschazarī ist kein einziger „Heureka“-Moment überliefert. Seine Geschichte ist vielmehr die einer geduldigen Arbeit durch Versuch und Irrtum: eine Vorrichtung aufzubauen, die Stelle zu finden, an der sie nicht funktioniert, sie zu verbessern und schließlich jeden Schritt aufzuschreiben, damit auch andere sie nachbauen können.\n\nAuch die Zeichnungen des Buches gehören zu diesem Ansatz. Für jede Maschine zeichnete al-Dschazarī Schemata, deren Teile mit Buchstaben markiert sind, und verwies im Text auf diese Buchstaben. So konnte der Leser verfolgen, welches Rohr mit welchem Gefäß verbunden ist und welcher Schwimmer welchen Hebel stößt. Das ist wie ein früher Vorläufer heutiger technischer Zeichnungen und Montageanleitungen. In den Abschriften der folgenden Jahrhunderte wurden diese Zeichnungen zu farbigen Miniaturen, und das Buch gewann auch als Kunstwerk an Wert."
+      },
+      {
+        "baslik": "Das Pfauenwaschbecken und die Wasserpumpe",
+        "metin": "Manche Maschinen des Buches dienen der Unterhaltung. Ein Boot zum Beispiel, das auf einem See schwimmt und mit musizierenden Figuren besetzt ist, sollte bei Unterhaltungen am Hof die Gäste in Staunen versetzen. Bei einer anderen Vorrichtung fließt, wenn jemand sich die Hände waschen will und einen Hebel zieht, Wasser aus einem pfauenförmigen Gefäß, und danach reicht eine kleine Dienerfigur erst Seife, dann ein Handtuch.\n\nAndere Maschinen aber sind weit praktischer. Bei einer Pumpe, die er zum Heben von Wasser entwarf, wird die Drehbewegung des Wasserrads mit Hilfe eines Zahnrads und eines genuteten Hebels in eine Hin-und-her-Bewegung umgewandelt; diese Bewegung treibt zwei gegenüberliegende Kolben an. Der Wissenschaftshistoriker Donald R. Hill zählt die Saugrohre und das Prinzip des doppeltwirkenden Betriebs bei dieser Vorrichtung zu den frühesten bekannten Beispielen.\n\nHeute wird al-Dschazarī oft „Vater der Robotik“ genannt. Das ist ein Vergleich, kein historischer Titel. Seine Automaten waren keine computergesteuerten Roboter im heutigen Sinne; doch die Idee, dass Maschinen sich von selbst in einer vorher festgelegten Abfolge bewegen, gilt als einer der Vorfahren der heutigen Automatisierung."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Al-Dschazarīs Buch wurde über Jahrhunderte abgeschrieben; heute sind mehr als ein Dutzend handschriftliche Exemplare bekannt, von denen ein Teil in den Bibliotheken des Topkapı-Palastes und der Süleymaniye in Istanbul, ein Teil in europäischen Sammlungen wie der Bodleian Library in Oxford aufbewahrt wird. 1974 übersetzte Donald R. Hill das Buch ins Englische, und al-Dschazarīs Name wurde in der Weltgeschichte der Wissenschaft wieder gehört.\n\nSein größtes Vermächtnis ist vielleicht eine Haltung: Wissen nicht zu verbergen, sondern es bis ins Detail zu teilen, „damit man es nachbauen kann“. Weil er fünfzig Maschinen mit Zeichnungen und Maßen beschrieb, konnten moderne Forscher einen Teil dieser Vorrichtungen wiederaufbauen. Ein Buch, das vor achthundert Jahren in Diyarbakır geschrieben wurde, lässt sich noch heute wie eine Gebrauchsanleitung lesen.\n\nHeute tragen in der Türkei viele Schulen, Wissenschaftszentren und Technologiewettbewerbe seinen Namen; das zeigt, dass die Neugier des Meisters vom Artukidenpalast auch neue Generationen weiterhin erreicht."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "1102",
+        "olay": "Die Artukiden-Dynastie beginnt, in Hasankeyf (Hısn-ı Keyfā) und Umgebung zu herrschen."
+      },
+      {
+        "tarih": "1183",
+        "olay": "Die Artukiden erobern Āmid (Diyarbakır)."
+      },
+      {
+        "tarih": "Ende des 12. Jahrhunderts",
+        "olay": "Al-Dschazarī tritt in den Dienst des Artukidenhofs; er arbeitet dort etwa 25 Jahre."
+      },
+      {
+        "tarih": "1200–1201",
+        "olay": "Nasir ad-Din Mahmud besteigt den Thron der Artukiden."
+      },
+      {
+        "tarih": "Hidschra 602 (1205–1206)",
+        "olay": "Auf Wunsch des Herrschers vollendet al-Dschazarī sein Buch."
+      },
+      {
+        "tarih": "1974",
+        "olay": "Donald R. Hill veröffentlicht die englische Übersetzung des Buches."
+      }
+    ],
+    "biliyorMuydun": [
+      "In al-Dschazarīs Elefantenuhr kommen Elemente aus verschiedenen Kulturen zusammen, etwa Elefant, Pavillon, Drachen und ein phönixähnlicher Vogel; moderne Deuter sehen darin ein Sinnbild des kulturübergreifenden Wissens der Zeit.",
+      "Ein Teil der im Buch beschriebenen Maschinen wurde in der Neuzeit nach al-Dschazarīs Zeichnungen nachgebaut und in Gang gesetzt.",
+      "Al-Dschazarī nennt seine Vorgänger ausdrücklich; er sagt, er habe eine Wasseruhr verbessert, indem er sie mit einer Beschreibung verglich, die „Archimedes zugeschrieben“ wird."
+    ],
+    "kaynaklar": [
+      "Donald R. Hill (Übers.), The Book of Knowledge of Ingenious Mechanical Devices (1974)",
+      "TDV İslâm Ansiklopedisi, Artikel „Cezerî, İsmâil b. Rezzâz“",
+      "Donald R. Hill, Islamic Science and Engineering (1993)"
+    ],
+    "test": [
+      {
+        "soru": "Wie konnten moderne Forscher einen Teil von al-Dschazarīs Maschinen wiederaufbauen?",
+        "secenekler": [
+          "Weil al-Dschazarī die fünfzig Maschinen ausführlich mit Zeichnungen, Maßen der Teile und der Reihenfolge des Baus beschrieben hat",
+          "Weil die Originale in Diyarbakır unversehrt gefunden wurden",
+          "Weil sich in den Palastakten der Artukiden Fotografien der Maschinen befanden",
+          "Weil al-Dschazarīs Schüler die Maschinen jahrhundertelang weiter herstellten"
+        ],
+        "aciklama": "Laut Text beschrieb al-Dschazarī fünfzig Maschinen mit Zeichnungen und Maßen; dadurch konnten moderne Forscher einen Teil der Vorrichtungen wiederaufbauen."
+      },
+      {
+        "soru": "In welche Bewegung wurde bei al-Dschazarīs Pumpe zum Heben von Wasser die Drehbewegung des Wasserrads umgewandelt?",
+        "secenekler": [
+          "In eine Auf-und-ab-Bewegung, die eine Glocke läutet",
+          "In die Bewegung, die den Vogel der Elefantenuhr dreht",
+          "In eine Hin-und-her-Bewegung, die zwei gegenüberliegende Kolben antreibt",
+          "In einen Funken, der eine Kerzenuhr entzündet"
+        ],
+        "aciklama": "Laut Text wird bei der Pumpe die Drehbewegung des Rades mit Hilfe eines Zahnrads und eines genuteten Hebels in eine Hin-und-her-Bewegung umgewandelt, die zwei gegenüberliegende Kolben antreibt."
+      },
+      {
+        "soru": "Wie ist laut Text die für al-Dschazarī gebrauchte Bezeichnung „Vater der Robotik“ zu verstehen?",
+        "secenekler": [
+          "Es ist ein offizieller Titel, den ihm der Artukidenherrscher verliehen hat",
+          "Es ist ein Name, den al-Dschazarī sich in seinem eigenen Buch gegeben hat",
+          "Es ist ein historischer Titel, der zeigt, dass er den ersten computergesteuerten Roboter gebaut hat",
+          "Es ist ein Vergleich; seine Automaten waren keine computergesteuerten Roboter im heutigen Sinne"
+        ],
+        "aciklama": "Laut Text ist diese Bezeichnung ein Vergleich und kein historischer Titel; doch die Idee, dass Maschinen sich in einer vorher festgelegten Abfolge von selbst bewegen, gilt als einer der Vorfahren der heutigen Automatisierung."
+      }
+    ]
+  },
+  "hezarfen-ahmed-celebi-ucus-1632": {
+    "baslik": "Von Galata nach Üsküdar: Hezârfens Flügel",
+    "altBaslik": "Die Geschichte des Mannes, der über den Bosporus schwebte, überliefert aus der Feder eines Reisenden.",
+    "ozet": "Nach Evliya Çelebi sprang Hezârfen Ahmed Çelebi mit selbstgebauten Flügeln vom Galata-Turm, überquerte den Bosporus und landete in Üsküdar. Evliya ist die einzige Quelle, die das Ereignis schildert; die Geschichte ist deshalb kein Dokument, sondern eine starke Überlieferung.",
+    "yer": "Istanbul, Osmanisches Reich",
+    "yilEtiketi": "Zeit Murads IV., 1630er-Jahre (Überlieferung; das genaue Jahr ist unbekannt)",
+    "bolumler": [
+      {
+        "baslik": "Auf der Spitze des Turms",
+        "metin": "Der Lodos, der Südwestwind, weht. Das Wasser des Bosporus ist bleigrau, die Möwen scheinen gegen den Wind auf der Stelle zu stehen. Auf der Spitze des Galata-Turms blickt ein Mann hinunter, auf dem Rücken eine Vorrichtung, die an Adlerflügel erinnert. Am gegenüberliegenden Ufer sind die Kuppeln der Serailspitze (Sarayburnu) zu sehen, weiter dahinter die Häuser von Üsküdar. Der Mann wartet eine Weile, als wolle er den Wind abschätzen, und dann lässt er sich in die Leere fallen.\n\nDiese Szene ist der erdachte Auftakt einer der am häufigsten erzählten Geschichten der türkischen Geschichte. Doch seien wir von Anfang an ehrlich: Dass dieser Flug stattgefunden hat, belegt kein amtlicher Eintrag, kein Archivdokument und kein zweiter Zeugenbericht. Die ganze Geschichte beruht auf einer einzigen Quelle: Evliya Çelebis Seyahatname (Reisebuch)."
+      },
+      {
+        "baslik": "Der Mann der tausend Wissenschaften",
+        "metin": "„Hezarfen“ bedeutet auf Persisch „mit tausend Fenn“, also jemand, der tausend Wissenschaften und Künste kennt. Evliya Çelebi spricht in dem Abschnitt, in dem er die Meister und Gelehrten Istanbuls beschreibt, mit diesem Beinamen von Ahmed Çelebi. Weitere Informationen über sein Leben haben wir fast keine; sein Geburts- und Todesdatum, seine Familie und seine Ausbildung sind unbekannt.\n\nNach Evliyas Erzählung begann Hezarfen nicht damit, plötzlich vom Turm zu springen. Zuerst erprobte er seine Flügel auf dem Okmeydanı wiederholt, je nach Stärke des Windes. Aus diesen Versuchen schloss er, dass ihn der Flug gegen einen starken Wind in der Luft halten könne. Das ist der interessanteste Zug der Überlieferung: Hezarfen ist, so wie er erzählt wird, kein Draufgänger, sondern ein Wissbegieriger, der durch Ausprobieren lernt.\n\nUm diese Überlieferung richtig einzuschätzen, muss man auch den Erzähler kennen. Evliya Çelebi wurde 1611 in Istanbul geboren und verbrachte den größten Teil seines Lebens auf Reisen im Osmanischen Reich und darüber hinaus. Sein zehnbändiges Seyahatname ist ein einzigartiger Schatz für die Welt des 17. Jahrhunderts: Städte, Speisen, Sprachen, Bräuche, Handwerkerzünfte. Doch Evliya war kein Archivbeamter, sondern ein Erzähler. Er liebt es, seinen Leser zu überraschen und zu unterhalten; was er gehört, gesehen und sich vorgestellt hat, schreibt er mitunter ineinander verwoben nieder.\n\nAuch Hezarfens Geschichte steht im ersten Band des Seyahatname, der Istanbul beschreibt, in einem Abschnitt, in dem er die außergewöhnlichen Menschen der Stadt aufzählt. Evliyas Ziel ist also nicht, ein wissenschaftliches Ereignis zu dokumentieren, sondern zu zeigen, wie viele begabte Menschen Istanbul beherbergt."
+      },
+      {
+        "baslik": "Der Flug, wie Evliya ihn erzählt",
+        "metin": "Der Erzählung im Seyahatname zufolge hob Hezarfen an einem Lodos-Tag von der Spitze des Galata-Turms ab, überquerte den Bosporus und landete in Üsküdar auf dem Doğancılar Meydanı (Platz der Falkner). Das ist eine Luftlinie von gut drei Kilometern. Nach Evliya sah Sultan Murad IV. diesen Flug vom Sinan-Pascha-Pavillon an der Serailspitze aus.\n\nDer Sultan belohnte Hezarfen zunächst mit einem Beutel Gold. Doch hier nimmt die Geschichte eine interessante Wendung. Nach Evliyas Bericht dachte Murad, jemand, der alles tun könne, was er wolle, könne gefährlich werden, und verbannte Hezarfen nach Algier. Evliya fügt hinzu, dass er dort starb.\n\nIn populären Quellen wird für den Flug häufig das Jahr 1632 oder 1638 genannt; auch das Jahr 1632, das auf dieser Seite verwendet wird, um die Geschichte in die Zeitleiste einzuordnen, ist eine solche Schätzung. Evliya nennt kein genaues Datum; diese Jahre sind spätere Vermutungen. Sicher sagen können wir nur, dass die Erzählung in die Regierungszeit Murads IV. (1623–1640) gesetzt wird.\n\nAuch das Detail der Verbannung in der Erzählung ist bemerkenswert. Murad IV. war ein Sultan, der für seine harte Herrschaft und die strenge Durchsetzung der Vorschriften bekannt war. In der Szene, die Evliya entwirft, belohnt der Herrscher einerseits die Begabung, scheut andererseits aber die Gefahr, die von ihr ausgehen könnte. Dieses Dilemma gibt der Geschichte ein dramatisches Ende; man sollte jedoch nicht vergessen, dass auch dieses nur durch Evliyas Bericht bekannt ist."
+      },
+      {
+        "baslik": "Überlieferung und Dokument unterscheiden",
+        "metin": "Warum begegnen Historiker dieser Geschichte mit Vorsicht? Erstens gibt es nur eine einzige Quelle. Evliya Çelebi ist ein wertvoller Beobachter, doch es ist bekannt, dass er in seinem Seyahatname auch übertriebene, unterhaltsame, ja märchenhafte Erzählungen aufnimmt. Zweitens schrieb Evliya sein Werk Jahrzehnte nach dem Ereignis nieder und sagt nicht ausdrücklich, dass er den Flug mit eigenen Augen gesehen habe. Drittens ist bemerkenswert, dass ein so außergewöhnliches Ereignis in den Palastakten oder in den Berichten fremder Gesandter keine Spur hinterlassen haben soll.\n\nAuch aus wissenschaftlicher Sicht gibt es Fragezeichen. Dass ein Mensch, der wie ein Vogel mit den Flügeln schlägt, diese Strecke zurücklegt, ist nicht möglich; die menschlichen Muskeln reichen dafür nicht aus. Einige moderne Einschätzungen bringen vor, ein solcher Flug sei allenfalls mit einer Vorrichtung denkbar, die Höhe und Wind nutzt und wie ein einfacher Gleiter schwebt. Auch das ist kein sicherer Beweis, sondern nur eine Möglichkeit.\n\nKurzum: Hezârfens Flug ist keine bewiesene Tatsache; doch er ist auch keine bewiesene Lüge. Er ist eine starke Überlieferung, die im Gedächtnis Istanbuls lebt."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Hezârfens wahres Vermächtnis liegt weniger in den wenigen Minuten in der Luft als in dem Raum, den er in der Vorstellungskraft der Menschen geöffnet hat. Die Geschichte eines Mannes, der im Istanbul des 17. Jahrhunderts zum Himmel blickte und sagte „Warum eigentlich nicht?“, wurde über Generationen zum Sinnbild von Neugier und Mut. Heute trägt ein Flughafen in Istanbul seinen Namen; im Galata-Turm gibt es auch eine Erinnerung, die an ihn gemahnt.\n\nDiese Geschichte lehrt uns auch eine wichtige Gewohnheit im Umgang mit Geschichte: Eine Erzählung, die wir lieben, zu hinterfragen, heißt nicht, sie aufzugeben. Eine Überlieferung als Überlieferung zu kennen und sie dennoch zu lieben, ist der ehrlichste Weg, sowohl der Geschichte als auch der Neugier, für die Hezârfen steht, Respekt zu erweisen.\n\nHezârfens Geschichte wurde in der Zeit der Republik besonders häufig in Veröffentlichungen erzählt, die an die Pioniere der Luftfahrt erinnern. Spielfilme, Comics und Kinderbücher machten ihn zum Helden. Diese Werke hielten die Geschichte lebendig; die meisten stellten die Überlieferung jedoch als gesicherte Tatsache dar. Der nächste Schritt des Lesers besteht darin, bei der Lektüre dieser Erzählungen mit Vergnügen auch zu fragen, was die Quelle ist.\n\nVielleicht ist dies das Schönste: Auch wenn wir nicht wissen, ob Hezârfen wirklich geflogen ist, ist die Tatsache, dass die Menschen sich seit Jahrhunderten vorstellen wollen, er sei geflogen, für sich genommen eine historische Tatsache."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "1611",
+        "olay": "Evliya Çelebi wird in Istanbul geboren."
+      },
+      {
+        "tarih": "1623",
+        "olay": "Murad IV. besteigt den osmanischen Thron."
+      },
+      {
+        "tarih": "1630er-Jahre (Überlieferung)",
+        "olay": "Nach Evliya fliegt Hezârfen vom Galata-Turm nach Üsküdar."
+      },
+      {
+        "tarih": "1640",
+        "olay": "Murad IV. stirbt."
+      },
+      {
+        "tarih": "1680er-Jahre",
+        "olay": "Evliya Çelebi vollendet sein Seyahatname; es ist die einzige Quelle, die das Ereignis schildert."
+      }
+    ],
+    "biliyorMuydun": [
+      "Evliya Çelebi erzählt im selben Abschnitt auch, dass Lâgarî Hasan Çelebi mit einer mit Schießpulver gefüllten Rakete abhob und im Meer landete; auch diese Erzählung kommt nur im Seyahatname vor.",
+      "„Hezarfen“ ist kein Familienname, sondern ein Beiname und bedeutet „der tausend Wissenschaften kennt“.",
+      "Auch in Europa werden ähnliche Versuche mit Türmen und Flügeln erzählt; so soll im 11. Jahrhundert der englische Mönch Eilmer von Malmesbury von einem Turm geschwebt sein."
+    ],
+    "kaynaklar": [
+      "Evliya Çelebi, Seyahatnâme, I. Kitap (Yapı Kredi Yayınları, hrsg. von R. Dankoff, S. A. Kahraman, Y. Dağlı)",
+      "TDV İslâm Ansiklopedisi, Artikel „Hezarfen Ahmed Çelebi“",
+      "Robert Dankoff, An Ottoman Mentality: The World of Evliya Çelebi (2004)"
+    ],
+    "test": [
+      {
+        "soru": "Warum begegnen Historiker der Fluggeschichte Hezârfens mit Vorsicht?",
+        "secenekler": [
+          "Die einzige Quelle ist Evliya Çelebi; er schrieb Jahrzehnte nach dem Ereignis, sagte nicht, den Flug gesehen zu haben, und in den Palastakten findet sich keine Spur",
+          "Die Berichte der ausländischen Gesandten, die den Flug sahen, widersprechen einander",
+          "Murad IV. hatte die Durchführung des Fluges durch einen schriftlichen Erlass verboten",
+          "Der Galata-Turm war in jenen Jahren noch nicht gebaut"
+        ],
+        "aciklama": "Laut Text gibt es nur eine einzige Quelle; Evliya schrieb sein Werk Jahrzehnte nach dem Ereignis, sagte nicht ausdrücklich, den Flug mit eigenen Augen gesehen zu haben, und es ist bemerkenswert, dass ein solches Ereignis in den Palastakten oder in Gesandtenberichten keine Spur hinterlassen haben soll."
+      },
+      {
+        "soru": "Was bedeutet der Beiname „Hezarfen“?",
+        "secenekler": [
+          "Adlerflügelig",
+          "Bezwinger des Windes",
+          "Meister des Himmels",
+          "Tausend Fenn, das heißt: jemand, der tausend Wissenschaften und Künste kennt"
+        ],
+        "aciklama": "Laut Text bedeutet „Hezarfen“ auf Persisch „mit tausend Fenn“, also jemand, der tausend Wissenschaften und Künste kennt."
+      },
+      {
+        "soru": "Was war Evliya Çelebis eigentliches Ziel in dem Abschnitt, in dem er Hezârfen beschreibt?",
+        "secenekler": [
+          "Ein wissenschaftliches Ereignis mit Datum und Zeugen zu dokumentieren",
+          "Die harte Herrschaft Murads IV. zu kritisieren",
+          "Zu zeigen, wie viele begabte Menschen Istanbul beherbergt",
+          "Ein Lehrbuch über Luftfahrt zu schreiben"
+        ],
+        "aciklama": "Laut Text steht die Geschichte in einem Abschnitt des Seyahatname, in dem die außergewöhnlichen Menschen der Stadt aufgezählt werden; Evliyas Ziel ist nicht, ein wissenschaftliches Ereignis zu dokumentieren, sondern zu zeigen, dass Istanbul voller begabter Menschen ist."
+      }
+    ]
+  },
+  "fleming-penisilin-1928": {
+    "baslik": "Das Wunder auf dem unordentlichen Tisch: Fleming und das Penicillin",
+    "altBaslik": "Ein Wissenschaftler kehrt aus dem Urlaub zurück und sieht in einer Petrischale, die weggeworfen werden sollte, die Zukunft der Medizin.",
+    "ozet": "Alexander Fleming bemerkte 1928, dass ein Schimmelpilz, der in einer vergessenen Bakterienschale wuchs, Bakterien abtötete. Bis aus dem Penicillin ein Medikament wurde, war jedoch die hartnäckige Arbeit eines Teams in Oxford zehn Jahre später nötig.",
+    "yer": "London, England",
+    "yilEtiketi": "September 1928",
+    "bolumler": [
+      {
+        "baslik": "Zurück aus dem Urlaub",
+        "metin": "London, im zweiten Stock des St Mary’s Hospital: ein kleines, unordentliches Labor. Anfang September 1928. Vom Fenster dringt der Lärm der Straße herauf. Ein kleingewachsener, ruhiger schottischer Wissenschaftler, eben aus dem Sommerurlaub zurückgekehrt, geht die auf seinem Tisch gestapelten Glasschalen einzeln durch. Es sind Bakterienkulturen, die er vor seiner Abreise zurückgelassen hat; die meisten sind inzwischen unbrauchbar.\n\nEr nimmt eine Schale in die Hand und hält inne. In einer Ecke der Schale sitzt ein bläulich grüner Schimmelfleck. Das eigentlich Überraschende aber ist die Umgebung des Schimmels: Dort sind die Bakterien verschwunden, als habe jemand einen unsichtbaren Ring gezogen. Was Alexander Fleming in diesem Augenblick dachte, wissen wir nicht genau, aber wir wissen, was er tat: Er warf die Schale nicht weg.\n\nWie Laborkollegen später berichteten, sagte Fleming, als er die Schale einem Kollegen zeigte, in gelassenem Ton etwas wie „Ist das nicht komisch?“. Wie dieser Satz genau lautete, darüber gehen die Berichte auseinander; doch alle zeigen dasselbe: Fleming hatte in etwas, das ein anderer weggeworfen hätte, eine interessante Frage gesehen."
+      },
+      {
+        "baslik": "Ein vorbereiteter Geist",
+        "metin": "Fleming wurde 1881 in Schottland als Kind einer Bauernfamilie geboren. Im Ersten Weltkrieg hatte er in Militärlazaretten gearbeitet und gesehen, dass Soldaten mit infizierten Wunden trotz der damaligen Antiseptika nicht zu retten waren. Seitdem suchte er nach einem Stoff, der Mikroben abtöten konnte, ohne dem Körper zu schaden.\n\n1922 hatte er das „Lysozym“ entdeckt, einen Stoff in Tränen und Speichel, der manche Bakterien auflöst. Dem Schimmel von 1928 mag er also zufällig begegnet sein, doch das Wissen, um zu verstehen, was dieser Schimmel bedeuten konnte, hatte er sich im Lauf der Jahre erworben. Ein in der Wissenschaftsgeschichte oft wiederholter Gedanke wird in dieser Geschichte greifbar: Das Glück begünstigt den vorbereiteten Geist."
+      },
+      {
+        "baslik": "Experimente mit der Schimmelbrühe",
+        "metin": "Fleming isolierte den Schimmel und ließ ihn sich vermehren. Es war ein Schimmelpilz der Gattung Penicillium, und den bakterientötenden Stoff, den er erzeugte, nannte er „Penicillin“. Dann begann die Zeit von Versuch und Irrtum. Er stellte fest, dass das Filtrat des in flüssigem Nährmedium gezüchteten Schimmels viele Bakterien beeinflusste, etwa Staphylokokken, Streptokokken, Pneumokokken und den Diphtheriebazillus, andere dagegen gar nicht berührte, etwa den Typhusbazillus und Haemophilus influenzae, den man damals für den Erreger der Grippe hielt. Noch ein wichtiger Befund kam hinzu: Dieses Filtrat schädigte die weißen Blutkörperchen nicht.\n\nFleming veröffentlichte seine Ergebnisse 1929 in einer wissenschaftlichen Zeitschrift. Doch er stieß auf ein großes Hindernis. Penicillin war sehr instabil, es verdarb in kurzer Zeit, und das chemische Wissen, das nötig war, um es rein und konzentriert zu gewinnen, fehlte seinem Team. Nach einigen Versuchen verwendete Fleming das Penicillin weiter vor allem dazu, im Labor unerwünschte Bakterien auszusondern. Die Entdeckung lag etwa zehn Jahre lang fast auf Eis.\n\nDieses Warten Flemings Desinteresse zuzuschreiben, wäre ungerecht. Die Zusammenarbeit zwischen Mikrobiologie und Chemie war damals nicht so weit entwickelt wie heute, und das Penicillin zu reinigen war ein wirklich schwieriges chemisches Problem. Die jungen Forscher in Flemings Labor, Stuart Craddock und Frederick Ridley, versuchten, den Stoff zu konzentrieren, hatten teilweise Erfolg, doch das Ergebnis war nicht stabil genug, um als Medikament verwendet zu werden. Fleming bewahrte die Schimmelkultur dennoch weiter auf und schickte sie an Kollegen, die darum baten. Auch der Schimmel, den das Team in Oxford hatte, stammte letztlich aus dieser Linie."
+      },
+      {
+        "baslik": "Das Oxforder Team und die ersten Patienten",
+        "metin": "Die zweite Hälfte der Geschichte wurde in Oxford geschrieben. 1939 nahmen der australische Pathologe Howard Florey und der aus Deutschland geflohene Biochemiker Ernst Chain Flemings alten Aufsatz wieder auf. Norman Heatley aus dem Team fand mit Apparaturen aus Laborflaschen, Milchkannen und sogar Bettpfannen aus dem Krankenhaus Wege, den Schimmel in großen Mengen zu züchten und das Penicillin zu reinigen.\n\nIm Mai 1940 wurde ein Versuch mit Mäusen durchgeführt, denen man eine tödliche Dosis Bakterien gegeben hatte: Die Tiere, die Penicillin erhielten, überlebten, die anderen starben. Im Februar 1941 wurde der Polizist Albert Alexander, der gegen eine schwere Infektion kämpfte, einer der ersten mit Penicillin behandelten Patienten. Sein Zustand besserte sich eindrucksvoll, doch als das vorhandene Medikament aufgebraucht war, ließ sich die Behandlung nicht fortsetzen, und er starb. Dieses bittere Ergebnis zeigte, dass das eigentliche Problem nun die Herstellung war. Während des Zweiten Weltkriegs begann in den USA die Serienproduktion, und das Penicillin rettete Tausende von Leben."
+      },
+      {
+        "baslik": "Legenden und Tatsachen",
+        "metin": "Um diese Entdeckung sind viele Legenden gewachsen. Die bekannteste lautet, die Schimmelsporen seien durch das offene Fenster hereingeflogen. Flemings frühere Kollegen erinnerten dagegen daran, dass das Fenster des Labors kaum geöffnet wurde; die meisten Forscher halten es für möglich, dass die Spore aus dem Schimmellabor im Stockwerk darunter stammte. Nach einer anderen verbreiteten Legende hat Flemings Vater als Kind Winston Churchill vor dem Ertrinken gerettet, und Churchills Familie habe zum Dank Flemings Ausbildung übernommen. Für diese Geschichte gibt es keinerlei dokumentarische Grundlage.\n\nBelegt ist dagegen Folgendes: Der Nobelpreis für Physiologie oder Medizin des Jahres 1945 wurde gemeinsam an Fleming, Florey und Chain verliehen. Das Penicillin ist also nicht das Ergebnis eines einzigen „Heureka“-Augenblicks, sondern einer Beobachtung und der jahrelangen Teamarbeit, die sie in ein Medikament verwandelte."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Das Penicillin eröffnete das Zeitalter der Antibiotika. Lungenentzündung, Blutvergiftung und Wundinfektionen, die einst tödlich waren, lassen sich heute meist mit einer mehrtägigen Behandlung heilen. Die moderne Chirurgie, die Organtransplantation und viele Krebsbehandlungen sind ohne Antibiotika, die Infektionen unter Kontrolle halten können, nicht denkbar.\n\nFleming sprach in seinem Nobelvortrag auch eine Warnung für die Zukunft aus: Falscher und unzureichender Gebrauch des Medikaments könne dazu führen, dass Bakterien resistent werden. Heute gilt die Antibiotikaresistenz als eines der ernstesten Gesundheitsprobleme der Welt. Die Geschichte, die auf einem unordentlichen Tisch begann, erinnert uns sowohl an die Kraft der Neugier als auch an die Verantwortung, die eine Entdeckung mit sich bringt.\n\nDeshalb empfehlen Ärzte heute, Antibiotika nur dann und in der vollen vorgesehenen Dauer einzunehmen, wenn sie nötig sind."
+      }
+    ],
+    "alinti": {
+      "metin": "Es könnte eine Zeit kommen, in der Penicillin von jedermann in Geschäften gekauft werden kann. Dann besteht die Gefahr, dass der Unwissende sich leicht unterdosiert und seine Mikroben, indem er sie nicht tödlichen Mengen des Medikaments aussetzt, resistent macht.",
+      "kaynak": "Alexander Fleming, Nobelvortrag, 11. Dezember 1945 (Übersetzung)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "1881",
+        "olay": "Alexander Fleming wird in Schottland geboren."
+      },
+      {
+        "tarih": "1922",
+        "olay": "Fleming entdeckt das Lysozym."
+      },
+      {
+        "tarih": "September 1928",
+        "olay": "Er bemerkt in einer verschimmelten Bakterienschale die Wirkung des Penicillins."
+      },
+      {
+        "tarih": "1929",
+        "olay": "Er veröffentlicht seine Ergebnisse in einem wissenschaftlichen Aufsatz."
+      },
+      {
+        "tarih": "1940",
+        "olay": "Das Oxforder Team zeigt, dass Penicillin bei Mäusen wirkt."
+      },
+      {
+        "tarih": "1941",
+        "olay": "Penicillin wird erstmals zur Behandlung von Patienten eingesetzt."
+      },
+      {
+        "tarih": "1945",
+        "olay": "Fleming, Florey und Chain teilen sich den Nobelpreis."
+      }
+    ],
+    "biliyorMuydun": [
+      "US-Forscher, die für die Serienproduktion einen leistungsfähigeren Schimmel suchten, gewannen 1943 eine der besten Arten aus einer verschimmelten Melone, die auf einem Markt in Illinois gefunden worden war.",
+      "Proben von Flemings erster Schimmelkultur von 1928 werden heute noch in Museen und Sammlungen aufbewahrt.",
+      "In den Kriegsjahren war Penicillin so wertvoll, dass es zeitweise aus dem Urin behandelter Patienten zurückgewonnen und erneut verwendet wurde."
+    ],
+    "kaynaklar": [
+      "Alexander Fleming, „On the Antibacterial Action of Cultures of a Penicillium“, British Journal of Experimental Pathology (1929)",
+      "Nobel Prize Outreach, Alexander Flemings Nobelvortrag (1945), nobelprize.org",
+      "Gwyn Macfarlane, Alexander Fleming: The Man and the Myth (1984)",
+      "Ronald Hare, The Birth of Penicillin (1970)"
+    ],
+    "test": [
+      {
+        "soru": "Warum lag Flemings Entdeckung etwa zehn Jahre lang fast auf Eis?",
+        "secenekler": [
+          "Fleming hatte seine Entdeckung nie veröffentlicht, deshalb hörte niemand davon",
+          "Penicillin galt als gefährlich, weil es die weißen Blutkörperchen schädigte",
+          "Die Schimmelkultur war verloren gegangen, daher ließen sich die Versuche nicht fortsetzen",
+          "Penicillin war sehr instabil, und dem Team fehlte das chemische Wissen, um es rein und konzentriert zu gewinnen"
+        ],
+        "aciklama": "Laut Text verdarb das Penicillin in kurzer Zeit, und dem Team fehlte das chemische Wissen für seine Reinigung; deshalb wartete die Entdeckung etwa zehn Jahre."
+      },
+      {
+        "soru": "Was zeigte das Ergebnis der Behandlung des Polizisten Albert Alexander?",
+        "secenekler": [
+          "Dass Penicillin beim Menschen überhaupt nicht wirkt",
+          "Dass das eigentliche Problem nun die Herstellung von Penicillin war",
+          "Dass Penicillin nur bei Mäusen half",
+          "Dass das Medikament schwere Nebenwirkungen hatte"
+        ],
+        "aciklama": "Laut Text besserte sich Alexanders Zustand eindrucksvoll, doch als das Medikament aufgebraucht war, ließ sich die Behandlung nicht fortsetzen, und er starb; dieses bittere Ergebnis zeigte, dass das eigentliche Problem die Herstellung war."
+      },
+      {
+        "soru": "Was ermöglichte es Fleming laut Text, die Bedeutung des Schimmels von 1928 zu erkennen?",
+        "secenekler": [
+          "Dass er die durch das Laborfenster hereingekommenen Sporen zuvor untersucht hatte",
+          "Dass das Oxforder Team ihm den Schimmel vorher geschickt hatte",
+          "Das Wissen, das er sich im Lauf der Jahre erworben hatte, weil er im Krieg infizierte Wunden gesehen und das Lysozym entdeckt hatte",
+          "Dass er gerade ein Lehrbuch über Schimmelpilze gelesen hatte"
+        ],
+        "aciklama": "Laut Text hatte Fleming im Ersten Weltkrieg infizierte Wunden gesehen und 1922 das Lysozym entdeckt; das Wissen, um die Bedeutung des Schimmels zu begreifen, hatte er sich im Lauf der Jahre erworben."
+      }
+    ]
+  },
+  "apollo-11-aya-inis-1969": {
+    "baslik": "Der Adler ist gelandet: der erste Schritt der Menschheit auf dem Mond",
+    "altBaslik": "Die hartnäckige Idee eines Ingenieurs, das Probieren und Scheitern Tausender und eine Landung, die um Sekunden ging.",
+    "ozet": "Mit Apollo 11 wurden Neil Armstrong und Buzz Aldrin die ersten Menschen auf der Mondoberfläche. Dieser Erfolg war nicht das Werk eines einzelnen Genies, sondern das Ergebnis eines von bitteren Verlusten begleiteten Prozesses aus Versuch und Irrtum und einer kühnen technischen Idee.",
+    "yer": "Meer der Ruhe, Mond (Houston und Cape Kennedy, USA)",
+    "yilEtiketi": "20. Juli 1969",
+    "bolumler": [
+      {
+        "baslik": "Die letzten Meter",
+        "metin": "Einige hundert Meter über der Mondoberfläche stehen zwei Männer in der Landefähre „Eagle“ (Adler). Es gibt keine Sitze; man hat sie ausgebaut, um Gewicht zu sparen. Auf dem Computerpanel blinkt ein gelbes Warnlicht: „1202“. Neil Armstrong, der aus dem Fenster nach unten blickt, sieht, dass das automatische System sie gleich mitten in einen Krater voller Felsbrocken setzen wird. Er übernimmt die Steuerung und fliegt das Fahrzeug vorwärts, um nach einer ebeneren Stelle zu suchen.\n\nIm Kontrollzentrum in Houston hält jeder den Atem an und beobachtet die Treibstoffanzeige. Dann kommt eine ruhige Stimme über Funk: „Houston, hier Tranquility Base. Der Adler ist gelandet.“ Es ist der 20. Juli 1969."
+      },
+      {
+        "baslik": "Ein Wettlauf und ein Versprechen",
+        "metin": "Die Wurzel dieser Reise reicht zurück in den Wettlauf im All während des Kalten Krieges. 1957 brachte die Sowjetunion mit Sputnik den ersten künstlichen Satelliten in die Umlaufbahn; 1961 wurde Juri Gagarin der erste Mensch im All. Am 25. Mai desselben Jahres verkündete US-Präsident John F. Kennedy in einer Rede vor dem Kongress das Ziel, noch vor Ablauf des Jahrzehnts einen Menschen auf dem Mond zu landen und sicher zurückzubringen.\n\nAn jenem Tag bestand die Raumfahrterfahrung der USA lediglich aus einem einzigen bemannten suborbitalen Flug von fünfzehn Minuten. Das Ziel war kühn, und niemand wusste genau, wie es zu erreichen war.\n\nUm es zu erreichen, begann eine gewaltige Mobilmachung. Das Budget der NASA wuchs rasch; in den Spitzenjahren des Programms arbeiteten, so schätzt man, einschließlich der NASA-Beschäftigten und der Vertragsfirmen etwa 400.000 Menschen daran. Die meisten von ihnen gelangten nie ins All. Sie waren Arbeiter, die schweißten, Techniker, die Kabel verlegten, Mathematiker, die Flugbahnen berechneten, und Schneider, die Raumanzüge nähten."
+      },
+      {
+        "baslik": "Houbolts Idee",
+        "metin": "Die größte Frage lautete: Wie sollte man zum Mond gelangen? Der erste Weg, der einem in den Sinn kam, war, dass eine riesige Rakete direkt auf dem Mond landet und wieder startet. Doch dafür wäre eine unvorstellbar große Rakete nötig gewesen.\n\nDer Ingenieur John Houbolt, der am Forschungszentrum Langley der NASA arbeitete, trat für einen anderen Weg ein: das „Mondorbit-Rendezvous“. Nach diesem Plan sollte das Hauptraumschiff den Mond umkreisen, während sich eine kleine, leichte Landefähre löst, auf der Oberfläche landet, wieder startet und sich in der Umlaufbahn erneut mit dem Hauptfahrzeug trifft. Diese Methode erforderte weit weniger Treibstoff und eine kleinere Rakete. Anfangs hielten viele Fachleute die Idee für zu riskant; Houbolt aber beharrte mit seinen Berechnungen darauf und schrieb Ende 1961 direkt an die NASA-Führung. 1962 entschied sich die NASA für diese Methode. Das war vielleicht der „Heureka“-Moment des Mondlandungsplans: statt einer einzigen riesigen Rakete Fahrzeuge, die sich voneinander lösen und wieder vereinen."
+      },
+      {
+        "baslik": "Versuch, Irrtum und Verlust",
+        "metin": "Die folgenden Jahre waren ein Lernprozess, der Schritt für Schritt erprobt wurde. Im Gemini-Programm übten die Astronauten, im All zwei Fahrzeuge zusammenzuführen und zu koppeln, das Raumfahrzeug zu verlassen und tagelang im All zu bleiben. Jeder Flug brachte ein neues Problem ans Licht, und jedes Problem brachte eine neue Lösung hervor.\n\nDie schwerste Lehre kam am 27. Januar 1967. Bei einem Test auf der Startrampe brach in der Kapsel von Apollo 1 ein Feuer aus, bei dem die drei Astronauten Virgil Grissom, Edward White und Roger Chaffee ums Leben kamen. Das Programm wurde gestoppt; die Kapsel wurde neu konstruiert, die Tür so umgebaut, dass sie sich schneller öffnen ließ, und brennbare Materialien wurden ausgetauscht. Im Dezember 1968 wurde Apollo 8 das erste bemannte Fahrzeug, das den Mond umkreiste. Apollo 9 und 10 erprobten die Landefähre im Weltraum und im Mondorbit. Erst danach kam der Landeversuch an die Reihe.\n\nAuch die Warnung „1202“ bei der Landung zeigte den Wert dieser Vorbereitung. Der Computer war überlastet, doch die Software, die das von Margaret Hamilton geleitete Team geschrieben hatte, war so ausgelegt, dass sie den wichtigsten Aufgaben Vorrang gab. Die Flugkontrolle entschied aufgrund ihrer Erfahrung aus den Simulationen, dass die Landung fortgesetzt werden konnte."
+      },
+      {
+        "baslik": "Im Meer der Ruhe",
+        "metin": "Der Adler war am 20. Juli um 20:17 Uhr UTC auf dem Mond aufgesetzt. Armstrong stieg etwa sechseinhalb Stunden nach der Landung die Leiter hinab und setzte den Fuß auf die Mondoberfläche; in den USA zeigten die Uhren noch den 20. Juli, in Greenwich bereits den 21. Juli. Danach folgte Buzz Aldrin. Die beiden blieben etwa zweieinhalb Stunden auf der Oberfläche, sammelten Gesteins- und Bodenproben, stellten wissenschaftliche Instrumente auf und hissten eine Flagge. Der dritte Astronaut, Michael Collins, wartete mit dem Hauptfahrzeug „Columbia“ in der Mondumlaufbahn auf sie. Am 24. Juli landeten die drei Astronauten sicher im Pazifischen Ozean. Kennedys Ziel war etwa sechs Jahre nach seinem Tod erreicht worden.\n\nBehauptungen, die Mondlandung sei gefälscht gewesen, kommen immer wieder auf. Doch die mitgebrachten Proben wurden in unabhängigen Labors weltweit untersucht, und die Spiegelanordnungen, die die Astronauten auf dem Mond zurückließen, werfen noch heute Laserstrahlen, die von der Erde ausgesandt werden, zurück.\n\nAuch das Ende der Mission war eine letzte Prüfung von Versuch und Irrtum. Nach der Rückkehr zur Erde wurden die Astronauten etwa drei Wochen lang in Quarantäne gehalten, für den Fall, dass vom Mond ein unbekannter Mikroorganismus mitgebracht worden sein könnte. Dasselbe Verfahren wurde bei Apollo 12 und 14 beibehalten; als sich zeigte, dass diese Vorsichtsmaßnahme nicht nötig war, wurde sie ab Apollo 15 abgeschafft."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Zwischen 1969 und 1972 landeten sechs Apollo-Missionen auf dem Mond, und insgesamt zwölf Menschen gingen auf der Mondoberfläche. Die etwa 382 Kilogramm Proben, die von diesen Reisen mitgebracht wurden, veränderten unser Wissen darüber, wie der Mond entstanden ist, von Grund auf.\n\nDas größte Vermächtnis von Apollo ist aber vielleicht eine Idee: Ein sehr großes Ziel wird erreichbar, wenn man es in die Lösung Tausender kleiner Probleme zerlegt. Neuerungen in vielen Bereichen, von der Computersoftware bis zur Materialwissenschaft, entstanden aus dem Bemühen, dieses Ziel zu erreichen. Und die vom Mond aufgenommenen Fotos der blauen Erde, die im dunklen Weltraum hängt, zeigten den Menschen mit neuen Augen, wie klein und wertvoll ihr Planet ist.\n\nDie Projekte, die heute wieder zum Mond zurückkehren wollen, bauen auf der Erfahrung auf, die Apollo hinterlassen hat."
+      }
+    ],
+    "alinti": {
+      "metin": "Das ist ein kleiner Schritt für einen Menschen, aber ein riesiger Sprung für die Menschheit.",
+      "kaynak": "Neil Armstrong, beim ersten Schritt auf die Mondoberfläche; Ostküstenzeit der USA 20. Juli 1969, 22:56 Uhr (UTC: 21. Juli, 02:56 Uhr)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "4. Oktober 1957",
+        "olay": "Die Sowjetunion startet Sputnik."
+      },
+      {
+        "tarih": "12. April 1961",
+        "olay": "Juri Gagarin wird der erste Mensch im All."
+      },
+      {
+        "tarih": "25. Mai 1961",
+        "olay": "Kennedy verkündet das Ziel, innerhalb von zehn Jahren einen Menschen auf dem Mond zu landen."
+      },
+      {
+        "tarih": "1962",
+        "olay": "Die NASA wählt die Methode des „Mondorbit-Rendezvous“."
+      },
+      {
+        "tarih": "27. Januar 1967",
+        "olay": "Beim Brand von Apollo 1 kommen drei Astronauten ums Leben."
+      },
+      {
+        "tarih": "Dezember 1968",
+        "olay": "Apollo 8 wird das erste bemannte Fahrzeug, das den Mond umkreist."
+      },
+      {
+        "tarih": "20. Juli 1969",
+        "olay": "Die Landefähre „Eagle“ von Apollo 11 setzt im Meer der Ruhe auf."
+      }
+    ],
+    "biliyorMuydun": [
+      "Armstrong gab später an, er habe „for a man“ sagen wollen, doch auf der Aufnahme sei das Wort „a“ nicht zu hören; die Debatte dauert bis heute an.",
+      "Der Arbeitsspeicher des Apollo-Lenkcomputers umfasste nur wenige Kilobyte; neben dem Speicher eines heutigen Smartphones war er außerordentlich klein.",
+      "Weil es auf dem Mond keinen Wind gibt, können die Fußspuren der Astronauten Millionen von Jahren erhalten bleiben, solange nichts anderes sie stört."
+    ],
+    "kaynaklar": [
+      "NASA History Office, Apollo Expeditions to the Moon (hrsg. von Edgar M. Cortright, 1975)",
+      "Andrew Chaikin, A Man on the Moon (1994)",
+      "James R. Hansen, First Man: The Life of Neil A. Armstrong (2005)",
+      "James R. Hansen, Enchanted Rendezvous: John C. Houbolt and the Genesis of the Lunar-Orbit Rendezvous Concept (NASA, 1995)"
+    ],
+    "test": [
+      {
+        "soru": "Warum übernahm Neil Armstrong in den letzten Metern der Landung die Steuerung des Fahrzeugs?",
+        "secenekler": [
+          "Das automatische System war im Begriff, sie mitten in einen Krater voller Felsbrocken zu setzen",
+          "Der Computer hatte sich vollständig abgeschaltet, und das Fahrzeug begann zu stürzen",
+          "Aus Houston war der Befehl gekommen, die Landung abzubrechen",
+          "Die Verbindung zur Columbia war abgerissen"
+        ],
+        "aciklama": "Laut Text sah Armstrong aus dem Fenster, dass das automatische System sie gleich in einen Krater voller Felsbrocken setzen würde, und übernahm die Steuerung, um nach einer ebeneren Stelle zu suchen."
+      },
+      {
+        "soru": "Warum wurde die von John Houbolt vertretene Methode des „Mondorbit-Rendezvous“ gewählt?",
+        "secenekler": [
+          "Sie ermöglichte den Astronauten einen längeren Aufenthalt auf dem Mond",
+          "Sie erforderte weit weniger Treibstoff und eine kleinere Rakete",
+          "Alle Fachleute unterstützten sie von Anfang an, weil sie nicht als riskant galt",
+          "Die Sowjetunion war mit derselben Methode erfolgreich gewesen"
+        ],
+        "aciklama": "Laut Text erforderte diese Methode im Vergleich dazu, dass eine riesige Rakete direkt auf dem Mond landet und wieder startet, weit weniger Treibstoff und eine kleinere Rakete; die NASA entschied sich 1962 für diese Methode."
+      },
+      {
+        "soru": "Warum konnte die Mission trotz der Warnung „1202“ während der Landung fortgesetzt werden?",
+        "secenekler": [
+          "Die Warnung war nur ein unwichtiges Licht, das anzeigte, dass der Treibstoff zur Neige ging",
+          "Aldrin schaltete den Computer aus und startete ihn neu",
+          "Michael Collins steuerte das Fahrzeug aus der Ferne von der Columbia aus",
+          "Die Software war so ausgelegt, dass sie den wichtigsten Aufgaben Vorrang gab, und die Flugkontrolle entschied aufgrund ihrer Simulationserfahrung, dass die Landung fortgesetzt werden konnte"
+        ],
+        "aciklama": "Laut Text war der Computer überlastet, doch die Software von Margaret Hamiltons Team gab den wichtigsten Aufgaben Vorrang; die Flugkontrolle entschied außerdem aufgrund ihrer Erfahrung aus den Simulationen, dass die Landung fortgesetzt werden konnte."
+      }
+    ]
+  },
+  "ibn-sina-kanun-1025": {
+    "baslik": "Das vierzigmal gelesene Buch: Avicenna (Ibn Sina) und der Kanon der Medizin",
+    "altBaslik": "Der Eigensinn eines jungen Arztes aus Buchara wurde zu einem medizinischen Lehrbuch, das sechs Jahrhunderte lang unterrichtet wurde.",
+    "ozet": "Avicenna (Ibn Sina) fasste das verstreute medizinische Wissen in einer geordneten Enzyklopädie in fünf Büchern zusammen. Der Kanon der Medizin (al-Qanun fi t-tibb) blieb, nachdem er ins Lateinische übersetzt worden war, auch in Europa jahrhundertelang in den Händen der Ärzte.",
+    "yer": "Gorgan (Dschurdschan), Hamadan und Isfahan, Iran",
+    "yilEtiketi": "1012 begonnen, um 1025 vollendet (vermutet)",
+    "bolumler": [
+      {
+        "baslik": "Ein Arzt im Licht der Öllampe",
+        "metin": "Die folgende Szene ist erdacht, ihre Einzelheiten stützen sich jedoch auf das, was Avicenna seinem Schüler erzählt hat. Eine Nacht in Hamadan. Ein Mann, der den ganzen Tag Kranke behandelt und am Nachmittag Staatsgeschäfte erledigt hat, nimmt, als seine Schüler sich um ihn versammeln, die Feder in die Hand. Die Zeilen, die im flackernden Licht der Öllampe aufs Papier fallen, beschreiben den Pulsschlag, den Verlauf des Fiebers, gegen welche Krankheit eine Pflanze gut ist.\n\nWie sein Schüler al-Dschuzdschani berichtet, unterrichtete Avicenna nachts, und seine Bücher schrieb er meist auf diese Weise, zwischen Reisen, Hofintrigen und sogar einer Haft in einer Festung. Das beständigste Erzeugnis dieses aufreibenden Lebens wurde der Kanon der Medizin, al-Qanun fi t-tibb, der Titel bedeutet „Das Gesetz der Medizin“."
+      },
+      {
+        "baslik": "Ein wissbegieriges Kind in Buchara",
+        "metin": "Abu Ali Husain ibn Sina wurde im Jahr 980 im Dorf Afschana in der Nähe von Buchara geboren. Sein Vater war Beamter im Dienst des Samanidenstaates. Die erste Hälfte seines Lebens erzählte er im Alter selbst seinem Schüler al-Dschuzdschani; diese kurze Autobiografie ist unsere wichtigste Quelle. Eines sei aber vorweg gesagt: Die außergewöhnlichen Einzelheiten hier überliefert uns nicht ein anderer Zeuge, sondern Avicenna selbst.\n\nNach seiner Darstellung hatte er mit zehn Jahren den Koran und viele literarische Texte auswendig gelernt. Er lernte Logik und Geometrie, wandte sich dann der Medizin zu und sagte, er habe diese Wissenschaft „nicht schwer gefunden“. Die eigentliche Schwierigkeit lag woanders: Er räumt ein, die Metaphysik des Aristoteles vierzigmal gelesen und sie beinahe auswendig gewusst, aber nicht verstanden zu haben. Eines Tages verkaufte ihm auf dem Markt ein Buchhändler für drei Dirham ein billiges Buch. Es war ein kurzer Kommentar al-Farabis zur Metaphysik. Er las es, sobald er nach Hause kam, und der Knoten, den er seit Jahren nicht hatte lösen können, löste sich plötzlich. Aus Freude, erzählt er, verteilte er am nächsten Tag Almosen an die Armen.\n\nDiese kleine Geschichte fasst seine Art zu entdecken gut zusammen: zuerst hartnäckiges Wiederholen, dann die plötzliche Erleuchtung, die mit dem richtigen Schlüssel kommt."
+      },
+      {
+        "baslik": "Von der Hofbibliothek auf die Landstraßen",
+        "metin": "Er war erst etwa siebzehn, als der Samanidenherrscher Nuh ibn Mansur erkrankte. Als die Hofärzte keinen Rat wussten, wurde der junge Avicenna gerufen und beteiligte sich an der Behandlung. Als Belohnung wünschte er sich kein Gold, sondern die Erlaubnis, die Hofbibliothek zu betreten. Dort habe er Werke gelesen, von denen er nicht einmal den Namen gekannt habe, schreibt er.\n\nDoch die Ruhe währte nicht lange. 999 ging der Samanidenstaat unter, einige Jahre später starb sein Vater. Die folgenden dreißig Jahre verbrachte Avicenna damit, von einem Hof zum anderen zu ziehen: nach Gurgandsch in Choresmien, nach Gorgan am Kaspischen Meer, dann nach Rey, Hamadan und Isfahan. In Hamadan wurde er Wesir des Buyiden-Emirs Schams ad-Daula; nach einem Aufstand der Soldaten wurde er abgesetzt, und nach Schams ad-Daulas Tod wurde er eine Zeit lang in der Festung Fardadschan gefangen gehalten. Selbst mitten in diesem Durcheinander hörte er nicht auf zu schreiben.\n\nMit dem Kanon begann er um 1012 in Gorgan. Das Werk wuchs im Lauf von mehr als zehn weiteren Jahren in Hamadan und Isfahan. In welchem Jahr es vollendet wurde, ist nicht genau bekannt; die Quellen nennen meist um 1025."
+      },
+      {
+        "baslik": "Eine Welt der Medizin in fünf Büchern",
+        "metin": "Die Stärke des Kanons liegt weniger in der Entdeckung einer neuen Krankheit als in seiner Ordnung. Avicenna vereinte die griechische Medizin, die von Hippokrates und Galen stammt, das indische und persische Wissen und seine eigenen Beobachtungen in einem einzigen System. Das Werk besteht aus fünf Büchern. Das erste behandelt die allgemeinen Grundsätze der Medizin, die Anatomie, die Ursachen der Krankheiten und die Wege zur Erhaltung der Gesundheit. Das zweite stellt knapp 800 „einfache Arzneimittel“ vor, also Pflanzen, Mineralien und tierische Stoffe, die für sich allein verwendet werden. Das dritte behandelt die Krankheiten nach Organen, das vierte Zustände, die den ganzen Körper betreffen, etwa fieberhafte Krankheiten und Vergiftungen. Das fünfte schließlich ist ein Rezeptbuch, das die Rezepte von etwa 650 zusammengesetzten Arzneimitteln enthält.\n\nEiner der auffälligsten Züge des Werkes sind die Bedingungen, die er für die Prüfung der Wirkung eines Arzneimittels aufstellt. Avicenna schreibt, das Arzneimittel müsse rein sein, es müsse an einer einzelnen, einfachen Krankheit erprobt werden, seine Wirkung müsse immer wieder auf dieselbe Weise zu beobachten sein, und ein Tierversuch dürfe für den Menschen nicht für sich allein als ausreichend gelten. Das entspricht natürlich nicht den heutigen Regeln der klinischen Forschung, steht der Idee des systematischen Experiments aber nahe.\n\nDer Kanon hatte auch seine Irrtümer. Avicenna übernahm die alte Lehre, nach der der Körper im Gleichgewicht der vier „Säfte“ (arabisch Achlat) steht, nämlich Blut, Schleim, gelbe Galle und schwarze Galle. Diese Lehre gilt heute nicht mehr. Dennoch zeigte er, dass selbst innerhalb einer falschen Lehre sorgfältige Beobachtungen, ausführliche Krankheitsbeschreibungen und eine brauchbare Einteilung entstehen können."
+      },
+      {
+        "baslik": "Legende und Dokument",
+        "metin": "Dass sich um einen so berühmten Arzt Legenden häuften, war unvermeidlich. Die bekannteste wird im 12. Jahrhundert in Nizami-ye Aruzis Werk Tschahar Maqala („Vier Abhandlungen“) erzählt: Avicenna soll, während er den Puls eines jungen Mannes fühlte, dessen Krankheitsursache man nicht fand, jemanden Straßen- und Hausnamen aufzählen lassen haben; daran, dass sich der Puls bei einem bestimmten Namen beschleunigte, habe er erkannt, dass der junge Mann verliebt war und in wen. Das ist eine literarische Anekdote, die mehr als ein Jahrhundert nach Avicennas Tod aufgeschrieben wurde; einen Beleg dafür, dass sie sich wirklich zugetragen hat, gibt es nicht.\n\nEin weiteres umstrittenes Thema ist seine Identität. Heute betrachten die Türkei, der Iran, Usbekistan und Tadschikistan ihn als Teil ihres eigenen Kulturerbes. Belegt ist Folgendes: Er wurde in Zentralasien geboren und schrieb die meisten seiner Werke auf Arabisch, der Wissenschaftssprache der Zeit, einen Teil auch auf Persisch. Die Frage, welchem Volk er angehörte, wurde zu seiner Zeit nicht im heutigen Sinne gestellt.\n\nAvicenna erkrankte 1037, als er Ala ad-Daula auf einem Feldzug begleitete, und starb in Hamadan. Sein Grab befindet sich noch heute dort."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Der Übersetzer Gerhard von Cremona, der im 12. Jahrhundert in Toledo arbeitete, übersetzte den Kanon ins Lateinische. Das Buch von Ibn Sina, der im Westen „Avicenna“ genannt wird, wurde bald zu einem der Grundtexte der europäischen medizinischen Schulen. Nach der Erfindung des Buchdrucks wurde die lateinische Übersetzung erstmals 1473 in Mailand gedruckt; im 15. und 16. Jahrhundert erlebte sie bekanntlich Dutzende von Auflagen. Der arabische Text wurde 1593 in Rom gedruckt. An einigen europäischen Universitäten wurde er bis ins 17. Jahrhundert als Lehrbuch gelesen.\n\nDas eigentliche Vermächtnis des Kanons ist vielleicht eine Denkweise: verstreutes Wissen zu sammeln, zu ordnen, durch Beobachtung zu prüfen und lehrbar zu machen. Das Kind, das vor einem Buch, das es vierzigmal gelesen und nicht verstanden hatte, nicht aufgab, hatte am Ende das Buch geschrieben, das andere über Jahrhunderte lesen sollten."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "980",
+        "olay": "Avicenna wird in Afschana bei Buchara geboren."
+      },
+      {
+        "tarih": "Etwa 997",
+        "olay": "Er beteiligt sich an der Behandlung des Samanidenherrschers Nuh ibn Mansur und erhält die Erlaubnis, die Hofbibliothek zu betreten."
+      },
+      {
+        "tarih": "999",
+        "olay": "Der Samanidenstaat geht unter; Avicennas lange Wanderjahre beginnen."
+      },
+      {
+        "tarih": "Etwa 1012",
+        "olay": "In Gorgan beginnt er, al-Qanun fi t-tibb zu schreiben."
+      },
+      {
+        "tarih": "Etwa 1025",
+        "olay": "Der Kanon wird in den Jahren in Hamadan und Isfahan vollendet (das genaue Jahr ist unbekannt)."
+      },
+      {
+        "tarih": "1037",
+        "olay": "Avicenna stirbt in Hamadan."
+      },
+      {
+        "tarih": "12. Jahrhundert",
+        "olay": "Gerhard von Cremona übersetzt den Kanon in Toledo ins Lateinische."
+      }
+    ],
+    "biliyorMuydun": [
+      "Das meiste, was wir über die erste Hälfte von Avicennas Leben wissen, beruht auf einer kurzen Autobiografie, die er seinem Schüler al-Dschuzdschani mündlich erzählte.",
+      "Allein im zweiten Buch des Kanons werden knapp 800 einfache Arzneimittel beschrieben.",
+      "Avicennas Werk Danesch-Name-ye Alai gilt als eines der ersten großen Werke, die philosophische und wissenschaftliche Themen auf Persisch behandeln."
+    ],
+    "kaynaklar": [
+      "William E. Gohlman, The Life of Ibn Sina: A Critical Edition and Annotated Translation (1974)",
+      "TDV İslâm Ansiklopedisi, Artikel „İbn Sînâ“ und „el-Kānûn fi't-tıb“",
+      "Encyclopaedia Iranica, Artikel „Avicenna“",
+      "Nizâmî-i Arûzî, Çehar Makale"
+    ],
+    "test": [
+      {
+        "soru": "Woran erinnert der Text bei der Bewertung der außergewöhnlichen Einzelheiten aus Avicennas Kindheit?",
+        "secenekler": [
+          "Diese Einzelheiten wurden von europäischen Übersetzern erfunden",
+          "Diese Einzelheiten hat nicht ein anderer Zeuge, sondern Avicenna selbst seinem Schüler erzählt",
+          "Alle Einzelheiten sind durch Hofakten bestätigt",
+          "Diese Angaben finden sich nur im Werk von Nizami-ye Aruzi"
+        ],
+        "aciklama": "Laut Text erzählte er die erste Hälfte seines Lebens im Alter selbst seinem Schüler al-Dschuzdschani; die außergewöhnlichen Einzelheiten überliefert nicht ein anderer Zeuge, sondern Avicenna selbst."
+      },
+      {
+        "soru": "Woher kommt laut Text die Stärke des Kanons vor allem?",
+        "secenekler": [
+          "Daher, dass er viele bis dahin unbekannte Krankheiten erstmals entdeckte",
+          "Daher, dass er die Lehre von den vier Säften widerlegte",
+          "Daher, dass er die griechische, indische und persische Medizin mit seinen eigenen Beobachtungen vereinte und in einer einzigen Ordnung darbot",
+          "Daher, dass er ausschließlich chirurgische Operationen beschrieb"
+        ],
+        "aciklama": "Laut Text liegt die Stärke des Kanons weniger in der Entdeckung einer neuen Krankheit als in seiner Ordnung; Avicenna vereinte verschiedene medizinische Wissensbestände und seine eigenen Beobachtungen in einem einzigen System."
+      },
+      {
+        "soru": "Welche der Bedingungen, die Avicenna für die Prüfung der Wirkung eines Arzneimittels aufstellte, ist richtig?",
+        "secenekler": [
+          "Dass ein Tierversuch für den Menschen nicht für sich allein als ausreichend gilt",
+          "Dass das Arzneimittel gleichzeitig bei vielen verschiedenen Krankheiten erprobt wird",
+          "Dass es genügt, das Arzneimittel nur einmal zu erproben",
+          "Dass das Arzneimittel mit anderen Stoffen vermischt verabreicht wird"
+        ],
+        "aciklama": "Laut Text schreibt Avicenna, das Arzneimittel müsse rein sein, an einer einzelnen, einfachen Krankheit erprobt werden, seine Wirkung müsse wiederholt zu beobachten sein, und ein Tierversuch dürfe für den Menschen nicht für sich allein als ausreichend gelten."
+      }
+    ]
+  },
+  "gutenberg-matbaa-1455": {
+    "baslik": "Buchstaben aus Blei: Gutenberg und die 42-zeilige Bibel",
+    "altBaslik": "Ein verschuldeter Handwerker aus Mainz schuf ein System, das das Schicksal des Buches veränderte, und verlor doch seine Werkstatt.",
+    "ozet": "Johannes Gutenberg fand den praktischen Weg, Texte aus einzeln gegossenen Metallteilen zu setzen und zu drucken. Die 42-zeilige Bibel war das erste große Erzeugnis dieses Systems; der Erfinder, dessen Name in keinem Buch steht, verlor dagegen den Prozess und musste seine Werkstatt verlassen.",
+    "yer": "Mainz, Deutschland",
+    "yilEtiketi": "Etwa 1450–1455",
+    "bolumler": [
+      {
+        "baslik": "Eine Werkstatt in Mainz, die nach Blei riecht",
+        "metin": "Diese Eingangsszene ist erdacht. Anfang der 1450er-Jahre, eine Werkstatt in einem Hof in Mainz. Der scharfe Geruch von Metall, das im Ofen schmilzt, das Knarren einer hölzernen Presse, Rollen feuchten Papiers. Ein Arbeiter gießt geschmolzenes Metall in eine kleine Form, die er in der Hand hält; wenige Sekunden später öffnet er die Form, und heraus kommt ein einzelner, blitzblanker, seitenverkehrter Buchstabe. In dem Kasten neben ihm liegen Tausende solcher Buchstaben.\n\nBis zu diesem Tag wurde in Europa ein Buch entweder durch Abschreiben von Hand oder durch Drucken von Holztafeln aus einem Stück vervielfältigt. In dieser Werkstatt dagegen wurde der Text aus kleinen Metallbuchstaben gesetzt, die immer wieder verwendet werden konnten. Der Mann, der dieses System schuf, war Johannes Gutenberg."
+      },
+      {
+        "baslik": "Das Geheimgeschäft in Straßburg",
+        "metin": "Gutenberg wurde um 1400 in Mainz als Sohn einer Familie geboren, die als adlig galt. Selbst sein Geburtsjahr ist nicht sicher; das meiste, was wir über sein Leben wissen, stammt aus trockenen Dokumenten wie Gerichtsakten, Schuldscheinen und Steuerlisten. Wegen politischer Auseinandersetzungen in der Stadt ließ er sich in den 1430er-Jahren in Straßburg nieder.\n\nIn Straßburg unternahm er mit Geschäftspartnern sein erstes Vorhaben: kleine Metallspiegel für die große Wallfahrt nach Aachen herzustellen. Die Pilger trugen diese Spiegel bei sich, um das Licht der heiligen Reliquien „einzufangen“. Als die Wallfahrt um ein Jahr verschoben wurde, stiegen die Partner in ein anderes, geheimes Geschäft ein. Als der Partner Andreas Dritzehn Ende 1438 starb, verklagten Gutenberg dessen Brüder. In den Prozessakten von 1439 sprechen Zeugen von einer Presse, von Blei, von „Formen“ und von Teilen, die niemandem gezeigt werden durften. Was gemacht wurde, steht dort nicht ausdrücklich; die meisten Historiker halten es für Druckversuche, doch das ist ein Schluss."
+      },
+      {
+        "baslik": "Nicht eine Erfindung, sondern ein System",
+        "metin": "Gutenbergs Erfindung wird oft als „Druckmaschine“ zusammengefasst, doch die Presse war schon bekannt: Bei der Herstellung von Wein, Olivenöl und Papier verwendete man Schraubenpressen. Das eigentlich Neue war das Zusammenwirken mehrerer miteinander verbundener Lösungen.\n\nDie erste war das Handgießinstrument: ein verstellbares Gießgerät, mit dem sich derselbe Buchstabe in derselben Höhe binnen Minuten immer wieder gießen ließ. Die zweite war eine Metalllegierung, die leicht schmolz, aber hart genug war, dem Druck standzuhalten; bekanntlich bestand diese Legierung überwiegend aus Blei. Die dritte war eine Farbe auf Ölbasis, die auf der Metalloberfläche haftete; die wässrigen Tinten, die Schreiber benutzten, wären vom Metallbuchstaben abgeglitten. Die vierte war die Anpassung der Presse an diese Aufgabe.\n\nDer Weg war voller Versuche und Fehler. Gutenberg wollte, dass sein Buch gegenüber den Handschriften nicht minderwertig aussieht. Deshalb bestand der Schriftsatz einschließlich Ligaturen und Abkürzungen aus etwa 290 verschiedenen Zeichen. Die ersten Seiten der Bibel wurden mit 40 Zeilen gesetzt, dann ging man durch Verringern des Zeilenabstands zu 42 Zeilen über; so wurde Papier gespart. Auch der Druck der Überschriften in roter Farbe auf den ersten Seiten einiger Exemplare wurde erprobt, doch auf diese mühsame Methode verzichtete man bald."
+      },
+      {
+        "baslik": "Schulden, Partnerschaft und 42 Zeilen",
+        "metin": "Aus Dokumenten geht hervor, dass Gutenberg 1448 wieder in Mainz war. Für ein großes Vorhaben brauchte man viel Geld. Um 1450 lieh er sich vom Mainzer Kaufmann Johann Fust 800 Goldgulden, einige Jahre später weitere 800. Unter den Beschäftigten der Werkstatt war auch Peter Schöffer, der später ein berühmter Drucker werden sollte.\n\nNeben dem großen Projekt druckte die Werkstatt auch kleinere Arbeiten: lateinische Grammatikhefte, die als Schulbücher dienten, und in den Jahren 1454–1455 Ablassbriefe, die verteilt wurden, um Geld für die Verteidigung Zyperns gegen die Osmanen zu sammeln.\n\nDas große Projekt aber war die Bibel. Ein vollständiges Exemplar umfasst 1.288 Seiten und wird gewöhnlich in zwei Bände gebunden. Im März 1455 schrieb Enea Silvio Piccolomini, der spätere Papst Pius II., in einem Brief, er habe 1454 in Frankfurt Seiten dieser Bibel gesehen. Er schildert, die Buchstaben seien sehr sauber, man könne sie ohne Brille lesen, und gibt wieder, was er gehört hatte, nämlich dass 158 oder 180 Exemplare gedruckt würden. Heute schätzen Forscher, dass zwischen 160 und 185 Exemplare gedruckt wurden, etwa drei Viertel davon auf Papier, der Rest auf Pergament."
+      },
+      {
+        "baslik": "Der Verlierer des Prozesses und die Legenden",
+        "metin": "Etwa zur Zeit der Vollendung der Bibel verlangte Fust sein Geld zurück. Eine notarielle Urkunde vom November 1455 zeigt, dass Gutenberg den Prozess verlor. Zumindest ein Teil der Werkstattausrüstung ging an Fust über. Fust und Schöffer gaben 1457 den Mainzer Psalter heraus, eines der ersten Bücher, die den Namen der Drucker und das Datum nennen. Gutenberg arbeitete noch eine Weile in kleinerem Umfang weiter, 1465 wurde ihm vom Mainzer Erzbischof ein Gehalt ausgesetzt, und 1468 starb er. Sein Name steht in keinem der Bücher, die er druckte.\n\nEin so stilles Leben ließ den Legenden reichlich Raum. Für die Geschichte, Gutenberg sei die Idee bei der Weinlese beim Anblick einer Weinpresse gekommen, gibt es keine dokumentarische Grundlage. In den Niederlanden wurde lange erzählt, Laurens Coster aus Haarlem habe vor ihm gedruckt; auch diese Behauptung ließ sich nicht beweisen. Andererseits ist Gutenberg nicht der „Erste“, der bewegliche Lettern erfand. Vom chinesischen Handwerker Bi Sheng ist überliefert, dass er im 11. Jahrhundert Buchstaben aus gebranntem Ton herstellte; in Korea ist ein 1377 mit Metalllettern gedrucktes Buch, das Jikji, bis heute erhalten. Gutenbergs Unterschied lag darin, dass er für Sprachen, die mit einem Alphabet geschrieben werden, ein schnelles, billiges und verbreitbares Produktionssystem schuf."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Der Bruch mit Fust beschleunigte ironischerweise die Verbreitung der Erfindung. Die Drucker, die nach der Plünderung von Mainz 1462 die Stadt verließen, trugen die Technik in andere Städte. Bis zum Ende des 15. Jahrhunderts waren in Europa in mehr als zweihundert Städten Druckereien gegründet worden.\n\nIndem das Buch billiger wurde, löste sich das Wissen aus dem Monopol der wenigen Zentren, die Handschriften herstellten. Tausende identischer Exemplare desselben Textes erleichterten es Wissenschaftlern, einander Fehler zu berichtigen, Ideen rasch zu diskutieren und die Lesefähigkeit zu steigern. Viele große Veränderungen von der Reformation bis zur wissenschaftlichen Revolution erhoben sich auf diesen kleinen Metallbuchstaben.\n\nHeute sind 49 Exemplare der 42-zeiligen Bibel bekannt, von denen zumindest ein bedeutender Teil erhalten ist; die Zahl der vollständigen schwankt je nach Quelle zwischen 21 und 25, und von vielen Exemplaren sind nur Teile übrig. Jedes von ihnen ist ein stiller Zeuge der Hartnäckigkeit eines verschuldeten Handwerkers.\n\nIn der osmanischen Welt begann der Buchdruck in türkischer Sprache mit arabischer Schrift dagegen viel später: Die Druckerei von Ibrahim Müteferrika in Istanbul veröffentlichte ihr erstes Buch 1729. Die Gründe für diese Verzögerung, von der Tradition der Kalligrafie bis zu den wirtschaftlichen Bedingungen, sind eine eigene, umstrittene Geschichte."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "Etwa 1400",
+        "olay": "Johannes Gutenberg wird in Mainz geboren."
+      },
+      {
+        "tarih": "1439",
+        "olay": "Die Prozessakten in Straßburg sprechen von einem geheimen Gemeinschaftsunternehmen und einer Presse."
+      },
+      {
+        "tarih": "1448",
+        "olay": "Gutenbergs Aufenthalt in Mainz ist wieder belegt."
+      },
+      {
+        "tarih": "Etwa 1450",
+        "olay": "Er nimmt bei Johann Fust seinen ersten großen Kredit auf."
+      },
+      {
+        "tarih": "März 1455",
+        "olay": "Piccolomini schreibt, er habe in Frankfurt Seiten der Bibel gesehen."
+      },
+      {
+        "tarih": "November 1455",
+        "olay": "Gutenberg verliert den von Fust angestrengten Prozess."
+      },
+      {
+        "tarih": "1468",
+        "olay": "Gutenberg stirbt in Mainz."
+      }
+    ],
+    "biliyorMuydun": [
+      "Gutenbergs Name kommt in keinem der von ihm gedruckten Bücher vor; die ihm zugeschriebenen Werke wurden anhand späterer Dokumente und Schriftuntersuchungen bestimmt.",
+      "Die ersten Seiten der 42-zeiligen Bibel haben eigentlich 40 Zeilen; zur Papierersparnis wurde die Zeilenzahl später erhöht.",
+      "Einige der ersten datierten Dokumente, die Gutenbergs Werkstatt druckte, waren Ablassbriefe, die verteilt wurden, um Geld für die Verteidigung Zyperns gegen die Osmanen zu sammeln."
+    ],
+    "kaynaklar": [
+      "Albert Kapr, Johann Gutenberg: The Man and His Invention",
+      "John Man, The Gutenberg Revolution (2002)",
+      "Elizabeth L. Eisenstein, The Printing Press as an Agent of Change (1979)",
+      "Encyclopaedia Britannica, Artikel „Johannes Gutenberg“"
+    ],
+    "test": [
+      {
+        "soru": "Worin bestand laut Text Gutenbergs eigentliche Neuerung?",
+        "secenekler": [
+          "Darin, dass er als Erster auf der Welt die Schraubenpresse erfand",
+          "Darin, dass er als Erster auf der Welt die beweglichen Lettern fand",
+          "Darin, dass er als Erster das Papier nach Europa brachte",
+          "Darin, dass er ein System schuf, in dem Handgießinstrument, Metalllegierung, Farbe auf Ölbasis und angepasste Presse zusammenwirkten"
+        ],
+        "aciklama": "Laut Text war die Presse schon bekannt, und auch die beweglichen Lettern hatte nicht Gutenberg als Erster gefunden; das eigentlich Neue war das Zusammenwirken mehrerer miteinander verbundener Lösungen."
+      },
+      {
+        "soru": "Warum verwendete Gutenberg eine Farbe auf Ölbasis?",
+        "secenekler": [
+          "Farbe auf Ölbasis erleichterte den Druck in Rot",
+          "Die wässrigen Tinten, die Schreiber benutzten, glitten vom Metallbuchstaben ab",
+          "Die Kirche hatte die Verwendung wässriger Tinte verboten",
+          "Farbe auf Ölbasis sparte Papier"
+        ],
+        "aciklama": "Laut Text brauchte man eine Farbe auf Ölbasis, die auf der Metalloberfläche haftet, denn die wässrigen Tinten der Schreiber glitten vom Metallbuchstaben ab."
+      },
+      {
+        "soru": "Warum ging man, nachdem die ersten Seiten der Bibel mit 40 Zeilen gesetzt worden waren, zu 42 Zeilen über?",
+        "secenekler": [
+          "Um durch Verringern des Zeilenabstands Papier zu sparen",
+          "Damit die Buchstaben größer wirkten",
+          "Auf schriftlichen Wunsch von Fust",
+          "Damit die Pergamentexemplare haltbarer wurden"
+        ],
+        "aciklama": "Laut Text wurden die ersten Seiten mit 40 Zeilen gesetzt, dann ging man durch Verringern des Zeilenabstands zu 42 Zeilen über und sparte so Papier."
+      }
+    ]
+  },
+  "takiyuddin-istanbul-rasathanesi-1577": {
+    "baslik": "Der Mann, der auf den Hügeln über Tophane den Himmel vermaß: Taqi ad-Din",
+    "altBaslik": "Eine der fortschrittlichsten Sternwarten ihrer Zeit entstand in Istanbul und wurde drei Jahre später zerstört. Warum, ist bis heute umstritten.",
+    "ozet": "Der Hofastronom (müneccimbaşı) Taqi ad-Din errichtete mit Erlaubnis Murads III. auf den Hügeln über Tophane eine Sternwarte und vermaß den Himmel mit selbst entworfenen Instrumenten. Die Sternwarte wurde am 22. Januar 1580 auf Befehl des Sultans abgerissen; über den Grund dafür sind die Historiker unterschiedlicher Meinung.",
+    "yer": "Tophane, Istanbul",
+    "yilEtiketi": "1577–1580",
+    "bolumler": [
+      {
+        "baslik": "Die Nacht des Kometen",
+        "metin": "Diese Eingangsszene ist erdacht, doch das Ereignis am Himmel ist real. November 1577, Istanbul. Auf dem Hügel über Tophane stehen auf dem Dach eines eben fertiggestellten Gebäudes einige Männer, vor Kälte zitternd, und blicken zum westlichen Horizont. Dort hängt ein Komet mit langem, hellem Schweif. Einer der Männer dreht langsam den Arm eines riesigen Quadranten aus Holz, ein anderer liest die Anzeige der Uhr neben ihm ab und macht sich Notizen.\n\nDer große Komet des Jahres 1577 war von Europa bis Asien an vielen Orten zu sehen. In denselben Wochen beobachtete ihn in Dänemark, auf der Insel Ven, auch Tycho Brahe. An der Spitze der Beobachter in Istanbul stand der osmanische Hofastronom Taqi ad-Din ar-Raṣid."
+      },
+      {
+        "baslik": "Ein Gelehrter von Damaskus nach Istanbul",
+        "metin": "Taqi ad-Din Muhammad ibn Maʿruf wurde am 14. Juni 1526 in Damaskus geboren. In einigen älteren Quellen wird Kairo als Geburtsort genannt, doch diese Angabe gilt heute als falsch. In Damaskus und Kairo studierte er neben den religiösen Wissenschaften Mathematik und Astronomie; in Ägypten und Syrien war er als Medresenlehrer und Richter (Kadi) tätig.\n\nBesonders machte ihn seine Neigung, theoretisches Wissen in Instrumente umzusetzen. 1559 schrieb er ein Werk über den Bau mechanischer Uhren mit dem Titel al-Kevâkibü’d-dürriyye. Die Uhr war für ihn nicht nur eine Kuriosität; sie war einer der Schlüssel zur Vermessung des Himmels, denn um die Position eines Sterns genau zu berechnen, muss man auch genau wissen, zu welchem Zeitpunkt die Beobachtung gemacht wurde.\n\n1570 kam er nach Istanbul und wurde ein Jahr später müneccimbaşı, also Hofastronom. Dieses Amt umfasste sowohl die Kalender- und Gebetszeitenberechnung als auch die Deutungen, die man nach damaligem Verständnis aus den Sternen ableitete. Taqi ad-Din begann seine Beobachtungen zunächst im Galata-Turm. Für ernsthafte Arbeit aber brauchte man einen festen Ort und große Instrumente."
+      },
+      {
+        "baslik": "Die Sternwarte und ihre Instrumente",
+        "metin": "Taqi ad-Dins wichtigste Förderer waren der Großwesir Sokollu Mehmed Pascha und der Lehrer des Sultans, Hoca Sâdeddin Efendi. Mit Erlaubnis Murads III., der 1574 den Thron bestiegen hatte, wurde die Sternwarte ab 1577 auf den Hügeln über Tophane errichtet. Zu der Gebäudegruppe gehörten neben den Beobachtungsflächen eine Bibliothek und Räume für die Mitarbeiter.\n\nDas Ziel war klar: die Lücken und Fehler in den Sterntafeln zu berichtigen, die im 15. Jahrhundert in Samarkand in der Sternwarte Ulugh Begs erstellt worden waren. In der Sternwarte wurden neben alten Instrumenten wie Astrolabium und Armillarsphäre auch von Taqi ad-Din selbst entworfene Instrumente verwendet. Eines der auffälligsten war die „Beobachtungsuhr“. Mit dieser Uhr versuchte Taqi ad-Din, die Positionen der Himmelskörper zu messen.\n\nAus seinen Beobachtungen und Berechnungen entstand ein Zidsch, das heißt ein Buch astronomischer Tafeln, mit dem Titel Sidretü münteha’l-efkâr. Die Historiker sehen diese Sternwarte trotz ihres kurzen Bestehens auf einer Stufe, die sich mit der in denselben Jahren gegründeten Sternwarte Uraniborg von Tycho Brahe vergleichen lässt.\n\nAuch Taqi ad-Dins Neuerungen auf der Seite der Berechnung fallen auf. In seinem zweiten Zidsch mit dem Titel Cerîdetü’d-dürer ve harîdetü’l-fiker erstellte er die Tafeln mit Ausnahme der Fixsterntafel mit Dezimalbrüchen statt der damals gebräuchlichen Sexagesimalbrüche; auch die trigonometrischen Funktionen gab er in Dezimalbrüchen an. Dezimalbrüche waren in der islamischen Welt nicht völlig neu; schon im 15. Jahrhundert hatte Dschamschid al-Kaschi sie verwendet. Das früheste bekannte Beispiel für ihre so systematische Verwendung in astronomischen Tafeln ist aber Taqi ad-Dins Zidsch. Das Buch von Simon Stevin, der die Dezimalbrüche in Europa verbreitete, erschien dagegen 1585. Die Beobachtungen machte er nicht allein, sondern gemeinsam mit einer Gruppe von Helfern; die Sternwarte war nicht der Arbeitsplatz eines Einzelnen, sondern eines Teams."
+      },
+      {
+        "baslik": "Eine Prophezeiung und schlechte Jahre",
+        "metin": "Das Schicksal der Sternwarte könnte der Komet von 1577 beeinflusst haben. In einer persischen Versquelle aus dem Umkreis des Hofes jener Zeit wird berichtet, Taqi ad-Din habe den Kometen als günstiges Zeichen für das osmanische Heer gedeutet. Was diese Deutung genau besagte und wie der Sultan sie auffasste, wissen wir nicht sicher. Man muss auch daran denken: Damals erwartete man sowohl im Osmanischen Reich als auch in Europa von Hofastronomen Sterndeutungen; auch Tycho Brahe hatte für denselben Kometen eine Deutung für seinen Herrscher verfasst.\n\nWas wir wissen, ist dies: Die folgenden Jahre verliefen schwierig. Der 1578 begonnene Krieg gegen die Safawiden wurde lang und teuer. In einigen Gegenden trat eine Seuche auf, einige der führenden Männer des Staates starben. Taqi ad-Dins mächtigster Gönner, Sokollu Mehmed Pascha, wurde im Oktober 1579 bei einem Attentat getötet. Am Hof verschoben sich die Gewichte."
+      },
+      {
+        "baslik": "22. Januar 1580: Der Abriss und die unterschiedlichen Deutungen",
+        "metin": "Das belegte Ereignis ist dieses: Die Sternwarte wurde am 4. Dhu l-Hiddscha 987, das heißt am 22. Januar 1580, durch ein kaiserliches Handschreiben (Hatt-ı Hümâyun) Murads III. samt ihren Instrumenten abgerissen. In den Quellen wird berichtet, hinter dieser Entscheidung habe ein Rechtsgutachten (Fetwa) des Scheich ul-Islam Kadızâde Ahmed Şemseddin Efendi gestanden, wonach Sternwarten die Länder, in denen sie stehen, ins Unglück stürzen. Der eigentliche Streit gilt der Frage, warum diese Entscheidung getroffen wurde.\n\nEine verbreitete Erzählung sieht in dem Ereignis einen Sieg der Religion über die Wissenschaft. Viele Historiker halten das für zu einfach, denn Hoca Sâdeddin, einer der wichtigsten Förderer Taqi ad-Dins, war selbst ein Religionsgelehrter. Die zweite Deutung stellt die Politik am Hof in den Vordergrund: Nach der TDV İslâm Ansiklopedisi fiel die Sternwarte politischen Machtkämpfen zum Opfer, die sich gegen Taqi ad-Din und seine Gönner richteten, und diesen Kämpfen wurde ein religiöses Gewand umgelegt. Dass der Abriss nur wenige Monate nach Sokollus Tod kam, stützt diese Deutung. Die dritte Deutung betont die Enttäuschung, die eine nicht eingetroffene Prophezeiung, die Seuche und der Krieg hervorgerufen hatten. Einige Forscher verweisen, gestützt auf das Künhü’l-ahbâr des zeitgenössischen Historikers Gelibolulu Âlî, der schreibt, Taqi ad-Din habe ein unverträgliches Temperament gehabt, auch auf persönliche Kränkungen.\n\nDiese Deutungen müssen einander nicht ausschließen. Die vorhandenen Quellen reichen nicht aus, um sicher zu sagen, welcher Faktor schwerer wog; wahrscheinlich kamen mehrere Ursachen zusammen. Taqi ad-Din hörte nicht auf zu schreiben und starb 1585 in Istanbul."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Von der Sternwarte von Istanbul steht heute nicht einmal mehr ein Stein. Am lebendigsten kennen wir sie aus der berühmten Miniatur in Seyyid Lokmans Şehinşâhnâme, das die Zeit Murads III. erzählt: Astronomen, die an Tischen rechnen, mit Instrumenten Messungen vornehmen und an Uhr und Globus arbeiten. Diese Handschrift wird heute in der Bibliothek für Seltene Werke der Universität Istanbul (FY 1404) aufbewahrt.\n\nIn der osmanischen Welt gingen Astronomie und Zeitberechnung auch nach 1580 weiter, doch eine staatlich geförderte Sternwarte dieser Größenordnung wurde lange nicht mehr gegründet. Eine feste Sternwarte entstand in Istanbul erst 1868 wieder, mit der Rasathane-i Âmire, die für meteorologische und astronomische Beobachtungen gegründet wurde; auch der Ursprung des heutigen Kandilli-Observatoriums geht auf diese Einrichtung zurück. Taqi ad-Dins Geschichte erinnert daran, dass die Wissenschaft nicht nur Genies braucht, sondern auch die Einrichtungen, die sie unterstützen. Und noch etwas: Eine Zerstörung einem einzigen bösen Charakter zuzuschreiben, ist leicht, doch die Geschichte ist meist komplizierter."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "14. Juni 1526",
+        "olay": "Taqi ad-Din wird in Damaskus geboren."
+      },
+      {
+        "tarih": "1559",
+        "olay": "Er schreibt al-Kevâkibü’d-dürriyye über mechanische Uhren."
+      },
+      {
+        "tarih": "1571",
+        "olay": "Er wird müneccimbaşı (Hofastronom); seine Beobachtungen beginnt er im Galata-Turm."
+      },
+      {
+        "tarih": "1577",
+        "olay": "Auf den Hügeln über Tophane wird die Sternwarte errichtet; der große Komet wird beobachtet."
+      },
+      {
+        "tarih": "Oktober 1579",
+        "olay": "Sein Gönner Sokollu Mehmed Pascha wird ermordet."
+      },
+      {
+        "tarih": "22. Januar 1580",
+        "olay": "Die Sternwarte wird auf Befehl Murads III. abgerissen."
+      },
+      {
+        "tarih": "1585",
+        "olay": "Taqi ad-Din stirbt in Istanbul."
+      }
+    ],
+    "biliyorMuydun": [
+      "Den großen Kometen von 1577 hatten sowohl Taqi ad-Din in Istanbul als auch Tycho Brahe in Dänemark beobachtet.",
+      "Taqi ad-Din hatte etwa zwanzig Jahre vor der Gründung der Sternwarte ein Buch über den Bau mechanischer Uhren geschrieben.",
+      "Das heute bekannteste Bild der Sternwarte von Istanbul ist eine Miniatur im Şehinşâhnâme; die Handschrift wird in der Bibliothek für Seltene Werke der Universität Istanbul aufbewahrt."
+    ],
+    "kaynaklar": [
+      "TDV İslâm Ansiklopedisi, Artikel „Takıyyüddin er-Râsıd“",
+      "Aydın Sayılı, The Observatory in Islam and Its Place in the General History of the Observatory (1960)",
+      "Helaine Selin (Hrsg.), Encyclopaedia of the History of Science, Technology, and Medicine in Non-Western Cultures"
+    ],
+    "test": [
+      {
+        "soru": "Warum war die Uhr für Taqi ad-Din einer der Schlüssel zur Vermessung des Himmels?",
+        "secenekler": [
+          "Uhren sagten die Zukunft der Kometen voraus",
+          "Der Hof wünschte, dass Beobachtungen nur um Mitternacht gemacht wurden",
+          "Der Klang der Uhr hielt die Beobachter wach",
+          "Um die Position eines Sterns genau zu berechnen, musste man genau wissen, zu welchem Zeitpunkt die Beobachtung gemacht wurde"
+        ],
+        "aciklama": "Laut Text muss man, um die Position eines Sterns genau zu berechnen, auch genau wissen, zu welchem Zeitpunkt die Beobachtung gemacht wurde; deshalb war die Uhr für ihn einer der Schlüssel zur Messung."
+      },
+      {
+        "soru": "Was war das Ziel bei der Gründung der Sternwarte von Istanbul?",
+        "secenekler": [
+          "Die Lücken und Fehler in den Sterntafeln zu berichtigen, die Ulugh Beg in Samarkand erstellt hatte",
+          "Die Beobachtungen Tycho Brahes ins Türkische zu übersetzen",
+          "Seekarten für die osmanische Flotte anzufertigen",
+          "Ausschließlich Sterndeutungen für den Sultan zu erstellen"
+        ],
+        "aciklama": "Laut Text bestand das Ziel darin, die Lücken und Fehler in den Sterntafeln zu berichtigen, die im 15. Jahrhundert in Samarkand in der Sternwarte Ulugh Begs erstellt worden waren."
+      },
+      {
+        "soru": "Was lässt sich laut Text über die Gründe für den Abriss der Sternwarte im Jahr 1580 sagen?",
+        "secenekler": [
+          "Der einzige Grund ist ein Sieg der Religion über die Wissenschaft",
+          "Die Sternwarte wurde bei einem Erdbeben zerstört und deshalb nicht wieder aufgebaut",
+          "Es gibt unterschiedliche Deutungen; die Quellen reichen nicht aus, um sicher zu sagen, welcher Faktor schwerer wog, wahrscheinlich kamen mehrere Ursachen zusammen",
+          "Taqi ad-Din hat die Sternwarte aus eigenem Wunsch geschlossen"
+        ],
+        "aciklama": "Laut Text gibt es unterschiedliche Deutungen, die religiöse, politische und persönliche Gründe in den Vordergrund stellen; sie müssen einander nicht ausschließen, und die vorhandenen Quellen reichen nicht aus, um sicher zu sagen, welche schwerer wog."
+      }
+    ]
+  },
+  "curie-polonyum-radyum-1898": {
+    "baslik": "Röhrchen, die im Dunkeln leuchten: die Curies und das Radium",
+    "altBaslik": "Marie und Pierre Curie fanden in einem Bergbauabfall zwei neue Elemente und gaben unsichtbaren Strahlen einen Namen.",
+    "ozet": "Marie Curie, die die seltsamen Strahlen des Urans maß, bemerkte, dass manche Erze weit wirksamer waren als erwartet. Gemeinsam mit Pierre Curie gab sie 1898 die Entdeckung von Polonium und Radium bekannt; um sie zu beweisen, verarbeiteten sie jahrelang Tonnen von Erz.",
+    "yer": "Paris, Frankreich",
+    "yilEtiketi": "18. Juli und 26. Dezember 1898",
+    "bolumler": [
+      {
+        "baslik": "Lichter in der Baracke",
+        "metin": "Diese Eingangsszene ist eine Nachstellung nach den Erinnerungen, die Marie Curie Jahre später niederschrieb. Paris, Rue Lhomond. Im Hof einer Schule steht eine alte Baracke, durch deren Glasdach der Regen sickert. Im Winter ist es drinnen eiskalt, im Sommer stickig. Tagsüber wird hier in großen Kesseln Erz gekocht, Dampf und der Geruch von Chemikalien erfüllen alles.\n\nAm Abend kehren zwei Menschen, obwohl ihre Arbeit getan ist, in die Baracke zurück. Sie machen kein Licht an. Aus den kleinen Glasgefäßen, die auf den Regalen und Tischen stehen, strahlt ein blasser, bläulicher Schimmer. Marie sollte diese Augenblicke später zu den glücklichsten Zeiten ihres Lebens zählen. Dieses Licht stammte von einem Stoff, den die Menschheit bis dahin nicht kannte."
+      },
+      {
+        "baslik": "Von Warschau nach Paris",
+        "metin": "Maria Skłodowska wurde am 7. November 1867 in Warschau geboren, das damals unter russischer Herrschaft stand. In diesem Umfeld, in dem Frauen nicht an die Universität durften, besuchte sie die „Fliegende Universität“, eine Untergrundschule, die heimlich Unterricht erteilte. Jahrelang arbeitete sie als Gouvernante und sparte Geld, zunächst um das Medizinstudium ihrer älteren Schwester zu unterstützen.\n\n1891 kam sie nach Paris und schrieb sich an der Sorbonne ein. Sie erwarb ihre Abschlüsse in Physik und Mathematik mit Erfolg. Mit dem Physiker Pierre Curie, den sie 1894 kennengelernt hatte, heiratete sie 1895; ihre erste Tochter Irène wurde 1897 geboren. Marie führte ihre Laborarbeit zugleich mit der Pflege eines kleinen Babys. Pierre hatte gemeinsam mit seinem Bruder Jacques entdeckt, dass manche Kristalle unter Druck Elektrizität erzeugen, also das Phänomen, das man „Piezoelektrizität“ nennt. Diese Entdeckung sollte wenige Jahre später in Maries Händen zu einem sehr wichtigen Messinstrument werden."
+      },
+      {
+        "baslik": "Die unsichtbaren Strahlen des Urans",
+        "metin": "1896 hatte der französische Physiker Henri Becquerel bemerkt, dass Uransalze ohne jede äußere Einwirkung von selbst unsichtbare Strahlen aussenden. Diese Strahlen schwärzten die fotografische Platte und machten die Luft in ihrer Umgebung elektrisch leitfähig. In jenen Tagen, in denen viel über die Röntgenstrahlen gesprochen wurde, fand diese Entdeckung wenig Beachtung. Marie wählte Ende 1897 genau diese Strahlen zum Thema ihrer Doktorarbeit.\n\nBecquerels Methode war grob. Marie dagegen maß mit einem Elektrometer und einer piezoelektrischen Quarzanordnung, die Pierre und Jacques entwickelt hatten, die sehr schwachen elektrischen Ströme, die die Strahlen in der Luft erzeugten, genau. Das Ergebnis war schlicht, aber tiefgreifend: Die Stärke der Strahlen hing nur von der Menge des Urans in der Substanz ab; ob die Verbindung nass oder trocken, pulvrig oder fest war, spielte keine Rolle. Diese Eigenschaft musste also nicht von chemischen Reaktionen herrühren, sondern vom Atom selbst. Kurz darauf fand sie, dass auch Thorium ähnliche Strahlen aussendet.\n\nDie eigentliche Überraschung aber lag in zwei Uranmineralen. Pechblende (Uraninit) und Chalkolith sandten weit stärkere Strahlen aus, als man nach dem Urangehalt erwartet hätte. Wenn Maries Messungen stimmten, musste im Erz ein sehr wirksames Element stecken, das noch niemand kannte. Pierre gab seine eigenen Forschungen auf und schloss sich dieser Arbeit an."
+      },
+      {
+        "baslik": "Zwei neue Elemente",
+        "metin": "Das Paar trennte die Pechblende mit chemischen Methoden Stück für Stück auf und maß, wie viel Strahlung jeder Teil aussandte. Die Wirksamkeit konzentrierte sich in bestimmten Anteilen. In ihren Notizen, die sie am 18. Juli 1898 der Französischen Akademie der Wissenschaften vorlegten, erklärten sie, sie hätten ein neues Element gefunden, das zusammen mit Wismut abgeschieden werde, und nannten es, angeregt von Maries Heimat Polen, „Polonium“. In jenen Jahren gab es auf der Landkarte keinen unabhängigen Staat namens Polen; dieser Name war ebenso ein wissenschaftlicher Name wie ein Ausdruck der Sehnsucht nach der Heimat. In den im selben Jahr veröffentlichten Arbeiten begann man auch, das Wort „radioaktiv“ zu verwenden.\n\nAm 26. Dezember 1898 folgte zusammen mit dem Chemiker Gustave Bémont eine zweite Mitteilung. In dem Anteil, der zusammen mit Barium abgeschieden wurde, steckte ein weiteres neues Element. Diesem Stoff, dessen Wirksamkeit auf das Hundertfache der des Urans und mehr anstieg, gaben sie nach dem lateinischen Wort „radius“, das „Strahl“ bedeutet, den Namen „Radium“. Der Spektroskopiker Eugène Demarçay stützte den Befund, indem er in der Probe eine bis dahin nicht gesehene Spektrallinie feststellte."
+      },
+      {
+        "baslik": "Tonnen von Erz, ein Dezigramm",
+        "metin": "Dennoch waren viele Chemiker noch nicht überzeugt. Um die Existenz eines Elements anzuerkennen, wollten sie es in reiner Form sehen und sein Atomgewicht messen. Doch Radium kam im Erz äußerst spärlich vor. Die Curies ließen aus den Bergwerken von Sankt Joachimsthal in Böhmen (heute Jáchymov in Tschechien) Tonnen von Pechblende-Abfall kommen. Marie schreibt, sie habe die in den Kesseln kochende Mischung mit einer Eisenstange umgerührt, die fast so lang war wie sie selbst.\n\n1902 gewann sie etwa ein Dezigramm, also ein Zehntel Gramm, reines Radiumchlorid und maß das Atomgewicht des Radiums. Die Skeptiker verstummten. Das Polonium dagegen konnten sie nicht in reiner Form abtrennen; dieses Element zerfiel sehr schnell.\n\nIn dieser Geschichte muss man Legende und Wirklichkeit trennen. Die Radioaktivität hat nicht Marie Curie entdeckt; das Phänomen bemerkte zuerst Becquerel. Maries Beitrag bestand darin, sie messbar zu machen, zu zeigen, dass sie eine atomare Eigenschaft ist, und die neuen Elemente aufzuspüren. Dass die Radiumröhrchen wie eine helle Lampe leuchteten, ist übertrieben; der Schimmer war nur im Dunkeln gerade sichtbar. Eine belegte Tatsache ist dagegen diese: Die Curies erfassten die Gefahr des Radiums nicht vollständig. An ihren Fingern entstanden Verbrennungen. Pierre trug, um die Wirkung des Radiums auf lebendes Gewebe zu verstehen, eine Probe absichtlich stundenlang auf seinem Arm und verfolgte und berichtete wochenlang, wie die entstandene Wunde heilte; Maries Notizbücher seien heute noch radioaktiv und würden unter besonderem Schutz aufbewahrt, heißt es."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "1903 verteidigte Marie ihre Doktorarbeit. Im selben Jahr wurde der Nobelpreis für Physik gemeinsam an Becquerel und das Ehepaar Curie verliehen. Pierre starb am 19. April 1906 in Paris, als er unter einen Pferdewagen geriet. Marie übernahm seinen Lehrstuhl an der Sorbonne und wurde damit die erste Frau, die dort als Professorin lehrte; 1911 erhielt sie diesmal allein den Nobelpreis für Chemie. 1934 starb sie an einer Blutkrankheit, die höchstwahrscheinlich auf die langjährige Strahlenbelastung zurückging.\n\nDie Curies ließen kein Patent auf das Herstellungsverfahren des Radiums erteilen; sie wollten, dass das Wissen allen offen bleibt. Der Weg, den sie öffneten, führte zu der Erkenntnis, dass das Atom nicht unteilbar ist, zur Anwendung von Strahlung in der Krebsbehandlung und schließlich ins Nuklearzeitalter. Die Frage aus Pierres Nobelvortrag ist deshalb auch heute noch aktuell."
+      }
+    ],
+    "alinti": {
+      "metin": "Man kann sogar daran denken, dass Radium in verbrecherischen Händen sehr gefährlich werden könnte; hier kann die Frage gestellt werden, ob die Menschheit Nutzen davon hat, die Geheimnisse der Natur zu kennen, ob sie bereit ist, daraus Nutzen zu ziehen, oder ob dieses Wissen ihr nicht schaden wird.",
+      "kaynak": "Pierre Curie, Nobelvortrag, Stockholm, 6. Juni 1905 (Übersetzung)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "7. November 1867",
+        "olay": "Maria Skłodowska wird in Warschau geboren."
+      },
+      {
+        "tarih": "1891",
+        "olay": "Sie kommt nach Paris und schreibt sich an der Sorbonne ein."
+      },
+      {
+        "tarih": "1896",
+        "olay": "Henri Becquerel entdeckt, dass Uran von selbst Strahlen aussendet."
+      },
+      {
+        "tarih": "18. Juli 1898",
+        "olay": "Die Curies geben die Entdeckung des Poloniums bekannt."
+      },
+      {
+        "tarih": "26. Dezember 1898",
+        "olay": "Die Curies und Gustave Bémont geben die Entdeckung des Radiums bekannt."
+      },
+      {
+        "tarih": "1902",
+        "olay": "Marie gewinnt etwa ein Dezigramm reines Radiumchlorid."
+      },
+      {
+        "tarih": "1903 und 1911",
+        "olay": "Marie Curie erhält den Nobelpreis, zuerst für Physik, dann für Chemie."
+      }
+    ],
+    "biliyorMuydun": [
+      "Marie Curie ist die erste und bis heute einzige Person, die in zwei verschiedenen Wissenschaftsgebieten den Nobelpreis gewonnen hat.",
+      "Polonium gilt als das erste Element, das seinen Namen aus politischer Botschaft von einem Land erhielt; in jenen Jahren gab es keinen unabhängigen polnischen Staat.",
+      "Auch die Tochter der Curies, Irène Joliot-Curie, erhielt 1935 gemeinsam mit ihrem Mann den Nobelpreis für Chemie."
+    ],
+    "kaynaklar": [
+      "Marie Curie, Pierre Curie (1923)",
+      "Ève Curie, Madame Curie (1937)",
+      "Susan Quinn, Marie Curie: A Life (1995)",
+      "Nobel Prize Outreach, Pierre Curies Nobelvortrag (1905), nobelprize.org"
+    ],
+    "test": [
+      {
+        "soru": "Was zeigten Marie Curies Messungen über die Stärke der Strahlen, und warum war das wichtig?",
+        "secenekler": [
+          "Die Stärke hing nur von der Menge des Urans ab; diese Eigenschaft rührte nicht von chemischen Reaktionen her, sondern vom Atom selbst",
+          "Die Stärke änderte sich danach, ob die Verbindung nass oder trocken war",
+          "Die Strahlen traten nur unter Sonnenlicht auf",
+          "Die Strahlen ließen sich nur in der Nähe eines Röntgengeräts messen"
+        ],
+        "aciklama": "Laut Text hing die Stärke der Strahlen nur von der Menge des Urans in der Substanz ab, der Zustand der Verbindung spielte keine Rolle; diese Eigenschaft musste also vom Atom selbst herrühren."
+      },
+      {
+        "soru": "Zu welchem Schluss führte Marie die Tatsache, dass Pechblende weit stärkere Strahlen aussandte, als nach ihrem Urangehalt zu erwarten war?",
+        "secenekler": [
+          "Dass das Messgerät defekt war",
+          "Dass Uran in Wirklichkeit überhaupt keine Strahlen aussendet",
+          "Dass im Erz ein noch unbekanntes, sehr wirksames Element stecken musste",
+          "Dass Pechblende aus reinem Uran besteht"
+        ],
+        "aciklama": "Laut Text musste, wenn die Messungen stimmten, im Erz ein sehr wirksames Element stecken, das noch niemand kannte; daraufhin schloss sich auch Pierre der Arbeit an."
+      },
+      {
+        "soru": "Warum gaben die Curies dem zuerst gefundenen neuen Element den Namen „Polonium“?",
+        "secenekler": [
+          "Weil das Element zuerst in Bergwerken in Polen gefunden wurde",
+          "Sie ließen sich von Maries Heimat Polen anregen; in jenen Jahren gab es keinen unabhängigen polnischen Staat",
+          "Weil der Name von dem lateinischen Wort für „Strahl“ abgeleitet ist",
+          "Weil der Chemiker, der den Befund stützte, Pole war"
+        ],
+        "aciklama": "Laut Text wurde der Name in Anlehnung an Maries Heimat Polen vergeben; da es auf der Landkarte keinen unabhängigen polnischen Staat gab, war dieser Name eine Sehnsucht nach der Heimat. Der Name, der vom lateinischen Wort für „Strahl“ stammt, ist dagegen Radium."
+      }
+    ]
+  },
+  "wright-kardesler-kitty-hawk-1903": {
+    "baslik": "Zwölf Sekunden: die Brüder Wright und Kitty Hawk",
+    "altBaslik": "Zwei Fahrradmechaniker brachten ein motorgetriebenes Flugzeug in die Luft, mit dem, was sie von Vögeln, Schachteln und falschen Tabellen gelernt hatten.",
+    "ozet": "Nach vier Jahren des Experimentierens ließen Wilbur und Orville Wright am 17. Dezember 1903 ein motorgetriebenes, bemanntes und steuerbares Flugzeug fliegen. Der erste Flug dauerte 12 Sekunden; der letzte des Tages 59 Sekunden.",
+    "yer": "Kill Devil Hills, bei Kitty Hawk, North Carolina, USA",
+    "yilEtiketi": "17. Dezember 1903",
+    "bolumler": [
+      {
+        "baslik": "Ein eisiger Morgen",
+        "metin": "Die Einzelheiten dieser Szene beruhen auf den Tagebüchern der Brüder und auf Zeugen. 17. Dezember 1903, an der Küste von North Carolina, auf den Kill Devil Hills, einige Kilometer südlich des Dorfes Kitty Hawk. Die Pfützen vom nächtlichen Regen sind gefroren. Von Norden weht ein heftiger Wind; laut den Aufzeichnungen beträgt seine Geschwindigkeit 20 bis 27 Meilen pro Stunde, also etwa 32 bis 43 Kilometer. Im Sand ist eine etwa 18 Meter lange hölzerne Schiene verlegt. Am Anfang der Schiene steht eine seltsame Maschine mit zwei stoffbespannten Tragflächen und einem lauten Motor.\n\nEinige Männer von der nahen Rettungsstation reiben sich vor Kälte die Hände. Einer von ihnen, John T. Daniels, soll den Auslöser der Kamera drücken, die Orville zuvor aufgebaut und eingestellt hat; angeblich hatte er noch nie fotografiert. Um 10:35 Uhr legt sich Orville Wright bäuchlings auf die untere Tragfläche. Sein älterer Bruder Wilbur läuft, das Ende der Tragfläche haltend, neben ihm her. Die Maschine löst sich von der Schiene und hebt ab."
+      },
+      {
+        "baslik": "Der Fahrradladen in Dayton",
+        "metin": "Wilbur wurde 1867 geboren, Orville 1871. Ihr Vater Milton Wright war Bischof einer Kirche. Nach Orvilles späterer Erzählung war ein kleiner Spielzeughubschrauber, den der Vater ihnen als Kinder mitbrachte und der sich mit einem Gummiband drehte, der erste Funke ihrer Flugbegeisterung. Keiner der beiden schloss ein Studium ab. In Dayton in Ohio eröffneten sie zunächst eine Druckerei, Anfang der 1890er-Jahre dann einen Laden, der Fahrräder verkaufte und reparierte und später eigene Fahrräder herstellte. Diese Arbeit brachte ihnen sowohl handwerkliches Können als auch das Geld ein, um ihre Experimente zu finanzieren.\n\n1896 kam der deutsche Gleitflugpionier Otto Lilienthal bei einem Flugunfall ums Leben. Die Nachricht beeindruckte die Brüder tief. Am 30. Mai 1899 schrieb Wilbur einen Brief an die Smithsonian Institution und bat darum, ihm alles zuzusenden, was über das Fliegen veröffentlicht worden war. Beim Lesen fiel ihnen etwas auf: Über Tragflächen- und Motorprobleme war viel gearbeitet worden, doch die Frage, eine Maschine in der Luft im Gleichgewicht zu halten, also das Steuerungsproblem, war ungelöst."
+      },
+      {
+        "baslik": "Die Flügel verwinden",
+        "metin": "Die Brüder beobachteten Vögel und dachten, diese hielten ihr Gleichgewicht, indem sie den Winkel ihrer Flügelspitzen veränderten. Der Überlieferung nach sah Wilbur die Lösung, als er im Laden eine leere Pappschachtel in den Händen drehte und an den Enden verwindend: Wenn man die beiden Enden der Tragflächen in entgegengesetzte Richtungen verwindet, erzeugt eine Seite mehr, die andere weniger Auftrieb, und die Maschine lässt sich in die gewünschte Richtung neigen. Diese Methode nannte man „Flügelverwindung“ (wing warping).\n\nDie Idee erprobten sie zuerst an einem Drachen. Danach suchten sie ein Versuchsgelände. Anhand der Winddaten des US-Wetterbüros wählten sie Kitty Hawk, das beständigen Wind hat, weichen Sandboden bietet und von neugierigen Blicken weit entfernt liegt. Den ersten Gleiter, den sie 1900 mitbrachten, ließen sie eher wie einen Drachen an einer Leine fliegen. Er erzeugte weit weniger Auftrieb, als sie berechnet hatten."
+      },
+      {
+        "baslik": "Falsche Tabellen und der Windkanal",
+        "metin": "1901 kehrten sie mit einem größeren Gleiter zurück, doch das Ergebnis war wieder eine Enttäuschung. Wilbur sollte 1908 in einer Rede in Frankreich einräumen, er habe 1901 zu seinem Bruder gesagt, der Mensch werde in fünfzig Jahren nicht fliegen.\n\nDiese Niederlage führte zu ihrer wichtigsten Erfindung. Bei ihren Berechnungen hatten sie sich auf die Auftriebstabellen verlassen, die frühere Forscher veröffentlicht hatten. Sie schöpften den Verdacht, dass diese Tabellen fehlerhaft sein könnten. Im Herbst 1901 bauten sie im Laden einen etwa zwei Meter langen Holztunnel, durch den ein Ventilator Luft blies, und erprobten mit kleinen, selbst gefertigten Metallplättchen etwa 200 verschiedene Flügelformen. Heraus kamen ihre eigenen Daten.\n\nDer 1902 mit diesen Daten entworfene Gleiter erfüllte die Erwartungen. Die Brüder machten Hunderte von Gleitflügen und fügten hinten ein bewegliches senkrechtes Ruder hinzu. So schufen sie ein System, in dem das Flugzeug in drei Achsen steuerbar war, also bei den Bewegungen nach oben und unten, beim Neigen nach rechts und links und beim Drehen nach rechts und links. Das ist bis heute die grundlegende Steuerungslogik der Flugzeuge."
+      },
+      {
+        "baslik": "Motor, Propeller und ein Münzwurf",
+        "metin": "Als Nächstes kam der Motor. Da sie keinen fertigen Motor von passendem Gewicht fanden, baute der im Laden arbeitende Mechaniker Charlie Taylor in wenigen Wochen einen Motor mit etwa 12 PS von Grund auf. Für Propeller gab es kein fertiges Wissen; die Brüder dachten sich den Propeller als rotierenden Flügel und berechneten ihn selbst.\n\nIn jenen Monaten war ein anderer der Favorit im Rennen. Samuel Langley, der Leiter der Smithsonian Institution, versuchte am 7. Oktober und am 8. Dezember 1903, sein mit Unterstützung des US-Heeres gebautes motorgetriebenes „Aerodrome“ von einem Boot auf dem Potomac zu starten. Die Maschine stürzte beide Male ins Wasser. Das Geld, das die Wrights ausgaben, war dagegen sehr gering.\n\nAm 14. Dezember 1903 entschieden sie per Münzwurf, wer fliegen würde. Wilbur gewann, doch die Maschine stellte sich gleich nach dem Start steil und schlug in den Sand; bei dem Versuch blieb sie etwa dreieinhalb Sekunden in der Luft. Die Reparatur und das Warten auf passenden Wind dauerten drei Tage.\n\nBeim ersten Flug am 17. Dezember blieb Orville 12 Sekunden in der Luft und legte etwa 36 Meter zurück. Die Brüder machten abwechselnd drei weitere Flüge. Beim letzten Flug des Tages flog Wilbur in 59 Sekunden etwa 260 Meter. Kurz darauf warf ein heftiger Windstoß die am Boden stehende Maschine um und beschädigte sie so stark, dass sie nie wieder fliegen konnte. Orville schickte noch am selben Tag ein Telegramm an seinen Vater. Durch einen Fehler des Telegrafisten wurde die Dauer des längsten Fluges mit 57 statt 59 Sekunden übermittelt."
+      },
+      {
+        "baslik": "Legende, Streit und Vermächtnis",
+        "metin": "Ein Teil der ersten Zeitungsberichte nach dem Ereignis war voller falscher Einzelheiten, die meisten Zeitungen nahmen die Sache nicht ernst. Die Wrights stellten das Flugzeug der Öffentlichkeit 1908 mit Schauflügen in Frankreich und in den USA vor. Diese Verzögerung bereitete den Boden für den Streit darüber, wer als Erster geflogen sei. In Brasilien sehen viele Alberto Santos-Dumont, der 1906 in Paris aus eigener Kraft abhob, als Pionier, weil die Wrights Schiene und Gegenwind genutzt hatten. Die Behauptungen, Gustav Weißkopf (Gustave Whitehead) sei 1901 geflogen, werden von verlässlichen Dokumenten nicht gestützt. Auch die Smithsonian Institution vertrat lange die Ansicht, die Maschine ihres früheren Leiters Samuel Langley, die 1903 zweimal gescheitert war, sei flugfähig gewesen. Deshalb schickte Orville das Flugzeug 1928 an das Science Museum in London; es kehrte 1948 in die USA zurück, nachdem die Smithsonian 1942 ihre Ansicht korrigiert hatte.\n\nDer Flyer von 1903, der heute im Nationalen Luft- und Raumfahrtmuseum (National Air and Space Museum) in Washington ausgestellt ist, ist auch wie eine Zusammenfassung dessen, wie eine Erfindung gemacht wird: sorgfältige Beobachtung, den Irrtum zuzugeben und den Mut zu haben, selbst zu messen. Sechsundsechzig Jahre nach dem ersten Flug nahm Neil Armstrong auf dem Weg zum Mond kleine Stücke vom Flügelstoff und vom Holz des Propellers dieses Flugzeugs mit."
+      }
+    ],
+    "alinti": {
+      "metin": "Erfolg, vier Flüge am Donnerstagmorgen, alle gegen einen Wind von einundzwanzig Meilen, nur mit Motorkraft vom ebenen Boden gestartet, Durchschnittsgeschwindigkeit durch die Luft einunddreißig Meilen, längster Flug 57 Sekunden. Presse benachrichtigen. Weihnachten sind wir zu Hause.",
+      "kaynak": "Telegramm Orville Wrights an seinen Vater Milton Wright, 17. Dezember 1903 (Übersetzung; wegen Übermittlungsfehlern erscheinen im Telegramm die 59 Sekunden als 57, und die Unterschrift lautet „Orevelle“)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "30. Mai 1899",
+        "olay": "Wilbur bittet die Smithsonian Institution um Veröffentlichungen über das Fliegen."
+      },
+      {
+        "tarih": "1900",
+        "olay": "Der erste Gleiter wird in Kitty Hawk erprobt."
+      },
+      {
+        "tarih": "Herbst 1901",
+        "olay": "Die Brüder erproben im Windkanal etwa 200 Flügelformen."
+      },
+      {
+        "tarih": "1902",
+        "olay": "Der in drei Achsen steuerbare Gleiter fliegt erfolgreich."
+      },
+      {
+        "tarih": "14. Dezember 1903",
+        "olay": "Wilburs erster Versuch mit Motor endet mit einem kurzen Hüpfer."
+      },
+      {
+        "tarih": "17. Dezember 1903",
+        "olay": "Vier motorgetriebene Flüge; der erste dauert 12, der letzte 59 Sekunden."
+      },
+      {
+        "tarih": "1908",
+        "olay": "Die Wrights führen in Frankreich und den USA öffentliche Schauflüge durch."
+      }
+    ],
+    "biliyorMuydun": [
+      "Die Strecke des ersten Fluges am 17. Dezember 1903 ist kürzer als die Spannweite heutiger großer Passagierflugzeuge.",
+      "Das berühmte Foto des ersten Fluges machte der Mann von der Rettungsstation, John T. Daniels, der den Auslöser der von Orville vorab aufgebauten Kamera drückte; angeblich hatte Daniels noch nie fotografiert.",
+      "Neil Armstrong nahm 1969 auf dem Weg zum Mond kleine Stücke vom Flügelstoff und vom Propeller des Flyers von 1903 mit."
+    ],
+    "kaynaklar": [
+      "David McCullough, The Wright Brothers (2015)",
+      "Tom D. Crouch, The Bishop's Boys: A Life of Wilbur and Orville Wright (1989)",
+      "Fred C. Kelly (Hrsg.), Miracle at Kitty Hawk: The Letters of Wilbur and Orville Wright (1951)",
+      "U.S. National Park Service, Wright Brothers National Memorial, „The First Flight“"
+    ],
+    "test": [
+      {
+        "soru": "Warum wählten die Brüder Wright Kitty Hawk als Versuchsgelände?",
+        "secenekler": [
+          "Weil es die ihrem Laden in Dayton nächstgelegene Küste war",
+          "Weil die Smithsonian Institution es für sie reserviert hatte",
+          "Weil auch Langley dort seine Versuche machte",
+          "Weil es ein Ort mit beständigem Wind, weichem Sandboden und fern von neugierigen Blicken war"
+        ],
+        "aciklama": "Laut Text wählten die Brüder anhand der Winddaten des Wetterbüros Kitty Hawk, das beständigen Wind hat, weichen Sandboden bietet und von neugierigen Blicken weit entfernt liegt."
+      },
+      {
+        "soru": "Warum bauten die Brüder nach der Enttäuschung von 1901 ihren eigenen Windkanal?",
+        "secenekler": [
+          "Weil sie einen geschlossenen Raum brauchten, um ihre Motoren zu erproben",
+          "Weil sie den Verdacht schöpften, dass die Auftriebstabellen früherer Forscher, auf die sie sich verlassen hatten, fehlerhaft sein könnten",
+          "Weil der Wind in Kitty Hawk völlig ausgeblieben war",
+          "Weil ihnen die Benutzung von Langleys Kanal nicht erlaubt wurde"
+        ],
+        "aciklama": "Laut Text hatten sie sich bei ihren Berechnungen auf die Auftriebstabellen früherer Forscher verlassen; sie schöpften den Verdacht, dass diese fehlerhaft sein könnten, erprobten im Kanal etwa 200 Flügelformen und gewannen ihre eigenen Daten."
+      },
+      {
+        "soru": "Was ermöglichte die „Flügelverwindung“?",
+        "secenekler": [
+          "Dass der Motor weniger Treibstoff verbrauchte",
+          "Dass das Flugzeug schneller von der Schiene abhob",
+          "Wenn die Flügelenden in entgegengesetzte Richtungen verwunden wurden, erzeugte eine Seite mehr Auftrieb, und die Maschine ließ sich in die gewünschte Richtung neigen",
+          "Dass die Flügel im Wind nicht brachen"
+        ],
+        "aciklama": "Laut Text erzeugt eine Seite mehr, die andere weniger Auftrieb, wenn man die beiden Enden der Tragflächen in entgegengesetzte Richtungen verwindet, und die Maschine lässt sich in die gewünschte Richtung neigen; das war die Lösung des Steuerungsproblems."
+      }
+    ]
+  }
+}
