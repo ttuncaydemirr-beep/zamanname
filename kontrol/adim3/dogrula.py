@@ -72,9 +72,9 @@ with sync_playwright() as p:
     pg.click("#rnd"); pg.wait_for_function("location.pathname.startsWith('/h/')")
     pg.wait_for_selector("#reader h1")
     kayit("Rastgele hikâye", "/h/" in pg.url, pg.url.replace(B, ""))
-    # Atatürk düğmesi
-    pg.click("#go-ata"); pg.wait_for_timeout(800)
-    kayit("Atatürk düğmesi ana sayfaya dönüp bölüme kaydırıyor", pg.url.rstrip("/") == B and pg.evaluate("document.getElementById('ataturk').getBoundingClientRect().top<200"), pg.url.replace(B, ""))
+    # Bölümler menüsü (eski Atatürk düğmesinin yerine): hikâye sayfasından Atatürk seçilince ana sayfa Atatürk filtresiyle açılır
+    pg.click("#secBtn"); pg.click('#secMenu a[data-k="ataturk"]'); pg.wait_for_timeout(800)
+    kayit("Bölümler menüsü: Atatürk seçilince ana sayfaya dönüp filtreyi uyguluyor", pg.url.rstrip("/") == B and pg.evaluate("document.getElementById('ataturk').getBoundingClientRect().top<200&&document.querySelector('#chips [aria-pressed=\"true\"]').dataset.k==='ataturk'"), pg.url.replace(B, ""))
     ctx.close()
 
     # ---------- 3) Hikâye: test, ilgili hikâyeler, dil değiştirme, klavye ----------
@@ -89,8 +89,8 @@ with sync_playwright() as p:
     kayit("Okundu işareti (test bitince)", NORMAL in pg.evaluate("localStorage.getItem('zi-okunan')||''"))
     pg.click("#fsUp"); fs = pg.evaluate("getComputedStyle(document.querySelector('#reader article')).getPropertyValue('--rs')")
     kayit("Yazı boyutu düğmesi", fs.strip() == "1.1", f"--rs={fs}")
-    rel = pg.locator(".rel").count(); hedef = pg.locator(".rel").first.get_attribute("href")
-    pg.locator(".rel").first.click(); pg.wait_for_function(f"location.pathname=='{hedef}'"); pg.wait_for_timeout(500)
+    rel = pg.locator(".rel").count(); hedef = pg.locator(".rel:visible").first.get_attribute("href")
+    pg.locator(".rel:visible").first.click(); pg.wait_for_function(f"location.pathname=='{hedef}'"); pg.wait_for_timeout(500)
     kayit("İlgili hikâyeler + sayfa içi geçiş (pushState, yeniden yükleme yok)", rel == 3 and pg.evaluate("window.__ayniSayfa===1") and pg.locator("#reader h1").is_visible(),
           f"{rel} öneri → {hedef}")
     pg.go_back(); pg.wait_for_function(f"location.pathname=='/h/{NORMAL}/'"); pg.wait_for_timeout(500)

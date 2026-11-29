@@ -1,0 +1,98 @@
+GEÇTİ  taşma/konsol light  360 /
+GEÇTİ  taşma/konsol light  360 /ar/
+GEÇTİ  taşma/konsol light  360 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol light  360 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol light  390 /
+GEÇTİ  taşma/konsol light  390 /ar/
+GEÇTİ  taşma/konsol light  390 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol light  390 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol light  412 /
+GEÇTİ  taşma/konsol light  412 /ar/
+GEÇTİ  taşma/konsol light  412 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol light  412 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol light 1440 /
+GEÇTİ  taşma/konsol light 1440 /ar/
+GEÇTİ  taşma/konsol light 1440 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol light 1440 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol dark   360 /
+GEÇTİ  taşma/konsol dark   360 /ar/
+GEÇTİ  taşma/konsol dark   360 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol dark   360 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol dark   390 /
+GEÇTİ  taşma/konsol dark   390 /ar/
+GEÇTİ  taşma/konsol dark   390 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol dark   390 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol dark   412 /
+GEÇTİ  taşma/konsol dark   412 /ar/
+GEÇTİ  taşma/konsol dark   412 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol dark   412 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  taşma/konsol dark  1440 /
+GEÇTİ  taşma/konsol dark  1440 /ar/
+GEÇTİ  taşma/konsol dark  1440 /h/gutenberg-matbaa-1455/
+GEÇTİ  taşma/konsol dark  1440 /ar/h/istanbulun-fethi-1453/
+GEÇTİ  menü açılıyor 390 tr  (12 seçenek: hepsi, savaslar, savaslar/dunya-savaslari, ataturk, liderler, buluslar, antik, gizemler, kesifler, gundelik, felaketler, spor)
+GEÇTİ  menü filtre uyguluyor 390 tr  ({'kapali': True, 'chip': 'liderler', 'flat': True, 'kart': 10, 'ctlTop': 0})
+GEÇTİ  menü açılıyor 1440 tr  (12 seçenek: hepsi, savaslar, savaslar/dunya-savaslari, ataturk, liderler, buluslar, antik, gizemler, kesifler, gundelik, felaketler, spor)
+GEÇTİ  menü filtre uyguluyor 1440 tr  ({'kapali': True, 'chip': 'liderler', 'flat': True, 'kart': 10, 'ctlTop': 0})
+GEÇTİ  menü açılıyor 390 ar  (12 seçenek: hepsi, savaslar, savaslar/dunya-savaslari, ataturk, liderler, buluslar, antik, gizemler, kesifler, gundelik, felaketler, spor)
+GEÇTİ  menü filtre uyguluyor 390 ar  ({'kapali': True, 'chip': 'liderler', 'flat': True, 'kart': 10, 'ctlTop': 0})
+GEÇTİ  menü hikâye sayfasından filtre /h/gutenberg-matbaa-1455/  ({'path': '/', 'reader': True, 'home': True, 'chip': 'savaslar/dunya-savaslari', 'kart': 6})
+GEÇTİ  menü hikâye sayfasından filtre /ar/h/istanbulun-fethi-1453/  ({'path': '/ar/', 'reader': True, 'home': True, 'chip': 'savaslar/dunya-savaslari', 'kart': 6})
+GEÇTİ  menü klavye (↓, End, Esc, görünür odak; Esc hikâyeden çıkarmaz)  (hepsi→savaslar→spor, outline=solid 2px, {'kapali': True, 'odak': 'secBtn', 'reader': True})
+GEÇTİ  menü klavye Enter ile açılır ve seçer  (seçilen: savaslar)
+GEÇTİ  menü dokunmayla açılır/kapanır (dışarı dokunma, düğmeye ikinci dokunma)
+GEÇTİ  arama hikâye sayfasından 390 /h/gutenberg-matbaa-1455/ 'Mainz'  ({'path': '/', 'odak': 'q', 'acik': True, 'gorunur': True} → {'baslik': '“Mainz” için 1 hikâye', 'kart': 1})
+GEÇTİ  arama hikâye sayfasından 1440 /h/gutenberg-matbaa-1455/ 'Mainz'  ({'path': '/', 'odak': 'q', 'acik': True, 'gorunur': True} → {'baslik': '“Mainz” için 1 hikâye', 'kart': 1})
+GEÇTİ  arama hikâye sayfasından 390 /ar/h/istanbulun-fethi-1453/ '1453'  ({'path': '/ar/', 'odak': 'q', 'acik': True, 'gorunur': True} → {'baslik': '4 حكاية عن «1453»', 'kart': 4})
+GEÇTİ  arama hikâye sayfasından 1440 /ar/h/istanbulun-fethi-1453/ '1453'  ({'path': '/ar/', 'odak': 'q', 'acik': True, 'gorunur': True} → {'baslik': '4 حكاية عن «1453»', 'kart': 4})
+GEÇTİ  tam metin arama (gövdedeki kelime 'avlunun')  (['/h/gutenberg-matbaa-1455/'])
+GEÇTİ  arama kapat düğmesi bölüm düğmelerini geri getirir
+GEÇTİ  'Önce bunu oku' doğru hikâye (tr)  ({'href': '/h/kore-turk-tugayi-kunuri-1950/', 'lab': 'Önce bunu oku · 30 Kasım yıl dönümü', 'top': 309, 'btn': 'Hikâyeyi oku · 4 dk'} | en yakın yıl dönümü 1 gün sonra)
+GEÇTİ  'Önce bunu oku' tıklayınca hikâye açılıyor (tr)
+GEÇTİ  'Önce bunu oku' doğru hikâye (ar)  ({'href': '/ar/h/kore-turk-tugayi-kunuri-1950/', 'lab': 'ابدأ بهذه القصة · ذكرى 30 نوفمبر', 'top': 400, 'btn': 'اقرأ القصة · 5 د'} | en yakın yıl dönümü 1 gün sonra)
+GEÇTİ  'Önce bunu oku' tıklayınca hikâye açılıyor (ar)
+GEÇTİ  'Önce bunu oku' doğru hikâye (en)  ({'href': '/en/h/kore-turk-tugayi-kunuri-1950/', 'lab': 'Start here · Anniversary on 30 November', 'top': 354, 'btn': 'Read the story · 6 min'} | en yakın yıl dönümü 1 gün sonra)
+GEÇTİ  'Önce bunu oku' tıklayınca hikâye açılıyor (en)
+GEÇTİ  yıl dönümü yokken editör seçimi (tr)  ({'href': '/h/everest-hillary-tenzing-1953/', 'lab': 'Önce bunu oku · Editörün seçimi'})
+GEÇTİ  yıl dönümü yokken editör seçimi (ar)  ({'href': '/ar/h/kanuni-sultan-suleyman-adalet-1520/', 'lab': 'ابدأ بهذه القصة · اختيار المحرر'})
+GEÇTİ  yeni ziyaretçide okuma yolculuğu kartı yok  (0)
+GEÇTİ  yarım hikâye: 'Kaldığın yerden devam et' en üstte, 'Önce bunu oku' hemen altında; okunan varsa yolculuk kartı  ({'sira': ['band resume', 'pick-wrap', 'band'], 'ilk': "Kaldığın yerden devam etKartal Kondu: İnsanlığın Ay'daki İlk", 'top': 309})
+GEÇTİ  'Sıradaki hikâye' kartı 390 tr  ({'gorunur': True, 'href': '/h/takiyuddin-istanbul-rasathanesi-1577/', 'prev': 'quiz', 'next': 'related', 'yakin': False, 'tekrar': False})
+GEÇTİ  'Sıradaki hikâye' tıklayınca açılıyor 390 tr
+GEÇTİ  'Sıradaki hikâye' kartı 1440 tr  ({'gorunur': True, 'href': '/h/takiyuddin-istanbul-rasathanesi-1577/', 'prev': 'quiz', 'next': 'related', 'yakin': False, 'tekrar': False})
+GEÇTİ  'Sıradaki hikâye' tıklayınca açılıyor 1440 tr
+GEÇTİ  'Sıradaki hikâye' kartı 390 ar  ({'gorunur': True, 'href': '/ar/h/preveze-deniz-savasi-1538/', 'prev': 'quiz', 'next': 'related', 'yakin': False, 'tekrar': False})
+GEÇTİ  'Sıradaki hikâye' tıklayınca açılıyor 390 ar
+GEÇTİ  'Sıradaki hikâye' kartı 1440 ar  ({'gorunur': True, 'href': '/ar/h/preveze-deniz-savasi-1538/', 'prev': 'quiz', 'next': 'related', 'yakin': False, 'tekrar': False})
+GEÇTİ  'Sıradaki hikâye' tıklayınca açılıyor 1440 ar
+GEÇTİ  'Sıradaki hikâye' kartı 390 tr-ata  ({'gorunur': True, 'href': '/h/cumhuriyetin-ilani-1923/', 'prev': 'quiz', 'next': 'related', 'yakin': False, 'tekrar': False})
+GEÇTİ  'Sıradaki hikâye' tıklayınca açılıyor 390 tr-ata
+GEÇTİ  'Sıradaki hikâye' kartı 1440 tr-ata  ({'gorunur': True, 'href': '/h/cumhuriyetin-ilani-1923/', 'prev': 'quiz', 'next': 'related', 'yakin': False, 'tekrar': False})
+GEÇTİ  'Sıradaki hikâye' tıklayınca açılıyor 1440 tr-ata
+GEÇTİ  raflar kayıyor /  ({'raf': 11, 'kayar': True, 'snap': 'x mandatory', 'ox': 'auto', 's0': 0, 's1': 281, 'heads': 11, 'sira': ['Savaşlar', 'ataturk', 'Liderler']})
+GEÇTİ  raflar klavyeyle geziliyor /  ({'i': 1, 'sl': 281})
+GEÇTİ  raf 'Tümü →' bölüm filtresini açar (ızgara) /  ({'chip': 'liderler', 'flat': True, 'grid': 'grid'})
+GEÇTİ  raflar kayıyor /ar/  ({'raf': 11, 'kayar': True, 'snap': 'x mandatory', 'ox': 'auto', 's0': 0, 's1': -281, 'heads': 11, 'sira': ['الحروب', 'ataturk', 'القادة']})
+GEÇTİ  raflar klavyeyle geziliyor /ar/  ({'i': 1, 'sl': -280})
+GEÇTİ  raf 'Tümü →' bölüm filtresini açar (ızgara) /ar/  ({'chip': 'liderler', 'flat': True, 'grid': 'grid'})
+GEÇTİ  masaüstünde ızgara korunuyor
+GEÇTİ  reklam ana sayfa 390  (görünen reklam alanı: 0)
+GEÇTİ  reklam ana sayfa 1440  (görünen reklam alanı: 0)
+GEÇTİ  reklam Atatürk hikâyesi 390  (görünen reklam alanı: 0)
+GEÇTİ  reklam Atatürk hikâyesi 1440  (görünen reklam alanı: 0)
+GEÇTİ  reklam Atatürk hikâyesi 2 390  (görünen reklam alanı: 0)
+GEÇTİ  reklam Atatürk hikâyesi 2 1440  (görünen reklam alanı: 0)
+GEÇTİ  reklam normal hikâye 390  (görünen reklam alanı: 1)
+GEÇTİ  reklam normal hikâye 1440  (görünen reklam alanı: 2)
+GEÇTİ  reklam Arapça ana sayfa 390  (görünen reklam alanı: 0)
+GEÇTİ  reklam Arapça ana sayfa 1440  (görünen reklam alanı: 0)
+GEÇTİ  reklam: hikâyeden menüyle ana sayfaya geçince reklam alanı yok
+GEÇTİ  telefon sayfa yüksekliği < 8000 px (360)  (yükseklik 5993 px, yapışkan çubuk 59 px)
+GEÇTİ  telefon sayfa yüksekliği < 8000 px (390)  (yükseklik 6047 px, yapışkan çubuk 59 px)
+GEÇTİ  telefon sayfa yüksekliği < 8000 px (412)  (yükseklik 6054 px, yapışkan çubuk 59 px)
+GEÇTİ  JS'siz HTML'de tam metin /h/gutenberg-matbaa-1455/  (Bu açılış sahnesi kurgudur. 14…)
+GEÇTİ  JS'siz HTML'de tam metin /h/gutenberg-matbaa-1455/  ( ekonomik koşullara uzanan ayr…)
+GEÇTİ  JS'siz HTML'de tam metin /ar/h/istanbulun-fethi-1453/  (أبريل 1453. الريح الهابّة من ب…)
+GEÇTİ  ana sayfa HTML'inde raflar ve kısa alt yazı önceden üretilmiş
+
+Toplam 96 kontrol, 0 kaldı.

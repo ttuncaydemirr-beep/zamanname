@@ -1,0 +1,98 @@
+{
+ "tr-light-360": {
+  "yukseklik": 5993,
+  "genislik": 360,
+  "ekran": 360,
+  "yapiskan": 59
+ },
+ "tr-light-390": {
+  "yukseklik": 6047,
+  "genislik": 390,
+  "ekran": 390,
+  "yapiskan": 59
+ },
+ "tr-light-412": {
+  "yukseklik": 6054,
+  "genislik": 412,
+  "ekran": 412,
+  "yapiskan": 59
+ },
+ "tr-light-1440": {
+  "yukseklik": 25911,
+  "genislik": 1440,
+  "ekran": 1440,
+  "yapiskan": 76
+ },
+ "ar-light-360": {
+  "yukseklik": 5936,
+  "genislik": 360,
+  "ekran": 360,
+  "yapiskan": 63
+ },
+ "ar-light-390": {
+  "yukseklik": 5974,
+  "genislik": 390,
+  "ekran": 390,
+  "yapiskan": 63
+ },
+ "ar-light-412": {
+  "yukseklik": 6058,
+  "genislik": 412,
+  "ekran": 412,
+  "yapiskan": 63
+ },
+ "ar-light-1440": {
+  "yukseklik": 26557,
+  "genislik": 1440,
+  "ekran": 1440,
+  "yapiskan": 80
+ },
+ "tr-dark-360": {
+  "yukseklik": 5993,
+  "genislik": 360,
+  "ekran": 360,
+  "yapiskan": 59
+ },
+ "tr-dark-390": {
+  "yukseklik": 6047,
+  "genislik": 390,
+  "ekran": 390,
+  "yapiskan": 59
+ },
+ "tr-dark-412": {
+  "yukseklik": 6054,
+  "genislik": 412,
+  "ekran": 412,
+  "yapiskan": 59
+ },
+ "tr-dark-1440": {
+  "yukseklik": 25911,
+  "genislik": 1440,
+  "ekran": 1440,
+  "yapiskan": 76
+ },
+ "ar-dark-360": {
+  "yukseklik": 5936,
+  "genislik": 360,
+  "ekran": 360,
+  "yapiskan": 63
+ },
+ "ar-dark-390": {
+  "yukseklik": 5974,
+  "genislik": 390,
+  "ekran": 390,
+  "yapiskan": 63
+ },
+ "ar-dark-412": {
+  "yukseklik": 6058,
+  "genislik": 412,
+  "ekran": 412,
+  "yapiskan": 63
+ },
+ "ar-dark-1440": {
+  "yukseklik": 26557,
+  "genislik": 1440,
+  "ekran": 1440,
+  "yapiskan": 80
+ }
+}

@@ -270,7 +270,11 @@ def kabuk(shell, C, l, ev):
     s = tek(s, '<select id="lang" aria-label="Dil"></select>', f'<select id="lang" aria-label="{esc(t("langAria"))}">{secenek}</select>')
     ana = "/" if l == "tr" else f"/{l}/"
     s = tek(s, '<a class="brand" href="#">', f'<a class="brand" href="{ana}">')
-    s = tek(s, 'href="#ataturk" id="go-ata"', f'href="{ana}#ataturk" id="go-ata"')
+    s = tek(s, 'id="srch" type="button" aria-label="Ara" title="Ara"', f'id="srch" type="button" aria-label="{esc(t("searchOpen"))}" title="{esc(t("searchOpen"))}"')
+    s = tek(s, 'id="qbtn" type="button" aria-label="Ara"', f'id="qbtn" type="button" aria-label="{esc(t("searchOpen"))}"')
+    s = tek(s, 'id="qclose" type="button" aria-label="Aramayı kapat"', f'id="qclose" type="button" aria-label="{esc(t("searchClose"))}"')
+    s = tek(s, 'id="secMenu" role="menu" aria-label="Bölümler"', f'id="secMenu" role="menu" aria-label="{esc(t("sections"))}"')
+    s = tek(s, '<span class="lcode" id="lcode" aria-hidden="true">TR</span>', f'<span class="lcode" id="lcode" aria-hidden="true">{l.upper()}</span>')
     for i, (eski) in enumerate(YASAL["tr"]):
         s = tek(s, f'data-legal="{i}" href="{eski}"', f'data-legal="{i}" href="{YASAL[l][i]}"')
     for k, v in ev.items():
@@ -426,6 +430,7 @@ def main():
                 else:
                     s = tek(s, kal, kal.replace("></div>", f' data-ssr="{hp[k]["h"]}">{hp[k]["html"]}</div>'))
             s = tek(s, '<div id="shelves"></div>', f'<div id="shelves">{hp["shelves"]["html"]}</div>')
+            s = tek(s, '<p class="hero-short" id="heroShort"></p>', f'<p class="hero-short" id="heroShort">{esc(hp["heroShort"])}</p>')
             if hp["trnote"]:
                 s = tek(s, '<p class="trnote" id="trnote" hidden></p>', f'<p class="trnote" id="trnote">{esc(hp["trnote"])}</p>')
             return s
