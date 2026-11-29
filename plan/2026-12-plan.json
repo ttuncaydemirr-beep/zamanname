@@ -1,0 +1,346 @@
+[
+ {
+  "tarih": "2026-11-30",
+  "tur": "bugun",
+  "id": "kore-turk-tugayi-kunuri-1950",
+  "yil": "1950",
+  "yas": 76
+ },
+ {
+  "tarih": "2026-12-01",
+  "tur": "soru",
+  "id": "hezarfen-ahmed-celebi-ucus-1632",
+  "yil": "1632",
+  "q": {
+   "soru": "“Hezarfen” lakabı ne anlama gelir?",
+   "secenekler": [
+    "Kartal kanatlı",
+    "Rüzgârı yenen",
+    "Gökyüzünün ustası",
+    "Bin fen, yani bin bilim ve sanat bilen"
+   ],
+   "dogru": 3,
+   "aciklama": "Metne göre “Hezarfen” Farsçada “bin fenli”, yani bin bilim ve sanatı bilen demektir."
+  }
+ },
+ {
+  "tarih": "2026-12-02",
+  "tur": "dyk",
+  "id": "istanbulun-ilk-kahvehaneleri-1555",
+  "yil": "1555",
+  "bilgi": "Kahvehanelerde kitap okunup şiir tartışıldığı için onlara “mekteb-i irfan” yani kültür okulu denildi."
+ },
+ {
+  "tarih": "2026-12-03",
+  "tur": "soru",
+  "id": "evliya-celebi-seyahatname-1640",
+  "yil": "1640",
+  "q": {
+   "soru": "Evliya Çelebi 1640'ta İstanbul dışındaki ilk düzenli yolculuğunu hangi şehre yaptı?",
+   "secenekler": [
+    "Trabzon",
+    "Viyana",
+    "Bursa",
+    "Tebriz"
+   ],
+   "dogru": 2,
+   "aciklama": "Metne ve kronolojiye göre 1640'ta İstanbul dışındaki ilk düzenli yolculuğunu Bursa'ya yaptı. Trabzon, Tebriz ve Viyana yolculukları daha sonra geldi."
+  }
+ },
+ {
+  "tarih": "2026-12-04",
+  "tur": "dyk",
+  "id": "kanuni-sultan-suleyman-adalet-1520",
+  "yil": "1520",
+  "bilgi": "Kanuni, Osmanlı tarihinde en uzun süre tahtta kalan padişahtır."
+ },
+ {
+  "tarih": "2026-12-05",
+  "tur": "bugun",
+  "id": "mary-celeste-1872",
+  "yil": "1872",
+  "yas": 154
+ },
+ {
+  "tarih": "2026-12-06",
+  "tur": "dyk",
+  "id": "apollo-11-aya-inis-1969",
+  "yil": "1969",
+  "bilgi": "Armstrong, sonradan cümleyi 'bir insan için' (for a man) diye söylemeyi amaçladığını, ancak kayıtta 'bir' sözcüğünün duyulmadığını belirtti; tartışma bugün de sürüyor."
+ },
+ {
+  "tarih": "2026-12-07",
+  "tur": "soru",
+  "id": "hititler-kades-antlasmasi-mo-1259",
+  "yil": "MÖ 1259",
+  "q": {
+   "soru": "Antlaşmanın Hattuşa'da bulunan Hitit versiyonu hangi dille yazılmıştı?",
+   "secenekler": [
+    "Akatça",
+    "Hititçe",
+    "Mısır hiyeroglifi",
+    "Luvice"
+   ],
+   "dogru": 0,
+   "aciklama": "Metin, Hitit versiyonunun dönemin uluslararası diplomasi dili olan Akatça ile çivi yazısıyla kil tabletlere kaydedildiğini belirtir."
+  }
+ },
+ {
+  "tarih": "2026-12-08",
+  "tur": "dyk",
+  "id": "gutenberg-matbaa-1455",
+  "yil": "1455",
+  "bilgi": "Gutenberg'in adı, bastığı kitapların hiçbirinde geçmez; ona atfedilen eserler sonraki belgeler ve harf incelemeleriyle belirlenmiştir."
+ },
+ {
+  "tarih": "2026-12-09",
+  "tur": "soru",
+  "id": "zigetvar-kanuni-turbesi-1566",
+  "yil": "1566",
+  "q": {
+   "soru": "Macarların bu yere verdiği Turbék adı nereden gelir?",
+   "secenekler": [
+    "Hırvat komutan Zrínyi Miklós'un ailesinin adından",
+    "Türkçe \"türbe\" sözcüğünden",
+    "Bölgedeki Almás deresinin eski adından",
+    "Macarcada \"bağ\" anlamına gelen bir sözcükten"
+   ],
+   "dogru": 1,
+   "aciklama": "Metne göre Macarlar bu yere \"türbe\" sözcüğünden türeyen Turbék adını verdi; yer adı, yapı yıkıldıktan sonra da yüzyıllarca yaşadı."
+  }
+ },
+ {
+  "tarih": "2026-12-10",
+  "tur": "dyk",
+  "id": "ibn-sina-kanun-1025",
+  "yil": "1025",
+  "bilgi": "İbn-i Sînâ'nın hayatının ilk yarısına dair bildiklerimizin çoğu, öğrencisi Cüzcânî'ye kendi ağzından anlattığı kısa bir otobiyografiye dayanır."
+ },
+ {
+  "tarih": "2026-12-11",
+  "tur": "soru",
+  "id": "macellan-elcano-dunya-turu-1519",
+  "yil": "1519",
+  "q": {
+   "soru": "Macellan, boğazdan çıktıkları okyanusa neden \"Mar Pacífico\" adını verdi?",
+   "secenekler": [
+    "Okyanusun kıyısında barışçıl bir halk yaşadığı için",
+    "Sular çok sakin olduğu için",
+    "Okyanusu geçmek yalnızca birkaç gün sürdüğü için",
+    "İspanya ile Portekiz arasında barış imzalandığı için"
+   ],
+   "dogru": 1,
+   "aciklama": "Metne göre filo 28 Kasım 1520'de okyanusa çıktığında sular o kadar sakindi ki Macellan ona \"Sakin Deniz\" anlamına gelen Mar Pacífico adını verdi. Geçiş ise 98 gün sürdü."
+  }
+ },
+ {
+  "tarih": "2026-12-12",
+  "tur": "dyk",
+  "id": "iskender-gordion-dugumu-mo333",
+  "yil": "MÖ 333",
+  "bilgi": "Antik yazar Arrianos, düğümün kılıçla kesildiği ve çivinin çekildiği şeklindeki iki farklı rivayeti yan yana aktarır; yani bu tartışma neredeyse iki bin yıllıktır."
+ },
+ {
+  "tarih": "2026-12-13",
+  "tur": "soru",
+  "id": "lale-devri-istanbulu-1718",
+  "yil": "1718",
+  "q": {
+   "soru": "İbrahim Müteferrika'nın matbaası kurulurken baştan hangi sınır belirlendi?",
+   "secenekler": [
+    "Her kitaptan en fazla yüz nüsha basılacağı",
+    "Basılan kitapların yalnızca sarayda dağıtılacağı",
+    "Yalnızca Fransızcadan çevrilen eserlerin basılacağı",
+    "Dinî kitapların basılmayacağı"
+   ],
+   "dogru": 3,
+   "aciklama": "Metne göre padişahtan izin beratı ve şeyhülislamdan fetva alınmış, dinî kitapların basılmayacağı baştan belirtilmişti."
+  }
+ },
+ {
+  "tarih": "2026-12-14",
+  "tur": "bugun",
+  "id": "guney-kutbu-yarisi-1911",
+  "yil": "1911",
+  "yas": 115
+ },
+ {
+  "tarih": "2026-12-15",
+  "tur": "soru",
+  "id": "saraybosna-suikasti-1914",
+  "yil": "1914",
+  "q": {
+   "soru": "Gavrilo Princip mahkemede neden idam cezası almadı?",
+   "secenekler": [
+    "Suikastı planlamadığını kanıtladı",
+    "Sırbistan hükümeti onun için af istedi",
+    "Suç tarihinde yirmi yaşından küçüktü",
+    "Dava savaş yüzünden yarıda kaldı"
+   ],
+   "dogru": 2,
+   "aciklama": "Metne göre Princip suç tarihinde yirmi yaşından küçük olduğu için idam edilemedi ve yirmi yıl hapse mahkûm edildi."
+  }
+ },
+ {
+  "tarih": "2026-12-16",
+  "tur": "dyk",
+  "id": "londra-1948-turk-guresciler",
+  "yil": "1948",
+  "bilgi": "1948 Londra Oyunları'nda Türkiye'nin kazandığı 12 madalyanın 11'i güreşten geldi."
+ },
+ {
+  "tarih": "2026-12-17",
+  "tur": "bugun",
+  "id": "wright-kardesler-kitty-hawk-1903",
+  "yil": "1903",
+  "yas": 123
+ },
+ {
+  "tarih": "2026-12-18",
+  "tur": "dyk",
+  "id": "nelson-mandela-ozgurluk-1990",
+  "yil": "1990",
+  "bilgi": "Mandela'nın Robben Adası'ndaki mahkûm numarası 466/64'tü; bu numara, 1964 yılında adaya getirilen 466. mahkûm olduğunu gösteriyordu. 1982'de Pollsmoor'a nakledilince numarası 220/82 oldu."
+ },
+ {
+  "tarih": "2026-12-19",
+  "tur": "soru",
+  "id": "sivas-kongresi-1919",
+  "yil": "1919",
+  "q": {
+   "soru": "Ali Galip olayının ortaya çıkması kongredeki tartışmayı nasıl etkiledi?",
+   "secenekler": [
+    "Hükümete açık tavır isteyenler güçlendi",
+    "Kongre bir süreliğine Erzurum'a taşındı",
+    "Manda yanlıları kongreden çekilip gitti",
+    "Mustafa Kemal başkanlığı bırakmak istedi"
+   ],
+   "dogru": 0,
+   "aciklama": "Metne göre hükümetin kongreyi silah zoruyla dağıtmaya çalıştığının anlaşılması, hükümete karşı açık bir tavır alınmasını savunanların görüşünü güçlendirdi."
+  }
+ },
+ {
+  "tarih": "2026-12-20",
+  "tur": "dyk",
+  "id": "kara-veba-avrupayi-degistiriyor-1347",
+  "yil": "1347",
+  "bilgi": "“Karantina” kelimesi İtalyanca “kırk gün” anlamına gelen quaranta giorni sözünden gelir."
+ },
+ {
+  "tarih": "2026-12-21",
+  "tur": "soru",
+  "id": "selanikte-bir-cocuk-1881",
+  "yil": "1881",
+  "q": {
+   "soru": "Mustafa'nın okul hayatı neden önce mahalle mektebinde başladı?",
+   "secenekler": [
+    "Babası yeni usul okulları pahalı buluyordu",
+    "Annesini memnun etmek için orta yol bulundu",
+    "Şemsi Efendi Mektebi henüz açılmamıştı",
+    "Mahallede başka bir okul bulunmuyordu"
+   ],
+   "dogru": 1,
+   "aciklama": "Metne göre aile, okul tartışmasını bir orta yolla çözdü: Mustafa annesini memnun etmek için törenle mahalle mektebine başladı, kısa süre sonra da Şemsi Efendi Mektebi'ne geçti."
+  }
+ },
+ {
+  "tarih": "2026-12-22",
+  "tur": "dyk",
+  "id": "antikythera-mekanizmasi-mo-100",
+  "yil": "MÖ 100",
+  "bilgi": "Mekanizmanın parçaları üzerinde, makinenin nasıl kullanılacağını anlatan bir tür “kullanım kılavuzu” yazıtı bulunur; bunun büyük kısmı ancak tomografiyle okunabildi."
+ },
+ {
+  "tarih": "2026-12-23",
+  "tur": "soru",
+  "id": "buyuk-taarruz-1922",
+  "yil": "1922",
+  "q": {
+   "soru": "“Ordular! İlk hedefiniz Akdeniz'dir. İleri!” emri ne zaman verildi?",
+   "secenekler": [
+    "26 Ağustos 1922 sabahı, taarruz başlarken",
+    "28 Temmuz 1922'de, Akşehir'deki toplantıda",
+    "9 Eylül 1922'de, ordu İzmir'e girdiği gün",
+    "1 Eylül 1922'de, 30 Ağustos zaferinden sonra"
+   ],
+   "dogru": 3,
+   "aciklama": "Emir, Başkomutan Meydan Muharebesi'nin kazanılmasının ardından 1 Eylül 1922 tarihli beyannameyle verildi; ordular bundan sonra batıya yöneltildi."
+  }
+ },
+ {
+  "tarih": "2026-12-24",
+  "tur": "dyk",
+  "id": "naim-suleymanoglu-seul-1988",
+  "yil": "1988",
+  "bilgi": "Naim Süleymanoğlu'nun boyu sadece 1,47 metreydi; “Cep Herkülü” lakabı buradan geliyor."
+ },
+ {
+  "tarih": "2026-12-25",
+  "tur": "bugun",
+  "id": "noel-ateskesi-1914",
+  "yil": "1914",
+  "yas": 112
+ },
+ {
+  "tarih": "2026-12-26",
+  "tur": "bugun",
+  "id": "curie-polonyum-radyum-1898",
+  "yil": "1898",
+  "yas": 128
+ },
+ {
+  "tarih": "2026-12-27",
+  "tur": "bugun",
+  "id": "erzincan-depremi-1939",
+  "yil": "1939",
+  "yas": 87
+ },
+ {
+  "tarih": "2026-12-28",
+  "tur": "dyk",
+  "id": "waterloo-muharebesi-1815",
+  "yil": "1815",
+  "bilgi": "Savaşa “Waterloo” adını Wellington verdi; karargâhının bulunduğu köyün adıydı. Prusyalılar bir süre savaşı, alandaki bir handan ötürü “La Belle Alliance” diye andı."
+ },
+ {
+  "tarih": "2026-12-29",
+  "tur": "soru",
+  "id": "arsimet-kaldirma-kuvveti-mo-250",
+  "yil": "MÖ 250",
+  "q": {
+   "soru": "Arşimet ilkesine göre bir sıvıya batırılan cisim ne kadar yukarı doğru itilir?",
+   "secenekler": [
+    "Yerinden ettiği sıvının ağırlığı kadar",
+    "Kendi ağırlığının yarısı kadar",
+    "Sıvının derinliği kadar",
+    "Cismin yüzey alanı kadar"
+   ],
+   "dogru": 0,
+   "aciklama": "Metne göre Arşimet ilkesi, sıvıya batırılan cismin yerinden ettiği sıvının ağırlığı kadar yukarı doğru itildiğini söyler; bu itmeye kaldırma kuvveti denir."
+  }
+ },
+ {
+  "tarih": "2026-12-30",
+  "tur": "dyk",
+  "id": "preveze-deniz-savasi-1538",
+  "yil": "1538",
+  "bilgi": "Preveze Deniz Savaşı, MÖ 31'deki ünlü Aktion Deniz Savaşı ile aynı bölgede yapıldı."
+ },
+ {
+  "tarih": "2026-12-31",
+  "tur": "soru",
+  "id": "erzurum-kongresi-1919",
+  "yil": "1919",
+  "q": {
+   "soru": "Mustafa Kemal, 8/9 Temmuz 1919 gecesi neden askerlikten istifa etti?",
+   "secenekler": [
+    "Kâzım Karabekir yerine geçmek istiyordu",
+    "Sağlığı göreve devam etmesine engeldi",
+    "Görevden alınmayı beklemek istemedi",
+    "Padişah onu Erzurum valisi yapmıştı"
+   ],
+   "dogru": 2,
+   "aciklama": "Metne göre İstanbul hükümeti görevine son verme yoluna gitmişti; Mustafa Kemal görevden alınmayı beklemek yerine kendisi istifa etmeyi seçti."
+  }
+ }
+]

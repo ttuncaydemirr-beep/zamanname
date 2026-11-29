@@ -1,0 +1,13 @@
+# Zamanname Instagram düzeni
+
+- Hesap: @zamanname.com.tr, Metricool marka id 8302768, saat dilimi Europe/Istanbul.
+- Her gün 19:00'da 1 paylaşım, autoPublish açık, instagramData.isAiGenerated = true.
+- Türler: "bugun" (sitedeki tarihli olayın yıl dönümü), "dyk" (biliyorMuydun bilgisi), "soru" (testten bir soru; doğru cevap firstCommentText'te).
+- Yıl dönümü olmayan günlerde dyk ve soru dönüşümlü.
+- Görseller: 1080x1350, `araclar/kart_uret.py <spec.json>` ile sitenin kendi sahne çiziminden üretilir.
+  Site dosyası olarak `main` dalındaki projeyle `python3 build.py` çalıştırılıp üretilen index.html kullanılır (betikteki SITE yolu).
+- Görseller bu dalda `<YYYY-MM>/` klasörüne konur; Metricool'a
+  `https://raw.githubusercontent.com/ttuncaydemirr-beep/zamanname/insta/<YYYY-MM>/<dosya>` adresiyle verilir.
+- Kullanılan hikâyeler `plan/kullanilan.json` içinde; tekrar etme.
+- Felaket ve ölüm içeren yıl dönümlerinde "…" gibi hafif ifadeler kullanma, saygılı bir anma cümlesi ekle.
+- Sarı ile lacivert asla yan yana kullanılmaz.
