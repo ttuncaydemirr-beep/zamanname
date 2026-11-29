@@ -1,0 +1,111 @@
+
+=== ACIK TEMA ===
+gövde metni (fg/bg)                        14.10  (eşik 4.5)
+gövde metni (fg/surface)                   14.96  (eşik 4.5)
+soluk metin (muted/bg)                      6.52  (eşik 4.5)
+soluk metin (muted/surface)                 6.92  (eşik 4.5)
+vurgu (accent/bg)                           6.22  (eşik 4.5)
+vurgu (accent/surface)                      6.60  (eşik 4.5)
+etkin düğme (bg yazı / accent zemin)        6.22  (eşik 4.5)
+etkin chip (bg yazı / fg zemin)            14.10  (eşik 4.5)
+çizgi (line/bg) - dekoratif                 1.40  (eşik 1.0)
+kategori savaslar /bg                       5.33  (eşik 3.0)
+kategori savaslar /surface                  5.65  (eşik 3.0)
+kategori liderler /bg                       7.90  (eşik 3.0)
+kategori liderler /surface                  8.38  (eşik 3.0)
+kategori buluslar /bg                       5.26  (eşik 3.0)
+kategori buluslar /surface                  5.58  (eşik 3.0)
+kategori spor /bg                           4.59  (eşik 3.0)
+kategori spor /surface                      4.87  (eşik 3.0)
+kategori ataturk /bg                        5.90  (eşik 3.0)
+kategori ataturk /surface                   6.26  (eşik 3.0)
+kategori antik /bg                          4.96  (eşik 3.0)
+kategori antik /surface                     5.26  (eşik 3.0)
+kategori gizemler /bg                       6.40  (eşik 3.0)
+kategori gizemler /surface                  6.80  (eşik 3.0)
+kategori kesifler /bg                       5.78  (eşik 3.0)
+kategori kesifler /surface                  6.13  (eşik 3.0)
+kategori gundelik /bg                       4.88  (eşik 3.0)
+kategori gundelik /surface                  5.17  (eşik 3.0)
+kategori felaketler /bg                     6.88  (eşik 3.0)
+kategori felaketler /surface                7.30  (eşik 3.0)
+
+kategori ayırt edilebilirlik (ΔE, en yakın 6 çift):
+  savaslar  -ataturk    ΔE= 22.1
+  buluslar  -kesifler   ΔE= 22.6
+  liderler  -gizemler   ΔE= 24.4
+  spor      -kesifler   ΔE= 25.5
+  antik     -felaketler ΔE= 27.9
+  liderler  -gundelik   ΔE= 27.9
+  tonlar: {'savaslar': 21, 'liderler': 306, 'buluslar': 173, 'spor': 86, 'ataturk': 3, 'antik': 33, 'gizemler': 258, 'kesifler': 135, 'gundelik': 335, 'felaketler': 30}
+  accent'a en yakın kategori: [(14.805560862719263, 'antik'), (27.24165383597663, 'savaslar')]
+
+=== KOYU TEMA ===
+gövde metni (fg/bg)                        14.20  (eşik 4.5)
+gövde metni (fg/surface)                   12.82  (eşik 4.5)
+soluk metin (muted/bg)                      7.37  (eşik 4.5)
+soluk metin (muted/surface)                 6.66  (eşik 4.5)
+vurgu (accent/bg)                           7.59  (eşik 4.5)
+vurgu (accent/surface)                      6.85  (eşik 4.5)
+etkin düğme (bg yazı / accent zemin)        7.59  (eşik 4.5)
+etkin chip (bg yazı / fg zemin)            14.20  (eşik 4.5)
+çizgi (line/bg) - dekoratif                 1.52  (eşik 1.0)
+kategori savaslar /bg                       6.61  (eşik 3.0)
+kategori savaslar /surface                  5.97  (eşik 3.0)
+kategori liderler /bg                       6.08  (eşik 3.0)
+kategori liderler /surface                  5.49  (eşik 3.0)
+kategori buluslar /bg                       8.07  (eşik 3.0)
+kategori buluslar /surface                  7.29  (eşik 3.0)
+kategori spor /bg                          10.18  (eşik 3.0)
+kategori spor /surface                      9.19  (eşik 3.0)
+kategori ataturk /bg                        5.11  (eşik 3.0)
+kategori ataturk /surface                   4.61  (eşik 3.0)
+kategori antik /bg                          7.74  (eşik 3.0)
+kategori antik /surface                     6.99  (eşik 3.0)
+kategori gizemler /bg                       7.22  (eşik 3.0)
+kategori gizemler /surface                  6.52  (eşik 3.0)
+kategori kesifler /bg                       7.85  (eşik 3.0)
+kategori kesifler /surface                  7.09  (eşik 3.0)
+kategori gundelik /bg                       7.95  (eşik 3.0)
+kategori gundelik /surface                  7.17  (eşik 3.0)
+kategori felaketler /bg                     6.99  (eşik 3.0)
+kategori felaketler /surface                6.31  (eşik 3.0)
+
+kategori ayırt edilebilirlik (ΔE, en yakın 6 çift):
+  antik     -felaketler ΔE= 24.6
+  liderler  -gundelik   ΔE= 24.9
+  liderler  -gizemler   ΔE= 25.4
+  savaslar  -ataturk    ΔE= 26.9
+  buluslar  -kesifler   ΔE= 27.1
+  spor      -kesifler   ΔE= 31.5
+  tonlar: {'savaslar': 23, 'liderler': 306, 'buluslar': 172, 'spor': 82, 'ataturk': 4, 'antik': 36, 'gizemler': 251, 'kesifler': 132, 'gundelik': 339, 'felaketler': 34}
+  accent'a en yakın kategori: [(16.164053555201072, 'antik'), (22.87739658211443, 'savaslar')]
+
+=== SAHNE PALETLERİ: lacivert / altın kontrolü ===
+  savaslar   temiz  navy=[] gold=[]
+  liderler   temiz  navy=[] gold=[]
+  buluslar   temiz  navy=[] gold=[]
+  spor       temiz  navy=[] gold=['#f3f0c8']
+  ataturk    temiz  navy=[] gold=[]
+  antik      temiz  navy=[] gold=['#fff1cf']
+  gizemler   temiz  navy=[] gold=[]
+  kesifler   temiz  navy=[] gold=['#f4efd2']
+  gundelik   temiz  navy=[] gold=[]
+  felaketler temiz  navy=[] gold=[]
+
+  sahne üstü yazı (#fff8e8) / palet: ink (alt şerit) ve f2 (tepe) oranı
+   savaslar   ink 18.42   f2 15.10   f1 11.55
+   liderler   ink 18.09   f2 14.87   f1 11.46
+   buluslar   ink 17.52   f2 12.75   f1  8.79
+   spor       ink 17.42   f2 11.38   f1  7.68
+   ataturk    ink 18.66   f2 15.41   f1 12.11
+   antik      ink 16.82   f2  9.35   f1  5.11
+   gizemler   ink 18.67   f2 15.03   f1 11.66
+   kesifler   ink 17.92   f2 11.87   f1  8.03
+   gundelik   ink 18.36   f2 13.81   f1  9.24
+   felaketler ink 18.44   f2 14.00   f1  9.96
+  tema renkleri:
+    acik lacivert: yok | altın/sarı: ['#FCFAF4']
+    koyu lacivert: yok | altın/sarı: yok
+
+EN DÜŞÜK metin/zemin oranı: 4.59
