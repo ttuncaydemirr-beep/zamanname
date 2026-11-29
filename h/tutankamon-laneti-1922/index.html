@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/literata-latin.9adbeac5b1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/literata-latin-ext.46792f7cd1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.85d705c536.css">
+<link rel="stylesheet" href="/assets/site.ee48083cfb.css">
 <script>(function(){var m=location.hash.match(/^#h-([a-z0-9-]+)$/);if(m){location.replace('/h/'+m[1]+'/');return}var L=null;try{L=JSON.parse(localStorage.getItem('zi-dil'))}catch(e){}if(L&&L!=='tr'){var a=document.querySelector('link[rel=alternate][hreflang="'+L+'"]');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zamanname.com/h/tutankamon-laneti-1922/#makale","headline":"Firavunun Laneti Gazetelerde Doğdu","description":"Howard Carter 1922'de Tutankamon'un neredeyse el değmemiş mezarını buldu. Lord Carnarvon'un birkaç ay sonra ölümü bir “lanet” efsanesi doğurdu; ama kanıtlar bu efsaneyi desteklemiyor.","image":["https://zamanname.com/og/tutankamon-laneti-1922.png"],"inLanguage":"tr","url":"https://zamanname.com/h/tutankamon-laneti-1922/","mainEntityOfPage":"https://zamanname.com/h/tutankamon-laneti-1922/","articleSection":"Tarihin Gizemleri","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@type":"Organization","name":"Zamanname","url":"https://zamanname.com/"},"publisher":{"@type":"Organization","name":"Demir Games Studio","url":"https://ttuncaydemirr-beep.github.io/","sameAs":["https://www.instagram.com/zamanname.com.tr/"]},"isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zamanname","item":"https://zamanname.com/"},{"@type":"ListItem","position":2,"name":"Firavunun Laneti Gazetelerde Doğdu","item":"https://zamanname.com/h/tutankamon-laneti-1922/"}]}]}</script>
 <meta property="article:section" content="Tarihin Gizemleri">
@@ -37,10 +37,12 @@
   <header class="top">
     <a class="brand" href="/"><b>Zamanname</b><span class="label" data-i18n="brandTag">Tarih, hikâye gibi</span></a>
     <div class="tools">
-      <label class="langsel"><span class="sr" data-i18n="langAria">Dil</span><select id="lang" aria-label="Dil"><option value="tr" selected>Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option></select></label>
-      <a class="tbtn red" href="/#ataturk" id="go-ata" data-i18n="ata">Atatürk</a>
+      <button class="tbtn" id="secBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="secMenu"><span class="lbl" data-i18n="sections">Bölümler</span><svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <button class="tbtn ico" id="srch" type="button" aria-label="Ara" title="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <button class="tbtn" id="rnd" type="button" aria-label="Rastgele hikâye" title="Rastgele hikâye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg><span class="txt" data-i18n="rnd">Rastgele hikâye</span></button>
+      <label class="langsel"><span class="sr" data-i18n="langAria">Dil</span><span class="lcode" id="lcode" aria-hidden="true">TR</span><select id="lang" aria-label="Dil"><option value="tr" selected>Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option></select></label>
     </div>
+    <div class="secpop" id="secMenu" role="menu" aria-label="Bölümler" hidden></div>
   </header>
 
   <div id="home" hidden>
@@ -48,7 +50,8 @@
       <h1 data-i18n-html="heroH">Tarihi <em>oradaymış</em> gibi oku.</h1>
       <div>
         <p class="trnote" id="trnote" hidden></p>
-        <p data-i18n="heroP">Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.</p>
+        <p class="hero-short" id="heroShort"></p>
+        <p class="hero-long" data-i18n="heroP">Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.</p>
         <div class="stats" id="stats"></div>
       </div>
     </section>
@@ -61,18 +64,21 @@
     </div>
     <div class="ribbon" id="ribbon"></div>
 
+    <div id="ctl-top"></div>
     <div class="controls">
+      <button class="tbtn ico" id="qbtn" type="button" aria-label="Ara" aria-expanded="false" aria-controls="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <label class="search" for="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Hikâye, kişi, yer ya da yıl ara" autocomplete="off" aria-label="Hikâyelerde ara"><kbd>/</kbd></label>
+      <button class="tbtn ico" id="qclose" type="button" aria-label="Aramayı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       <div class="chips" id="chips" role="group" aria-label="Bölüm seç"></div>
-      <div class="modes" role="group" aria-label="Sıralama">
+    </div>
+    <div class="modes-row"><div class="modes" role="group" aria-label="Sıralama">
         <button class="chip" id="m-bolum" aria-pressed="true" data-i18n="byCat">Bölümlere göre</button>
         <button class="chip" id="m-yil" aria-pressed="false" data-i18n="byYear">Yıllara göre</button>
-      </div>
-    </div>
+    </div></div>
     <div id="shelves"></div>
   </div>
 
-  <div id="reader" data-ssr="a0t5vk"><div style="--cc:var(--c-gizemler)">
+  <div id="reader" data-ssr="w16am2"><div style="--cc:var(--c-gizemler)">
    <div class="reader-top"><a class="back" id="back" href="/">← Tüm hikâyeler</a><div class="rtools"><button type="button" id="fsDown" aria-label="Yazıyı küçült">A−</button><button type="button" id="fsUp" aria-label="Yazıyı büyüt">A+</button><button type="button" id="share">Bağlantıyı kopyala</button></div></div>
    <div class="r-hero"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Firavunun Laneti Gazetelerde Doğdu için illüstrasyon" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b0f2e"/><stop offset="1" stop-color="#6a4a9a"/></linearGradient>
@@ -93,6 +99,7 @@
      
    </aside></div>
    <section class="quiz" id="quiz"><h2>Kendini sına</h2><p class="lead">3 soru. Cevabını seç; açıklama hemen altında çıkar.</p><div lang="tr" dir="ltr"><div class="q" data-k="0"><h3><small>SORU 1</small>Lord Carnarvon'un 1923'teki ölümünün bilinen nedeni nedir?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Mezardaki zehirli bir tuzağın etkisi</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Kapalı mezarda soluduğu küf sporları</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Tıraş olurken kestiği sivrisinek ısırığının enfeksiyon kapması, ardından kan zehirlenmesi ve zatürre gelişmesi</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Mezara giren herkesi etkileyen bilinmeyen bir hastalık</span></button></div><p class="why" hidden></p></div><div class="q" data-k="1"><h3><small>SORU 2</small>&quot;Firavunun laneti&quot; hikâyesinin gazetelerde bu kadar hızlı yayılmasında hangi etken rol oynadı?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Carnarvon'un haber hakkını yalnızca The Times'a vermesi üzerine dışlanan gazetelerin dikkat çekici hikâyelere yönelmesi</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Mezarda bulunan lanet yazıtının gazetelerde yayımlanması</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Howard Carter'ın lanete inandığını açıklaması</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Mısır hükümetinin lanet hakkında resmî bir uyarı yapması</span></button></div><p class="why" hidden></p></div><div class="q" data-k="2"><h3><small>SORU 3</small>Tutankamon &quot;laneti&quot; ile ilgili hangi iddianın uydurma olduğu bilinmektedir?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Mezarın 1922'de büyük ölçüde sağlam bulunduğu</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Lord Carnarvon'un 5 Nisan 1923'te Kahire'de öldüğü</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Mezarda &quot;Firavunun huzurunu bozanı ölüm kanatlarıyla vuracak&quot; yazan bir yazıt bulunduğu iddiası</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>En içteki tabutun som altından yapıldığı</span></button></div><p class="why" hidden></p></div></div><p class="score" id="score" aria-live="polite"></p></section>
+   <div class="nextup" id="nextup" hidden></div>
    <section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Bunu da okuyun</h2><div class="rel-grid"><a class="rel" href="/h/romanovlar-anastasia-1918/" style="--cc:var(--c-gizemler)"><div class="rel-pic"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Anastasia'yı DNA Buldu için illüstrasyon" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b0f2e"/><stop offset="1" stop-color="#6a4a9a"/></linearGradient>
   <radialGradient id="r2s"><stop offset="0" stop-color="#efe3ff" stop-opacity=".55"/><stop offset="1" stop-color="#efe3ff" stop-opacity="0"/></radialGradient></defs>
@@ -131,7 +138,7 @@
 <button class="toTop" id="toTop" type="button" aria-label="Sayfanın başına dön" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <p id="sr-count" class="label" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
-<script>window.__ZN={"dil":"tr","idx":"/assets/data/index.d0917a9ff7.json","ov":{"en":"/assets/data/index-en.36bdfebfc4.json","de":"/assets/data/index-de.f422e981d6.json","ar":"/assets/data/index-ar.ecb67714db.json"},"ara":{"tr":"/assets/data/ara-tr.52930364d9.json","en":"/assets/data/ara-en.dc9194ed8d.json","de":"/assets/data/ara-de.bad1255df3.json","ar":"/assets/data/ara-ar.b10eadc1f5.json"}};</script>
-<script src="/assets/app.1663a9b065.js"></script>
+<script>window.__ZN={"dil":"tr","idx":"/assets/data/index.4cef31a341.json","ov":{"en":"/assets/data/index-en.36bdfebfc4.json","de":"/assets/data/index-de.5088e5c01b.json","ar":"/assets/data/index-ar.ecb67714db.json"},"ara":{"tr":"/assets/data/ara-tr.52930364d9.json","en":"/assets/data/ara-en.dc9194ed8d.json","de":"/assets/data/ara-de.e3245b399b.json","ar":"/assets/data/ara-ar.b10eadc1f5.json"}};</script>
+<script src="/assets/app.31682fa04d.js"></script>
 </body>
 </html>

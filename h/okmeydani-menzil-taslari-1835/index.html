@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/literata-latin.9adbeac5b1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/literata-latin-ext.46792f7cd1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.85d705c536.css">
+<link rel="stylesheet" href="/assets/site.ee48083cfb.css">
 <script>(function(){var m=location.hash.match(/^#h-([a-z0-9-]+)$/);if(m){location.replace('/h/'+m[1]+'/');return}var L=null;try{L=JSON.parse(localStorage.getItem('zi-dil'))}catch(e){}if(L&&L!=='tr'){var a=document.querySelector('link[rel=alternate][hreflang="'+L+'"]');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zamanname.com/h/okmeydani-menzil-taslari-1835/#makale","headline":"Rüzgârın Adını Taşıyan Taşlar","description":"Fatih Sultan Mehmed'in fetihten sonra okçulara ayırdığı Okmeydanı, yüzyıllar boyunca menzil okçuluğunun merkezi oldu. Her rekor atış, okun düştüğü yere dikilen bir taşla belgelendi; II. Mahmud'un 1835'teki atışları bu geleneğin son parlak dönemine aittir.","image":["https://zamanname.com/og/okmeydani-menzil-taslari-1835.png"],"inLanguage":"tr","url":"https://zamanname.com/h/okmeydani-menzil-taslari-1835/","mainEntityOfPage":"https://zamanname.com/h/okmeydani-menzil-taslari-1835/","articleSection":"Spor","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@type":"Organization","name":"Zamanname","url":"https://zamanname.com/"},"publisher":{"@type":"Organization","name":"Demir Games Studio","url":"https://ttuncaydemirr-beep.github.io/","sameAs":["https://www.instagram.com/zamanname.com.tr/"]},"isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zamanname","item":"https://zamanname.com/"},{"@type":"ListItem","position":2,"name":"Rüzgârın Adını Taşıyan Taşlar","item":"https://zamanname.com/h/okmeydani-menzil-taslari-1835/"}]}]}</script>
 <meta property="article:section" content="Spor">
@@ -37,10 +37,12 @@
   <header class="top">
     <a class="brand" href="/"><b>Zamanname</b><span class="label" data-i18n="brandTag">Tarih, hikâye gibi</span></a>
     <div class="tools">
-      <label class="langsel"><span class="sr" data-i18n="langAria">Dil</span><select id="lang" aria-label="Dil"><option value="tr" selected>Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option></select></label>
-      <a class="tbtn red" href="/#ataturk" id="go-ata" data-i18n="ata">Atatürk</a>
+      <button class="tbtn" id="secBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="secMenu"><span class="lbl" data-i18n="sections">Bölümler</span><svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <button class="tbtn ico" id="srch" type="button" aria-label="Ara" title="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <button class="tbtn" id="rnd" type="button" aria-label="Rastgele hikâye" title="Rastgele hikâye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg><span class="txt" data-i18n="rnd">Rastgele hikâye</span></button>
+      <label class="langsel"><span class="sr" data-i18n="langAria">Dil</span><span class="lcode" id="lcode" aria-hidden="true">TR</span><select id="lang" aria-label="Dil"><option value="tr" selected>Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option></select></label>
     </div>
+    <div class="secpop" id="secMenu" role="menu" aria-label="Bölümler" hidden></div>
   </header>
 
   <div id="home" hidden>
@@ -48,7 +50,8 @@
       <h1 data-i18n-html="heroH">Tarihi <em>oradaymış</em> gibi oku.</h1>
       <div>
         <p class="trnote" id="trnote" hidden></p>
-        <p data-i18n="heroP">Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.</p>
+        <p class="hero-short" id="heroShort"></p>
+        <p class="hero-long" data-i18n="heroP">Savaş meydanlarından laboratuvarlara, tahtlardan stadyumlara: insanlığın dönüm noktaları, yaşayanların gözünden anlatılmış hikâyeler.</p>
         <div class="stats" id="stats"></div>
       </div>
     </section>
@@ -61,18 +64,21 @@
     </div>
     <div class="ribbon" id="ribbon"></div>
 
+    <div id="ctl-top"></div>
     <div class="controls">
+      <button class="tbtn ico" id="qbtn" type="button" aria-label="Ara" aria-expanded="false" aria-controls="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <label class="search" for="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Hikâye, kişi, yer ya da yıl ara" autocomplete="off" aria-label="Hikâyelerde ara"><kbd>/</kbd></label>
+      <button class="tbtn ico" id="qclose" type="button" aria-label="Aramayı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       <div class="chips" id="chips" role="group" aria-label="Bölüm seç"></div>
-      <div class="modes" role="group" aria-label="Sıralama">
+    </div>
+    <div class="modes-row"><div class="modes" role="group" aria-label="Sıralama">
         <button class="chip" id="m-bolum" aria-pressed="true" data-i18n="byCat">Bölümlere göre</button>
         <button class="chip" id="m-yil" aria-pressed="false" data-i18n="byYear">Yıllara göre</button>
-      </div>
-    </div>
+    </div></div>
     <div id="shelves"></div>
   </div>
 
-  <div id="reader" data-ssr="sj1s2s"><div style="--cc:var(--c-spor)">
+  <div id="reader" data-ssr="15yithe"><div style="--cc:var(--c-spor)">
    <div class="reader-top"><a class="back" id="back" href="/">← Tüm hikâyeler</a><div class="rtools"><button type="button" id="fsDown" aria-label="Yazıyı küçült">A−</button><button type="button" id="fsUp" aria-label="Yazıyı büyüt">A+</button><button type="button" id="share">Bağlantıyı kopyala</button></div></div>
    <div class="r-hero"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rüzgârın Adını Taşıyan Taşlar için illüstrasyon" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2008"/><stop offset="1" stop-color="#5e8a2e"/></linearGradient>
@@ -93,6 +99,7 @@
      
    </aside></div>
    <section class="quiz" id="quiz"><h2>Kendini sına</h2><p class="lead">3 soru. Cevabını seç; açıklama hemen altında çıkar.</p><div lang="tr" dir="ltr"><div class="q" data-k="0"><h3><small>SORU 1</small>Okmeydanı'nda bir menzil atışının rekor sayılması için hangi kural vardı?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Atışın padişah ya da vezirlerden biri tarafından izlenip onaylanması gerekirdi</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Tek bir tanık yeterliydi ama atış aynı gün üç kez tekrarlanırdı</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Okun en az 1000 gez uzağa düşmesi ve taşın aynı gün dikilmesi gerekirdi</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Dört tanık gerekirdi ve ok, yön çizgisinden en fazla 30 gez sapabilirdi</span></button></div><p class="why" hidden></p></div><div class="q" data-k="1"><h3><small>SORU 2</small>Menzil taşları neden &quot;açık hava rekor defteri&quot; gibi görülür?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Ünlü okçular öldüğünde mezar taşları meydana dikilirdi</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Okun düştüğü yere atıcının adını, mesafeyi ve tarihi taşıyan bir taş dikilirdi</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Meydanın sınırlarını gösteren taşların üzerine bütün okçuların adları yazılırdı</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Hedef atışlarında nişan olarak kullanılan taşlara isabetler kazınırdı</span></button></div><p class="why" hidden></p></div><div class="q" data-k="2"><h3><small>SORU 3</small>Menzil taşlarının bir kısmının kaybolmasının metne göre başlıca nedeni neydi?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>20. yüzyılda İstanbul büyüdükçe çayırın üzerine evler, yollar ve hastaneler yapılması</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>II. Mahmud'un eski rekor taşlarını kaldırtıp yerine kendi taşlarını diktirmesi</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Taşların tamamının korunmak için müzelere taşınması</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>1894 depreminin taşların çoğunu devirip kırması</span></button></div><p class="why" hidden></p></div></div><p class="score" id="score" aria-live="polite"></p></section>
+   <div class="nextup" id="nextup" hidden></div>
    <section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Bunu da okuyun</h2><div class="rel-grid"><a class="rel" href="/h/kapalicarsinin-dogusu-1461/" style="--cc:var(--c-gundelik)"><div class="rel-pic"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="On Beş Kubbenin Altındaki Hazine için illüstrasyon" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f1a"/><stop offset="1" stop-color="#b0587a"/></linearGradient>
   <radialGradient id="r2s"><stop offset="0" stop-color="#ffe0b8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe0b8" stop-opacity="0"/></radialGradient></defs>
@@ -130,7 +137,7 @@
 <button class="toTop" id="toTop" type="button" aria-label="Sayfanın başına dön" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <p id="sr-count" class="label" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
-<script>window.__ZN={"dil":"tr","idx":"/assets/data/index.d0917a9ff7.json","ov":{"en":"/assets/data/index-en.36bdfebfc4.json","de":"/assets/data/index-de.f422e981d6.json","ar":"/assets/data/index-ar.ecb67714db.json"},"ara":{"tr":"/assets/data/ara-tr.52930364d9.json","en":"/assets/data/ara-en.dc9194ed8d.json","de":"/assets/data/ara-de.bad1255df3.json","ar":"/assets/data/ara-ar.b10eadc1f5.json"}};</script>
-<script src="/assets/app.1663a9b065.js"></script>
+<script>window.__ZN={"dil":"tr","idx":"/assets/data/index.4cef31a341.json","ov":{"en":"/assets/data/index-en.36bdfebfc4.json","de":"/assets/data/index-de.5088e5c01b.json","ar":"/assets/data/index-ar.ecb67714db.json"},"ara":{"tr":"/assets/data/ara-tr.52930364d9.json","en":"/assets/data/ara-en.dc9194ed8d.json","de":"/assets/data/ara-de.e3245b399b.json","ar":"/assets/data/ara-ar.b10eadc1f5.json"}};</script>
+<script src="/assets/app.31682fa04d.js"></script>
 </body>
 </html>

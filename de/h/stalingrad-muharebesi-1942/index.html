@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://zamanname.com/og/de/stalingrad-muharebesi-1942.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/literata-latin.9adbeac5b1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.85d705c536.css">
+<link rel="stylesheet" href="/assets/site.ee48083cfb.css">
 <script>(function(){var m=location.hash.match(/^#h-([a-z0-9-]+)$/);if(m){location.replace('/h/'+m[1]+'/');return}try{sessionStorage.setItem('zi-dil-s','de')}catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zamanname.com/de/h/stalingrad-muharebesi-1942/#makale","headline":"Die Zange an der Wolga","description":"Die deutsche 6. Armee kämpfte monatelang um Stalingrad an der Wolga. Die im November 1942 von den Sowjets eingeleitete Operation Uranus schloss die Armee ein, und im Februar 1943 ergaben sich Generalfeldmarschall Paulus und seine Soldaten. Die Schlacht gilt als einer der Wendepunkte des Zweiten Weltkriegs.","image":["https://zamanname.com/og/de/stalingrad-muharebesi-1942.png"],"inLanguage":"de","url":"https://zamanname.com/de/h/stalingrad-muharebesi-1942/","mainEntityOfPage":"https://zamanname.com/de/h/stalingrad-muharebesi-1942/","articleSection":"Weltkriege","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@type":"Organization","name":"Zamanname","url":"https://zamanname.com/de/"},"publisher":{"@type":"Organization","name":"Demir Games Studio","url":"https://ttuncaydemirr-beep.github.io/","sameAs":["https://www.instagram.com/zamanname.com.tr/"]},"isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zamanname","item":"https://zamanname.com/de/"},{"@type":"ListItem","position":2,"name":"Die Zange an der Wolga","item":"https://zamanname.com/de/h/stalingrad-muharebesi-1942/"}]}]}</script>
 <meta property="article:section" content="Weltkriege">
@@ -40,10 +40,12 @@
   <header class="top">
     <a class="brand" href="/de/"><b>Zamanname</b><span class="label" data-i18n="brandTag">Geschichte, erzählt wie eine Geschichte</span></a>
     <div class="tools">
-      <label class="langsel"><span class="sr" data-i18n="langAria">Sprache</span><select id="lang" aria-label="Sprache"><option value="tr">Türkçe</option><option value="en">English</option><option value="de" selected>Deutsch</option><option value="ar">العربية</option></select></label>
-      <a class="tbtn red" href="/de/#ataturk" id="go-ata" data-i18n="ata">Atatürk</a>
+      <button class="tbtn" id="secBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="secMenu"><span class="lbl" data-i18n="sections">Rubriken</span><svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <button class="tbtn ico" id="srch" type="button" aria-label="Suchen" title="Suchen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <button class="tbtn" id="rnd" type="button" aria-label="Zufällige Geschichte" title="Zufällige Geschichte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg><span class="txt" data-i18n="rnd">Zufällige Geschichte</span></button>
+      <label class="langsel"><span class="sr" data-i18n="langAria">Sprache</span><span class="lcode" id="lcode" aria-hidden="true">DE</span><select id="lang" aria-label="Sprache"><option value="tr">Türkçe</option><option value="en">English</option><option value="de" selected>Deutsch</option><option value="ar">العربية</option></select></label>
     </div>
+    <div class="secpop" id="secMenu" role="menu" aria-label="Rubriken" hidden></div>
   </header>
 
   <div id="home" hidden>
@@ -51,7 +53,8 @@
       <h1 data-i18n-html="heroH">Lies Geschichte, als wärst du <em>dabei gewesen</em>.</h1>
       <div>
         <p class="trnote" id="trnote" hidden></p>
-        <p data-i18n="heroP">Von Schlachtfeldern bis zu Laboren, von Thronen bis zu Stadien: die Wendepunkte der Menschheit, erzählt aus der Sicht derer, die sie erlebten.</p>
+        <p class="hero-short" id="heroShort"></p>
+        <p class="hero-long" data-i18n="heroP">Von Schlachtfeldern bis zu Laboren, von Thronen bis zu Stadien: die Wendepunkte der Menschheit, erzählt aus der Sicht derer, die sie erlebten.</p>
         <div class="stats" id="stats"></div>
       </div>
     </section>
@@ -64,18 +67,21 @@
     </div>
     <div class="ribbon" id="ribbon"></div>
 
+    <div id="ctl-top"></div>
     <div class="controls">
+      <button class="tbtn ico" id="qbtn" type="button" aria-label="Suchen" aria-expanded="false" aria-controls="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <label class="search" for="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Geschichten, Personen, Orte oder Jahre suchen" autocomplete="off" aria-label="In den Geschichten suchen"><kbd>/</kbd></label>
+      <button class="tbtn ico" id="qclose" type="button" aria-label="Suche schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       <div class="chips" id="chips" role="group" aria-label="Bereich wählen"></div>
-      <div class="modes" role="group" aria-label="Sortierung">
+    </div>
+    <div class="modes-row"><div class="modes" role="group" aria-label="Sortierung">
         <button class="chip" id="m-bolum" aria-pressed="true" data-i18n="byCat">Nach Bereichen</button>
         <button class="chip" id="m-yil" aria-pressed="false" data-i18n="byYear">Nach Epochen</button>
-      </div>
-    </div>
+    </div></div>
     <div id="shelves"></div>
   </div>
 
-  <div id="reader" data-ssr="gcdt5f"><div style="--cc:var(--c-savaslar)">
+  <div id="reader" data-ssr="nsfa59"><div style="--cc:var(--c-savaslar)">
    <div class="reader-top"><a class="back" id="back" href="/de/">← Alle Geschichten</a><div class="rtools"><button type="button" id="fsDown" aria-label="Schrift verkleinern">A−</button><button type="button" id="fsUp" aria-label="Schrift vergrößern">A+</button><button type="button" id="share">Link kopieren</button></div></div>
    <div class="r-hero"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration zu Die Zange an der Wolga" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f12"/><stop offset="1" stop-color="#9a4630"/></linearGradient>
@@ -96,6 +102,7 @@
      
    </aside></div>
    <section class="quiz" id="quiz"><h2>Teste dich</h2><p class="lead">3 Fragen. Wähle eine Antwort; die Erklärung erscheint direkt darunter.</p><div lang="de" dir="ltr"><div class="q" data-k="0"><h3><small>FRAGE 1</small>Warum hielt General Tschuikow seine Soldaten so nah wie möglich an den deutschen Linien?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Deutsche Flugzeuge und Artillerie konnten die sowjetischen Stellungen nicht ungehindert bombardieren, weil sie fürchteten, die eigenen Soldaten zu treffen</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>So wurden die Boote, die die Wolga überquerten, leichter entdeckt</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Die sowjetischen Soldaten konnten so deutsche Vorräte erbeuten</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Die Nähe zu den feindlichen Linien erleichterte die Kapitulation</span></button></div><p class="why" hidden></p></div><div class="q" data-k="1"><h3><small>FRAGE 2</small>Warum richtete sich die Operation Uranus gegen die Flanken der 6. Armee?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>An den Flanken standen die stärksten Panzerverbände der deutschen Armee</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Die Flanken wurden von schlechter ausgerüsteten rumänischen Armeen gehalten</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Das Stadtinnere war in sowjetischer Hand</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Die Flanken waren ungeschützt, weil die Wolga zugefroren war</span></button></div><p class="why" hidden></p></div><div class="q" data-k="2"><h3><small>FRAGE 3</small>Warum blieb die Versorgung der eingeschlossenen 6. Armee aus der Luft unzureichend?</h3><div class="opts"><button type="button" class="opt" data-j="0"><b>A</b><span>Göring lehnte die Versorgung aus der Luft von Anfang an ab</span></button><button type="button" class="opt" data-j="1"><b>B</b><span>Hitler verbot den Flugzeugen, nach Stalingrad zu fliegen</span></button><button type="button" class="opt" data-j="2"><b>C</b><span>Es kam reichlich Material an, doch die Sowjets erbeuteten alles</span></button><button type="button" class="opt" data-j="3"><b>D</b><span>Die Armee verlangte täglich über 700 Tonnen Nachschub, im Durchschnitt kamen aber nur etwa 100 Tonnen an</span></button></div><p class="why" hidden></p></div></div><p class="score" id="score" aria-live="polite"></p></section>
+   <div class="nextup" id="nextup" hidden></div>
    <section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Lies auch</h2><div class="rel-grid"><a class="rel" href="/de/h/normandiya-cikarmasi-1944/" style="--cc:var(--c-savaslar)"><div class="rel-pic"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration zu Eine Entscheidung mitten im Sturm" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f12"/><stop offset="1" stop-color="#9a4630"/></linearGradient>
   <radialGradient id="r2s"><stop offset="0" stop-color="#f4b56a" stop-opacity=".55"/><stop offset="1" stop-color="#f4b56a" stop-opacity="0"/></radialGradient></defs>
@@ -133,7 +140,7 @@
 <button class="toTop" id="toTop" type="button" aria-label="Nach oben" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <p id="sr-count" class="label" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
-<script>window.__ZN={"dil":"de","idx":"/assets/data/index.d0917a9ff7.json","ov":{"en":"/assets/data/index-en.36bdfebfc4.json","de":"/assets/data/index-de.f422e981d6.json","ar":"/assets/data/index-ar.ecb67714db.json"},"ara":{"tr":"/assets/data/ara-tr.52930364d9.json","en":"/assets/data/ara-en.dc9194ed8d.json","de":"/assets/data/ara-de.bad1255df3.json","ar":"/assets/data/ara-ar.b10eadc1f5.json"}};</script>
-<script src="/assets/app.1663a9b065.js"></script>
+<script>window.__ZN={"dil":"de","idx":"/assets/data/index.4cef31a341.json","ov":{"en":"/assets/data/index-en.36bdfebfc4.json","de":"/assets/data/index-de.5088e5c01b.json","ar":"/assets/data/index-ar.ecb67714db.json"},"ara":{"tr":"/assets/data/ara-tr.52930364d9.json","en":"/assets/data/ara-en.dc9194ed8d.json","de":"/assets/data/ara-de.e3245b399b.json","ar":"/assets/data/ara-ar.b10eadc1f5.json"}};</script>
+<script src="/assets/app.31682fa04d.js"></script>
 </body>
 </html>
