@@ -1,0 +1,45 @@
+GEÇTİ JS'siz tam metin /h/malazgirt-meydan-muharebesi-1071/ — 15/15 paragraf, HTTP 200
+GEÇTİ JS'siz tam metin /en/h/termopylae-gecidi-mo-480/ — 16/16 paragraf, HTTP 200
+GEÇTİ JS'siz tam metin /ar/h/termopylae-gecidi-mo-480/ — 16/16 paragraf, HTTP 200
+GEÇTİ JS'siz tam metin /h/elizabeth-ispanyol-armadasi-1588/ — 14/14 paragraf, HTTP 200
+GEÇTİ Ana sayfa açılıyor — 106 kart, başlık: Zamanname · Tarih, hikâye gibi
+GEÇTİ Arama hikâye metnini de tarıyor (ara-tr.json) — 'Sabahları' → 2 sonuç, ilk: Anadolu'nun Kapısında Bir Cuma
+GEÇTİ Rastgele hikâye — /h/istanbulda-ramazan-geceleri-1880/
+GEÇTİ Atatürk düğmesi ana sayfaya dönüp bölüme kaydırıyor — /
+GEÇTİ Test çalışıyor — 3 soru, sonuç: 3 sorudan 0 doğru. Hikâyeye dönüp yeniden bakabilirsin.
+GEÇTİ Okundu işareti (test bitince)
+GEÇTİ Yazı boyutu düğmesi — --rs=1.1
+GEÇTİ İlgili hikâyeler + sayfa içi geçiş (pushState, yeniden yükleme yok) — 3 öneri → /h/istanbulun-fethi-1453/
+GEÇTİ Geri tuşu önceki hikâyeyi açıyor — Anadolu'nun Kapısında Bir Cuma
+GEÇTİ Klavye → sonraki hikâye — /h/kasgarli-mahmud-dunya-haritasi-1072/
+GEÇTİ Klavye Esc → ana sayfa
+GEÇTİ Klavye / → arama kutusu
+GEÇTİ Dil seçici → /en/ adresi — /en/h/termopylae-gecidi-mo-480/ | The Narrow Gate Between Mountain and Sea
+GEÇTİ Dil seçici → Türkçeye dönüş
+GEÇTİ /en/h/<id>/ İngilizce — termopylae-gecidi-mo-480: The Narrow Gate Between Mountain and Sea
+GEÇTİ Çevirisi olmayan hikâye: Türkçe adres + İngilizce not — /h/elizabeth-ispanyol-armadasi-1588/ | not: This story is currently available in Turkish only.
+GEÇTİ …sayfa yenilenince de not kalıyor (oturum dili)
+GEÇTİ İngilizce gezildikten sonra çevirisi olan Türkçe adres Türkçe kalıyor (yalnızca açık seçim yönlendirir) — /h/termopylae-gecidi-mo-480/
+GEÇTİ Arapça sayfa sağdan sola — {'dir': 'rtl', 'lang': 'ar', 'adir': 'rtl', 'align': 'start', 'font': True, 'h1right': 50, 'h1left': 470, 'sw': 1280, 'cw': 1280}
+GEÇTİ Eski /#h-<id> → /h/<id>/ — /h/malazgirt-meydan-muharebesi-1071/
+GEÇTİ Eski adres + kayıtlı dil İngilizce → /en/h/<id>/ — /en/h/termopylae-gecidi-mo-480/
+GEÇTİ Kayıtlı dil İngilizce: / → /en/
+GEÇTİ 404 sayfası — HTTP 404, metin: Sayfa bulunamadı
+GEÇTİ 404 (İngilizce yol)
+GEÇTİ 404 yönlendirme /malazgirt-meydan-muharebesi/ — /h/malazgirt-meydan-muharebesi-1071/
+GEÇTİ 404 yönlendirme /h-malazgirt-meydan-muharebesi-1071 — /h/malazgirt-meydan-muharebesi-1071/
+GEÇTİ 404 yönlendirme /en/h/elizabeth-ispanyol-armadasi-1588/ — /h/elizabeth-ispanyol-armadasi-1588/
+GEÇTİ 404 yönlendirme /hikaye/termopylae-gecidi-mo-480/ — /h/termopylae-gecidi-mo-480/
+GEÇTİ 404 yönlendirme /en/hikaye/termopylae-gecidi-mo-480 — /en/h/termopylae-gecidi-mo-480/
+GEÇTİ 390 px'te yatay kaydırma yok — {'/': 390, '/en/': 390, '/ar/': 390, '/h/malazgirt-meydan-muharebesi-1071/': 390, '/ar/h/termopylae-gecidi-mo-480/': 390, '/de/h/selanikte-bir-cocuk-1881/': 390, '/boyle-bir-sayfa-yok/': 390}
+GEÇTİ Reklam önizlemesi açıkken normal hikâyede reklam yeri var — 2 yer
+GEÇTİ Testin içinde reklam yok
+GEÇTİ Atatürk hikâyesinde reklam yok (tr+en) — selanikte-bir-cocuk-1881
+GEÇTİ Atatürk'le ilgili diğer hikâyelerde reklam yok — 4 hikâye
+GEÇTİ Ana sayfada reklam yok
+GEÇTİ client boşken (önizleme kapalı) reklam yok
+GEÇTİ Bütün hikâye sayfaları: JS sunucu HTML'ini yeniden çizmeden devralıyor — 193 sayfa, uyumsuz: []
+GEÇTİ Bütün hikâye sayfaları 390 px'te yatay kaydırmasız
+GEÇTİ Tek dosyalık önizleme (index.html, #h- adresleri) — index.html#h-erzurum-kongresi-1919
+GEÇTİ Tek dosya: dil değiştirme sayfa içinde
+GEÇTİ Konsolda hata yok —  (404 sayfalarının kendi belge durumu: 8 kez, beklenen)
