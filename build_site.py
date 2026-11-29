@@ -18,6 +18,7 @@ import base64, datetime, gzip, hashlib, html, json, os, re, shutil, subprocess, 
 from zn_ortak import ROOT, veriyi_yukle, veri_json
 
 KOK = "https://zamanname.com"
+ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı kimliği
 DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
 YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/"}
@@ -511,6 +512,24 @@ def main():
                      "".join(f'<xhtml:link rel="alternate" hreflang="{a}" href="{esc(u)}"/>' for a, u in alt) + "</url>")
     satir.append("</urlset>")
     yaz("sitemap.xml", "\n".join(satir) + "\n")
+
+    # 8b) AdSense: site doğrulama kodu + ads.txt
+    #     Kod, Atatürk hikâyeleri dışındaki her sayfanın <head>'ine eklenir. Bu kod tek başına reklam göstermez;
+    #     AdSense panelinde "Otomatik reklamlar" KAPALI tutulmalıdır (reklamlar yalnızca sitedeki iki ayrılmış alanda çıkar).
+    if ADSENSE_PUB:
+        ata = {h["id"] for h in veri["hikayeler"] if h.get("kategori") == "ataturk"} | set(veri.get("ataturkIlgili", []))
+        etiket = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-{ADSENSE_PUB}" '
+                  'crossorigin="anonymous"></script>')
+        eklenen = atlanan = 0
+        for p in DIST.rglob("*.html"):
+            parca = p.relative_to(DIST).parts
+            if "h" in parca and parca[parca.index("h") + 1:parca.index("h") + 2] and parca[parca.index("h") + 1] in ata:
+                atlanan += 1; continue
+            s = p.read_text(encoding="utf-8")
+            if "adsbygoogle.js" in s or "</head>" not in s: continue
+            p.write_text(s.replace("</head>", etiket + "</head>", 1), encoding="utf-8"); eklenen += 1
+        yaz("ads.txt", f"google.com, {ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n")
+        print(f"AdSense kodu: {eklenen} sayfaya eklendi, {atlanan} Atatürk sayfası atlandı; ads.txt yazıldı")
 
     # 9) Paylaşım görselleri
     if og_yok:
