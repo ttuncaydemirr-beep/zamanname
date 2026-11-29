@@ -1,0 +1,690 @@
+{
+ "tohum": 20261130,
+ "sira": [
+  "lincoln-gettysburg-konusmasi-1863",
+  "kore-turk-tugayi-kunuri-1950",
+  "mete-han-hun-birligi-mo209",
+  "hammurabi-kanunlari-mo-1754",
+  "curie-polonyum-radyum-1898",
+  "stalingrad-muharebesi-1942",
+  "sivas-kongresi-1919",
+  "harf-devrimi-millet-mektepleri-1929",
+  "noel-ateskesi-1914",
+  "kapalicarsinin-dogusu-1461",
+  "adana-gorusmesi-1943",
+  "macellan-elcano-dunya-turu-1519",
+  "buyuk-taarruz-1922",
+  "mustafa-kemal-samsuna-cikis-1919",
+  "apollo-11-aya-inis-1969",
+  "cernobil-nukleer-kazasi-1986",
+  "arsimet-kaldirma-kuvveti-mo-250",
+  "kara-veba-avrupayi-degistiriyor-1347",
+  "londra-1948-turk-guresciler",
+  "cumhuriyetin-ilani-1923",
+  "piri-reis-haritasi-1513",
+  "evliya-celebi-seyahatname-1640",
+  "erzurum-kongresi-1919",
+  "takiyuddin-istanbul-rasathanesi-1577",
+  "istanbulun-fethi-1453",
+  "voynich-el-yazmasi-1420",
+  "cengiz-han-kurultay-1206",
+  "manchester-fabrika-iscisinin-gunu-1830",
+  "tutankamon-laneti-1922",
+  "tambora-patlamasi-yazsiz-yil-1815",
+  "termopylae-gecidi-mo-480",
+  "preveze-deniz-savasi-1538",
+  "marco-polo-yolculugu-1271",
+  "spyridon-louis-atina-maratonu-1896",
+  "zigetvar-kanuni-turbesi-1566",
+  "malazgirt-meydan-muharebesi-1071",
+  "guney-kutbu-yarisi-1911",
+  "ibn-battuta-yolculugu-1325",
+  "olympia-ilk-olimpiyat-mo776",
+  "nelson-mandela-ozgurluk-1990",
+  "anafartalar-grup-komutani-1915",
+  "efes-celsus-kutuphanesi-ms-117",
+  "normandiya-cikarmasi-1944",
+  "elizabeth-ispanyol-armadasi-1588",
+  "hititler-kades-antlasmasi-mo-1259",
+  "gobeklitepe-mo-9600",
+  "kolomb-ilk-yolculuk-1492",
+  "vezuv-pompeii-ms-79",
+  "talas-savasi-751",
+  "antikythera-mekanizmasi-mo-100",
+  "naim-suleymanoglu-seul-1988",
+  "ibn-sina-kanun-1025",
+  "wright-kardesler-kitty-hawk-1903",
+  "el-cezeri-otomatlar-1206",
+  "lale-devri-istanbulu-1718",
+  "kanuni-sultan-suleyman-adalet-1520",
+  "iskender-gordion-dugumu-mo333",
+  "lizbon-depremi-1755",
+  "kirkpinar-yagli-gures-1361",
+  "kasgarli-mahmud-dunya-haritasi-1072",
+  "lidya-depremi-ms-17",
+  "londranin-buyuk-kokusu-1858",
+  "lidya-ilk-sikke-mo-600",
+  "saraybosna-suikasti-1914",
+  "tunguska-olayi-1908",
+  "uruk-yazinin-dogusu-mo-3200",
+  "nika-ayaklanmasi-hipodrom-532",
+  "gandhi-tuz-yuruyusu-1930",
+  "buyuk-londra-yangini-1666",
+  "everest-hillary-tenzing-1953",
+  "onbinlerin-donusu-mo-401",
+  "istanbulun-ilk-kahvehaneleri-1555",
+  "kayip-roanoke-kolonisi-1590",
+  "fleming-penisilin-1928",
+  "roma-hamaminda-bir-gun-109",
+  "ankara-savasi-1402",
+  "nutuk-1927",
+  "mary-celeste-1872",
+  "waterloo-muharebesi-1815",
+  "buyuk-piramit-yapimi-mo-2560",
+  "hezarfen-ahmed-celebi-ucus-1632",
+  "karun-hazinesi-1966",
+  "romanovlar-anastasia-1918",
+  "justinianus-vebasi-542",
+  "gutenberg-matbaa-1455",
+  "selanikte-bir-cocuk-1881",
+  "catalhoyuk-mo-7400",
+  "floransa-kusatmasinda-calcio-1530",
+  "titanik-batisi-1912",
+  "abebe-bikila-roma-maratonu-1960",
+  "istanbulda-ramazan-geceleri-1880",
+  "erzincan-depremi-1939",
+  "son-yillar-1938",
+  "sakarya-meydan-muharebesi-1921",
+  "trablusgarp-derne-1911",
+  "terrakota-ordusu-mo-210",
+  "seydi-ali-reis-miratul-memalik-1553",
+  "tbmm-acilisi-1920",
+  "canakkale-cephesi-1915",
+  "istanbul-depremi-kiyamet-i-sugra-1509",
+  "kannai-muharebesi-mo-216",
+  "jesse-owens-berlin-1936",
+  "bilge-kagan-orhun-yazitlari-732",
+  "okmeydani-menzil-taslari-1835",
+  "deir-el-medina-grevi-1157",
+  "truva-hisarlik-gizemi-mo-1180"
+ ],
+ "kullanilan": 96,
+ "plan": [
+  {
+   "tarih": "2026-11-30",
+   "saat": "10",
+   "id": "lincoln-gettysburg-konusmasi-1863",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-11-30",
+   "saat": "15",
+   "id": "mete-han-hun-birligi-mo209",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-11-30",
+   "saat": "19",
+   "id": "hammurabi-kanunlari-mo-1754",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-01",
+   "saat": "10",
+   "id": "kore-turk-tugayi-kunuri-1950",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-01",
+   "saat": "15",
+   "id": "curie-polonyum-radyum-1898",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-01",
+   "saat": "19",
+   "id": "stalingrad-muharebesi-1942",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-02",
+   "saat": "10",
+   "id": "sivas-kongresi-1919",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-02",
+   "saat": "15",
+   "id": "harf-devrimi-millet-mektepleri-1929",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-02",
+   "saat": "19",
+   "id": "noel-ateskesi-1914",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-03",
+   "saat": "10",
+   "id": "kapalicarsinin-dogusu-1461",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-03",
+   "saat": "15",
+   "id": "adana-gorusmesi-1943",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-03",
+   "saat": "19",
+   "id": "macellan-elcano-dunya-turu-1519",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-04",
+   "saat": "10",
+   "id": "buyuk-taarruz-1922",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-04",
+   "saat": "15",
+   "id": "mustafa-kemal-samsuna-cikis-1919",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-04",
+   "saat": "19",
+   "id": "apollo-11-aya-inis-1969",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-05",
+   "saat": "10",
+   "id": "cernobil-nukleer-kazasi-1986",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-05",
+   "saat": "15",
+   "id": "arsimet-kaldirma-kuvveti-mo-250",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-05",
+   "saat": "19",
+   "id": "kara-veba-avrupayi-degistiriyor-1347",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-06",
+   "saat": "10",
+   "id": "londra-1948-turk-guresciler",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-06",
+   "saat": "15",
+   "id": "cumhuriyetin-ilani-1923",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-06",
+   "saat": "19",
+   "id": "piri-reis-haritasi-1513",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-07",
+   "saat": "10",
+   "id": "evliya-celebi-seyahatname-1640",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-07",
+   "saat": "15",
+   "id": "erzurum-kongresi-1919",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-07",
+   "saat": "19",
+   "id": "takiyuddin-istanbul-rasathanesi-1577",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-08",
+   "saat": "10",
+   "id": "istanbulun-fethi-1453",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-08",
+   "saat": "15",
+   "id": "voynich-el-yazmasi-1420",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-08",
+   "saat": "19",
+   "id": "cengiz-han-kurultay-1206",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-09",
+   "saat": "10",
+   "id": "manchester-fabrika-iscisinin-gunu-1830",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-09",
+   "saat": "15",
+   "id": "tutankamon-laneti-1922",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-09",
+   "saat": "19",
+   "id": "tambora-patlamasi-yazsiz-yil-1815",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-10",
+   "saat": "10",
+   "id": "termopylae-gecidi-mo-480",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-10",
+   "saat": "15",
+   "id": "preveze-deniz-savasi-1538",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-10",
+   "saat": "19",
+   "id": "marco-polo-yolculugu-1271",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-11",
+   "saat": "10",
+   "id": "spyridon-louis-atina-maratonu-1896",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-11",
+   "saat": "15",
+   "id": "zigetvar-kanuni-turbesi-1566",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-11",
+   "saat": "19",
+   "id": "malazgirt-meydan-muharebesi-1071",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-12",
+   "saat": "10",
+   "id": "guney-kutbu-yarisi-1911",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-12",
+   "saat": "15",
+   "id": "ibn-battuta-yolculugu-1325",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-12",
+   "saat": "19",
+   "id": "olympia-ilk-olimpiyat-mo776",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-13",
+   "saat": "10",
+   "id": "nelson-mandela-ozgurluk-1990",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-13",
+   "saat": "15",
+   "id": "anafartalar-grup-komutani-1915",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-13",
+   "saat": "19",
+   "id": "efes-celsus-kutuphanesi-ms-117",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-14",
+   "saat": "10",
+   "id": "normandiya-cikarmasi-1944",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-14",
+   "saat": "15",
+   "id": "elizabeth-ispanyol-armadasi-1588",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-14",
+   "saat": "19",
+   "id": "hititler-kades-antlasmasi-mo-1259",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": "10",
+   "id": "gobeklitepe-mo-9600",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": "15",
+   "id": "kolomb-ilk-yolculuk-1492",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": "19",
+   "id": "vezuv-pompeii-ms-79",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "10",
+   "id": "talas-savasi-751",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "15",
+   "id": "antikythera-mekanizmasi-mo-100",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "19",
+   "id": "naim-suleymanoglu-seul-1988",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-17",
+   "saat": "10",
+   "id": "ibn-sina-kanun-1025",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-17",
+   "saat": "15",
+   "id": "el-cezeri-otomatlar-1206",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-17",
+   "saat": "19",
+   "id": "lale-devri-istanbulu-1718",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-18",
+   "saat": "10",
+   "id": "wright-kardesler-kitty-hawk-1903",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "saat": "15",
+   "id": "kanuni-sultan-suleyman-adalet-1520",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-18",
+   "saat": "19",
+   "id": "iskender-gordion-dugumu-mo333",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-19",
+   "saat": "10",
+   "id": "lizbon-depremi-1755",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-19",
+   "saat": "15",
+   "id": "kirkpinar-yagli-gures-1361",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-19",
+   "saat": "19",
+   "id": "kasgarli-mahmud-dunya-haritasi-1072",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-20",
+   "saat": "10",
+   "id": "lidya-depremi-ms-17",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-20",
+   "saat": "15",
+   "id": "londranin-buyuk-kokusu-1858",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-20",
+   "saat": "19",
+   "id": "lidya-ilk-sikke-mo-600",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "10",
+   "id": "saraybosna-suikasti-1914",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "15",
+   "id": "tunguska-olayi-1908",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-21",
+   "saat": "19",
+   "id": "uruk-yazinin-dogusu-mo-3200",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-22",
+   "saat": "10",
+   "id": "nika-ayaklanmasi-hipodrom-532",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-22",
+   "saat": "15",
+   "id": "gandhi-tuz-yuruyusu-1930",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-22",
+   "saat": "19",
+   "id": "buyuk-londra-yangini-1666",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "10",
+   "id": "everest-hillary-tenzing-1953",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "15",
+   "id": "onbinlerin-donusu-mo-401",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "19",
+   "id": "istanbulun-ilk-kahvehaneleri-1555",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "10",
+   "id": "kayip-roanoke-kolonisi-1590",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "15",
+   "id": "fleming-penisilin-1928",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "19",
+   "id": "roma-hamaminda-bir-gun-109",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "10",
+   "id": "ankara-savasi-1402",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "15",
+   "id": "nutuk-1927",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-25",
+   "saat": "19",
+   "id": "mary-celeste-1872",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-26",
+   "saat": "10",
+   "id": "waterloo-muharebesi-1815",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-26",
+   "saat": "15",
+   "id": "buyuk-piramit-yapimi-mo-2560",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-26",
+   "saat": "19",
+   "id": "hezarfen-ahmed-celebi-ucus-1632",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-27",
+   "saat": "10",
+   "id": "karun-hazinesi-1966",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-27",
+   "saat": "15",
+   "id": "romanovlar-anastasia-1918",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-27",
+   "saat": "19",
+   "id": "justinianus-vebasi-542",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-28",
+   "saat": "10",
+   "id": "gutenberg-matbaa-1455",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-28",
+   "saat": "15",
+   "id": "selanikte-bir-cocuk-1881",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-28",
+   "saat": "19",
+   "id": "catalhoyuk-mo-7400",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-29",
+   "saat": "10",
+   "id": "floransa-kusatmasinda-calcio-1530",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-29",
+   "saat": "15",
+   "id": "titanik-batisi-1912",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-29",
+   "saat": "19",
+   "id": "abebe-bikila-roma-maratonu-1960",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-30",
+   "saat": "10",
+   "id": "istanbulda-ramazan-geceleri-1880",
+   "tur": "bilgi"
+  },
+  {
+   "tarih": "2026-12-30",
+   "saat": "15",
+   "id": "erzincan-depremi-1939",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-30",
+   "saat": "19",
+   "id": "son-yillar-1938",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "10",
+   "id": "sakarya-meydan-muharebesi-1921",
+   "tur": "soz"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "15",
+   "id": "trablusgarp-derne-1911",
+   "tur": "ozet"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "19",
+   "id": "terrakota-ordusu-mo-210",
+   "tur": "ozet"
+  }
+ ]
+}
