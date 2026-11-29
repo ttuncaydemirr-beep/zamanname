@@ -1,0 +1,67 @@
+{
+  "kategoriler": [
+    {
+      "key": "ataturk",
+      "ad": "Atatürk",
+      "aciklama": "Selanik'teki bir çocukluktan Cumhuriyet'e: Mustafa Kemal Atatürk'ün hayatındaki belirleyici anlar, belgelere dayanarak."
+    },
+    {
+      "key": "savaslar",
+      "ad": "Savaşlar",
+      "aciklama": "Haritaları değiştiren meydanlar; zafer ve yenilginin ardındaki kararlar ve insanlar.",
+      "altBolumler": [
+        {
+          "key": "dunya-savaslari",
+          "ad": "Dünya Savaşları",
+          "aciklama": "1914–1918 ve 1939–1945: bütün kıtaları içine çeken iki savaşın dönüm anları."
+        }
+      ]
+    },
+    {
+      "key": "liderler",
+      "ad": "Liderler",
+      "aciklama": "Bir halkın kaderini çizen kişiler ve hayatlarındaki dönüm anları."
+    },
+    {
+      "key": "buluslar",
+      "ad": "Büyük Buluşlar",
+      "aciklama": "Bir fikrin, bir deneyin ya da bir kazanın dünyayı nasıl değiştirdiği."
+    },
+    {
+      "key": "antik",
+      "ad": "Antik Uygarlıklar",
+      "aciklama": "Taşa, kile ve küle gömülü dünyalar: ilk tapınaklardan imparatorluk kentlerine."
+    },
+    {
+      "key": "gizemler",
+      "ad": "Tarihin Gizemleri",
+      "aciklama": "Efsane ile gerçeğin birbirine karıştığı yerler; bilinenler, tartışılanlar ve uydurulanlar."
+    },
+    {
+      "key": "kesifler",
+      "ad": "Keşifler ve Yolculuklar",
+      "aciklama": "Haritanın kenarına yürüyenler: denizler, çöller, buzullar ve yollar."
+    },
+    {
+      "key": "gundelik",
+      "ad": "Gündelik Hayat",
+      "aciklama": "Sıradan insanların sıradan günleri: ne yediler, nerede buluştular, nasıl yaşadılar."
+    },
+    {
+      "key": "felaketler",
+      "ad": "Büyük Felaketler",
+      "aciklama": "Doğanın ve insanın yol açtığı yıkımlar; hayatta kalanlar ve öğrenilen dersler."
+    },
+    {
+      "key": "spor",
+      "ad": "Spor",
+      "aciklama": "Arenalar, pistler ve sahalar: sporun tarihe yazdığı anlar."
+    }
+  ],
+  "ataturkIlgili": [
+    "mustafa-kemal-samsuna-cikis-1919",
+    "sakarya-meydan-muharebesi-1921",
+    "harf-devrimi-millet-mektepleri-1929",
+    "canakkale-cephesi-1915"
+  ]
+}

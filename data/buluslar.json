@@ -1,0 +1,793 @@
+{
+  "kategori": "buluslar",
+  "hikayeler": [
+    {
+      "id": "arsimet-kaldirma-kuvveti-mo-250",
+      "baslik": "Hamamdan Yükselen Çığlık: Arşimet ve Suyun Sırrı",
+      "altBaslik": "Bir kralın tacı, bir matematikçinin inadı ve yüzyıllardır anlatılan bir 'Buldum!' hikâyesi.",
+      "yil": -250,
+      "yilEtiketi": "MÖ 3. yüzyıl (tahminen MÖ 250 civarı)",
+      "donem": "Antik Çağ",
+      "yer": "Siraküza (Syrakusai), Sicilya",
+      "ozet": "Antik dünyanın en büyük matematikçisi Arşimet, suya batan cisimlerin neden hafifler gibi olduğunu çözdü. Hamamdan çıplak koşma hikâyesi bir efsane olabilir, ama bulduğu ilke bugün hâlâ gemileri yüzdürüyor.",
+      "sahne": "bilim",
+      "bolumler": [
+        {
+          "baslik": "Taşan Su",
+          "metin": "Sicilya'nın sıcak bir öğleden sonrası olduğunu düşünelim. Siraküza'nın halk hamamında buhar yükseliyor, mermer zeminde su sesleri yankılanıyor. Zayıf, dalgın bir adam ağzına kadar dolu bir küvete yavaşça giriyor ve suyun kenarlardan taşmasını izliyor. Ne kadar derine girerse, o kadar çok su dışarı akıyor. Bir an duruyor. Gözleri parlıyor.\n\nAnlatılana göre adam, Arşimet, o anda kalkıp sokağa fırlamış ve evine doğru koşarken \"Heureka! Heureka!\", yani \"Buldum! Buldum!\" diye bağırmış. Bu sahne iki bin yıldır anlatılıyor. Ama hikâyeye geçmeden önce bir şeyi baştan söyleyelim: Bu olayı Arşimet'in kendisi hiçbir yerde anlatmaz. Onu bize aktaran, yaklaşık iki yüzyıl sonra yaşamış Romalı mimar Vitruvius'tur."
+        },
+        {
+          "baslik": "Kralın Şüphesi",
+          "metin": "Arşimet, tahminen MÖ 287 civarında Siraküza'da doğdu. Babasının bir gökbilimci olduğunu kendi yazılarından öğreniyoruz. Hayatının büyük bölümünü, kentin hükümdarı II. Hieron'un döneminde geçirdi; bazı antik yazarlar onun kralın akrabası olduğunu da söyler.\n\nVitruvius'un anlattığına göre Hieron, bir tapınağa adamak için bir kuyumcuya altın verip taç yaptırdı. Taç hazırlandığında ağırlığı verilen altınla tam olarak tutuyordu. Ama kulağa bir dedikodu geldi: Kuyumcu altının bir kısmını gümüşle değiştirmiş olabilirdi. Kral tacı bozmadan gerçeği öğrenmek istedi ve işi Arşimet'e verdi.\n\nSorun zordu. Gümüş altından daha hafif bir metaldir; aynı ağırlıkta gümüş daha fazla yer kaplar. Yani karışık bir taç, saf altın bir taçtan biraz daha büyük hacimli olurdu. Ama süslü, girintili çıkıntılı bir tacın hacmini nasıl ölçersiniz?\n\nArşimet'in bu tür bir soruya çağrılması şaşırtıcı değildi. Siraküza'da o, yalnızca bir matematikçi olarak değil, pratik sorunları çözen bir mucit olarak da tanınıyordu. Antik yazarlar ona, suyu aşağıdan yukarıya taşıyan sarmal bir vida, ağır yükleri kaldıran makaralar ve kaldıraç düzenekleri atfeder. Kaldıraç üzerine yazdığı eser, bir kuvvetin nasıl çoğaltılabileceğini matematikle açıklayan ilk metinlerden biridir."
+        },
+        {
+          "baslik": "Efsane mi, Yöntem mi?",
+          "metin": "Vitruvius'a göre çözüm hamamda geldi: Bir cisim suya batırıldığında kendi hacmi kadar suyu yerinden eder. Arşimet tacı ve aynı ağırlıkta saf altını ayrı ayrı dolu bir kaba batırmış, taşan suyu karşılaştırmış. Taç daha fazla su taşırınca hile ortaya çıkmış.\n\nTarihçiler bu hikâyeye temkinle yaklaşır. Birincisi, kaynak çok geç tarihlidir ve Arşimet'in kendi eserlerinde geçmez. İkincisi, yöntem pratikte zayıftır: Altınla gümüş karışımı arasındaki hacim farkı o kadar küçüktür ki, taşan sudaki fark birkaç damla olurdu. 1586'da genç Galileo, \"Küçük Terazi\" (La Bilancetta) adlı kısa yazısında, Arşimet gibi bir dehanın bu kaba yolu değil, daha incelikli bir yolu kullanmış olması gerektiğini savundu: Tacı ve saf altını bir terazinin iki kefesinde dengeleyip sonra ikisini birden suya batırmak. Hacmi büyük olan cisim suda daha çok kaldırılacağı için terazi hemen o tarafa doğru kayardı.\n\nKısacası: Hamamdan çıplak koşma sahnesi büyük ihtimalle süslenmiş bir anekdottur. Ama arkasındaki bilim gerçektir."
+        },
+        {
+          "baslik": "Asıl Buluş: Yüzen Cisimler Üzerine",
+          "metin": "Belgelenmiş olan şudur: Arşimet, \"Yüzen Cisimler Üzerine\" adlı bir eser yazdı ve bugün \"Arşimet ilkesi\" dediğimiz kuralı matematiksel olarak ortaya koydu. Bu ilkeye göre bir sıvıya batırılan cisim, yerinden ettiği sıvının ağırlığı kadar yukarı doğru itilir. Bu yukarı yönlü itmeye \"kaldırma kuvveti\" denir.\n\nBu tek cümle çok şeyi açıklar. Demir bir çivi batar, çünkü yerinden ettiği az miktardaki suyun ağırlığı çivinin kendi ağırlığından azdır. Aynı demirden yapılmış geniş gövdeli bir gemi ise yüzer, çünkü gövdesi çok büyük bir su hacmini yerinden eder. Arşimet yalnızca bu kuralı söylemekle kalmadı; farklı biçimlerdeki cisimlerin suda nasıl dengede durduğunu, ne zaman devrilip ne zaman doğrulduğunu geometriyle inceledi. Bu, deneme-yanılmadan çok, sabırlı bir düşünme ve ispat işiydi.\n\nArşimet'in hayatı, MÖ 212'de Romalıların uzun bir kuşatmadan sonra Siraküza'yı ele geçirmesi sırasında sona erdi. Antik yazarlar onun bu karmaşada bir Romalı asker tarafından öldürüldüğünü aktarır; ayrıntılar ise anlatıcıdan anlatıcıya değişir.\n\nArşimet'in yöntemi kendi döneminde de sıra dışıydı. Mektuplaştığı İskenderiyeli bilginlere sonuçlarını önce bir problem olarak gönderir, çözümü sonra paylaşırdı. Bir mektubunda, bir sonucu önce mekanik bir düşünce deneyiyle sezdiğini, sonra onu geometriyle kesin biçimde ispatladığını anlatır. Yani onun için sezgi başlangıçtı, ispat ise varış noktası."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "Bugün okyanusu aşan dev tankerler, denizaltıların suya dalıp yüzeye çıkması, sıcak hava balonları ve hatta yüzme dersinde suyun bizi taşıması aynı ilkeye dayanır. Gemi mühendisleri bir teknenin ne kadar yük taşıyabileceğini hesaplarken, Arşimet'in iki bin iki yüz yıl önce yazdığı fikrin modern bir sürümünü kullanır.\n\nHikâyenin bir dersi daha var. \"Eureka\" sözü bugün dünyanın pek çok dilinde ani bir aydınlanma anı için kullanılıyor. Oysa Arşimet'in gerçek başarısı tek bir anlık ilhamda değil, o ilhamı sınayıp kanıtlayan titiz çalışmadaydı. Efsane bize parlayan anı anlatır; belgeler ise o anın arkasındaki emeği gösterir.\n\nOkulda öğrendiğimiz pek çok formülün arkasında da benzer bir yol vardır: önce bir gözlem, sonra bir soru, ardından yılların sınaması ve en sonunda herkesin kullanabileceği bir kural."
+        }
+      ],
+      "alinti": {
+        "metin": "Heureka! Heureka! (Buldum! Buldum!)",
+        "kaynak": "Vitruvius'un Arşimet'e atfettiği söz, Mimarlık Üzerine (De Architectura), IX. kitap, MÖ 1. yüzyıl"
+      },
+      "kronoloji": [
+        {
+          "tarih": "MÖ 287 (tahmini)",
+          "olay": "Arşimet Siraküza'da doğar."
+        },
+        {
+          "tarih": "MÖ 270-265 civarı",
+          "olay": "II. Hieron Siraküza'da iktidara gelir."
+        },
+        {
+          "tarih": "MÖ 3. yüzyıl",
+          "olay": "Arşimet 'Yüzen Cisimler Üzerine' adlı eserini yazar."
+        },
+        {
+          "tarih": "MÖ 212",
+          "olay": "Romalılar Siraküza'yı ele geçirir; Arşimet hayatını kaybeder."
+        },
+        {
+          "tarih": "MÖ 1. yüzyıl",
+          "olay": "Vitruvius taç ve hamam hikâyesini kaleme alır."
+        },
+        {
+          "tarih": "1586",
+          "olay": "Galileo, Arşimet'in terazi kullanmış olabileceğini savunan yazısını yazar."
+        },
+        {
+          "tarih": "1906",
+          "olay": "Arşimet'in eserlerini içeren bir parşömen, sonradan üzerine dua kitabı yazılmış hâlde incelenir."
+        }
+      ],
+      "biliyorMuydun": [
+        "'Yüzen Cisimler Üzerine' eserinin bilinen tek Yunanca nüshası, Orta Çağ'da kazınıp üzerine dua metni yazılmış bir parşömende saklı kaldı. Bu belgeye 'Arşimet Palimpsesti' denir.",
+        "Arşimet kendi mezar taşına, bir silindirin içine yerleştirilmiş bir küre çizilmesini istemişti. Cicero, MÖ 75'te bu mezarı Siraküza'da bulduğunu yazar.",
+        "Hamam hikâyesinde Arşimet'in kaldırma kuvvetini değil, yalnızca suyun taşmasıyla hacim ölçmeyi kullandığı anlatılır. Gerçek kaldırma kuvveti ilkesi ise onun kendi eserinde yer alır."
+      ],
+      "kaynaklar": [
+        "Vitruvius, Mimarlık Üzerine (De Architectura), IX. kitap",
+        "Arşimet, Yüzen Cisimler Üzerine (T. L. Heath, The Works of Archimedes, 1897)",
+        "Reviel Netz ve William Noel, The Archimedes Codex (2007)",
+        "Encyclopaedia Britannica, 'Archimedes' maddesi"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "el-cezeri-otomatlar-1206",
+      "baslik": "Su ile Çalışan Saray: El-Cezeri'nin Akıllı Makineleri",
+      "altBaslik": "Artuklu sarayında çeyrek asır boyunca deneyen bir ustanın, 'yapılabilsin diye' yazdığı kitap.",
+      "yil": 1206,
+      "yilEtiketi": "Hicrî 602 (1205-1206)",
+      "donem": "Orta Çağ",
+      "yer": "Âmid (Diyarbakır), Anadolu",
+      "ozet": "Diyarbakır'daki Artuklu sarayında çalışan İsmail bin Rezzaz el-Cezeri, su gücüyle çalışan saatler, otomatlar ve pompalar tasarladı. Bu makineleri nasıl yapılacaklarını adım adım çizip anlattığı kitabı, mühendislik tarihinin başyapıtlarından sayılır.",
+      "sahne": "kitap",
+      "bolumler": [
+        {
+          "baslik": "Saatin Vurduğu An",
+          "metin": "Dicle'nin kıyısında, kara bazalt surlarla çevrili Âmid kentinde bir saray salonu düşünelim. Misafirler yemek sonrası sohbet ediyor. Köşede, sırtında süslü bir köşk taşıyan bir fil heykeli duruyor. Birden bir zil sesi duyuluyor: Köşkün tepesindeki küçük bir kuş dönüyor, bir figür elindeki kalemi oynatıyor, bir top kıvrılmış bir ejderhanın ağzına düşüyor. Yarım saat geçmiştir.\n\nBu, el-Cezeri'nin kitabında tarif ettiği ünlü \"fil saati\"dir. İçinde suyun dolup boşalmasıyla çalışan bir düzenek vardır ve makineyi kimse elle kurmaz; su kendi işini yapar. Bu sahne kurgu bir atmosferdir, ama saat gerçektir: Nasıl yapılacağı, el-Cezeri'nin çizimleriyle birlikte bugüne ulaşmıştır."
+        },
+        {
+          "baslik": "Sarayın Ustası",
+          "metin": "Tam adı Ebü'l-İz İsmail bin Rezzaz el-Cezeri'dir. \"Cezeri\" lakabı, Dicle ile Fırat arasındaki Cezire bölgesinden geldiğini gösterir; bugünkü Cizre çevresinden olduğu yaygın biçimde kabul edilir. Hayatı hakkında bildiklerimizin neredeyse tamamı kendi kitabının önsözünden gelir.\n\nOrada anlattığına göre, Diyarbakır'ı yöneten Artuklu hanedanının hizmetinde yaklaşık çeyrek asır çalıştı ve sırasıyla birkaç hükümdara hizmet etti. Artuklular, 12. yüzyılda Güneydoğu Anadolu'da hüküm süren bir Türkmen beyliğiydi. Son hizmet ettiği hükümdar Nâsırüddin Mahmud, ondan yaptığı makineleri bir kitapta toplamasını istedi. El-Cezeri bu işi Hicrî 602 yılında tamamladı. Bu yıl, Miladi takvimde Ağustos 1205 ile Ağustos 1206 arasına denk düşer; bu yüzden kaynaklarda hem 1205 hem 1206 tarihi geçer ve genellikle 1206 kullanılır.\n\nArtuklu Diyarbakır'ı, 12. yüzyılda canlı bir zanaat ve ticaret merkeziydi. Kentin surları, köprüleri ve camileri ustalıkla işlenmiş taş işçiliğiyle bilinir; Artuklu dönemine ait madenî eşyalar ve sikkeler de bugün müzelerde sergileniyor. El-Cezeri, böyle bir ortamda, saray için hem eğlendirici hem de kullanışlı aletler yapan bir mühendis olarak çalıştı. Önsözünde kendisini, bu işlerle uğraşan ve deneyimini paylaşmak isteyen biri olarak tanıtır."
+        },
+        {
+          "baslik": "Deneyerek Öğrenen Bir Mühendis",
+          "metin": "Kitabın adı Türkçeye kabaca \"Mekanik Hünerlerin Bilgisi Üzerine Kitap\" diye çevrilebilir. Daha uzun adı ise anlamlıdır: \"Bilgi ile faydalı uygulamayı birleştiren eser.\" El-Cezeri kendini bir kuramcı olarak değil, elleriyle yapan bir usta olarak görüyordu.\n\nEser altı bölüm ve elli makineden oluşur: su saatleri ve mum saatleri, şölenlerde içecek sunan kaplar, abdest ve el yıkama düzenekleri, fıskiyeler ve otomatik çalgılar, su yükselten makineler ve çeşitli aletler. Her birini çizimlerle, parçaların ölçüleriyle ve yapım sırasıyla anlatır. Önsözde, kendisinden önceki ustaların, örneğin Bağdatlı Benî Mûsâ kardeşlerin ve eski Yunan yazarlarına atfedilen eserlerin tariflerini incelediğini, bazılarının eksik olduğunu, kendisinin bunları denediğini ve geliştirdiğini anlatır.\n\nEl-Cezeri'nin tek bir \"eureka\" anı kaydedilmemiştir. Onun hikâyesi daha çok sabırlı bir deneme-yanılma hikâyesidir: Bir düzeneği kurmak, çalışmadığı yeri bulmak, düzeltmek ve sonunda başkalarının da yapabilmesi için her adımı yazmak.\n\nKitabın çizimleri de bu yaklaşımın bir parçasıdır. El-Cezeri her makine için, parçaları harflerle işaretlenmiş şemalar çizdi ve metinde bu harflere göndermeler yaptı. Okuyucu böylece hangi borunun hangi kaba bağlandığını, hangi şamandıranın hangi kolu ittiğini izleyebiliyordu. Bu, bugünkü teknik çizimlerin ve montaj kılavuzlarının erken bir örneği gibidir. Sonraki yüzyıllarda kopyalanan nüshalarda bu çizimler renkli minyatürlere dönüştü ve kitap bir sanat eseri olarak da değer kazandı."
+        },
+        {
+          "baslik": "Tavus Kuşlu Lavabo ve Su Pompası",
+          "metin": "Kitaptaki makinelerin bazıları eğlence içindir. Örneğin göl üzerinde yüzen, içinde çalgı çalan figürlerin bulunduğu bir kayık, saray sohbetlerinde misafirleri şaşırtmak için tasarlanmıştı. Bir başka düzenekte, el yıkamak isteyen kişi bir kolu çektiğinde tavus kuşu biçimli bir kaptan su akar, ardından küçük bir hizmetkâr figürü önce sabun, sonra havlu uzatır.\n\nAma bazı makineler çok daha pratiktir. Su yükseltmek için tasarladığı bir pompada, su çarkının dönme hareketi bir dişli ve oluklu bir kol yardımıyla ileri-geri harekete çevrilir; bu hareket iki karşılıklı pistonu çalıştırır. Bilim tarihçisi Donald R. Hill, bu düzenekteki emme borularını ve iki yönlü çalışma ilkesini, bilinen en erken örnekler arasında sayar.\n\nGünümüzde el-Cezeri için sık sık \"robotiğin babası\" denir. Bu bir benzetmedir, tarihsel bir unvan değildir. Onun otomatları bugünkü anlamda bilgisayarlı robotlar değildi; ama makinelerin kendi kendine, önceden düzenlenmiş bir sırayla hareket etmesi fikri, bugünkü otomasyonun ataları arasında sayılır."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "El-Cezeri'nin kitabı yüzyıllar boyunca kopyalandı; bugün bilinen bir düzineyi aşkın el yazması nüshası vardır ve bunların bir kısmı İstanbul'daki Topkapı Sarayı ve Süleymaniye kütüphanelerinde, bir kısmı Oxford'daki Bodleian Kütüphanesi gibi Avrupa koleksiyonlarında korunur. 1974'te Donald R. Hill kitabı İngilizceye çevirdi ve el-Cezeri'nin adı dünya bilim tarihinde yeniden duyuldu.\n\nOnun en büyük mirası belki de bir tavırdır: Bilgiyi saklamak yerine, \"yapılabilsin\" diye ayrıntısıyla paylaşmak. Elli makineyi çizim ve ölçüleriyle anlatması sayesinde, modern araştırmacılar bu düzeneklerin bir kısmını yeniden inşa edebildi. Sekiz yüz yıl önce Diyarbakır'da yazılmış bir kitap, bugün de bir kullanım kılavuzu gibi okunabiliyor.\n\nBugün Türkiye'de pek çok okul, bilim merkezi ve teknoloji yarışması onun adını taşıyor; bu da Artuklu sarayındaki ustanın merakının yeni kuşaklara ulaşmaya devam ettiğini gösteriyor."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "1102",
+          "olay": "Artuklu hanedanı, Hısn-ı Keyfâ ve çevresinde hüküm sürmeye başlar."
+        },
+        {
+          "tarih": "1183",
+          "olay": "Artuklular Âmid'i (Diyarbakır) ele geçirir."
+        },
+        {
+          "tarih": "12. yüzyıl sonu",
+          "olay": "El-Cezeri Artuklu sarayında hizmete girer; yaklaşık 25 yıl çalışır."
+        },
+        {
+          "tarih": "1200-1201",
+          "olay": "Nâsırüddin Mahmud Artuklu tahtına çıkar."
+        },
+        {
+          "tarih": "H. 602 (1205-1206)",
+          "olay": "El-Cezeri, hükümdarın isteğiyle kitabını tamamlar."
+        },
+        {
+          "tarih": "1974",
+          "olay": "Donald R. Hill kitabın İngilizce çevirisini yayımlar."
+        }
+      ],
+      "biliyorMuydun": [
+        "El-Cezeri'nin fil saatinde fil, köşk, ejderhalar ve anka benzeri kuş gibi farklı kültürlerden gelen öğeler bir araya gelir; modern yorumcular bunu dönemin kültürler arası birikiminin simgesi olarak görür.",
+        "Kitapta tarif edilen makinelerin bir kısmı, el-Cezeri'nin çizimlerine bakılarak modern zamanlarda yeniden yapıldı ve çalıştırıldı.",
+        "El-Cezeri kendinden önceki ustaları açıkça anar; bir su saatini 'Arşimet'e atfedilen' bir tarifle karşılaştırarak geliştirdiğini söyler."
+      ],
+      "kaynaklar": [
+        "Donald R. Hill (çev.), The Book of Knowledge of Ingenious Mechanical Devices (1974)",
+        "TDV İslâm Ansiklopedisi, 'Cezerî, İsmâil b. Rezzâz' maddesi",
+        "Donald R. Hill, Islamic Science and Engineering (1993)"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "hezarfen-ahmed-celebi-ucus-1632",
+      "baslik": "Galata'dan Üsküdar'a: Hezarfen'in Kanatları",
+      "altBaslik": "Bir seyyahın kaleminden bize ulaşan, Boğaz'ın üzerinden süzülen adamın hikâyesi.",
+      "yil": 1632,
+      "yilEtiketi": "IV. Murad dönemi, 1630'lar (rivayet; kesin yıl bilinmiyor)",
+      "donem": "Yeni Çağ",
+      "yer": "İstanbul, Osmanlı İmparatorluğu",
+      "ozet": "Evliya Çelebi'ye göre Hezarfen Ahmed Çelebi, kendi yaptığı kanatlarla Galata Kulesi'nden atlayıp Boğaz'ı aşarak Üsküdar'a indi. Olayı anlatan tek kaynak Evliya'dır; bu yüzden hikâye bir belge değil, güçlü bir rivayettir.",
+      "sahne": "gokyuzu",
+      "bolumler": [
+        {
+          "baslik": "Kulenin Tepesinde",
+          "metin": "Lodos esiyor. Boğaz'ın suları kurşuni, martılar rüzgâra karşı yerinde sayar gibi duruyor. Galata Kulesi'nin tepesinde, sırtına kartal kanatlarını andıran bir düzenek bağlamış bir adam aşağıya bakıyor. Karşı kıyıda Sarayburnu'nun kubbeleri, daha ötede Üsküdar'ın evleri görünüyor. Adam rüzgârı ölçer gibi bir süre bekliyor ve sonra boşluğa bırakıyor kendini.\n\nBu sahne, Türk tarihinin en çok anlatılan hikâyelerinden birinin hayal edilmiş açılışıdır. Ama baştan dürüst olalım: Bu uçuşun gerçekleştiğini gösteren hiçbir resmî kayıt, arşiv belgesi ya da ikinci bir tanık anlatımı yoktur. Bütün hikâye tek bir kaynağa dayanır: Evliya Çelebi'nin Seyahatnâme'si."
+        },
+        {
+          "baslik": "Bin Bilimli Adam",
+          "metin": "\"Hezarfen\" Farsçada \"bin fenli\", yani bin bilim ve sanatı bilen demektir. Evliya Çelebi, İstanbul'un ustalarını ve bilginlerini anlattığı bölümde Ahmed Çelebi'den bu lakapla söz eder. Onun hayatı hakkında başka bilgimiz neredeyse yoktur; doğum ve ölüm tarihleri, ailesi ya da eğitimi bilinmez.\n\nEvliya'nın anlatısına göre Hezarfen işe birdenbire kuleden atlayarak başlamadı. Önce Okmeydanı'nda, rüzgârın şiddetine göre kanatlarını defalarca denedi. Bu denemelerden, güçlü bir rüzgâra karşı uçmanın kendisini havada tutabileceği sonucuna vardı. Rivayetin en ilgi çekici yanı da budur: Hezarfen, anlatıldığı biçimiyle, bir gözü kara değil, deneyerek öğrenen bir meraklıdır.\n\nBu rivayeti doğru değerlendirmek için anlatıcıyı da tanımak gerekir. Evliya Çelebi 1611'de İstanbul'da doğdu ve hayatının büyük bölümünü Osmanlı topraklarında ve ötesinde gezerek geçirdi. On ciltlik Seyahatnâme'si, 17. yüzyıl dünyasına dair eşsiz bir hazinedir: şehirler, yemekler, diller, gelenekler, esnaf loncaları. Ama Evliya bir arşiv memuru değil, bir anlatıcıydı. Okuyucusunu şaşırtmayı ve eğlendirmeyi sever; duyduklarını, gördüklerini ve hayal ettiklerini zaman zaman iç içe yazar.\n\nHezarfen'in hikâyesi de Seyahatnâme'nin İstanbul'u anlatan ilk cildinde, şehrin olağanüstü insanlarını sıraladığı bir bölümde yer alır. Yani Evliya'nın amacı bir bilimsel olayı belgelemek değil, İstanbul'un ne denli yetenekli insanlarla dolu olduğunu göstermektir."
+        },
+        {
+          "baslik": "Evliya'nın Anlattığı Uçuş",
+          "metin": "Seyahatnâme'deki anlatıya göre Hezarfen, lodoslu bir günde Galata Kulesi'nin tepesinden havalandı ve Boğaz'ı geçerek Üsküdar'da Doğancılar Meydanı'na indi. Kuşbakışı yaklaşık üç kilometreyi aşan bir mesafedir bu. Evliya'ya göre Sultan IV. Murad bu uçuşu Sarayburnu'ndaki Sinan Paşa Köşkü'nden izledi.\n\nPadişah önce Hezarfen'i bir kese altınla ödüllendirdi. Ama hikâye burada ilginç bir dönüş yapar. Evliya'nın aktarımına göre Murad, böyle her istediğini yapabilen birinin tehlikeli olabileceğini düşündü ve Hezarfen'i Cezayir'e sürgün etti. Evliya, onun orada öldüğünü ekler.\n\nPopüler kaynaklarda uçuş için sıkça 1632 ya da 1638 yılı verilir; bu sitede hikâyeyi zaman çizelgesine yerleştirmek için kullanılan 1632 de böyle bir tahmindir. Evliya kesin bir tarih yazmaz; bu yıllar sonradan yapılmış tahminlerdir. Kesin olarak söyleyebileceğimiz tek şey, anlatının IV. Murad'ın saltanatına (1623-1640) yerleştirildiğidir.\n\nAnlatıdaki sürgün ayrıntısı da dikkat çekicidir. IV. Murad, sert yönetimi ve kuralları katı biçimde uygulamasıyla bilinen bir padişahtı. Evliya'nın kurduğu sahnede padişah, bir yandan yeteneği ödüllendirir, bir yandan da onun yaratabileceği tehlikeden çekinir. Bu ikilem, hikâyeye dramatik bir son verir; ancak bunun da yalnızca Evliya'nın aktarımıyla bilindiğini unutmamak gerekir."
+        },
+        {
+          "baslik": "Rivayet ile Belgeyi Ayırmak",
+          "metin": "Tarihçiler bu hikâyeye neden temkinle yaklaşır? Birincisi, kaynak tektir. Evliya Çelebi değerli bir gözlemcidir ama Seyahatnâme'sinde abartılı, eğlendirici, hatta masalsı anlatılara da yer verdiği bilinir. İkincisi, Evliya eserini olaydan onlarca yıl sonra kaleme almıştır ve uçuşu kendi gözüyle gördüğünü açıkça söylemez. Üçüncüsü, böylesine olağanüstü bir olayın saray kayıtlarında ya da yabancı elçilerin raporlarında iz bırakmamış olması dikkat çekicidir.\n\nBilimsel açıdan da soru işaretleri vardır. Bir insanın kuş gibi kanat çırparak bu mesafeyi geçmesi mümkün değildir; insan kasları buna yetmez. Bazı modern değerlendirmeler, böyle bir uçuşun ancak yükseklikten ve rüzgârdan yararlanan, basit bir planör gibi süzülen bir düzenekle düşünülebileceğini öne sürer. Bu da kesin bir kanıt değil, yalnızca bir olasılıktır.\n\nKısacası: Hezarfen'in uçuşu kanıtlanmış bir olgu değildir; ne var ki kanıtlanmış bir yalan da değildir. O, İstanbul'un hafızasında yaşayan güçlü bir rivayettir."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "Hezarfen'in gerçek mirası, havada geçen birkaç dakikadan çok, insanların hayal gücünde açtığı alandır. 17. yüzyıl İstanbul'unda gökyüzüne bakıp \"neden olmasın?\" diyen birinin hikâyesi, kuşaklar boyunca merak ve cesaretin simgesi oldu. Bugün İstanbul'daki bir havalimanı onun adını taşıyor; Galata Kulesi'nde onu anan bir hatıra da bulunuyor.\n\nBu hikâye bize tarihle ilgili önemli bir alışkanlık da kazandırır: Sevdiğimiz bir anlatıyı sorgulamak, ondan vazgeçmek anlamına gelmez. Rivayeti rivayet olarak bilip sevmek, hem tarihe hem de Hezarfen'in temsil ettiği meraka saygı duymanın en dürüst yoludur.\n\nHezarfen'in hikâyesi Cumhuriyet döneminde özellikle havacılığın öncülerini anan yayınlarda sıkça anlatıldı. Sinema filmleri, çizgi romanlar ve çocuk kitapları onu kahraman olarak işledi. Bu eserler hikâyeyi canlı tuttu; ama çoğu, rivayeti kesin bir olgu gibi sundu. Okuyucunun bir sonraki adımı, bu anlatıları keyifle okurken kaynağın ne olduğunu da sormaktır.\n\nBelki de en güzeli şu: Hezarfen'in gerçekten uçup uçmadığını bilmesek de, insanların yüzyıllardır onun uçtuğunu hayal etmek istemesi başlı başına bir tarih olgusudur."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "1611",
+          "olay": "Evliya Çelebi İstanbul'da doğar."
+        },
+        {
+          "tarih": "1623",
+          "olay": "IV. Murad Osmanlı tahtına çıkar."
+        },
+        {
+          "tarih": "1630'lar (rivayet)",
+          "olay": "Evliya'ya göre Hezarfen, Galata Kulesi'nden Üsküdar'a uçar."
+        },
+        {
+          "tarih": "1640",
+          "olay": "IV. Murad ölür."
+        },
+        {
+          "tarih": "1680'ler",
+          "olay": "Evliya Çelebi, Seyahatnâme'sini tamamlar; olayı anlatan tek kaynak budur."
+        }
+      ],
+      "biliyorMuydun": [
+        "Evliya Çelebi aynı bölümde, Lâgarî Hasan Çelebi'nin barutla doldurulmuş bir roketle havalanıp denize indiğini de anlatır; bu anlatı da yalnızca Seyahatnâme'de geçer.",
+        "'Hezarfen' bir soyadı değil, lakaptır ve 'bin fen bilen' anlamına gelir.",
+        "Avrupa'da da benzer kule ve kanat denemeleri anlatılır; örneğin 11. yüzyılda İngiliz keşiş Malmesburylı Eilmer'in bir kuleden süzüldüğü rivayet edilir."
+      ],
+      "kaynaklar": [
+        "Evliya Çelebi, Seyahatnâme, I. Kitap (Yapı Kredi Yayınları, haz. R. Dankoff, S. A. Kahraman, Y. Dağlı)",
+        "TDV İslâm Ansiklopedisi, 'Hezarfen Ahmed Çelebi' maddesi",
+        "Robert Dankoff, An Ottoman Mentality: The World of Evliya Çelebi (2004)"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "fleming-penisilin-1928",
+      "baslik": "Dağınık Masadaki Mucize: Fleming ve Penisilin",
+      "altBaslik": "Tatilden dönen bir bilim insanı, çöpe atılacak bir petri kabında tıbbın geleceğini gördü.",
+      "yil": 1928,
+      "yilEtiketi": "Eylül 1928",
+      "donem": "Yakın Çağ",
+      "yer": "Londra, İngiltere",
+      "ozet": "Alexander Fleming, 1928'de unutulmuş bir bakteri kabında üreyen küfün bakterileri öldürdüğünü fark etti. Ama penisilinin bir ilaca dönüşmesi için Oxford'daki bir ekibin on yıl sonraki inatçı çalışması gerekti.",
+      "sahne": "bilim",
+      "bolumler": [
+        {
+          "baslik": "Tatil Dönüşü",
+          "metin": "Londra'da, St. Mary's Hastanesi'nin ikinci katında küçük, dağınık bir laboratuvar. Eylül 1928'in başı. Pencereden aşağıdaki sokağın gürültüsü geliyor. Yaz tatilinden yeni dönmüş, kısa boylu, sakin bir İskoç bilim insanı, masasında üst üste yığılmış cam kapları tek tek elden geçiriyor. Bunlar, gitmeden önce bıraktığı bakteri kültürleri; çoğu artık işe yaramaz hâlde.\n\nBir kabı eline alıyor ve duruyor. Kabın bir köşesinde mavimsi yeşil bir küf lekesi var. Asıl şaşırtıcı olan ise küfün çevresi: Orada bakteriler yok olmuş, sanki görünmez bir halka çizilmiş gibi. Alexander Fleming'in o an ne düşündüğünü kesin olarak bilmiyoruz, ama ne yaptığını biliyoruz: Kabı atmadı.\n\nLaboratuvar arkadaşlarının sonradan aktardığına göre Fleming, kabı gösterdiği meslektaşına sakin bir tavırla \"Şu komik değil mi?\" anlamına gelen bir şey söylemişti. Bu sözün tam olarak nasıl kurulduğu konusunda anlatımlar farklıdır; ama hepsi aynı şeyi gösterir: Fleming, başka birinin çöpe atacağı bir şeyde ilginç bir soru görmüştü."
+        },
+        {
+          "baslik": "Hazırlıklı Bir Zihin",
+          "metin": "Fleming 1881'de İskoçya'da bir çiftçi ailesinin çocuğu olarak doğdu. Birinci Dünya Savaşı'nda askerî hastanelerde çalışmış, yaraları enfekte olan askerlerin, o dönemin antiseptiklerine rağmen kurtarılamadığını görmüştü. O günden beri vücuda zarar vermeden mikropları öldürebilecek bir madde arıyordu.\n\n1922'de gözyaşında ve tükürükte bulunan, bazı bakterileri eriten \"lizozim\" adlı bir maddeyi keşfetmişti. Yani 1928'deki küfe rastlantı eseri bakmış olabilir, ama o küfün ne anlama gelebileceğini anlayacak birikimi yıllar içinde biriktirmişti. Bilim tarihinde sık sık tekrarlanan bir fikir, bu hikâyede somut biçimde görülür: Şans, hazırlıklı zihinlerden yanadır."
+        },
+        {
+          "baslik": "Küf Suyu Deneyleri",
+          "metin": "Fleming küfü ayırıp çoğalttı. Bu, Penicillium cinsinden bir küftü ve ürettiği bakteri öldürücü maddeye \"penisilin\" adını verdi. Sonra deneme-yanılma dönemi başladı. Küfün sıvı besiyerinde üretilmiş süzüntüsünün stafilokok, streptokok, pnömokok ve difteri basili gibi pek çok bakteriyi etkilediğini, buna karşılık tifo basili ve o dönem grip etkeni sanılan Haemophilus influenzae gibi bazılarına hiç dokunmadığını gördü. Önemli bir bulgu daha vardı: Bu süzüntü, beyaz kan hücrelerine zarar vermiyordu.\n\nFleming sonuçlarını 1929'da bilimsel bir dergide yayımladı. Ama büyük bir engelle karşılaştı. Penisilin çok kararsızdı, kısa sürede bozuluyordu ve onu saf, yoğun biçimde elde etmek için gereken kimya bilgisi ekibinde yoktu. Birkaç denemeden sonra Fleming, penisilini daha çok laboratuvarda istenmeyen bakterileri ayıklamak için kullanmaya devam etti. Keşif, yaklaşık on yıl boyunca neredeyse rafta bekledi.\n\nBu bekleyişi Fleming'in ilgisizliğine bağlamak haksızlık olur. O dönemde mikrobiyoloji ile kimya arasındaki iş birliği bugünkü kadar gelişmiş değildi ve penisilini saflaştırmak, gerçekten zor bir kimya problemiydi. Fleming'in laboratuvarındaki genç araştırmacılar Stuart Craddock ve Frederick Ridley maddeyi yoğunlaştırmaya çalıştı, kısmen başarılı oldu, ama sonuç ilaç olarak kullanılacak kadar kararlı değildi. Fleming yine de küf kültürünü saklamaya ve isteyen meslektaşlarına göndermeye devam etti. Oxford'daki ekibin elindeki küf de sonunda bu soydan geliyordu."
+        },
+        {
+          "baslik": "Oxford Ekibi ve İlk Hastalar",
+          "metin": "Hikâyenin ikinci yarısı Oxford'da yazıldı. 1939'da Avustralyalı patolog Howard Florey ve Almanya'dan kaçmış biyokimyacı Ernst Chain, Fleming'in eski makalesini yeniden ele aldı. Ekipteki Norman Heatley, laboratuvar şişeleri, süt kapları, hatta hastane sürgüleriyle kurulmuş düzeneklerle küfü büyük miktarda üretmenin ve penisilini saflaştırmanın yollarını buldu.\n\nMayıs 1940'ta ölümcül dozda bakteri verilen farelerle bir deney yapıldı: Penisilin verilenler hayatta kaldı, verilmeyenler öldü. Şubat 1941'de, ağır bir enfeksiyonla mücadele eden polis memuru Albert Alexander, penisilinle tedavi edilen ilk hastalardan biri oldu. Durumu çarpıcı biçimde düzeldi, ama eldeki ilaç bitince tedavi sürdürülemedi ve hayatını kaybetti. Bu acı sonuç, asıl sorunun artık üretim olduğunu gösterdi. İkinci Dünya Savaşı sırasında ABD'de seri üretim başladı ve penisilin binlerce hayat kurtardı."
+        },
+        {
+          "baslik": "Efsaneler ve Gerçekler",
+          "metin": "Bu keşfin etrafında pek çok efsane büyüdü. En bilineni, küf sporlarının açık pencereden içeri uçtuğudur. Fleming'in eski meslektaşları ise laboratuvarın penceresinin pek açılmadığını hatırlattı; araştırmacıların çoğu, sporun alt kattaki küf laboratuvarından gelmiş olabileceğini düşünür. Bir diğer yaygın efsaneye göre Fleming'in babası çocukken Winston Churchill'i boğulmaktan kurtarmış, Churchill'in ailesi de karşılığında Fleming'in eğitimini üstlenmiştir. Bu hikâyenin hiçbir belgesel dayanağı yoktur.\n\nBelgelenmiş olan ise şudur: 1945 Nobel Fizyoloji veya Tıp Ödülü, Fleming, Florey ve Chain'e birlikte verildi. Yani penisilin tek bir \"eureka\" anının değil, bir gözlemin ve onu ilaca dönüştüren yıllarca süren ekip çalışmasının ürünüdür."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "Penisilin, antibiyotik çağını başlattı. Bir zamanlar ölümcül olan zatürre, kan zehirlenmesi ve yara enfeksiyonları, artık çoğu zaman birkaç günlük tedaviyle iyileştirilebiliyor. Modern cerrahi, organ nakli ve kanser tedavilerinin pek çoğu, enfeksiyonları kontrol altında tutabilen antibiyotikler olmadan düşünülemez.\n\nFleming, Nobel konuşmasında ileriye dönük bir uyarı da yaptı: İlacın yanlış ve yetersiz kullanımı, bakterilerin dirençli hâle gelmesine yol açabilirdi. Bugün antibiyotik direnci dünyanın en ciddi sağlık sorunlarından biri sayılıyor. Dağınık bir masada başlayan hikâye, bize hem merakın gücünü hem de bir buluşun sorumluluğunu hatırlatıyor.\n\nBu yüzden doktorlar bugün antibiyotiği yalnızca gerektiğinde ve tam süresince kullanmamızı öneriyor."
+        }
+      ],
+      "alinti": {
+        "metin": "Penisilinin dükkânlarda herkes tarafından satın alınabileceği bir zaman gelebilir. O zaman, bilgisiz kişinin kendine kolayca yetersiz doz vermesi ve mikroplarını ilacın öldürücü olmayan miktarlarına maruz bırakarak onları dirençli hâle getirmesi tehlikesi vardır.",
+        "kaynak": "Alexander Fleming, Nobel konuşması, 11 Aralık 1945 (Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1881",
+          "olay": "Alexander Fleming İskoçya'da doğar."
+        },
+        {
+          "tarih": "1922",
+          "olay": "Fleming, lizozimi keşfeder."
+        },
+        {
+          "tarih": "Eylül 1928",
+          "olay": "Küflenmiş bir bakteri kabında penisilinin etkisini fark eder."
+        },
+        {
+          "tarih": "1929",
+          "olay": "Bulgularını bilimsel bir makalede yayımlar."
+        },
+        {
+          "tarih": "1940",
+          "olay": "Oxford ekibi penisilinin farelerde etkili olduğunu gösterir."
+        },
+        {
+          "tarih": "1941",
+          "olay": "Penisilin ilk kez hastaların tedavisinde kullanılır."
+        },
+        {
+          "tarih": "1945",
+          "olay": "Fleming, Florey ve Chain Nobel Ödülü'nü paylaşır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Seri üretim için daha verimli bir küf arayan ABD'li araştırmacılar, en iyi türlerden birini 1943'te Illinois'deki bir pazarda bulunan küflü bir kavundan elde etti.",
+        "Fleming'in 1928'deki ilk küf kültürünün örnekleri bugün de müzelerde ve koleksiyonlarda saklanıyor.",
+        "Penisilin, savaş yıllarında o kadar değerliydi ki, tedavi edilen hastaların idrarından geri kazanılıp yeniden kullanıldığı dönemler oldu."
+      ],
+      "kaynaklar": [
+        "Alexander Fleming, 'On the Antibacterial Action of Cultures of a Penicillium', British Journal of Experimental Pathology (1929)",
+        "Nobel Prize Outreach, Alexander Fleming Nobel konuşması (1945), nobelprize.org",
+        "Gwyn Macfarlane, Alexander Fleming: The Man and the Myth (1984)",
+        "Ronald Hare, The Birth of Penicillin (1970)"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "apollo-11-aya-inis-1969",
+      "baslik": "Kartal Kondu: İnsanlığın Ay'daki İlk Adımı",
+      "altBaslik": "Bir mühendisin inatçı fikri, binlerce kişinin deneme-yanılması ve saniyelerle yarışılan bir iniş.",
+      "yil": 1969,
+      "yilEtiketi": "20 Temmuz 1969",
+      "donem": "Çağdaş Dönem",
+      "yer": "Huzur Denizi, Ay (Houston ve Cape Kennedy, ABD)",
+      "ozet": "Apollo 11 ile Neil Armstrong ve Buzz Aldrin, Ay yüzeyine ayak basan ilk insanlar oldu. Bu başarı tek bir dehanın değil, acı kayıplarla dolu bir deneme-yanılma sürecinin ve cesur bir mühendislik fikrinin ürünüydü.",
+      "sahne": "gokyuzu",
+      "bolumler": [
+        {
+          "baslik": "Son Metreler",
+          "metin": "Ay yüzeyinin birkaç yüz metre yukarısında, \"Kartal\" (Eagle) adlı iniş aracının içinde iki adam ayakta duruyor. Koltuk yok; ağırlıktan tasarruf için kaldırılmış. Bilgisayar panelinde sarı bir uyarı ışığı yanıp sönüyor: \"1202\". Pencereden aşağı bakan Neil Armstrong, otomatik sistemin onları kayalarla dolu bir kraterin içine indirmek üzere olduğunu görüyor. Kontrolü eline alıyor ve aracı daha düz bir alan aramak üzere ileri doğru uçuruyor.\n\nHouston'daki görev kontrol odasında herkes nefesini tutmuş, yakıt göstergesini izliyor. Sonra telsizden sakin bir ses geliyor: \"Houston, burası Huzur Üssü. Kartal kondu.\" Tarih, 20 Temmuz 1969."
+        },
+        {
+          "baslik": "Bir Yarış ve Bir Söz",
+          "metin": "Bu yolculuğun kökü, Soğuk Savaş'ın uzay yarışına uzanır. 1957'de Sovyetler Birliği ilk yapay uydu Sputnik'i yörüngeye oturttu; 1961'de Yuri Gagarin uzaya çıkan ilk insan oldu. Aynı yılın 25 Mayıs'ında ABD Başkanı John F. Kennedy, Kongre'de yaptığı konuşmada on yıl bitmeden bir insanı Ay'a indirip güvenle geri getirme hedefini açıkladı.\n\nO gün ABD'nin uzay deneyimi, yalnızca on beş dakikalık tek bir insanlı alt yörünge uçuşundan ibaretti. Hedef cüretkârdı ve nasıl gerçekleşeceğini kimse tam olarak bilmiyordu.\n\nHedefe ulaşmak için devasa bir seferberlik başladı. NASA'nın bütçesi hızla büyüdü; zirve yıllarında programda, NASA çalışanları ve yüklenici şirketlerle birlikte yaklaşık 400 bin kişinin çalıştığı tahmin edilir. Bu insanların çoğu hiçbir zaman uzaya gitmedi. Onlar kaynak yapan işçiler, kablo döşeyen teknisyenler, yörünge hesaplayan matematikçiler ve uzay giysilerini diken terzilerdi."
+        },
+        {
+          "baslik": "Houbolt'un Fikri",
+          "metin": "En büyük soru şuydu: Ay'a nasıl gidilecekti? İlk akla gelen yol, dev bir roketin doğrudan Ay'a inip yeniden kalkmasıydı. Ama bunun için hayal edilemeyecek büyüklükte bir roket gerekiyordu.\n\nNASA'nın Langley araştırma merkezinde çalışan mühendis John Houbolt farklı bir yol savundu: \"Ay yörüngesinde buluşma.\" Bu plana göre ana uzay aracı Ay'ın çevresinde dönerken, küçük ve hafif bir iniş aracı ayrılıp yüzeye inecek, sonra kalkıp yörüngedeki ana araçla yeniden buluşacaktı. Bu yöntem çok daha az yakıt ve daha küçük bir roket gerektiriyordu. İlk başta pek çok uzman fikri fazla riskli buldu; Houbolt ise hesaplarıyla ısrar etti ve 1961'in sonunda NASA yönetimine doğrudan bir mektup yazdı. 1962'de NASA bu yöntemi seçti. Ay'a iniş planının \"eureka\" anı belki de buydu: tek bir dev roket yerine, birbirinden ayrılıp yeniden birleşen araçlar."
+        },
+        {
+          "baslik": "Deneme, Yanılma ve Kayıp",
+          "metin": "Sonraki yıllar, adım adım sınanan bir öğrenme süreciydi. Gemini programında astronotlar uzayda iki aracı buluşturmayı ve kenetlemeyi, araç dışına çıkmayı ve günlerce uzayda kalmayı denedi. Her uçuş yeni bir sorunu ortaya çıkarıyor, her sorun yeni bir çözüm doğuruyordu.\n\nEn ağır ders 27 Ocak 1967'de geldi. Fırlatma rampasında yapılan bir test sırasında Apollo 1 kapsülünde çıkan yangında üç astronot, Virgil Grissom, Edward White ve Roger Chaffee hayatını kaybetti. Program durduruldu; kapsül baştan tasarlandı, kapı daha hızlı açılacak hâle getirildi, yanıcı malzemeler değiştirildi. Aralık 1968'de Apollo 8 Ay'ın çevresinde dönen ilk insanlı araç oldu. Apollo 9 ve 10, iniş aracını uzayda ve Ay yörüngesinde sınadı. Ancak bundan sonra iniş denemesine sıra geldi.\n\nİnişteki \"1202\" uyarısı da bu hazırlığın değerini gösterdi. Bilgisayar aşırı yüklenmişti, ama Margaret Hamilton'ın yönettiği ekibin yazdığı yazılım en önemli işlere öncelik verecek biçimde tasarlanmıştı. Görev kontrol, simülasyonlardan edindiği deneyimle inişin sürebileceğine karar verdi."
+        },
+        {
+          "baslik": "Huzur Denizi'nde",
+          "metin": "Kartal, 20 Temmuz'da UTC saatiyle 20.17'de Ay'a konmuştu. Armstrong, inişten yaklaşık altı buçuk saat sonra merdivenden indi ve Ay yüzeyine ayak bastı; ABD'de saatler hâlâ 20 Temmuz'u, Greenwich'te ise 21 Temmuz'u gösteriyordu. Ardından Buzz Aldrin geldi. İkili yaklaşık iki buçuk saat yüzeyde kaldı; kaya ve toprak örnekleri topladı, bilimsel aletler yerleştirdi, bir bayrak dikti. Üçüncü astronot Michael Collins ise ana araç \"Columbia\" ile Ay'ın yörüngesinde onları bekledi. 24 Temmuz'da üç astronot Pasifik Okyanusu'na güvenle indi. Kennedy'nin hedefi, onun ölümünden yaklaşık altı yıl sonra gerçekleşmişti.\n\nAy'a inişin sahte olduğu iddiaları zaman zaman gündeme gelir. Oysa getirilen örnekler dünya çapında bağımsız laboratuvarlarda incelendi ve astronotların Ay'a bıraktığı ayna düzenekleri, bugün hâlâ Dünya'dan gönderilen lazer ışınlarını geri yansıtıyor.\n\nGörevin bitişi de deneme-yanılmanın son bir sınavıydı. Astronotlar Dünya'ya döndükten sonra, Ay'dan bilinmeyen bir mikrop getirilmiş olabileceği ihtimaline karşı yaklaşık üç hafta karantinada tutuldu. Aynı uygulama Apollo 12 ve 14'te de sürdürüldü; bu tedbire gerek olmadığı anlaşılınca Apollo 15'ten itibaren kaldırıldı."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "1969 ile 1972 arasında altı Apollo görevi Ay'a indi ve toplam on iki insan Ay yüzeyinde yürüdü. Bu yolculuklardan getirilen yaklaşık 382 kilogram örnek, Ay'ın nasıl oluştuğuna dair bildiklerimizi kökten değiştirdi.\n\nAma Apollo'nun en büyük mirası belki de bir fikirdir: Çok büyük bir hedef, binlerce küçük problemi çözmeye bölündüğünde ulaşılabilir hâle gelir. Bilgisayar yazılımından malzeme bilimine kadar pek çok alanda yapılan yenilikler, bu hedefe ulaşma çabasından doğdu. Ve Ay'dan çekilen, karanlık uzayda asılı mavi Dünya fotoğrafları, insanlara gezegenlerinin ne kadar küçük ve değerli olduğunu yeni bir gözle gösterdi.\n\nBugün yeniden Ay'a dönmeyi hedefleyen projeler, Apollo'nun bıraktığı bu deneyimin üzerine kuruluyor."
+        }
+      ],
+      "alinti": {
+        "metin": "Bu, bir insan için küçük bir adım, ama insanlık için dev bir sıçrama.",
+        "kaynak": "Neil Armstrong, Ay yüzeyine ilk adımını atarken; ABD doğu saatiyle 20 Temmuz 1969, 22.56 (UTC: 21 Temmuz, 02.56)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "4 Ekim 1957",
+          "olay": "Sovyetler Birliği Sputnik'i fırlatır."
+        },
+        {
+          "tarih": "12 Nisan 1961",
+          "olay": "Yuri Gagarin uzaya çıkan ilk insan olur."
+        },
+        {
+          "tarih": "25 Mayıs 1961",
+          "olay": "Kennedy, on yıl içinde Ay'a insan indirme hedefini açıklar."
+        },
+        {
+          "tarih": "1962",
+          "olay": "NASA, 'Ay yörüngesinde buluşma' yöntemini seçer."
+        },
+        {
+          "tarih": "27 Ocak 1967",
+          "olay": "Apollo 1 yangınında üç astronot hayatını kaybeder."
+        },
+        {
+          "tarih": "Aralık 1968",
+          "olay": "Apollo 8, Ay'ın çevresinde dönen ilk insanlı araç olur."
+        },
+        {
+          "tarih": "20 Temmuz 1969",
+          "olay": "Apollo 11'in iniş aracı Kartal, Huzur Denizi'ne konar."
+        }
+      ],
+      "biliyorMuydun": [
+        "Armstrong, sonradan cümleyi 'bir insan için' (for a man) diye söylemeyi amaçladığını, ancak kayıtta 'bir' sözcüğünün duyulmadığını belirtti; tartışma bugün de sürüyor.",
+        "Apollo'nun yönlendirme bilgisayarının çalışma belleği yalnızca birkaç kilobayttı; bugünkü bir akıllı telefonun belleğinin yanında son derece küçüktü.",
+        "Ay'da rüzgâr olmadığı için astronotların ayak izleri, başka bir şey bozmadıkça milyonlarca yıl yerinde kalabilir."
+      ],
+      "kaynaklar": [
+        "NASA History Office, Apollo Expeditions to the Moon (ed. Edgar M. Cortright, 1975)",
+        "Andrew Chaikin, A Man on the Moon (1994)",
+        "James R. Hansen, First Man: The Life of Neil A. Armstrong (2005)",
+        "James R. Hansen, Enchanted Rendezvous: John C. Houbolt and the Genesis of the Lunar-Orbit Rendezvous Concept (NASA, 1995)"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "ibn-sina-kanun-1025",
+      "baslik": "Kırk Kez Okunan Kitap: İbn-i Sînâ ve el-Kânûn",
+      "altBaslik": "Buharalı genç bir hekimin inadı, altı yüzyıl boyunca okutulan bir tıp kitabına dönüştü.",
+      "yil": 1025,
+      "yilEtiketi": "1012'de başlandı, 1025 civarında tamamlandı (tahmini)",
+      "donem": "Orta Çağ",
+      "yer": "Cürcân, Hemedan ve İsfahan, İran",
+      "ozet": "İbn-i Sînâ, dağınık tıp bilgisini beş kitaplık düzenli bir ansiklopedide topladı. el-Kânûn fi't-Tıb, Latinceye çevrildikten sonra Avrupa'da da yüzyıllarca hekimlerin elinden düşmedi.",
+      "sahne": "kitap",
+      "bolumler": [
+        {
+          "baslik": "Kandil Işığında Bir Hekim",
+          "metin": "Aşağıdaki sahne kurgudur, ama ayrıntıları İbn-i Sînâ'nın öğrencisine anlattıklarına dayanıyor. Hemedan'da bir gece. Gün boyu hasta bakmış, öğleden sonra devlet işleriyle uğraşmış bir adam, öğrencileri çevresine toplanınca kalemi eline alıyor. Kandilin titrek ışığında kâğıda düşülen satırlar, nabız atışlarını, ateşin seyrini, bir bitkinin hangi hastalığa iyi geldiğini anlatıyor.\n\nÖğrencisi Cüzcânî'nin aktardığına göre İbn-i Sînâ geceleri ders verir, kitaplarını da çoğu zaman böyle, yolculukların, saray entrikalarının ve hatta bir kale hapsinin arasında yazardı. Bu yorucu hayatın en kalıcı ürünü, \"Tıbbın Kanunu\" anlamına gelen el-Kânûn fi't-Tıb oldu."
+        },
+        {
+          "baslik": "Buhara'da Meraklı Bir Çocuk",
+          "metin": "Ebû Ali Hüseyin İbn Sînâ, 980 yılında Buhara yakınlarındaki Afşana köyünde doğdu. Babası Sâmânî devletinde görevli bir memurdu. Hayatının ilk yarısını, yaşlılığında öğrencisi Cüzcânî'ye kendisi anlattı; bu kısa otobiyografi en önemli kaynağımızdır. Ama bir şeyi baştan belirtelim: Buradaki olağanüstü ayrıntıları bize başka bir tanık değil, İbn-i Sînâ'nın kendisi aktarır.\n\nAnlattığına göre on yaşına geldiğinde Kur'an'ı ve pek çok edebî metni ezberlemişti. Mantık ve geometri öğrendi, sonra tıbba yöneldi ve bu ilmi \"zor bulmadığını\" söyledi. Asıl zorluk başka yerdeydi: Aristoteles'in Metafizik'ini kırk kez okuduğunu, neredeyse ezberlediği hâlde anlayamadığını itiraf eder. Bir gün çarşıda bir kitapçı ona üç dirheme ucuz bir kitap satmış. Bu, Fârâbî'nin Metafizik üzerine yazdığı kısa bir açıklamaydı. Eve döner dönmez okumuş ve yıllardır çözemediği düğüm birden açılmış. Sevincinden ertesi gün yoksullara sadaka dağıttığını anlatır.\n\nBu küçük hikâye, onun buluş tarzını iyi özetler: önce inatla tekrar, sonra doğru anahtarla gelen ani bir aydınlanma."
+        },
+        {
+          "baslik": "Saray Kütüphanesinden Yollara",
+          "metin": "Henüz on yedi yaşlarındayken Sâmânî hükümdarı Nûh b. Mansûr hastalandı. Saray hekimleri çare bulamayınca genç İbn-i Sînâ çağrıldı ve tedaviye katıldı. Ödül olarak istediği şey altın değil, saray kütüphanesine girme izniydi. Orada adını bile duymadığı eserleri okuduğunu yazar.\n\nAma huzur uzun sürmedi. 999'da Sâmânî devleti yıkıldı, birkaç yıl sonra da babası öldü. İbn-i Sînâ bundan sonraki otuz yılını bir saraydan ötekine geçerek geçirdi: Harezm'de Gürgenç, Hazar kıyısında Cürcân, ardından Rey, Hemedan ve İsfahan. Hemedan'da Büveyhî emîri Şemsüddevle'nin veziri oldu; askerlerin ayaklanması üzerine görevden alındı; Şemsüddevle'nin ölümünden sonra da bir süre Ferdecân kalesinde hapsedildi. Bu karmaşanın ortasında bile yazmayı bırakmadı.\n\nKânûn'a 1012 civarında Cürcân'da başladı. Eser, sonraki on yılı aşkın sürede Hemedan ve İsfahan'da genişledi. Tamamlandığı yıl kesin olarak bilinmiyor; kaynaklar genellikle 1025 civarını verir."
+        },
+        {
+          "baslik": "Beş Kitapta Bir Tıp Dünyası",
+          "metin": "Kânûn'un gücü, yeni bir hastalık keşfinden çok düzeninden gelir. İbn-i Sînâ, Hipokrat ve Galenos'tan gelen Yunan tıbbını, Hint ve İran birikimini ve kendi gözlemlerini tek bir sistemde birleştirdi. Eser beş kitaptan oluşur. Birincisi tıbbın genel ilkelerini, anatomiyi, hastalıkların nedenlerini ve sağlığı koruma yollarını anlatır. İkincisi 800'e yakın \"basit ilacı\", yani tek başına kullanılan bitki, mineral ve hayvansal maddeleri tanıtır. Üçüncüsü organlara göre hastalıkları, dördüncüsü ateşli hastalıklar ve zehirlenmeler gibi bütün vücudu etkileyen durumları ele alır. Beşincisi ise yaklaşık 650 bileşik ilacın tarifini veren bir reçete kitabıdır.\n\nEserin en çok dikkat çeken yanlarından biri, bir ilacın etkisini sınamak için koyduğu koşullardır. İbn-i Sînâ, ilacın saf olması, tek ve basit bir hastalıkta denenmesi, etkisinin tekrar tekrar aynı biçimde görülmesi ve hayvan deneyinin insan için tek başına yeterli sayılmaması gerektiğini yazar. Bugünkü klinik araştırma kurallarının elbette aynısı değildir, ama sistemli deney fikrine yakın durur.\n\nKânûn'un yanılgıları da vardı. İbn-i Sînâ, vücudun kan, balgam, sarı safra ve kara safradan oluşan dört \"hılt\" ile dengede durduğunu söyleyen eski kuramı benimsedi. Bu kuram bugün geçerli değildir. Yine de yanlış bir kuramın içinde bile dikkatli gözlemler, ayrıntılı hastalık tarifleri ve kullanışlı bir sınıflandırma üretilebileceğini gösterdi."
+        },
+        {
+          "baslik": "Efsane ile Belge",
+          "metin": "Bu kadar ünlü bir hekimin etrafında efsanelerin çoğalması kaçınılmazdı. En bilineni, 12. yüzyılda Nizâmî-i Arûzî'nin Çehar Makale adlı eserinde anlatılır: İbn-i Sînâ, hastalığının sebebi bulunamayan bir gencin nabzını tutarken birine sokak ve ev adlarını saydırmış, nabzın belli bir isimde hızlanmasından gencin âşık olduğunu ve kime âşık olduğunu anlamış. Bu, İbn-i Sînâ'nın ölümünden bir asrı aşkın süre sonra yazılmış edebî bir anekdottur; gerçekten yaşandığını gösteren bir belge yoktur.\n\nTartışmalı bir başka konu kimliğidir. Bugün Türkiye, İran, Özbekistan ve Tacikistan onu kendi kültürel mirasının parçası sayar. Belgelenmiş olan şudur: Orta Asya'da doğdu, eserlerinin çoğunu dönemin bilim dili Arapçayla, bir kısmını da Farsçayla yazdı. Hangi halka ait olduğu sorusu, onun döneminde bugünkü anlamıyla sorulmuyordu.\n\nİbn-i Sînâ 1037'de, Alâüddevle'nin bir seferine eşlik ederken hastalandı ve Hemedan'da öldü. Mezarı bugün de oradadır."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "12. yüzyılda Toledo'da çalışan çevirmen Gerard de Cremona, Kânûn'u Latinceye çevirdi. Batı'da \"Avicenna\" diye anılan İbn-i Sînâ'nın kitabı kısa sürede Avrupa tıp okullarının temel metinlerinden biri oldu. Matbaanın icadından sonra Latince çevirisi ilk kez 1473'te Milano'da basıldı; 15. ve 16. yüzyıllarda onlarca baskı yaptığı bilinir. Arapça metni 1593'te Roma'da basıldı. Bazı Avrupa üniversitelerinde 17. yüzyıla kadar ders kitabı olarak okutuldu.\n\nKânûn'un asıl mirası belki de bir düşünme biçimidir: dağınık bilgiyi toplamak, sınıflandırmak, gözlemle sınamak ve öğretilebilir hâle getirmek. Kırk kez okuyup anlayamadığı bir kitabın karşısında pes etmeyen çocuk, sonunda başkalarının yüzyıllarca okuyacağı kitabı yazmıştı."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "980",
+          "olay": "İbn-i Sînâ, Buhara yakınlarındaki Afşana'da doğar."
+        },
+        {
+          "tarih": "Yaklaşık 997",
+          "olay": "Sâmânî hükümdarı Nûh b. Mansûr'un tedavisine katılır, saray kütüphanesine girme izni alır."
+        },
+        {
+          "tarih": "999",
+          "olay": "Sâmânî devleti yıkılır; İbn-i Sînâ'nın uzun yolculukları başlar."
+        },
+        {
+          "tarih": "Yaklaşık 1012",
+          "olay": "Cürcân'da el-Kânûn fi't-Tıb'ı yazmaya başlar."
+        },
+        {
+          "tarih": "Yaklaşık 1025",
+          "olay": "Kânûn, Hemedan ve İsfahan yıllarında tamamlanır (kesin yıl bilinmiyor)."
+        },
+        {
+          "tarih": "1037",
+          "olay": "İbn-i Sînâ Hemedan'da ölür."
+        },
+        {
+          "tarih": "12. yüzyıl",
+          "olay": "Gerard de Cremona, Kânûn'u Toledo'da Latinceye çevirir."
+        }
+      ],
+      "biliyorMuydun": [
+        "İbn-i Sînâ'nın hayatının ilk yarısına dair bildiklerimizin çoğu, öğrencisi Cüzcânî'ye kendi ağzından anlattığı kısa bir otobiyografiye dayanır.",
+        "Kânûn'un yalnızca ikinci kitabında 800'e yakın basit ilaç anlatılır.",
+        "İbn-i Sînâ'nın Dânişnâme-i Alâî adlı eseri, felsefe ve bilim konularını Farsça işleyen ilk büyük eserlerden biri sayılır."
+      ],
+      "kaynaklar": [
+        "William E. Gohlman, The Life of Ibn Sina: A Critical Edition and Annotated Translation (1974)",
+        "TDV İslâm Ansiklopedisi, 'İbn Sînâ' ve 'el-Kānûn fi't-tıb' maddeleri",
+        "Encyclopaedia Iranica, 'Avicenna' maddesi",
+        "Nizâmî-i Arûzî, Çehar Makale"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "gutenberg-matbaa-1455",
+      "baslik": "Kurşundan Harfler: Gutenberg ve 42 Satırlı İncil",
+      "altBaslik": "Borç içindeki bir Mainzlı zanaatkâr, kitabın kaderini değiştiren bir sistem kurdu, ama atölyesini kaybetti.",
+      "yil": 1455,
+      "yilEtiketi": "Yaklaşık 1450–1455",
+      "donem": "Yeni Çağ",
+      "yer": "Mainz, Almanya",
+      "ozet": "Johannes Gutenberg, harfleri tek tek dökülen metal parçalardan dizip basmanın pratik yolunu buldu. 42 satırlı İncil bu sistemin ilk büyük ürünüydü; adı hiçbir kitapta yazmayan mucit ise davayı kaybedip atölyesinden ayrılmak zorunda kaldı.",
+      "sahne": "kitap",
+      "bolumler": [
+        {
+          "baslik": "Mainz'da Kurşun Kokan Bir Atölye",
+          "metin": "Bu açılış sahnesi kurgudur. 1450'lerin başında, Mainz'da bir avlunun içindeki atölye. Ocakta eriyen metalin keskin kokusu, ahşap bir presin gıcırtısı, nemli kâğıt tomarları. Bir işçi, avucunda tuttuğu küçük bir kalıba erimiş metal döküyor; birkaç saniye sonra kalıbı açıyor ve içinden pırıl pırıl, ters dönmüş tek bir harf çıkıyor. Yanındaki kasada bu harflerden binlercesi duruyor.\n\nO güne kadar Avrupa'da bir kitap ya elle yazılarak ya da tek parça tahta kalıplardan basılarak çoğaltılırdı. Bu atölyede ise metin, tekrar tekrar kullanılabilen küçük metal harflerden diziliyordu. Bu sistemi kuran adam, Johannes Gutenberg'di."
+        },
+        {
+          "baslik": "Strazburg'daki Gizli İş",
+          "metin": "Gutenberg yaklaşık 1400 yılında Mainz'da, soylu sayılan bir ailenin oğlu olarak doğdu. Doğum yılı bile kesin değildir; hayatına dair bildiklerimizin çoğu mahkeme kayıtları, borç senetleri ve vergi listeleri gibi kuru belgelerden gelir. Kentteki siyasi çatışmalar yüzünden 1430'larda Strazburg'a yerleşti.\n\nStrazburg'da ortaklarıyla birlikte ilk girişimini yaptı: Aachen'deki büyük hac için küçük metal aynalar üretmek. Hacılar, kutsal emanetlerin ışığını \"yakalamak\" için bu aynaları yanlarında taşıyordu. Hac bir yıl ertelenince ortaklar başka, gizli bir işe girişti. Ortaklardan Andreas Dritzehn 1438'in sonunda ölünce kardeşleri Gutenberg'e dava açtı. 1439 tarihli dava kayıtlarında tanıklar bir presten, kurşundan, \"formlardan\" ve kimseye gösterilmemesi gereken parçalardan söz eder. Ne yapıldığı açıkça yazılmaz; tarihçilerin çoğu bunların baskı denemeleri olduğunu düşünür, ama bu bir çıkarımdır."
+        },
+        {
+          "baslik": "Tek Bir Buluş Değil, Bir Sistem",
+          "metin": "Gutenberg'in buluşu çoğu zaman \"matbaa makinesi\" diye özetlenir, ama pres zaten biliniyordu: Şarap, zeytinyağı ve kâğıt yapımında vidalı presler kullanılıyordu. Asıl yenilik, birbirine bağlı birkaç çözümün bir arada çalışmasıydı.\n\nBirincisi, el kalıbıydı: Aynı harfi, aynı yükseklikte, dakikalar içinde defalarca dökmeye yarayan ayarlanabilir bir döküm aleti. İkincisi, kolay eriyen ama baskıya dayanacak kadar sert bir metal alaşımıydı; bu alaşımın ağırlıklı olarak kurşundan oluştuğu bilinir. Üçüncüsü, metal yüzeye tutunan yağ bazlı bir mürekkepti; yazıcıların kullandığı sulu mürekkepler metal harften kayıp giderdi. Dördüncüsü de presin bu işe uyarlanmasıydı.\n\nYol deneme ve hatalarla doluydu. Gutenberg, kitabının el yazmalarından aşağı görünmemesini istiyordu. Bu yüzden harf takımı, birleşik harfler ve kısaltmalarla birlikte yaklaşık 290 farklı karakterden oluşuyordu. İncil'in ilk sayfaları 40 satırla dizildi, sonra satır aralığı daraltılarak 42 satıra geçildi; böylece kâğıttan tasarruf edildi. Bazı nüshaların ilk sayfalarında başlıkların kırmızı mürekkeple basılması da denendi, ancak bu zahmetli yöntemden kısa sürede vazgeçildi."
+        },
+        {
+          "baslik": "Borç, Ortaklık ve 42 Satır",
+          "metin": "1448'de Gutenberg'in yeniden Mainz'da olduğu belgelerden anlaşılır. Büyük bir iş için büyük para gerekiyordu. 1450 civarında Mainzlı tüccar Johann Fust'tan 800 lonca altını borç aldı; birkaç yıl sonra bir 800 altın daha. Atölyede çalışanlar arasında, sonradan ünlü bir matbaacı olacak Peter Schöffer de vardı.\n\nAtölye büyük projenin yanında küçük işler de basıyordu: okul kitabı olarak kullanılan Latince gramer kitapçıkları ve 1454–1455'te Kıbrıs'ın Osmanlılara karşı savunmasına para toplamak için dağıtılan endülüjans belgeleri.\n\nBüyük proje ise İncil'di. Tamamlanmış bir nüsha 1.288 sayfadır ve genellikle iki cilt hâlinde bağlanır. Mart 1455'te, sonradan Papa II. Pius olacak Enea Silvio Piccolomini, bir mektubunda 1454'te Frankfurt'ta bu İncil'in sayfalarını gördüğünü yazdı. Harflerin çok temiz olduğunu, gözlüksüz okunabildiğini anlatıyor ve 158 ya da 180 nüsha basıldığına dair duyduklarını aktarıyordu. Bugün araştırmacılar 160 ile 185 arasında nüsha basıldığını, bunların yaklaşık dörtte üçünün kâğıda, gerisinin parşömene basıldığını tahmin ediyor."
+        },
+        {
+          "baslik": "Davanın Kaybedeni ve Efsaneler",
+          "metin": "İncil'in tamamlandığı sıralarda Fust, borcunu geri istedi. Kasım 1455 tarihli bir noter belgesi, Gutenberg'in davayı kaybettiğini gösterir. Atölye donanımının en azından bir bölümü Fust'a geçti. Fust ve Schöffer 1457'de, basımcıların adını ve tarihi veren ilk kitaplardan biri olan Mainz Mezmurlar Kitabı'nı yayımladı. Gutenberg ise bir süre daha küçük çapta çalıştı, 1465'te Mainz başpiskoposundan bir maaş bağlandı ve 1468'de öldü. Adı, bastığı hiçbir kitapta yer almaz.\n\nBöyle sessiz bir hayat efsanelere bolca boşluk bıraktı. Gutenberg'in fikri bağbozumunda bir şarap presini izlerken bulduğu hikâyesinin belgesel dayanağı yoktur. Hollanda'da uzun süre Haarlemli Laurens Coster'in ondan önce baskı yaptığı anlatıldı; bu iddia da kanıtlanamadı. Öte yandan Gutenberg hareketli harfi \"ilk\" bulan kişi değildir. Çinli zanaatkâr Bi Sheng'in 11. yüzyılda pişmiş topraktan harfler yaptığı kaydedilmiştir; Kore'de 1377'de metal harflerle basılmış bir kitap, Jikji, bugün de durmaktadır. Gutenberg'in farkı, alfabeyle yazılan diller için hızlı, ucuz ve yaygınlaştırılabilir bir üretim sistemi kurmasıydı."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "Fust ile yaşanan kopuş, ironik biçimde buluşun yayılmasını hızlandırdı. 1462'de Mainz'ın yağmalanması üzerine kentten ayrılan matbaacılar tekniği başka şehirlere taşıdı. 15. yüzyılın sonuna gelindiğinde Avrupa'da iki yüzü aşkın şehirde matbaa kurulmuştu.\n\nKitap ucuzladıkça bilgi el yazması yapan birkaç merkezin tekelinden çıktı. Aynı metnin binlerce özdeş kopyası, bilim insanlarının birbirinin hatasını düzeltmesini, fikirlerin hızla tartışılmasını ve okuryazarlığın artmasını kolaylaştırdı. Reform hareketinden bilimsel devrime kadar pek çok büyük değişim, bu küçük metal harflerin üzerinde yükseldi.\n\nBugün 42 satırlı İncil'in, en azından önemli bir bölümü korunmuş 49 nüshası biliniyor; bunlardan tam olanların sayısı kaynağa göre 21 ile 25 arasında değişiyor, ayrıca birçok nüshadan yalnızca parçalar kalmış. Her biri, borç içindeki bir zanaatkârın inadının sessiz tanığı.\n\nOsmanlı dünyasında ise Türkçe, Arap harfli kitap basımı çok daha geç başladı: İbrahim Müteferrika'nın İstanbul'daki matbaası ilk kitabını 1729'da yayımladı. Bu gecikmenin nedenleri, hattatlık geleneğinden ekonomik koşullara uzanan ayrı ve tartışmalı bir hikâyedir."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "Yaklaşık 1400",
+          "olay": "Johannes Gutenberg Mainz'da doğar."
+        },
+        {
+          "tarih": "1439",
+          "olay": "Strazburg'daki dava kayıtları, gizli bir ortaklık işinden ve bir presten söz eder."
+        },
+        {
+          "tarih": "1448",
+          "olay": "Gutenberg'in yeniden Mainz'da olduğu belgelenir."
+        },
+        {
+          "tarih": "Yaklaşık 1450",
+          "olay": "Johann Fust'tan ilk büyük borcunu alır."
+        },
+        {
+          "tarih": "Mart 1455",
+          "olay": "Piccolomini, Frankfurt'ta İncil'in sayfalarını gördüğünü yazar."
+        },
+        {
+          "tarih": "Kasım 1455",
+          "olay": "Fust'un açtığı davayı Gutenberg kaybeder."
+        },
+        {
+          "tarih": "1468",
+          "olay": "Gutenberg Mainz'da ölür."
+        }
+      ],
+      "biliyorMuydun": [
+        "Gutenberg'in adı, bastığı kitapların hiçbirinde geçmez; ona atfedilen eserler sonraki belgeler ve harf incelemeleriyle belirlenmiştir.",
+        "42 satırlı İncil'in ilk sayfaları aslında 40 satırdır; kâğıt tasarrufu için satır sayısı sonradan artırılmıştır.",
+        "Gutenberg atölyesinin bastığı ilk tarihli belgelerden bazıları, Kıbrıs'ın Osmanlılara karşı savunması için para toplamak amacıyla dağıtılan endülüjanslardı."
+      ],
+      "kaynaklar": [
+        "Albert Kapr, Johann Gutenberg: The Man and His Invention",
+        "John Man, The Gutenberg Revolution (2002)",
+        "Elizabeth L. Eisenstein, The Printing Press as an Agent of Change (1979)",
+        "Encyclopaedia Britannica, 'Johannes Gutenberg' maddesi"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "takiyuddin-istanbul-rasathanesi-1577",
+      "baslik": "Tophane Sırtlarında Gökyüzünü Ölçen Adam: Takiyüddin",
+      "altBaslik": "Dönemin en gelişmiş rasathanelerinden biri İstanbul'da kuruldu ve üç yıl sonra yıkıldı. Neden yıkıldığı hâlâ tartışılıyor.",
+      "yil": 1577,
+      "yilEtiketi": "1577–1580",
+      "donem": "Yeni Çağ",
+      "yer": "Tophane, İstanbul",
+      "ozet": "Müneccimbaşı Takiyüddin, III. Murad'ın izniyle Tophane sırtlarında bir rasathane kurdu ve kendi tasarladığı aletlerle gökyüzünü ölçtü. Rasathane 22 Ocak 1580'de padişahın emriyle yıkıldı; bunun sebebi hakkında tarihçiler farklı yorumlar yapıyor.",
+      "sahne": "gokyuzu",
+      "bolumler": [
+        {
+          "baslik": "Kuyruklu Yıldızın Gecesi",
+          "metin": "Bu açılış sahnesi kurgudur, ama gökyüzündeki olay gerçektir. Kasım 1577, İstanbul. Tophane'nin üzerindeki sırtta, yeni bitmiş bir binanın damında birkaç adam soğuktan titreyerek batı ufkuna bakıyor. Orada, uzun ve parlak kuyruğuyla bir kuyruklu yıldız asılı duruyor. Adamlardan biri ağaçtan yapılmış dev bir çeyrek dairenin kolunu yavaşça çeviriyor, bir diğeri yanındaki saatin göstergesini okuyup not alıyor.\n\n1577'nin büyük kuyruklu yıldızı Avrupa'dan Asya'ya kadar birçok yerden görüldü. Aynı haftalarda Danimarka'da, Ven adasında Tycho Brahe de onu gözlüyordu. İstanbul'daki gözlemcilerin başında ise Osmanlı müneccimbaşısı Takiyüddin Râsıd vardı."
+        },
+        {
+          "baslik": "Şam'dan İstanbul'a Bir Bilgin",
+          "metin": "Takiyüddin Muhammed b. Ma'rûf, 14 Haziran 1526'da Şam'da doğdu. Bazı eski kaynaklarda doğum yeri Kahire olarak geçse de bugün bu bilgi yanlış kabul ediliyor. Şam ve Kahire'de dinî ilimlerin yanında matematik ve astronomi okudu; Mısır'da ve Suriye'de müderrislik ve kadılık yaptı.\n\nOnu özel kılan, kuramsal bilgiyi aletlere dökme merakıydı. 1559'da mekanik saatlerin yapımını anlatan el-Kevâkibü'd-dürriyye adlı bir eser yazdı. Saat, onun için yalnızca bir merak konusu değildi; gökyüzünü ölçmenin anahtarlarından biriydi, çünkü bir yıldızın konumunu doğru hesaplamak için gözlemin hangi anda yapıldığını da doğru bilmek gerekir.\n\n1570'te İstanbul'a geldi ve bir yıl sonra müneccimbaşı, yani saray gökbilimcisi oldu. Bu görev hem takvim ve vakit hesabını hem de dönemin anlayışına göre yıldızlardan çıkarılan yorumları kapsıyordu. Takiyüddin gözlemlerine önce Galata Kulesi'nde başladı. Ama ciddi bir iş için kalıcı bir yer ve büyük aletler gerekiyordu."
+        },
+        {
+          "baslik": "Rasathane ve Aletleri",
+          "metin": "Takiyüddin'in en önemli destekçileri, sadrazam Sokullu Mehmed Paşa ve padişahın hocası Hoca Sâdeddin Efendi'ydi. 1574'te tahta çıkan III. Murad'ın izniyle rasathane 1577'den itibaren Tophane sırtlarında kuruldu. Yapı topluluğunda gözlem alanlarının yanı sıra bir kütüphane ve çalışanlar için bölümler bulunuyordu.\n\nAmaç açıktı: 15. yüzyılda Semerkant'ta Uluğ Bey'in rasathanesinde hazırlanan yıldız tablolarındaki eksikleri ve hataları düzeltmek. Rasathanede usturlap ve halkalı küre gibi eski aletlerin yanında, Takiyüddin'in kendi tasarladığı aletler de kullanıldı. Bunların en dikkat çekenlerinden biri \"gözlem saati\"ydi. Takiyüddin, bu saatle gök cisimlerinin konumlarını ölçmeye çalıştı.\n\nGözlemlerinden ve hesaplarından Sidretü münteha'l-efkâr adlı bir zîc, yani astronomi tabloları kitabı doğdu. Tarihçiler, kısa ömrüne rağmen bu rasathaneyi aynı yıllarda kurulan Tycho Brahe'nin Uraniborg gözlemevi ile karşılaştırılabilecek düzeyde görür.\n\nTakiyüddin'in hesap tarafındaki yenilikleri de dikkat çeker. Cerîdetü'd-dürer ve harîdetü'l-fiker adlı ikinci zîcinde, sabit yıldızlar tablosu dışındaki tabloları o dönemde yaygın olan altmışlık kesirler yerine ondalık kesirlerle hazırladı; trigonometri fonksiyonlarını da ondalık kesirlerle verdi. Ondalık kesirler İslam dünyasında tamamen yeni değildi, 15. yüzyılda Gıyâseddin Cemşîd el-Kâşî de onları kullanmıştı. Ama astronomi tablolarında bu kadar sistemli kullanılmalarının bilinen en erken örneği Takiyüddin'in zîcidir. Avrupa'da ondalık kesirleri yaygınlaştıran Simon Stevin'in kitabı ise 1585'te yayımlandı. Gözlemleri tek başına değil, bir grup yardımcıyla birlikte yaptı; rasathane bir kişinin değil, bir ekibin çalışma yeriydi."
+        },
+        {
+          "baslik": "Bir Kehanet ve Kötü Giden Yıllar",
+          "metin": "Rasathanenin kaderini 1577'nin kuyruklu yıldızı etkilemiş olabilir. Dönemin saray çevresinden kalan Farsça manzum bir kaynakta, Takiyüddin'in kuyruklu yıldızı Osmanlı ordusu için hayırlı bir işaret olarak yorumladığı aktarılır. Bu yorumun tam olarak ne söylediğini ve padişahın onu nasıl algıladığını kesin olarak bilmiyoruz. Şunu da hatırlamak gerekir: O dönemde hem Osmanlı'da hem Avrupa'da saray gökbilimcilerinden yıldız yorumu beklenirdi; Tycho Brahe de aynı kuyruklu yıldız için hükümdarına yorum yazmıştı.\n\nBildiğimiz şudur: Sonraki yıllar zor geçti. 1578'de başlayan Safevî savaşı uzun ve pahalı oldu. Bazı bölgelerde salgın hastalık görüldü, devletin önde gelen isimlerinden bazıları öldü. Takiyüddin'in en güçlü hamisi Sokullu Mehmed Paşa, Ekim 1579'da bir suikastla öldürüldü. Sarayda dengeler değişiyordu."
+        },
+        {
+          "baslik": "22 Ocak 1580: Yıkılış ve Farklı Yorumlar",
+          "metin": "Belgelenmiş olay şudur: Rasathane, 4 Zilhicce 987'de, yani 22 Ocak 1580'de, III. Murad'ın hatt-ı hümâyunuyla aletleriyle birlikte yıkıldı. Kaynaklarda bu kararın arkasında Şeyhülislam Kadızâde Ahmed Şemseddin Efendi'nin, rasathanelerin bulundukları ülkeleri felakete sürüklediği yönündeki fetvasının bulunduğu aktarılır. Asıl tartışma, bu kararın neden alındığıdır.\n\nYaygın bir anlatı, olayı dinin bilime karşı zaferi olarak görür. Birçok tarihçi bunu fazla basit bulur, çünkü Takiyüddin'in en önemli destekçilerinden Hoca Sâdeddin de bir din bilginiydi. İkinci yorum, saray içi siyaseti öne çıkarır: TDV İslâm Ansiklopedisi'ne göre rasathane, Takiyüddin'i ve hamilerini hedef alan siyasi çekişmelerin kurbanı oldu, bu çekişmelere de dinî bir gerekçe giydirildi. Sokullu'nun ölümünden birkaç ay sonra gelen yıkım bu yorumu güçlendirir. Üçüncü yorum, tutmayan bir kehanetin, salgının ve savaşın yarattığı hayal kırıklığını vurgular. Bazı araştırmacılar ise Takiyüddin'in geçimsiz bir mizacı olduğunu yazan dönem tarihçisi Gelibolulu Âlî'nin Künhü'l-ahbâr'ına dayanarak kişisel kırgınlıklara da dikkat çeker.\n\nBu yorumlar birbirini dışlamak zorunda değildir. Eldeki kaynaklar, hangi etkenin ağır bastığını kesin olarak söylemeye yetmez; büyük ihtimalle birkaç neden bir araya geldi. Takiyüddin ise yazmayı bırakmadı ve 1585'te İstanbul'da öldü."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "İstanbul Rasathanesi'nden bugün ayakta bir taş bile kalmadı. Onu en canlı biçimde, Seyyid Lokmân'ın III. Murad dönemini anlatan Şehinşâhnâme'sindeki ünlü minyatürden tanıyoruz: Masalarda hesap yapan, aletlerle ölçüm alan, saat ve küre başında çalışan gökbilimciler. Bu el yazması bugün İstanbul Üniversitesi Nadir Eserler Kütüphanesi'nde (FY 1404) saklanıyor.\n\nOsmanlı dünyasında astronomi ve vakit hesabı 1580'den sonra da sürdü, ama bu ölçekte devlet destekli bir gözlemevi uzun süre kurulmadı. İstanbul'da yeniden kalıcı bir rasathane ancak 1868'de, meteoroloji ve astronomi gözlemleri için kurulan Rasathane-i Âmire ile ortaya çıktı; bugünkü Kandilli Rasathanesi'nin kökeni de bu kuruma dayanır. Takiyüddin'in hikâyesi, bilimin yalnızca dâhilere değil, onları destekleyen kurumlara da ihtiyaç duyduğunu hatırlatıyor. Bir de şunu: Bir yıkımı tek bir kötü karaktere bağlamak kolaydır, ama tarih çoğu zaman daha karmaşıktır."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "14 Haziran 1526",
+          "olay": "Takiyüddin Şam'da doğar."
+        },
+        {
+          "tarih": "1559",
+          "olay": "Mekanik saatlere dair el-Kevâkibü'd-dürriyye'yi yazar."
+        },
+        {
+          "tarih": "1571",
+          "olay": "Müneccimbaşı olur; gözlemlere Galata Kulesi'nde başlar."
+        },
+        {
+          "tarih": "1577",
+          "olay": "Tophane sırtlarında rasathane kurulur; büyük kuyruklu yıldız gözlenir."
+        },
+        {
+          "tarih": "Ekim 1579",
+          "olay": "Hamisi Sokullu Mehmed Paşa öldürülür."
+        },
+        {
+          "tarih": "22 Ocak 1580",
+          "olay": "Rasathane III. Murad'ın emriyle yıkılır."
+        },
+        {
+          "tarih": "1585",
+          "olay": "Takiyüddin İstanbul'da ölür."
+        }
+      ],
+      "biliyorMuydun": [
+        "1577'nin büyük kuyruklu yıldızını hem İstanbul'da Takiyüddin hem de Danimarka'da Tycho Brahe gözlemişti.",
+        "Takiyüddin rasathaneyi kurmadan yaklaşık yirmi yıl önce mekanik saat yapımı üzerine bir kitap yazmıştı.",
+        "İstanbul Rasathanesi'nin bugün bilinen en ünlü görüntüsü, Şehinşâhnâme'deki bir minyatürdür; el yazması İstanbul Üniversitesi Nadir Eserler Kütüphanesi'nde saklanıyor."
+      ],
+      "kaynaklar": [
+        "TDV İslâm Ansiklopedisi, 'Takıyyüddin er-Râsıd' maddesi",
+        "Aydın Sayılı, The Observatory in Islam and Its Place in the General History of the Observatory (1960)",
+        "Helaine Selin (ed.), Encyclopaedia of the History of Science, Technology, and Medicine in Non-Western Cultures"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "curie-polonyum-radyum-1898",
+      "baslik": "Karanlıkta Parlayan Tüpler: Curie'ler ve Radyum",
+      "altBaslik": "Marie ve Pierre Curie, bir maden atığının içinde iki yeni element buldu ve görünmez ışınlara bir ad verdi.",
+      "yil": 1898,
+      "yilEtiketi": "18 Temmuz ve 26 Aralık 1898",
+      "donem": "Yakın Çağ",
+      "yer": "Paris, Fransa",
+      "ozet": "Uranyumun yaydığı tuhaf ışınları ölçen Marie Curie, bazı cevherlerin beklenenden çok daha etkin olduğunu fark etti. Pierre Curie ile birlikte 1898'de polonyumu ve radyumu duyurdular; bunu kanıtlamak için yıllarca tonlarca cevher işlediler.",
+      "sahne": "bilim",
+      "bolumler": [
+        {
+          "baslik": "Barakadaki Işıklar",
+          "metin": "Bu açılış sahnesi, Marie Curie'nin yıllar sonra yazdığı anılara dayanan bir canlandırmadır. Paris, rue Lhomond. Bir okulun avlusunda, camlı tavanından yağmur sızan eski bir baraka. Kışın içerisi buz gibi, yazın boğucu. Gündüzleri burada büyük kazanlarda cevher kaynatılıyor, buhar ve kimyasal kokusu her yeri sarıyor.\n\nAkşam olunca iki kişi, işleri bittiği hâlde barakaya geri dönüyor. Işıkları yakmıyorlar. Raflarda ve masalarda duran küçük cam kapların içinden soluk, mavimsi bir ışıltı yayılıyor. Marie, sonradan bu anları hayatlarının en mutlu zamanları arasında anacaktı. O ışık, insanlığın o güne kadar bilmediği bir maddeden geliyordu."
+        },
+        {
+          "baslik": "Varşova'dan Paris'e",
+          "metin": "Maria Skłodowska, 7 Kasım 1867'de, o dönem Rus yönetimi altındaki Varşova'da doğdu. Kadınların üniversiteye giremediği bu ortamda, gizlice ders veren \"Uçan Üniversite\" adlı yer altı okulunda okudu. Yıllarca mürebbiye olarak çalışıp para biriktirdi, önce ablasının tıp eğitimini destekledi.\n\n1891'de Paris'e geldi ve Sorbonne'a kaydoldu. Fizik ve matematik diplomalarını başarıyla aldı. 1894'te tanıştığı fizikçi Pierre Curie ile 1895'te evlendi; ilk kızları Irène 1897'de doğdu. Marie, laboratuvar çalışmalarını bir yandan da küçük bir bebeğin bakımıyla birlikte yürütüyordu. Pierre, kardeşi Jacques ile birlikte bazı kristallerin baskı altında elektrik ürettiğini, yani \"piezoelektrik\" denen olayı keşfetmişti. Bu buluş, birkaç yıl sonra Marie'nin elinde çok önemli bir ölçüm aracına dönüşecekti."
+        },
+        {
+          "baslik": "Uranyumun Görünmez Işınları",
+          "metin": "1896'da Fransız fizikçi Henri Becquerel, uranyum tuzlarının hiçbir dış etki olmadan, kendiliğinden görünmez ışınlar yaydığını fark etmişti. Bu ışınlar fotoğraf plağını karartıyor, çevrelerindeki havayı elektriği iletir hâle getiriyordu. Röntgen ışınlarının çok konuşulduğu o günlerde bu buluş fazla ilgi görmedi. Marie, 1897'nin sonunda doktora konusu olarak tam da bu ışınları seçti.\n\nBecquerel'in yöntemi kabaydı. Marie ise Pierre ile Jacques'ın geliştirdiği bir elektrometreyi ve piezoelektrik kuvars düzeneğini kullanarak, ışınların havada yarattığı çok zayıf elektrik akımlarını hassas biçimde ölçtü. Sonuç sade ama derindi: Işınların şiddeti yalnızca maddedeki uranyum miktarına bağlıydı; bileşiğin ıslak ya da kuru, toz ya da katı olması fark etmiyordu. Demek ki bu özellik, kimyasal tepkimelerden değil, atomun kendisinden geliyordu. Kısa süre sonra toryumun da benzer ışınlar yaydığını buldu.\n\nAsıl sürpriz ise iki uranyum mineralindeydi. Pehblend (uraninit) ve kalkolit, içerdikleri uranyumdan beklenenden çok daha güçlü ışın yayıyordu. Marie'nin ölçümleri doğruysa, cevherde henüz kimsenin tanımadığı, çok etkin bir element saklanıyor olmalıydı. Pierre kendi araştırmalarını bırakıp bu işe katıldı."
+        },
+        {
+          "baslik": "İki Yeni Element",
+          "metin": "Çift, pehblendi kimyasal yöntemlerle parça parça ayırdı ve her parçanın ne kadar ışın yaydığını ölçtü. Etkinlik bazı kısımlarda yoğunlaşıyordu. 18 Temmuz 1898'de Fransız Bilimler Akademisi'ne sunulan notlarında, bizmut ile birlikte ayrılan yeni bir element bulduklarını açıkladılar ve ona Marie'nin vatanı Polonya'dan esinlenerek \"polonyum\" adını verdiler. O yıllarda haritada Polonya adında bağımsız bir devlet yoktu; bu ad bir bilim adı olduğu kadar bir vatan özlemiydi. Aynı yıl yayımlanan çalışmalarda \"radyoaktif\" sözcüğü de kullanılmaya başlandı.\n\n26 Aralık 1898'de, kimyager Gustave Bémont ile birlikte ikinci bir duyuru geldi. Baryumla birlikte ayrılan kısımda başka bir yeni element vardı. Etkinliği uranyumunkinin yüzlerce katına çıkan bu maddeye, Latincede ışın anlamına gelen \"radius\" sözcüğünden \"radyum\" adını verdiler. Spektroskopi uzmanı Eugène Demarçay, örnekte daha önce görülmemiş bir tayf çizgisi tespit ederek bulguyu destekledi."
+        },
+        {
+          "baslik": "Tonlarca Cevher, Bir Desigram",
+          "metin": "Yine de pek çok kimyager henüz ikna olmamıştı. Bir elementin varlığını kabul etmek için onu saf hâlde görmek ve atom ağırlığını ölçmek istiyorlardı. Ama radyum cevherde son derece az bulunuyordu. Curie'ler, Bohemya'daki Sankt Joachimsthal (bugün Çekya'daki Jáchymov) madenlerinden tonlarca pehblend atığı getirtti. Marie, kazanlarda neredeyse kendi boyu kadar bir demir çubukla kaynayan karışımı karıştırdığını yazar.\n\n1902'de yaklaşık bir desigram, yani bir gramın onda biri kadar saf radyum klorür elde etti ve radyumun atom ağırlığını ölçtü. Şüpheciler susmuştu. Polonyumu ise saf hâlde ayıramadılar; bu element çok hızlı bozunuyordu.\n\nBu hikâyede efsane ile gerçeği ayırmak gerekir. Radyoaktiviteyi Marie Curie keşfetmedi; olayı ilk fark eden Becquerel'di. Marie'nin katkısı, onu ölçülebilir hâle getirmek, atomik bir özellik olduğunu göstermek ve yeni elementlerin izini sürmekti. Radyum tüplerinin parlak bir lamba gibi ışıdığı da abartıdır; ışıltı ancak karanlıkta görülecek kadar soluktu. Belgelenmiş bir gerçek ise şudur: Curie'ler radyumun tehlikesini tam olarak kavrayamadı. Parmaklarında yanıklar oluştu. Pierre, radyumun canlı dokuya etkisini anlamak için bir örneği kasıtlı olarak saatlerce kolunun üzerinde tuttu ve oluşan yaranın iyileşmesini haftalarca izleyip bildirdi; Marie'nin defterlerinin bugün hâlâ radyoaktif olduğu ve özel koruma altında saklandığı bildirilir."
+        },
+        {
+          "baslik": "Mirası",
+          "metin": "1903'te Marie doktora tezini savundu. Aynı yıl Nobel Fizik Ödülü, Becquerel ile Curie çiftine birlikte verildi. Pierre, 19 Nisan 1906'da Paris'te bir at arabasının altında kalarak öldü. Marie, onun Sorbonne'daki kürsüsünü devralarak orada ders veren ilk kadın profesör oldu ve 1911'de bu kez Nobel Kimya Ödülü'nü tek başına aldı. 1934'te, büyük olasılıkla uzun süreli radyasyon etkisine bağlı bir kan hastalığından öldü.\n\nCurie'ler radyumun üretim yöntemi için patent almadı; bilginin herkese açık kalmasını istediler. Onların açtığı yol, atomun bölünmez olmadığının anlaşılmasına, kanser tedavisinde radyasyonun kullanılmasına ve sonunda nükleer çağa uzandı. Pierre'in Nobel konuşmasındaki soru, bu yüzden bugün de güncelliğini koruyor."
+        }
+      ],
+      "alinti": {
+        "metin": "Radyumun suçlu ellerde çok tehlikeli hâle gelebileceği bile düşünülebilir; burada insanlığın doğanın sırlarını bilmekten yarar görüp görmediği, bundan faydalanmaya hazır olup olmadığı ya da bu bilginin ona zarar verip vermeyeceği sorusu sorulabilir.",
+        "kaynak": "Pierre Curie, Nobel konuşması, Stockholm, 6 Haziran 1905 (Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "7 Kasım 1867",
+          "olay": "Maria Skłodowska Varşova'da doğar."
+        },
+        {
+          "tarih": "1891",
+          "olay": "Paris'e gelir ve Sorbonne'a kaydolur."
+        },
+        {
+          "tarih": "1896",
+          "olay": "Henri Becquerel uranyumun kendiliğinden ışın yaydığını keşfeder."
+        },
+        {
+          "tarih": "18 Temmuz 1898",
+          "olay": "Curie'ler polonyumun keşfini duyurur."
+        },
+        {
+          "tarih": "26 Aralık 1898",
+          "olay": "Curie'ler ve Gustave Bémont radyumun keşfini duyurur."
+        },
+        {
+          "tarih": "1902",
+          "olay": "Marie yaklaşık bir desigram saf radyum klorür elde eder."
+        },
+        {
+          "tarih": "1903 ve 1911",
+          "olay": "Marie Curie önce fizik, sonra kimya dalında Nobel Ödülü alır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Marie Curie, iki farklı bilim dalında Nobel Ödülü kazanan ilk ve hâlâ tek kişidir.",
+        "Polonyum, siyasi bir mesaj vermek için adı bir ülkeden alınan ilk element olarak anılır; o yıllarda bağımsız bir Polonya devleti yoktu.",
+        "Curie'lerin kızı Irène Joliot-Curie de 1935'te eşiyle birlikte Nobel Kimya Ödülü aldı."
+      ],
+      "kaynaklar": [
+        "Marie Curie, Pierre Curie (1923)",
+        "Ève Curie, Madame Curie (1937)",
+        "Susan Quinn, Marie Curie: A Life (1995)",
+        "Nobel Prize Outreach, Pierre Curie Nobel konuşması (1905), nobelprize.org"
+      ],
+      "kategori": "buluslar"
+    },
+    {
+      "id": "wright-kardesler-kitty-hawk-1903",
+      "baslik": "On İki Saniye: Wright Kardeşler ve Kitty Hawk",
+      "altBaslik": "İki bisikletçi, kuşlardan, kutulardan ve yanlış çıkan tablolardan öğrendikleriyle motorlu bir uçağı havada tutmayı başardı.",
+      "yil": 1903,
+      "yilEtiketi": "17 Aralık 1903",
+      "donem": "Yakın Çağ",
+      "yer": "Kill Devil Hills, Kitty Hawk yakınları, Kuzey Karolina, ABD",
+      "ozet": "Wilbur ve Orville Wright, dört yıl süren deneylerden sonra 17 Aralık 1903'te motorlu, insanlı ve kontrol edilebilen bir uçağı uçurdu. İlk uçuş 12 saniye sürdü; günün son uçuşu ise 59 saniye.",
+      "sahne": "gokyuzu",
+      "bolumler": [
+        {
+          "baslik": "Buz Tutmuş Bir Sabah",
+          "metin": "Bu sahnenin ayrıntıları kardeşlerin günlüklerine ve tanıklara dayanır. 17 Aralık 1903, Kuzey Karolina kıyısında, Kitty Hawk köyünün birkaç kilometre güneyindeki Kill Devil Tepeleri. Gece yağan yağmurun su birikintileri buz tutmuş. Kuzeyden sert bir rüzgâr esiyor; kayıtlara göre hızı saatte 20 ile 27 mil, yani yaklaşık 32 ile 43 kilometre arasında. Kumun üzerine yaklaşık 18 metrelik ahşap bir ray döşenmiş. Rayın başında, bez kaplı iki kanadı ve gürültülü bir motoru olan tuhaf bir makine duruyor.\n\nYakındaki cankurtaran istasyonundan gelen birkaç adam soğuktan ellerini ovuşturuyor. Bunlardan biri, John T. Daniels, Orville'in önceden kurup ayarladığı fotoğraf makinesinin deklanşörüne basmakla görevli; anlatılana göre daha önce hiç fotoğraf çekmemiş. Saat 10.35'te Orville Wright makinenin alt kanadına yüzüstü uzanıyor. Ağabeyi Wilbur kanadın ucunu tutarak yanında koşuyor. Makine raydan ayrılıyor ve havalanıyor."
+        },
+        {
+          "baslik": "Dayton'daki Bisiklet Dükkânı",
+          "metin": "Wilbur 1867'de, Orville 1871'de doğdu. Babaları Milton Wright bir kilise piskoposuydu. Orville'in sonradan anlattığına göre çocukken babalarının getirdiği, lastik bantla dönen küçük bir oyuncak helikopter, uçma merakının ilk kıvılcımı olmuştu. İkisi de üniversite bitirmedi. Ohio'nun Dayton kentinde önce bir matbaa, 1890'ların başında da bisiklet satıp onaran ve sonra kendi bisikletlerini üreten bir dükkân açtılar. Bu iş onlara hem makine becerisi hem de deneylerini finanse edecek para kazandırdı.\n\n1896'da Alman planör öncüsü Otto Lilienthal bir uçuş kazasında öldü. Haber kardeşleri derinden etkiledi. 30 Mayıs 1899'da Wilbur, Smithsonian Enstitüsü'ne bir mektup yazarak uçuş üzerine yayımlanmış ne varsa göndermelerini istedi. Okudukça bir şeyi fark ettiler: Kanat ve motor sorunları üzerinde çok çalışılmıştı, ama havadaki bir makineyi dengede tutmak, yani kontrol sorunu, çözülmemişti."
+        },
+        {
+          "baslik": "Kanatları Bükmek",
+          "metin": "Kardeşler kuşları izledi ve kuşların dengelerini kanat uçlarının açısını değiştirerek sağladığını düşündü. Anlatılana göre Wilbur, dükkânda boş bir karton kutuyu elinde çevirip uçlarından burarken çözümü gördü: Kanatların iki ucu ters yönlere bükülürse, bir taraf daha fazla, öbür taraf daha az kaldırma kuvveti üretir ve makine istenen yöne yatırılabilirdi. Bu yönteme \"kanat bükme\" dendi.\n\nFikri önce bir uçurtma üzerinde denediler. Ardından deneme alanı aradılar. ABD Hava Durumu Bürosu'nun rüzgâr verilerine bakarak, sürekli rüzgâr alan, yumuşak kumlu ve meraklı gözlerden uzak Kitty Hawk'ı seçtiler. 1900'de getirdikleri ilk planörü daha çok uçurtma gibi iple uçurdular. Hesapladıklarından çok daha az kaldırma kuvveti üretiyordu."
+        },
+        {
+          "baslik": "Yanılan Tablolar ve Rüzgâr Tüneli",
+          "metin": "1901'de daha büyük bir planörle döndüler, ama sonuç yine hayal kırıklığıydı. Wilbur 1908'de Fransa'da yaptığı bir konuşmada, 1901'de kardeşine insanın elli yıl içinde uçamayacağını söylediğini itiraf edecekti.\n\nBu yenilgi, en önemli buluşlarına götürdü. Hesaplarında, kendilerinden önceki araştırmacıların yayımladığı kaldırma tablolarına güvenmişlerdi. Bu tabloların hatalı olabileceğinden şüphelendiler. 1901 sonbaharında dükkânda, içinden fanla hava üflenen yaklaşık iki metre uzunluğunda bir tahta tünel yaptılar ve kendi yaptıkları küçük metal levhalarla yaklaşık 200 farklı kanat biçimini denediler. Ortaya kendi verileri çıktı.\n\n1902'de bu verilerle tasarlanan planör beklentileri karşıladı. Kardeşler yüzlerce süzülüş yaptı ve arkaya hareketli bir dikey dümen ekledi. Böylece uçağın üç eksende, yani yukarı-aşağı, sağa-sola yatma ve sağa-sola dönme hareketlerinde kontrol edilebildiği bir sistem kurdular. Bugünkü uçakların temel kontrol mantığı hâlâ budur."
+        },
+        {
+          "baslik": "Motor, Pervane ve Bir Yazı Tura",
+          "metin": "Sırada motor vardı. Uygun ağırlıkta hazır bir motor bulamayınca, dükkânda çalışan makinist Charlie Taylor yaklaşık 12 beygir gücünde bir motoru birkaç haftada sıfırdan yaptı. Pervaneler için hazır bilgi yoktu; kardeşler pervaneyi dönen bir kanat gibi düşünüp kendileri hesapladı.\n\nO aylarda yarışın favorisi başkasıydı. Smithsonian Enstitüsü'nün yöneticisi Samuel Langley, ABD ordusunun desteğiyle yaptığı motorlu \"Aerodrome\"u 7 Ekim ve 8 Aralık 1903'te Potomac Nehri üzerinde bir tekneden fırlatmayı denedi. Makine iki seferde de suya düştü. Wright'ların harcadığı para ise bunun yanında çok küçüktü.\n\n14 Aralık 1903'te kimin uçacağını yazı tura ile belirlediler. Wilbur kazandı, ama makine kalkıştan hemen sonra dikleşip kuma çarptı; denemede yaklaşık üç buçuk saniye havada kalabildi. Onarım ve uygun rüzgârı beklemek üç gün aldı.\n\n17 Aralık'taki ilk uçuşta Orville 12 saniye havada kaldı ve yaklaşık 36 metre yol aldı. Kardeşler sırayla üç uçuş daha yaptı. Günün son uçuşunda Wilbur 59 saniyede yaklaşık 260 metre uçtu. Kısa süre sonra sert bir rüzgâr yerdeki makineyi devirdi ve onu bir daha uçamayacak kadar hasara uğrattı. Orville aynı gün babasına bir telgraf çekti. Telgrafçının hatasıyla en uzun uçuşun süresi 59 yerine 57 saniye olarak iletildi."
+        },
+        {
+          "baslik": "Efsane, Tartışma ve Miras",
+          "metin": "Olayın ardından gazetelerde çıkan ilk haberlerin bir kısmı yanlış ayrıntılarla doluydu, çoğu gazete ise konuyu ciddiye almadı. Wright'lar uçağı halka 1908'de, Fransa'daki ve ABD'deki gösteri uçuşlarıyla tanıttı. Bu gecikme, \"ilk kim uçtu?\" tartışmalarına zemin hazırladı. Brezilya'da birçok kişi, 1906'da Paris'te kendi gücüyle kalkış yapan Alberto Santos-Dumont'u öncü sayar, çünkü Wright'lar ray ve karşı rüzgâr kullanmıştı. Gustave Whitehead'in 1901'de uçtuğuna dair iddialar ise güvenilir belgelerle desteklenmez. Smithsonian Enstitüsü de uzun süre, kendi eski yöneticisi Samuel Langley'nin 1903'te iki kez başarısız olan makinesinin uçabilir olduğunu savundu. Bu yüzden Orville uçağı 1928'de Londra'daki Bilim Müzesi'ne gönderdi; uçak, Smithsonian 1942'de görüşünü düzelttikten sonra 1948'de ABD'ye döndü.\n\nBugün Washington'daki Ulusal Hava ve Uzay Müzesi'nde sergilenen 1903 Flyer, bir buluşun nasıl yapıldığının da özeti gibidir: dikkatli gözlem, yanılgıyı kabul etmek ve kendi ölçümünü yapmaya cesaret etmek. İlk uçuştan altmış altı yıl sonra, Neil Armstrong Ay'a giderken yanında bu uçağın kanat kumaşından ve pervanesinin ahşabından küçük parçalar taşıdı."
+        }
+      ],
+      "alinti": {
+        "metin": "Başarılı, perşembe sabahı dört uçuş, hepsi saatte yirmi bir millik rüzgâra karşı, düz zeminden yalnızca motor gücüyle kalktı, havaya göre ortalama hız otuz bir mil, en uzunu 57 saniye. Basına bildirin. Noel'de evdeyiz.",
+        "kaynak": "Orville Wright'ın babası Milton Wright'a çektiği telgraf, 17 Aralık 1903 (Türkçe çeviri; iletimdeki hatalar yüzünden telgrafta 59 saniye 57 olarak, imza da \"Orevelle\" olarak geçer)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "30 Mayıs 1899",
+          "olay": "Wilbur, Smithsonian Enstitüsü'nden uçuş üzerine yayın ister."
+        },
+        {
+          "tarih": "1900",
+          "olay": "İlk planör Kitty Hawk'ta denenir."
+        },
+        {
+          "tarih": "Sonbahar 1901",
+          "olay": "Kardeşler rüzgâr tünelinde yaklaşık 200 kanat biçimini dener."
+        },
+        {
+          "tarih": "1902",
+          "olay": "Üç eksende kontrol edilebilen planör başarıyla uçar."
+        },
+        {
+          "tarih": "14 Aralık 1903",
+          "olay": "Wilbur'un ilk motorlu denemesi kısa bir sıçramayla biter."
+        },
+        {
+          "tarih": "17 Aralık 1903",
+          "olay": "Dört motorlu uçuş; ilki 12, sonuncusu 59 saniye sürer."
+        },
+        {
+          "tarih": "1908",
+          "olay": "Wright'lar Fransa ve ABD'de halka açık gösteri uçuşları yapar."
+        }
+      ],
+      "biliyorMuydun": [
+        "17 Aralık 1903'teki ilk uçuşun mesafesi, bugünkü büyük yolcu uçaklarının kanat açıklığından daha kısadır.",
+        "İlk uçuşun ünlü fotoğrafını, Orville'in önceden kurduğu makinenin deklanşörüne basan cankurtaran John T. Daniels çekti; anlatılana göre Daniels daha önce hiç fotoğraf çekmemişti.",
+        "Neil Armstrong, 1969'da Ay'a giderken 1903 Flyer'ın kanat kumaşından ve pervanesinden küçük parçalar götürdü."
+      ],
+      "kaynaklar": [
+        "David McCullough, The Wright Brothers (2015)",
+        "Tom D. Crouch, The Bishop's Boys: A Life of Wilbur and Orville Wright (1989)",
+        "Fred C. Kelly (ed.), Miracle at Kitty Hawk: The Letters of Wilbur and Orville Wright (1951)",
+        "U.S. National Park Service, Wright Brothers National Memorial, 'The First Flight'"
+      ],
+      "kategori": "buluslar"
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "kategori": "gundelik",
+  "hikayeler": [
+    {
+      "id": "roma-hamaminda-bir-gun-109",
+      "baslik": "Buhar, Yağ ve Dedikodu: Roma Hamamında Bir Gün",
+      "altBaslik": "Romalılar için hamam yalnızca yıkanılan bir yer değil; şehrin oturma odası, spor salonu ve haber merkeziydi.",
+      "yil": 109,
+      "yilEtiketi": "MS 1.-2. yüzyıl",
+      "donem": "Antik Çağ",
+      "yer": "Roma, İtalya",
+      "ozet": "Öğleden sonra Roma'da işler biter ve herkes hamama akar. Bir bakır sikkeye girilen bu dev yapılarda zengin ile yoksul aynı sıcak suyu paylaşır, ağırlık kaldırır, pazarlık eder ve dedikodu yapardı.",
+      "sahne": "sehir",
+      "bolumler": [
+        {
+          "baslik": "Hamamın üstünde oturan filozof",
+          "metin": "Gürültü daha sokakta başlıyor. İçeriden ağırlık kaldıran adamların inlemeleri, nefeslerini bırakırken çıkardıkları hırıltılar duyuluyor. Bir masörün eli birinin omzuna şaklıyor; avucunu düz ya da çukur tutmasına göre ses değişiyor. Top oynayan biri attığı her atışı yüksek sesle sayıyor. Havuza kendini koca bir şapırtıyla bırakanlar, içecek satıcısının bağırışları, sosis ve börek satanların her birinin kendine has nağmesi…\n\nBu sahneyi hayal etmek zorunda değiliz; çünkü birisi bunu yazmış. Filozof Seneca, MS 60'lı yıllarda bir dostuna yazdığı mektupta (56. mektup) tam bir hamamın üstünde oturduğunu ve dört bir yandan seslerle kuşatıldığını anlatır. Seneca bu mektupta gerçek huzurun dışarıdaki sessizlikten değil, insanın iç dinginliğinden geldiğini savunur. Ama bize bıraktığı asıl hediye, bir Roma hamamının sesli bir fotoğrafıdır."
+        },
+        {
+          "baslik": "Bir kuruşa sıcak su",
+          "metin": "Romalının günü erken başlar, işler genellikle öğleye doğru biterdi. Öğleden sonra, şehrin büyük kısmı için hamam vaktiydi. Giriş ücreti çok düşüktü: Horatius ve Juvenalis gibi yazarlar, hamama girmek için en küçük bakır sikkelerden biri olan quadrans ödendiğinden söz eder. Bazı günler bir zengin ya da seçimlere hazırlanan bir politikacı herkesin ücretini kendisi öder, halkın gönlünü böyle kazanırdı. Çocukların çoğu zaman ücretsiz girdiği de bilinir.\n\nRoma'da iki tür hamam vardı: mahalle aralarındaki küçük, çoğu özel işletme olan balnea ve imparatorların yaptırdığı dev kamu hamamları, yani thermae. MS 109'da açılan Traianus Hamamları, çevre duvarıyla birlikte yaklaşık 330 x 340 metrelik bir alanı kaplıyordu. 4. yüzyıla ait şehir katalogları Roma'da yüzlerce hamam sayar; sık aktarılan bir sayıma göre 354 yılında kentte irili ufaklı 952 hamam vardı (başka bir listede bu sayı 856'dır). Kısacası hemen her Romalının yürüme mesafesinde bir hamamı vardı.\n\nBu dev yapıları ayakta tutan şey suydu. Roma'ya şehir dışındaki kaynaklardan su getiren su kemerleri, kilometrelerce boyunca hafif bir eğimle akan kanallardı. Traianus, hamamını açtığı günlerde, Haziran 109'da, Aqua Traiana adlı yeni bir su kemerini de hizmete soktu. Hamamların fırınlarını beslemek için de büyük miktarda odun gerekiyordu; yeraltındaki dar koridorlarda köleler ve işçiler gün boyu ateşi canlı tutardı. Yukarıda keyif yapanların çoğu, ayaklarının altındaki bu sıcak ve isli dünyayı hiç görmezdi."
+        },
+        {
+          "baslik": "Soğuktan sıcağa, sıcaktan soğuğa",
+          "metin": "Ziyaretçi önce apodyterium denen soyunma odasına girer, giysilerini taş nişlere bırakırdı. Hırsızlık o kadar yaygındı ki varlıklılar giysilerini bekletmek için yanlarında bir köle getirirdi. Ardından palaestra denen avluya geçilir; burada top oynanır, güreşilir, ağırlık çalışılırdı.\n\nAsıl yıkanma, sıcaklığı giderek artan odalardan geçen bir yolculuktu. Tepidarium ılık bir geçiş odasıydı. Caldarium ise sıcak havuzlu, buharlı odaydı. Zeminin altında, tuğla ayaklar üzerinde yükselen boşluklarda dolaşan sıcak hava ve duvarlardaki pişmiş toprak borular odayı ısıtırdı; bu sisteme hipokaust denir. Yerler o kadar sıcak olabilirdi ki insanlar tahta tabanlı terlik giyerdi. Son durak, serinletici havuzuyla frigidarium'du. Pek çok kişi ılık odaya geri dönüp masaj yaptırırdı. Bu sıranın her hamamda aynı olmadığını, tarihçilerin bunu genel bir kalıp olarak önerdiğini de not edelim.\n\nBüyük hamamların duvarları mermerle kaplıydı, tavanlar mozaik ve boyalı sıvalarla süslüydü, nişlerde heykeller dururdu. Bugün müzelerde gördüğümüz pek çok ünlü antik heykel, aslında hamam kalıntılarında bulunmuştur. Sıradan bir Romalı için bu, bir imparatorluk sarayının içinde dolaşmaya en çok yaklaşabileceği deneyimdi. Kendi evinde çoğu zaman bir banyosu bile olmayan bir zanaatkâr, birkaç saatliğine dünyanın en görkemli salonlarında vakit geçirebiliyordu."
+        },
+        {
+          "baslik": "Sabunsuz temizlik",
+          "metin": "Romalılar bugünkü anlamda sabun kullanmazdı. Bunun yerine vücuda zeytinyağı sürülür, sonra strigil denen kavisli, metal bir kazıyıcıyla yağ, ter ve kirle birlikte sıyrılırdı. Bu küçük alet, arkeolojik kazılarda en sık bulunan hamam eşyalarındandır; çoğu zaman bir halkaya geçirilmiş yağ şişesiyle birlikte taşınırdı. Tüyleri yolmak için ayrı bir uzman çalışırdı; Seneca'nın şikâyet ettiği tiz sesli adam da buydu.\n\nHamamın içinde yalnızca yıkanılmazdı. Büyük thermae'lerde bahçeler, yürüyüş yolları, kitap okunacak salonlar, yiyecek satan tezgâhlar vardı. İnsanlar burada iş bağlar, akşam yemeğine davet edilmeyi umar, şehrin son haberlerini öğrenirdi. Kadınlar ve erkekler için ayrı saatler ya da ayrı bölümler olan hamamlar da, karma yıkanmanın görüldüğü dönemler de vardı; uygulama zamana ve yere göre değişiyordu."
+        },
+        {
+          "baslik": "Görünmeyen tehlike",
+          "metin": "Bu kadar su ve buhar, her zaman temizlik anlamına gelmiyordu. Havuz suları her gün değiştirilmeyebiliyordu ve hastalar da şifa bulmak umuduyla hamama gelirdi. Bugünkü arkeologlar, Roma dünyasında bağırsak parazitlerinin hamamların yaygınlaşmasına rağmen azalmadığını gösteren bulgulara dikkat çekiyor. Yani hamam, sağlıktan çok bir sosyal alışkanlık ve konfor kaynağıydı.\n\nHamamın bir başka tehlikesi de insanın kendisiydi. Kalabalık soyunma odalarında giysi hırsızlığı o kadar sık yaşandı ki Roma hukuku hamam hırsızlarını ayrıca ele alır. İngiltere'deki Bath şehrinde, oradaki kutsal kaynağa atılmış kurşun levhalar bulunmuştur. Bunların bir kısmında insanlar, pelerinlerini ya da paralarını çalan kişiyi cezalandırması için tanrıçaya yalvarır. Bu küçük lanet tabletleri, binlerce yıl sonra bize sıradan insanların öfkesini ve endişelerini kendi sözleriyle aktarır."
+        },
+        {
+          "baslik": "Hamamın mirası",
+          "metin": "Roma hamamı, bir imparatorluğun gündelik hayatı nasıl biçimlendirdiğini gösterir. Su kemerleri kilometrelerce öteden su getirdi; imparatorlar halkın sevgisini kazanmak için daha büyük hamamlar yaptırdı; sıradan bir Romalı da bir bakır sikkeye, mermer salonlarda saatler geçirebildi.\n\nBu gelenek Roma ile bitmedi. Doğu Roma'dan Anadolu'ya, oradan da Osmanlı'ya uzanan çizgide sıcak oda, ılık oda ve soğuklukla Türk hamamı aynı temel fikri sürdürdü: Yıkanmak, bir arada olmanın bahanesidir."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "MÖ 25 civarı",
+          "olay": "Agrippa, Roma'nın ilk büyük kamu hamamlarından birini yaptırır."
+        },
+        {
+          "tarih": "MS 60'lar",
+          "olay": "Seneca, hamamın üstündeki evinden gürültüyü anlatan mektubunu yazar."
+        },
+        {
+          "tarih": "MS 80",
+          "olay": "Titus Hamamları, Kolezyum'un yakınında açılır."
+        },
+        {
+          "tarih": "MS 109",
+          "olay": "İmparator Traianus, dev Traianus Hamamları'nı halka açar."
+        },
+        {
+          "tarih": "MS 216",
+          "olay": "Caracalla Hamamları tamamlanır."
+        },
+        {
+          "tarih": "MS 354",
+          "olay": "Bir şehir kataloğu Roma'da 952 hamam sayar (başka bir listeye göre 856)."
+        }
+      ],
+      "biliyorMuydun": [
+        "Romalılar sabun yerine zeytinyağı ve strigil denen metal bir kazıyıcı kullanırdı.",
+        "4. yüzyıl katalogları Roma şehrinde irili ufaklı 850-950 kadar hamam olduğunu kaydeder.",
+        "Hamam zeminleri altındaki sıcak hava yüzünden o kadar ısınabiliyordu ki yıkananlar tahta tabanlı terlik giyerdi."
+      ],
+      "kaynaklar": [
+        "Seneca, Ahlak Mektupları (Epistulae Morales ad Lucilium), 56. mektup",
+        "Garrett G. Fagan, Bathing in Public in the Roman World (Michigan, 1999)",
+        "Fikret Yegül, Bathing in the Roman World (Cambridge, 2010)"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "istanbulun-ilk-kahvehaneleri-1555",
+      "baslik": "Tahtakale'de Bir Fincan Kahve",
+      "altBaslik": "Halep ve Şam'dan gelen iki adam, İstanbul'a yeni bir içecekle birlikte yeni bir buluşma yeri getirdi.",
+      "yil": 1555,
+      "yilEtiketi": "Yaklaşık 1554-1555 (H. 962)",
+      "donem": "Yeni Çağ",
+      "yer": "Tahtakale, İstanbul",
+      "ozet": "Kanuni Sultan Süleyman devrinde Tahtakale'de açılan ilk kahvehaneler, kısa sürede şairlerin, kadıların, esnafın ve meddahların buluştuğu yerlere dönüştü. Yasaklar geldi geçti; kahvehane kaldı.",
+      "sahne": "kitap",
+      "bolumler": [
+        {
+          "baslik": "Haliç kıyısında yeni bir koku",
+          "metin": "Tahtakale'nin dar sokaklarında hamalların sesleri, kayıklardan inen yüklerin gıcırtısı ve baharatçıların kokusu birbirine karışıyor. Haliç'e inen bu çarşı semti, İstanbul'un en kalabalık ticaret bölgelerinden biri. 1550'lerin ortasında bu kokulara yeni biri ekleniyor: kavrulmuş, acımsı, yabancı bir koku.\n\nBir dükkânın önünde sedirler var. İçeride insanlar küçük fincanlardan siyah, sıcak bir içecek yudumluyor; kimi kitap okuyor, kimi tavla oynuyor, kimi az önce yazdığı bir şiiri okuyor. İstanbul'un ilk kahvehaneleri açılmıştır.\n\nFincanlar bugünküne göre küçük ve kulpsuzdur; sıcak kahve çoğu zaman zarf denilen metal bir kabın içinde tutulur. Kahve, ocakta cezve benzeri kaplarda pişirilir ve şekersiz içilir. İçerisi sohbetle uğulduyor. Kimisi yeni bir şiiri beğenmiş, kimisi bir hamlenin hatalı olduğunu söyleyerek tavla tahtasına eğilmiş. Burası ne cami ne ev ne de çarşı; yepyeni bir mekân türü."
+        },
+        {
+          "baslik": "Hakem ile Şems",
+          "metin": "Bu başlangıcı bize en ayrıntılı anlatan, 17. yüzyıl Osmanlı tarihçisi Peçevi İbrahim Efendi'dir. Peçevi'ye göre Halepli Hakem adında biri ile Şamlı Şems adında bir başkası, Hicri 962 yılında, yani yaklaşık 1554-1555'te Tahtakale'de birer dükkân açıp kahve satmaya başladı. Hicri 962 yılı, Kasım 1554'ten Kasım 1555'e kadar sürdüğü için açılışın 1554 mü 1555 mi olduğu kesin olarak söylenemez. Bir başka Osmanlı yazarı Gelibolulu Mustafa Âli ise kahvehanelerin İstanbul'da 1553'te ortaya çıktığını söyler; sonraki eserlerde 1551 gibi başka tarihler de geçer. Bu küçük farklar, olayın kesin gününü bilmediğimizi ama 1550'lerin ilk yarısını işaret ettiğini gösterir.\n\nKahve İstanbul'a Yemen'den gelmişti. Orada sufi dervişler, gece ibadetlerinde uyanık kalmak için bu içeceği kullanıyordu. Kahve, Arap yarımadası ve Mısır üzerinden Suriye şehirlerine, oradan da Osmanlı başkentine ulaştı. Hakem ile Şems'in Halep ve Şam'dan gelmesi tesadüf değildi; kahve kültürü İstanbul'dan önce bu şehirlerde yerleşmişti.\n\nPeçevi'nin anlatımında iki kahveci, birkaç yıl içinde iyi para kazanır. Peçevi'nin anlatısına dayanan aktarımlara göre Şems, yaklaşık üç yıl içinde beş bin altın kadar kazanıp memleketi Şam'a döndü; Hakem'in akıbeti ise bilinmiyor. Bu ayrıntı, yeni işin ne kadar hızlı tuttuğunu gösterir. Kahvenin İstanbul'a gelişinden önce erkeklerin evlerinin dışında buluşabileceği yerler sınırlıydı: cami, çarşı, hamam ya da meyhane. Kahvehane, alkolsüz ve herkese açık olduğu için çok farklı insanları aynı odada buluşturabildi."
+        },
+        {
+          "baslik": "Okulsuz bir okul",
+          "metin": "Peçevi'nin anlattığına göre kahvehanelerin ilk müşterileri arasında okumuş yazmış kişiler, şairler ve kadılar vardı. Yirmi otuz kişilik gruplar halinde toplanıyor; bazıları kitap okuyor, bazıları tavla ve satranç oynuyor, bazıları da yeni yazılmış şiirleri tartışıyordu. Kahvehane, camiden ve evden farklı, herkesin oturabildiği yeni bir ortak alandı.\n\nZamanla kahvehaneler bir gösteri sahnesine de dönüştü. Meddahlar, yani tek başına hikâye anlatan halk sanatçıları, mendil ve sopalarıyla kalabalığı güldürüp ağlattı. Karagöz perdesi kuruldu, âşıklar saz çaldı; Battalnâme ve Hamzanâme gibi kahramanlık hikâyeleri yüksek sesle okundu. Bu yüzden kahvehanelere zamanla “mekteb-i irfan”, yani bilgi ve kültür okulu denildi. Kâtib Çelebi 17. yüzyılda neredeyse her sokak başında bir kahvehane bulunduğunu yazar.\n\nKahvehaneler zamanla mesleklere göre de ayrıştı. Yeniçerilerin, hamalların, kayıkçıların, belli loncaların kendi kahvehaneleri oldu. Bir esnaf iş aradığında ya da bir haber duymak istediğinde nereye gideceğini bilirdi. Duvarlara asılan eşyalar, ocağın yanında bekleyen kahveci çırağı ve önünde dizilen fincanlar, kahvehanenin değişmeyen dekoru haline geldi. Ramazan gecelerinde ise kahvehaneler sahur vaktine kadar açık kalır, meddah ve Karagöz gösterileri en kalabalık izleyiciyi bu gecelerde bulurdu."
+        },
+        {
+          "baslik": "Yasaklar ve tartışmalar",
+          "metin": "Herkes bu yeniliği sevmedi. Bazı din adamları kahvenin dinen uygun olup olmadığını tartıştı; bazıları da kahvehanelerin insanları camiden uzaklaştırdığını, boş konuşma ve dedikodu yuvası olduğunu söyledi. Devlet açısından ise daha ciddi bir kaygı vardı: İnsanların toplanıp yöneticileri konuştuğu yerler, isyan fikirlerinin de yayılabileceği yerlerdi.\n\nKanuni'nin son yıllarında kadılara kahvehanelerin kapatılması emredildi; 1583'te bir hükümle yasak yeniden hatırlatıldı. Ama kahvehaneler çoğalmaya devam etti. En sert adım 1633'te IV. Murad'dan geldi: İstanbul'daki kahvehaneler kapatıldı ve kahve içmek yasaklandı. Bu da kalıcı olmadı. Devlet sonunda kahvehaneyi yok etmek yerine denetlemenin yollarını aradı; hatta sonraki yüzyıllarda halkın nabzını tutmak için kahvehanelere kulak verildiği bilinir.\n\nKahve tartışmasında önemli bir an, Şeyhülislam Bostanzade Mehmed Efendi'nin fetvasıydı. Bu fetvayla kahvenin kendisi bir içecek olarak yasak tartışmasının dışında tutuldu. Ama 17. yüzyılda Kadızadeliler adıyla bilinen bir grup vaiz, kahve ve tütün gibi yenilikleri yeniden hedef aldı. Kahvehanenin kaderi, yalnızca bir içecek meselesi değil, din, siyaset ve şehir hayatı arasındaki dengeyle ilgili bir mesele olarak tartışıldı."
+        },
+        {
+          "baslik": "Bir fincanın mirası",
+          "metin": "İstanbul kahvehanesi, Avrupa'daki pek çok kahvehaneden önce ortaya çıktı. 17. yüzyılda kahve Venedik, Londra, Paris ve Viyana'ya yayıldı; buralarda da kahvehaneler tartışma, ticaret ve haber alışverişinin merkezi oldu.\n\nKahvehanenin önemi, içeceğin kendisinden çok yarattığı alandaydı. Farklı mesleklerden, farklı mahallelerden insanların bir araya gelip konuşabildiği, eğlendiği ve öğrendiği bir yer. Bugün bir mahalle kahvesinde çay ya da kahve içen biri, Tahtakale'deki o ilk sedirlerden başlayan dört yüz yıllık bir geleneği sürdürüyor.\n\nKahvehanenin Osmanlı şehir kültürüne bıraktığı izler bugün de dilimizde yaşıyor. “Kahvaltı”, yani kahve altı, kahveden önce yenen hafif yemek anlamına gelir. Kahvehane çevresinde gelişen hikâye anlatıcılığı, gölge oyunu ve halk şiiri de uzun süre Türk halk kültürünün en canlı alanlarından oldu."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "15. yy",
+          "olay": "Yemen'de sufi çevreleri kahveyi gece ibadetlerinde kullanmaya başlar."
+        },
+        {
+          "tarih": "1554-1555",
+          "olay": "Peçevi'ye göre Hakem ve Şems, Tahtakale'de ilk kahvehaneleri açar."
+        },
+        {
+          "tarih": "1560'lar",
+          "olay": "Kanuni'nin son yıllarında kahvehanelerin kapatılması emredilir."
+        },
+        {
+          "tarih": "1583",
+          "olay": "İstanbul kadısına gönderilen bir hükümle kahvehane yasağı yinelenir."
+        },
+        {
+          "tarih": "1633",
+          "olay": "IV. Murad, İstanbul'daki kahvehaneleri kapattırır ve kahveyi yasaklar."
+        },
+        {
+          "tarih": "2013",
+          "olay": "Türk kahvesi kültürü ve geleneği UNESCO Somut Olmayan Kültürel Miras listesine girer."
+        }
+      ],
+      "biliyorMuydun": [
+        "Kahvehanelerde kitap okunup şiir tartışıldığı için onlara “mekteb-i irfan” yani kültür okulu denildi.",
+        "IV. Murad 1633'te kahvehaneleri kapattırdı, ama yasak kahvenin yayılmasını durduramadı.",
+        "Türk kahvesi kültürü ve geleneği, 2013'te UNESCO Somut Olmayan Kültürel Miras listesine alındı."
+      ],
+      "kaynaklar": [
+        "TDV İslâm Ansiklopedisi, “Kahvehane” maddesi",
+        "Peçevi İbrahim Efendi, Tarih-i Peçevi",
+        "Ralph S. Hattox, Coffee and Coffeehouses: The Origins of a Social Beverage in the Medieval Near East (1985)"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "lale-devri-istanbulu-1718",
+      "baslik": "Kaplumbağaların Sırtında Mumlar",
+      "altBaslik": "Bir barış antlaşmasının ardından İstanbul, bahçeleri, şiirleri ve lale tutkusuyla on iki yıllık bir eğlence ve yenilik dönemine girdi.",
+      "yil": 1718,
+      "yilEtiketi": "1718-1730",
+      "donem": "Yeni Çağ",
+      "yer": "İstanbul (Kâğıthane, Beşiktaş, Haliç)",
+      "ozet": "III. Ahmed ve sadrazamı Nevşehirli Damad İbrahim Paşa döneminde İstanbul'da bahçe eğlenceleri, lale merakı, Paris'e giden bir elçi ve ilk Türkçe matbaa bir aradaydı. Dönem, 1730'da Patrona Halil İsyanı'yla sona erdi.",
+      "sahne": "tac",
+      "bolumler": [
+        {
+          "baslik": "Lalelerin altında kandiller",
+          "metin": "Bahar gecesi, Boğaz kıyısındaki bir saray bahçesi. Tarhlara dizilmiş yüzlerce lale, aralarına konmuş kandillerin ışığında parlıyor. Raflarda renkli cam şişeler, kafeslerde kuşlar; uzaktan saz ve ney sesleri geliyor. Yerde, yavaş yavaş yürüyen kaplumbağalar var ve sırtlarına yanan mumlar yerleştirilmiş. Işık, lalelerin arasında ağır ağır dolaşıyor.\n\nBu, çırağan denilen gece eğlencelerinden biri. Lalelerin altında kandiller yakılması ve kaplumbağaların sırtına mum konması, dönemin kaynaklarında anlatılan ayrıntılardır. Bu eğlenceler, sonradan “Lale Devri” denecek olan dönemin simgesi haline geldi.\n\nLale, Osmanlı için yeni bir çiçek değildi; 16. yüzyıldan beri çinilerde, kumaşlarda ve minyatürlerde görülüyordu. Hatta lale soğanları İstanbul'dan Avrupa'ya gitmiş ve 1630'larda Hollanda'da ünlü bir lale çılgınlığına yol açmıştı. 18. yüzyılın başında ise bu tutku İstanbul'da yeniden alevlendi."
+        },
+        {
+          "baslik": "Savaştan sonra bir nefes",
+          "metin": "Dönemin başlangıcı bir barıştır. Osmanlı Devleti, Avusturya ve Venedik ile yaptığı yıpratıcı savaşlardan sonra 1718'de Pasarofça Antlaşması'nı imzaladı. Bazı topraklar kaybedilmişti, ama ardından görece uzun bir barış dönemi geldi. Aynı yıl sadrazamlığa getirilen Nevşehirli Damad İbrahim Paşa, Sultan III. Ahmed'in damadıydı ve 1730'a kadar devletin yönetiminde merkezi bir rol oynadı.\n\nBarış, sarayın ve İstanbul'un seçkin çevrelerinin gözünü savaştan çok şehrin kendisine çevirdi. Yalılar, köşkler, bahçeler, çeşmeler yapıldı. 1728'de Topkapı Sarayı'nın Bab-ı Hümayun kapısının önünde yapılan III. Ahmed Çeşmesi, bu zevkin bugün hâlâ ayakta duran örneklerindendir.\n\nDamad İbrahim Paşa, eğlencelerin yanında devleti yönetmekle de uğraştı. Onun döneminde İstanbul'da büyük yangınlara karşı önlemler alındı, ilk tulumbacı örgütü kuruldu. Bu dönemde kütüphaneler açıldı ve Doğu'dan eserlerin Türkçeye çevrilmesi için bir çeviri heyeti oluşturuldu. Yani dönemin parlak yüzü yalnızca bahçeler ve şölenlerden ibaret değildi."
+        },
+        {
+          "baslik": "Sadabad ve lale tutkusu",
+          "metin": "Dönemin en ünlü eseri Kâğıthane'deki Sadabad'dır. 1722'de Kâğıthane deresinin yatağı düzenlenip iki yanı mermerle kaplandı; bu düz kanala Cedvel-i Sim, yani “gümüş kanal” adı verildi. Çevresine kasır ve köşkler yapıldı, şelaleler ve havuzlar oluşturuldu. Halk da buraya akın etti: Karadan arabalarla, Haliç'ten süslü kayıklarla gelinir; erguvan ağaçlarının altında müzik dinlenir, cirit, koşu ve güreş gibi yarışmalar izlenirdi.\n\nLale ise dönemin tutkusuydu. Yeni lale türleri yetiştirildi, bunlara şiirsel adlar verildi. Soğan fiyatları o kadar yükseldi ki devlet Ekim 1722'de bir fermanla lale soğanlarına narh, yani resmi azami fiyat koydu. Bir çiçek, devlet kararlarına konu olmuştu.\n\nSadabad yalnızca sarayın değil, şehrin de buluşma yeri oldu. Haliç'te yüzme yarışmaları bu dönemde bir gelenek haline geldi. Kâğıthane çayırları, İstanbullu ailelerin piknik yapıp gezintiye çıktığı bir mesire yeri olarak 19. yüzyıla kadar sevildi. Çevresindeki tepelere ve dere boyuna devlet adamları kendi köşklerini yaptırdı. Kaynaklar, isyan sırasında Sadabad ve çevresindeki çok sayıda köşk ve kasrın yıkıldığını aktarır; bu da yapılaşmanın ne kadar yoğunlaştığını gösterir."
+        },
+        {
+          "baslik": "Paris'e giden elçi, İstanbul'da kurulan matbaa",
+          "metin": "Lale Devri yalnızca eğlence değildi. 1720-1721'de Yirmisekiz Çelebi Mehmed Efendi elçi olarak Fransa'ya, Kral XV. Louis'nin sarayına gönderildi. Yazdığı sefaretname Paris'in saraylarını, bahçelerini, gözlemevini ve tiyatrolarını Osmanlı okuruna anlattı. Bu gözlemler İstanbul'daki yapılara ve zevklere de yansıdı.\n\n1727'de İbrahim Müteferrika, ortağı olan Yirmisekiz Çelebi'nin oğlu Said Efendi ile birlikte İstanbul'da Arap harfleriyle Türkçe kitap basan ilk matbaayı kurdu. İlk basılan kitap, 1729'un başında çıkan iki ciltlik Arapça-Türkçe Vankulu Lügati oldu. Aynı yıllarda kâğıt ve kumaş üretimi için de girişimler yapıldı. Şair Nedim, bu dönemin neşesini ve Sadabad'ı şiirlerine taşıdı.\n\nMatbaanın kurulması kolay olmadı. Padişahtan izin beratı ve şeyhülislamdan fetva alındı; dinî kitapların basılmayacağı baştan belirtildi. Matbaa sözlük, tarih, coğrafya ve dil kitapları bastı. Müteferrika döneminde, son kitabın çıktığı 1742'ye kadar, toplam 22 cilt halinde 16 ya da 17 eser basıldı (iki tarih kitabının ayrı sayılıp sayılmamasına göre); her birinden genellikle 500 kadar nüsha çıkarıldı. Bu sayı az görünebilir, ama elle kitap çoğaltmanın yüzyıllardır süren düzeni içinde yeni bir kapı aralamıştı."
+        },
+        {
+          "baslik": "Ani bir son",
+          "metin": "Ancak bu parlak tablo herkes için geçerli değildi. Eğlenceler ve yapılar büyük harcamalar demekti; şehirde pahalılık ve vergilerden şikâyet eden pek çok insan vardı. Doğuda İran'la süren savaşta 1730'da gelen kayıplar, öfkeyi büyüttü.\n\nEylül 1730'da yeniçeri ve esnaftan oluşan bir kalabalık, eski bir yeniçeri olan Patrona Halil'in önderliğinde ayaklandı. İsyancılar Damad İbrahim Paşa'nın teslim edilmesini istedi; paşa öldürüldü ve III. Ahmed tahttan çekilerek yerini yeğeni I. Mahmud'a bıraktı. Kâğıthane'deki köşk ve kasırların çoğu yıkıldı.\n\nİsyan birkaç hafta sürdü ve şehirde büyük bir korku yarattı. Ama yeni padişah I. Mahmud, birkaç ay içinde Patrona Halil ve yakın çevresini ortadan kaldırarak düzeni yeniden kurdu. Saray eğlenceleri sona ermedi, ama Lale Devri'nin o göz alıcı ve kaygısız havası bir daha aynı biçimde geri gelmedi."
+        },
+        {
+          "baslik": "Bir dönemin adı ve mirası",
+          "metin": "İlginçtir ki “Lale Devri” adını o dönemde yaşayanlar kullanmadı. Bu adı ilk kez şair Yahya Kemal'in kullandığı belirtilir; ad, tarihçi Ahmed Refik'in 1913'te gazetede tefrika edilen ve sonra kitap olarak basılan Lâle Devri adlı çalışmasıyla yaygınlaştı. Bu yüzden dönem uzun süre yalnızca bir “sefahat” devri olarak anlatıldı.\n\nBugün tarihçiler daha dengeli bir tablo çiziyor: Lale Devri, Osmanlı'nın Avrupa'ya meraklı gözlerle baktığı, matbaa gibi kalıcı yeniliklerin başladığı, kamusal bahçelerin ve gezinti yerlerinin şehir hayatına girdiği bir dönemdi. Aynı zamanda saray ile sokak arasındaki uçurumun nasıl bir patlamaya yol açabileceğini gösteren bir uyarıydı."
+        }
+      ],
+      "alinti": {
+        "metin": "Bir safâ bahşedelim gel şu dil-i nâşâda / Gidelim serv-i revânım yürü Sa'dâbâd'a",
+        "kaynak": "Şair Nedim, Sadabad şarkısı (18. yüzyıl başı)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "21 Temmuz 1718",
+          "olay": "Pasarofça Antlaşması imzalanır; Nevşehirli İbrahim Paşa sadrazam olur."
+        },
+        {
+          "tarih": "1720-1721",
+          "olay": "Yirmisekiz Çelebi Mehmed Efendi, elçi olarak Paris'e gider."
+        },
+        {
+          "tarih": "1722",
+          "olay": "Kâğıthane'de Sadabad yapılır; lale soğanlarına narh konur."
+        },
+        {
+          "tarih": "1727",
+          "olay": "İbrahim Müteferrika matbaasını kurar."
+        },
+        {
+          "tarih": "1728",
+          "olay": "Bab-ı Hümayun önünde III. Ahmed Çeşmesi yapılır."
+        },
+        {
+          "tarih": "1729",
+          "olay": "Matbaada basılan ilk kitap, Vankulu Lügati yayımlanır."
+        },
+        {
+          "tarih": "Eylül 1730",
+          "olay": "Patrona Halil İsyanı; III. Ahmed tahttan çekilir."
+        }
+      ],
+      "biliyorMuydun": [
+        "Lale soğanlarının fiyatı o kadar arttı ki devlet 1722'de bir fermanla lalelere resmi fiyat koydu.",
+        "“Lale Devri” adı dönemin kendisinde değil, 20. yüzyılın başında yaygınlaştı.",
+        "Gece eğlencelerinde ışığın bahçede dolaşması için kaplumbağaların sırtına mum yerleştirilirdi."
+      ],
+      "kaynaklar": [
+        "TDV İslâm Ansiklopedisi, “Lâle Devri” ve “Sâdâbâd” maddeleri",
+        "Ahmed Refik (Altınay), Lâle Devri (ilk kez 1913'te tefrika edildi)",
+        "Shirine Hamadeh, The City's Pleasures: Istanbul in the Eighteenth Century (2008)"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "kara-veba-avrupayi-degistiriyor-1347",
+      "baslik": "Messina Limanına Giren On İki Gemi",
+      "altBaslik": "Kara Veba birkaç yıl içinde Avrupa nüfusunun belki yarısını götürdü; geride kalanların dünyası artık aynı değildi.",
+      "yil": 1347,
+      "yilEtiketi": "Ekim 1347 - 1351",
+      "donem": "Orta Çağ",
+      "yer": "Messina (Sicilya) ve tüm Avrupa",
+      "ozet": "1347 sonbaharında Sicilya'ya ulaşan veba, dört yıl içinde Avrupa'yı baştan sona dolaştı. Ölümler korku, öfke ve inanç krizleri doğurdu; ama işçi kıtlığı sıradan insanların hayatını da kökten değiştirdi.",
+      "sahne": "harita",
+      "bolumler": [
+        {
+          "baslik": "Limanda bir sonbahar",
+          "metin": "Ekim 1347, Sicilya'nın Messina limanı. Halatlar iskeleye atılıyor, martılar bağrışıyor, tüccarlar Doğu'dan gelen mallara bakmak için kıyıya iniyor. Limana giren Cenevizli gemiler, Karadeniz ve Doğu Akdeniz'den dönüyor.\n\nBirkaç gün içinde şehirde tuhaf bir hastalık başlıyor. Fransisken keşiş Michele da Piazza'nın kroniğine göre insanların vücudunda şişlikler çıkıyor, öksürük başlıyor ve kısa sürede ölüyorlar. Cenevizliler limandan kovuluyor, ama artık çok geç. Hastalık, Avrupa tarihinin en büyük salgını olacak yolculuğuna çıkmıştır."
+        },
+        {
+          "baslik": "Bozkırdan limanlara",
+          "metin": "Hastalığa neden olan şey, bugün bildiğimiz kadarıyla Yersinia pestis adlı bir bakteriydi. Bu bakteri esas olarak kemirgenlerde yaşar ve pireler aracılığıyla insanlara geçer. Kasıkta ve koltuk altında çıkan şişliklere “hıyarcık” (bubon) denir; hastalığın akciğere yerleşen türü ise öksürükle insandan insana bulaşabiliyordu. Orta Çağ'da kimse bunları bilmiyordu.\n\nSalgın Orta Asya'dan ticaret yolları boyunca batıya ilerledi. Kırım'daki Ceneviz ticaret kolonisi Kefe, 1346'da Altın Orda ordusu tarafından kuşatıldı ve kuşatanlar arasında veba çıktı. Bir İtalyan kroniği yazarı, hastalığın şehre bu kuşatma sırasında geçtiğini yazar. Oradan gemilerle İstanbul'a, İskenderiye'ye ve İtalya limanlarına ulaştı. 1348'de İtalya, Fransa, İspanya ve İngiltere'de; 1349-1351 arasında Kuzey ve Doğu Avrupa'da görüldü.\n\nO günlerin hekimleri hastalığı “miasma” denilen bozuk havaya, yıldızların konumuna ya da Tanrı'nın gazabına bağlıyordu. Paris Üniversitesi'nin hekimleri 1348'de Fransa kralı için hazırladıkları bir raporda salgını 1345'teki bir gezegen kavuşumuna bağladı. İnsanlar kötü havayı uzak tutmak için kokulu otlar taşıdı, ateş yaktı, evlerini sirkeyle temizledi."
+        },
+        {
+          "baslik": "Şehirler sessizleşiyor",
+          "metin": "Floransa'da veba Mart 1348'de başladı. Yazar Boccaccio, ünlü eseri Decameron'un girişinde ölülerin sokaklara bırakıldığını, aileler arasındaki bağların bile koptuğunu anlatır. Hikâyedeki gençler de salgından kaçmak için şehir dışındaki bir köşke sığınır. Siena'da kroniği yazan ayakkabıcı Agnolo di Tura, beş çocuğunu kendi elleriyle toprağa verdiğini yazar.\n\nKaç kişinin öldüğünü kesin bilmiyoruz; o dönemde düzenli nüfus sayımı yoktu. Tarihçilerin tahminleri genellikle Avrupa nüfusunun üçte biri ile yarısı arasında değişir; bazı şehirlerde oran daha da yüksekti. Salgın Avrupa ile sınırlı değildi: Kahire'den Anadolu'ya, Orta Doğu da benzer kayıplar yaşadı.\n\nÖlümün hızı, gündelik hayatın bütün kurallarını altüst etti. Hastalara bakacak hekim, vasiyet yazacak noter, son duayı okuyacak rahip bulmak zorlaştı; bunların çoğu hastalara yaklaşmaktan korkuyor ya da kendileri hastalanıyordu. Kiliselerin mezarlıkları doldu ve şehir dışında büyük toplu mezarlar kazıldı. Bazı köyler tamamen boşaldı ve bir daha hiç yerleşilmedi. Siena'da büyük katedrali genişletme projesi salgın sırasında durdu; tamamlanmamış duvarları bugün hâlâ görülebilir."
+        },
+        {
+          "baslik": "Korku ve günah keçileri",
+          "metin": "Nedenini anlamayan insanlar açıklama aradı. Bazıları salgını Tanrı'nın cezası olarak gördü. Kırbaççılar denen gruplar şehirden şehre dolaşıp kendilerini kamçılayarak tövbe ettiler. Kilise bir süre sonra bu hareketi yasakladı.\n\nEn karanlık tepki, Yahudi topluluklarına yöneldi. Kuyuları zehirledikleri yönünde asılsız söylentiler yayıldı. Papa VI. Clemens 1348'de iki ayrı bildiriyle bu suçlamaların gerçek olmadığını, Yahudilerin de vebadan öldüğünü hatırlattı. Buna rağmen Almanya, İsviçre ve Fransa'da pek çok topluluk saldırıya uğradı; Strazburg'da 14 Şubat 1349'da şehrin Yahudi halkı öldürüldü. Salgın, korkunun insanları nasıl kolayca bir hedefe yöneltebileceğini acı biçimde gösterdi.\n\nSanat da bu korkuyu yansıttı. Salgından sonraki yüzyıllarda kiliselerin duvarlarında “Ölüm Dansı” denilen sahneler yaygınlaştı: İskeletler kralları, papaları, tüccarları ve köylüleri el ele bir danslarına katıyordu. Mesaj açıktı: Ölüm, zengini ve yoksulu ayırt etmiyordu."
+        },
+        {
+          "baslik": "İşçi azalınca",
+          "metin": "Salgın geçtiğinde tarlaları sürecek, değirmenleri çevirecek, duvar örecek insan sayısı büyük ölçüde azalmıştı. Hayatta kalan işçiler daha yüksek ücret istemeye, daha iyi koşullar sunan toprak sahiplerine geçmeye başladı.\n\nYöneticiler bunu engellemek istedi. İngiltere Kralı III. Edward, 18 Haziran 1349'da İşçiler Kararnamesi'ni çıkardı; ücretler salgın öncesi seviyede dondurulacak, işini bırakan cezalandırılacaktı. Bu kararname 1351'de İşçiler Yasası ile güçlendirildi. Ama ekonomi yasadan güçlüydü: Ücretler yine de yükseldi. Bu gerilim, 1381'de İngiltere'deki büyük Köylü İsyanı'nın arka planındaki nedenlerden biri oldu.\n\nBu değişim tabakta da görüldü. Pek çok bölgede ücretler artarken toprak bol, işçi az hale geldi; bazı köylüler daha fazla et, bira ve beyaz ekmek tüketebilir oldu. Toprak sahipleri ekim yapılacak işçi bulamayınca bazı tarlaları otlağa çevirdi ve daha az emek isteyen koyunculuğa yöneldi. Böylece salgın, Avrupa kırsalının görüntüsünü bile değiştirdi."
+        },
+        {
+          "baslik": "Yeniden kurulan bir dünya",
+          "metin": "Kara Veba Avrupa'da toprağa bağlı köylülük düzeninin zayıflamasını hızlandırdı. Sıradan insanlar emeklerinin değerini fark etti. Şehirler sağlık kurulları oluşturdu, salgın sırasında gemileri ve yolcuları bekletme uygulamasını geliştirdi. Bu bekleme süresi zamanla kırk güne çıktı ve İtalyanca “kırk gün” anlamındaki quaranta giorni sözünden bugünkü “karantina” kelimesi doğdu.\n\nVeba sonraki yüzyıllarda da defalarca geri döndü. Ama 1347-1351 salgını, bir hastalığın yalnızca bedenleri değil, ekonomiyi, inancı ve toplumsal ilişkileri de nasıl değiştirebileceğinin en çarpıcı örneği olarak kaldı."
+        }
+      ],
+      "alinti": {
+        "metin": "Ben, Şişman lakaplı Agnolo di Tura, beş çocuğumu kendi ellerimle gömdüm.",
+        "kaynak": "Agnolo di Tura, Siena Kroniği, 1348"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1346",
+          "olay": "Kırım'daki Kefe kuşatması sırasında kuşatan orduda veba görülür."
+        },
+        {
+          "tarih": "Ekim 1347",
+          "olay": "Cenevizli gemiler Messina'ya ulaşır; salgın Sicilya'da başlar."
+        },
+        {
+          "tarih": "Mart-Haziran 1348",
+          "olay": "Veba Floransa, Siena ve Paris'i vurur."
+        },
+        {
+          "tarih": "1348",
+          "olay": "Papa VI. Clemens, Yahudilere yönelik suçlamaları reddeden iki bildiri yayımlar."
+        },
+        {
+          "tarih": "14 Şubat 1349",
+          "olay": "Strazburg'daki Yahudi topluluğu katledilir."
+        },
+        {
+          "tarih": "18 Haziran 1349",
+          "olay": "İngiltere'de ücretleri donduran İşçiler Kararnamesi çıkarılır."
+        },
+        {
+          "tarih": "1381",
+          "olay": "İngiltere'de Köylü İsyanı patlar."
+        }
+      ],
+      "biliyorMuydun": [
+        "“Karantina” kelimesi İtalyanca “kırk gün” anlamına gelen quaranta giorni sözünden gelir.",
+        "Vebaya neden olan Yersinia pestis bakterisinin 14. yüzyıldaki varlığı, Londra'daki veba mezarlarından alınan kemiklerde yapılan DNA analizleriyle doğrulandı.",
+        "Boccaccio'nun Decameron'u, vebadan kaçıp şehir dışına sığınan on gencin birbirine anlattığı hikâyelerden oluşur."
+      ],
+      "kaynaklar": [
+        "Rosemary Horrox (ed.), The Black Death (Manchester University Press, 1994)",
+        "Ole J. Benedictow, The Black Death 1346-1353: The Complete History (2004)",
+        "Giovanni Boccaccio, Decameron (giriş bölümü)"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "manchester-fabrika-iscisinin-gunu-1830",
+      "baslik": "Pamukopolis'te Çalan Fabrika Çanı",
+      "altBaslik": "1830'ların Manchester'ında bir pamuk fabrikası işçisinin günü, buhar makinesinin ritmine göre akıyordu.",
+      "yil": 1830,
+      "yilEtiketi": "Yaklaşık 1830-1835",
+      "donem": "Yakın Çağ",
+      "yer": "Manchester, İngiltere",
+      "ozet": "Sanayi Devrimi'nin kalbi Manchester'da binlerce kadın, erkek ve çocuk günde on iki saati aşan sürelerle pamuk fabrikalarında çalıştı. Onların zorlu günleri, ilk iş yasalarının ve işçi hareketlerinin doğmasına yol açtı.",
+      "sahne": "sehir",
+      "bolumler": [
+        {
+          "baslik": "Karanlıkta çalan çan",
+          "metin": "Sabah henüz karanlık. Mahallenin üstünde fabrika çanının ilk sesi yankılanıyor. Evlerin çoğunda saat yok; aileler bu sese, komşuların seslenmesine ya da kendi alışkanlıklarına güvenerek uyanıyor. (Sonraki on yıllarda sanayi kentlerinde “knocker-up” denen uyandırıcılar yaygınlaşacak, uzun sopalarla pencerelere vurarak işçileri kaldıracaktı; ama bu mesleğin belgeleri çoğunlukla 19. yüzyılın ortasından sonrasına aittir.) İçeride bir anne çocuklarını uyandırıyor; en küçüğü belki dokuz yaşında.\n\nBirazdan bütün mahalle aynı yöne yürüyecek: kilometrelerce uzanan tuğla duvarların ve yüksek bacaların olduğu fabrikalara. Fabrika çanı çaldığında kapıda olmayan, ya ücretinden kesinti yiyecek ya da kapıyı kapalı bulacak.\n\nKahvaltı çoğu zaman ayaküstü yenen biraz ekmek ve sulandırılmış bir içecektir. Kadınlar başlarına şallarını, ayaklarına tahta tabanlı takunyalarını geçirir. Taş döşeli sokaklarda yüzlerce takunyanın tıkırtısı, sabahın ilk sesi olur. Bacalardan çıkan duman, güneş doğmadan şehrin üstüne çökmeye başlamıştır."
+        },
+        {
+          "baslik": "Dünyanın pamuk başkenti",
+          "metin": "Manchester, 18. yüzyılın sonundan itibaren hızla büyüdü. Su ve sonra buhar gücüyle çalışan iplik makineleri, ham pamuğu daha önce görülmemiş miktarda ipliğe dönüştürüyordu. Şehir, fabrikalarıyla o kadar özdeşleşti ki ona “Cottonopolis”, yani Pamukopolis dendi. Ancoats gibi semtler, kanal kıyılarındaki dev fabrika binalarıyla dünyanın ilk sanayi mahallelerinden biri oldu.\n\nKöylerden, İrlanda'dan, kasabalardan iş bulmak için gelenler şehri doldurdu. Konutlar acele ve özensiz yapıldı. Birçok aile tek odalı evlerde, ya da daha kötüsü nemli bodrum katlarında yaşıyordu; sokaklarda kanalizasyon çoğu zaman yoktu. 1832'de şehri vuran kolera salgını, bu koşulların ne kadar tehlikeli olduğunu gösterdi.\n\nFabrikalara gelen ham pamuk çoğunlukla Amerika'nın güneyindeki pamuk tarlalarından, köleleştirilmiş insanların emeğiyle üretiliyordu. Liverpool limanına gemiyle gelen pamuk, kanal ve 1830'dan itibaren demiryoluyla Manchester'a taşınıyordu. Yani bir Manchester işçisinin elindeki iplik, okyanusun öbür yanındaki başka bir zorlu hayatla da bağlantılıydı."
+        },
+        {
+          "baslik": "Makinenin ritmi",
+          "metin": "Fabrikanın içi sıcak ve nemliydi; pamuk ipliğinin kopmaması için bazı salonlar özellikle sıcak tutulurdu. Havada sürekli uçuşan pamuk tozu vardı ve yıllarca bu tozu solumak, bugün bisinoz denilen ağır bir akciğer hastalığına yol açabiliyordu. Gürültü, insanların birbirine bağırarak ya da işaretle anlaşmasına neden oluyordu.\n\nÇocuklar da bu sistemin parçasıydı. “Ekleyiciler” (piecer) iplik makinesinin hareketli arabası gidip gelirken kopan iplikleri hızla birbirine bağlardı. En küçükler ise “süpürücü” (scavenger) olarak çalışan makinenin altına girip pamuk artıklarını toplardı; doğru anda geri çekilmezlerse ağır yaralanabilirlerdi. Ustabaşılar işi denetler, geç kalmak, konuşmak ya da hatalı iş için para cezası kesilirdi. Bir çalışma günü çoğu zaman on iki saati, bazen daha fazlasını buluyordu.\n\nGün boyu birkaç kısa mola verilirdi; yemek çoğu zaman makinenin yanında, ayakta yenirdi. Fabrikada çalışanların önemli bir kısmı kadınlar ve gençlerdi, çünkü onlara erkeklere göre daha düşük ücret ödeniyordu. Akşam çan yeniden çaldığında, işçiler aynı karanlık sokaklardan evlerine döner; ertesi sabah aynı döngü yeniden başlardı. Pazar günü, haftanın tek dinlenme günüydü."
+        },
+        {
+          "baslik": "Bir yabancının gözünden",
+          "metin": "Fransız düşünür Alexis de Tocqueville, Temmuz 1835'te Manchester'ı ziyaret etti. Notlarında şehrin üstündeki kara dumanı, güneşin bu dumanın arkasında ışınsız bir disk gibi göründüğünü anlatır. Sokaklardaki sesler de büyük şehirlerin alışıldık sesleri değildi: buhar kazanlarının tıslaması, dokuma tezgâhlarının düzenli vuruşu ve yük arabalarının ağır gürültüsü.\n\nTocqueville bu tablodaki çelişkiyi de gördü. Bir yanda olağanüstü bir üretim gücü ve zenginlik, öbür yanda sağlıksız evlerde yaşayan, yorgun insanlar. Ona göre insan uygarlığı burada hem mucizelerini hem de en kötü yüzünü gösteriyordu."
+        },
+        {
+          "baslik": "İlk sınırlar",
+          "metin": "Fabrikalardaki çocuk işçiliği, bu yıllarda İngiltere'de büyük bir tartışma konusuydu. Parlamento komisyonları çocukları ve aileleri dinledi, raporlar yayımlandı. Sonunda 1833 Fabrika Yasası çıktı. 1819'da yalnızca pamuk fabrikaları için konan ve pek uygulanmayan dokuz yaş sınırı, artık tekstil fabrikalarının çoğuna yayıldı ve ilk kez müfettişlerle denetlenecekti; 9-13 yaş arasındakiler günde en fazla dokuz saat, 13-18 yaş arasındakiler en fazla on iki saat çalışabilecekti. Çocuklara günde iki saat okul zorunluluğu getirildi ve yasayı denetlemek için dört müfettiş atandı.\n\nDört müfettiş, binlerce fabrikayı denetlemek için çok azdı ve yasa sık sık çiğnendi. Ama ilk kez devlet, fabrika sahibi ile işçi arasındaki ilişkiye “buraya kadar” diyordu. İşçilerin yıllar süren “On Saat Hareketi” de 1847'de kadınlar ve gençler için günlük çalışmayı on saatle sınırlayan yasayla sonuç verdi.\n\nBu tartışmada işçiler de sessiz değildi. Manchester ve çevresindeki işçiler kısa çalışma saatleri için dernekler kurdu, mitingler düzenledi, Parlamento'ya dilekçeler gönderdi. 1819'da Manchester'daki St Peter's Field'da oy hakkı talebiyle toplanan büyük kalabalığa süvarilerin saldırması ve “Peterloo” adıyla anılan olay, bu mücadelenin ne kadar zorlu olduğunu hatırlatıyordu."
+        },
+        {
+          "baslik": "Bugüne kalan",
+          "metin": "Manchester işçilerinin hayatı, modern dünyanın pek çok kurumunun nereden geldiğini açıklar: çalışma saatleri, çocuk işçiliği yasakları, iş güvenliği, sendikalar ve belediye sağlık hizmetleri. 1845'te genç Friedrich Engels, Manchester'da gördüklerini İngiltere'de İşçi Sınıfının Durumu adlı kitabında anlattı; bu kitap 19. yüzyıl siyasetini derinden etkiledi.\n\nBugün sekiz saatlik bir iş günü ya da çocukların fabrika yerine okulda olması bize olağan geliyor. Ama bu hakların arkasında, karanlık sabahlarda fabrika çanına koşan sıradan insanların hikâyesi var."
+        }
+      ],
+      "alinti": {
+        "metin": "Bu pis lağımdan insan sanayisinin en büyük ırmağı akıyor ve tüm dünyayı verimli kılıyor. Bu kirli kanalizasyondan saf altın akıyor.",
+        "kaynak": "Alexis de Tocqueville, Manchester notları, Temmuz 1835"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1761",
+          "olay": "Bridgewater Kanalı açılır ve Manchester'a ucuz kömür taşımaya başlar."
+        },
+        {
+          "tarih": "1819",
+          "olay": "Pamuk fabrikalarında dokuz yaşından küçüklerin çalıştırılması yasaklanır; uygulama zayıf kalır."
+        },
+        {
+          "tarih": "15 Eylül 1830",
+          "olay": "Liverpool-Manchester Demiryolu açılır."
+        },
+        {
+          "tarih": "1832",
+          "olay": "Manchester'da kolera salgını yaşanır."
+        },
+        {
+          "tarih": "1833",
+          "olay": "Fabrika Yasası çıkar; çocukların çalışma saatleri sınırlanır, müfettişler atanır."
+        },
+        {
+          "tarih": "1835",
+          "olay": "Tocqueville Manchester'ı ziyaret eder."
+        },
+        {
+          "tarih": "1847",
+          "olay": "On Saat Yasası kabul edilir."
+        }
+      ],
+      "biliyorMuydun": [
+        "Saati olmayan işçileri pencerelerine sopayla vurarak uyandıran “knocker-up” mesleği, 19. yüzyılın ortalarından itibaren İngiliz sanayi kentlerinde yaygın biçimde belgelenir.",
+        "Liverpool ile Manchester arasında 1830'da açılan hat, iki şehri birbirine bağlayan, tamamen buharlı lokomotifle işleyen ilk yolcu demiryoluydu.",
+        "1833 Fabrika Yasası'nı tüm İngiltere'de denetlemek için yalnızca dört müfettiş atanmıştı."
+      ],
+      "kaynaklar": [
+        "Alexis de Tocqueville, Journeys to England and Ireland (İngiltere ve İrlanda Yolculukları)",
+        "Friedrich Engels, İngiltere'de İşçi Sınıfının Durumu (1845)",
+        "The National Archives (Birleşik Krallık), “1833 Factory Act” eğitim kaynağı",
+        "E. P. Thompson, İngiliz İşçi Sınıfının Oluşumu (1963)"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "deir-el-medina-grevi-1157",
+      "baslik": "Aletlerini Bırakan Mezar Ustaları",
+      "altBaslik": "Firavunların mezarlarını kazan Deir el-Medina işçileri, tahıl tayınları gecikince tarihte kaydı tutulan ilk grevi başlattı.",
+      "yil": -1157,
+      "yilEtiketi": "III. Ramses'in 29. saltanat yılı (yaklaşık MÖ 1159-1157)",
+      "donem": "Antik Çağ",
+      "yer": "Deir el-Medina, Teb (bugünkü Luksor), Mısır",
+      "ozet": "Krallar Vadisi'ndeki mezarları kazan ve süsleyen ustalar, aylık tahıl payları gelmeyince işi bıraktı ve tapınakların önünde oturdu. Olayı adım adım yazan bir kâtip sayesinde bu grev bugün hâlâ okunabiliyor.",
+      "sahne": "piramit",
+      "bolumler": [
+        {
+          "baslik": "Kayalıkların arasında bir sabah",
+          "metin": "Aşağıdaki sahne, köyden kalan kayıtlara dayanılarak kurgulanmıştır.\n\nGüneş henüz Teb tepelerinin ardından yükselmeden köyün tek ana sokağında sesler başlıyor. Kerpiç evlerin damlarında kadınlar ekmek hamuru yoğuruyor, fırınlardan duman yükseliyor. Sokağın ucunda su taşıyıcılarının eşekleri anırıyor; Nil'den getirilen su, köyün kenarındaki büyük küplere boşaltılacak, çünkü bu çorak vadide kuyu yok. Bir evin önünde iki usta bakır keskilerini, tahta tokmaklarını ve kandil fitillerini bir torbaya koyuyor. Bir kâtip ise yere atılmış kireçtaşı kırıklarından birini alıp kamış kalemiyle bir not düşüyor: kime ne kadar fitil verildiği, kimin işe gelmediği.\n\nBirazdan bu adamlar tepeyi aşıp Krallar Vadisi'ne yürüyecek ve yaşayan bir firavunun, III. Ramses'in, sonsuzluk evini kayanın içine oymaya devam edecek. Ama bu kış, köyün ambarlarında bir şeyler eksik."
+        },
+        {
+          "baslik": "Hakikat Yeri'nin hizmetkârları",
+          "metin": "Deir el-Medina, Nil'in batı kıyısında, Teb nekropolünün ortasında kurulmuş küçük bir işçi köyüdür. Yeni Krallık'ın başlarında, MÖ 16. yüzyıl sonlarında kurulduğu düşünülür; köylüler I. Amenhotep'i ve annesi Ahmose-Nefertari'yi köyün koruyucuları olarak saydı. Duvarla çevrili köyde, dönemine göre değişmekle birlikte yetmiş kadar ev vardı.\n\nBurada oturanlar sıradan işçiler değildi. Resmî unvanları “Hakikat Yeri'nin hizmetkârları”ydı; Hakikat Yeri, kraliyet mezarlarının kazıldığı alanın adıydı. Taş kesiciler, sıvacılar, ressamlar ve heykeltıraşlardan oluşan ekip, gemi tayfası gibi “sağ taraf” ve “sol taraf” olarak ikiye ayrılır, her tarafın bir ustabaşısı olurdu. Ekibin işini, harcanan malzemeyi ve verilen payları ise “mezar kâtibi” kaydederdi.\n\nUstalara para değil, ayni ücret ödenirdi. Her ay devlet ambarlarından gelen emmer buğdayı ve arpa, ekmeğe ve biraya dönüşürdü. Bunun yanında balık, sebze, yakacak odun, yağ ve çanak çömlek de dağıtılırdı. Köyün çevresinde su taşıyıcıları, balıkçılar, oduncular ve çamaşırcılar gibi bir yardımcılar ordusu çalışırdı. Yani köyün bütün hayatı, düzenli gelen o tayınlara bağlıydı."
+        },
+        {
+          "baslik": "Çömlek kırıklarına yazılan hayat",
+          "metin": "Deir el-Medina'yı bu kadar iyi tanımamızın sebebi, köylülerin alışılmadık ölçüde yazı bilmesidir. Papirüs pahalıydı; bu yüzden gündelik notlar, düz kireçtaşı parçalarına ve kırık çömleklere yazıldı. Arkeologlar bu yazılı parçalara “ostrakon” der. Köyde binlerce ostrakon bulundu: alışveriş hesapları, borç senetleri, mektuplar, şiirler, rüya tabirleri, mahkeme kayıtları.\n\nBu kayıtlar, sıradan insanların hayatına açılan nadir bir penceredir. Bir usta, bir eşeği kiralayıp karşılığını alamadığı için komşusunu mahkemeye verir. Bir başkası, II. Ramses dönemine ait ünlü bir devam çizelgesinde işe gelmeme sebebiyle anılır: Kimisi akrep sokmuştur, kimisi bira yapmaktadır, kimisi tanrısına sunu sunmaktadır, kimisi de evdeki bir kadının rahatsızlığı yüzünden işe gelmemiştir.\n\nKöy, 20. yüzyılda özellikle Fransız arkeolog Bernard Bruyère'in uzun yıllar süren kazılarıyla gün ışığına çıktı. Köyün yakınındaki büyük bir çukurdan çıkan ostrakon yığınları, Mısırbilimcilerin onlarca yıl üzerinde çalışacağı bir arşive dönüştü. Çek Mısırbilimci Jaroslav Černý ise bu belgeleri okuyarak köy toplumunu ayrıntısıyla yeniden kurdu."
+        },
+        {
+          "baslik": "“Açız!”",
+          "metin": "III. Ramses'in 29. saltanat yılında, yani yaklaşık MÖ 1159-1157 arasında, ustaların aylık tahıl payları gecikti. Mısır o yıllarda zordaydı: Ramses'in daha önceki yıllarda Deniz Kavimleri ve Libyalılara karşı yaptığı savaşlar ve ekonomik sıkıntılar devlet ambarlarını zorluyordu. Mezar kâtibi Amennakht'ın tuttuğu kayıt, bugün Torino'daki Mısır Müzesi'nde bulunan ve “Grev Papirüsü” diye anılan belgede olayları gün gün aktarır.\n\nKayda göre ayın onuncu günü ustalar işi bıraktı. Nekropolün nöbet noktalarını geçerken “Açız!” diye bağırdılar ve III. Thutmose'un ölüm tapınağının arkasına gidip oturdular. Kayda göre o gün “bu ay on sekiz gün geçti” diye yakınıyorlardı. Görevliler gelip onları ikna etmeye çalıştı; ustalar yerinden kalkmadı. Ertesi günlerde II. Ramses'in tapınağı Ramesseum'a ve başka tapınaklara yöneldiler. Papirüste ustaların söylediği aktarılır: Açlık ve susuzluk yüzünden geldiklerini, giysinin, merhemin, balığın, sebzenin olmadığını, bunun firavuna yazılmasını istediklerini söylerler.\n\nSonunda geciken pay verildi ve ustalar köye döndü. Ama sorun bitmedi; sonraki aylarda tayınlar yine aksadı, ustalar yeniden işi bıraktı. Papirüse göre dönemin veziri To da durumla uğraşmak zorunda kaldı ve ancak kısmi ödemeler yapılabildi."
+        },
+        {
+          "baslik": "Ambarlar boşalınca",
+          "metin": "Grev Papirüsü'nü ilginç kılan, yalnızca bir isyanı anlatması değildir. Ustalar ne saray kapısını basar ne de bir şeyi yakar. Yaptıkları şey, düzenli biçimde işi bırakmak, kutsal tapınakların önünde görünür biçimde oturmak ve haklarını resmî yoldan istemektir. Hangi günün geçtiğini, kimin ne kadar alacağını hesaplayıp konuşurlar. Kâtip Amennakht da bu sırada hem işçilerin hem de yönetimin aracısıdır.\n\nBu, Mısır devletinin zayıfladığının da işaretiydi. Bir zamanlar kraliyet mezarlarını hiç aksatmadan besleyen düzen artık çatırdıyordu. Sonraki on yıllarda, IX. Ramses döneminde, Teb'deki mezarların soyulmasıyla ilgili büyük soruşturmalar açılacaktı. Yoksullaşan bir nekropol, kendi hazinelerini koruyamaz hale gelmişti. Köy, Yeni Krallık'ın sonuna doğru, MÖ 11. yüzyılda terk edildi."
+        },
+        {
+          "baslik": "Bir köyün mirası",
+          "metin": "Deir el-Medina bize piramitlerin ve mezarların arkasındaki insanları gösterir. Altın maskeler ve büyük tapınaklar firavunların hikâyesini anlatır; ostrakonlar ise o mezarları kazan, eşek kiralayan, bira yapan, borç takip eden ve hakkını isteyen insanların sesini taşır.\n\nIII. Ramses'in 29. yılındaki grev, kaydı tutulmuş en eski toplu iş bırakma eylemi olarak kabul edilir. Üç bin yıldan fazla önce, bir grup usta, emeklerinin karşılığı ödenmediğinde birlikte durmanın gücünü keşfetmişti. Bugün köyün yakınındaki usta mezarları, örneğin Sennedjem'in rengârenk boyalı mezarı, ziyaretçilere açıktır. Firavunlar için çalışan bu insanlar, kendi mezarlarını da aynı ustalıkla süslemişti."
+        }
+      ],
+      "alinti": {
+        "metin": "Buraya açlık ve susuzluk yüzünden geldik. Giysi yok, merhem yok, balık yok, sebze yok. Bunu iyi efendimiz firavuna yazın.",
+        "kaynak": "Torino Grev Papirüsü'nde aktarılan işçi şikâyeti, kâtip Amennakht'ın kaydı, III. Ramses'in 29. yılı (çeviriler arasında küçük farklar vardır)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "MÖ 16. yy sonu",
+          "olay": "Yeni Krallık'ın başında Deir el-Medina işçi köyü kurulur."
+        },
+        {
+          "tarih": "MÖ 13. yy",
+          "olay": "II. Ramses döneminde ustaların işe devamı ostrakonlara kaydedilir."
+        },
+        {
+          "tarih": "Yaklaşık MÖ 1186",
+          "olay": "III. Ramses tahta çıkar."
+        },
+        {
+          "tarih": "Yaklaşık MÖ 1159-1157",
+          "olay": "Saltanatın 29. yılında tayınlar gecikir; ustalar işi bırakıp tapınakların önünde oturur."
+        },
+        {
+          "tarih": "MÖ 12. yy sonu",
+          "olay": "IX. Ramses döneminde Teb'deki mezar soygunları soruşturulur."
+        },
+        {
+          "tarih": "MÖ 11. yy",
+          "olay": "Yeni Krallık'ın sonuna doğru köy terk edilir."
+        },
+        {
+          "tarih": "1922-1951",
+          "olay": "Bernard Bruyère önderliğindeki Fransız kazıları köyü ve ostrakonları gün ışığına çıkarır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Deir el-Medina ustaları ücretlerini para olarak değil, emmer buğdayı ve arpa olarak alırdı; bunlar evde ekmeğe ve biraya dönüşürdü.",
+        "Bir devam çizelgesinde bir ustanın işe gelmeme sebebi olarak bira yapması, bir başkasınınki olarak da akrep sokması kaydedilmiştir.",
+        "Grevi anlatan papirüs bugün İtalya'da, Torino Mısır Müzesi'nde saklanıyor."
+      ],
+      "kaynaklar": [
+        "Jaroslav Černý, A Community of Workmen at Thebes in the Ramesside Period (1973)",
+        "Leonard H. Lesko (ed.), Pharaoh's Workers: The Villagers of Deir el Medina (1994)",
+        "A. G. McDowell, Village Life in Ancient Egypt: Laundry Lists and Love Songs (1999)",
+        "William F. Edgerton, “The Strikes in Ramses III's Twenty-Ninth Year”, Journal of Near Eastern Studies (1951)"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "kapalicarsinin-dogusu-1461",
+      "baslik": "On Beş Kubbenin Altındaki Hazine",
+      "altBaslik": "Fatih'in yaptırdığı bir bedesten, zamanla sokakları, hanları ve loncalarıyla dünyanın en büyük kapalı çarşılarından birine dönüştü.",
+      "yil": 1461,
+      "yilEtiketi": "1461 civarı (Cevahir Bedesteni)",
+      "donem": "Yeni Çağ",
+      "yer": "Beyazıt, İstanbul",
+      "ozet": "Fetihten sonra yeniden canlandırılan İstanbul'da Fatih Sultan Mehmed bir bedesten yaptırdı. Etrafında büyüyen dükkânlar, loncaların sıkı kurallarıyla işleyen bir esnaf dünyasının kalbi oldu: Kapalıçarşı.",
+      "sahne": "sehir",
+      "bolumler": [
+        {
+          "baslik": "Demir kapı açılırken",
+          "metin": "Aşağıdaki sahne, dönemin kayıtlarından yararlanılarak kurgulanmıştır.\n\nSabah ezanı okunalı çok olmuş, ama bedestenin ağır demir kapıları hâlâ kapalı. Önünde bekleyen tüccarlar sabırsızca kaftanlarının yakasını düzeltiyor. Bekçi anahtarı çevirdiğinde menteşeler gıcırdıyor ve kalın taş duvarların arasından serin bir hava dışarı taşıyor. İçerisi loş; ışık yalnızca kubbelerin altındaki yüksek pencerelerden süzülüyor.\n\nDükkânların kapakları birer birer açılıyor. Bir köşede kuyumcunun küçük çekici tıkırdıyor, bir başka köşede sarılmış ipek toplarından hafif bir misk kokusu yayılıyor. Kılıçlar, gümüş kemerler, kürkler, Bursa ipekleri ve Hint kumaşları sergileniyor. Kalabalığın ortasında bir tellal, elindeki halıyı havaya kaldırıp fiyatı yüksek sesle ilan ediyor; birileri artırıyor. Burası İstanbul'un hazine dairesi gibi bir yer: Cevahir Bedesteni."
+        },
+        {
+          "baslik": "Fetihten sonra bir şehir",
+          "metin": "1453'te İstanbul'u alan Fatih Sultan Mehmed, savaş ve kuşatma yüzünden nüfusu azalmış bir şehir devraldı. Yeni başkenti canlandırmak için başka şehirlerden insanlar getirtti, camiler, hamamlar, hanlar ve çarşılar yaptırdı. Bu yapıların gelirleri çoğu zaman bir vakfa bağlanırdı; yani bir dükkânın kirası, bir caminin, medresenin ya da imaretin masraflarını karşılardı.\n\nBedesten de böyle bir yapıydı. Vakıf kayıtlarına göre geliri, camiye çevrilen Ayasofya'nın vakfına bağlanmıştı. Kaynaklarda yapımı genellikle 1461 yılına, bazen de 1455-1461 arasına tarihlenir. Cevahir ya da İç Bedesten denilen bu yapı, on beş kubbeli, dört kapılı, kalın duvarlı bir taş binadır. Yaklaşık 1.336 metrekarelik bir alanı kaplar.\n\nYakınındaki ikinci büyük yapı Sandal Bedesteni'dir. Yirmi kubbeli bu bedestenin adını, “sandal” denilen bir kumaş türünden aldığı söylenir. Yapılış tarihi tartışmalıdır: Bazı araştırmacılar onu Fatih dönemine, bazıları ise Kanuni Sultan Süleyman dönemine, 1520'ler civarına tarihler."
+        },
+        {
+          "baslik": "Bir çarşının içinde bir banka",
+          "metin": "Bedesten, bugünkü anlamda sıradan bir çarşı değildi. Kalın duvarları ve sağlam kapıları sayesinde şehrin en güvenli yerlerinden biriydi. Tüccarlar burada dükkân tutar, değerli mallarını saklar, kiraladıkları dolaplarda altın, gümüş, para ve önemli belgeleri koruma altına alırdı. Bu yüzden bedesten bir tür banka ve emanet deposu gibi çalışırdı. Akşam erkenden kapanır, geceleri bekçiler tarafından korunurdu.\n\nBedestende en kıymetli mallar satılırdı: mücevherler, işlenmiş silahlar, ipekli kumaşlar, şallar, kürkler ve halılar. 16. yüzyılda burada Müslüman tüccarların yanında Rum, Ermeni, Yahudi ve Avrupalı tüccarlar da iş görüyordu. Bedesten aynı zamanda bazı esnaf topluluklarının yönetim merkeziydi.\n\nZamanla bedestenin dört kapısından çıkan yollar boyunca yeni dükkânlar sıralandı. Sokaklar arasına hanlar yapıldı; bunlar hem tüccarların konakladığı hem de malların depolandığı, üretimin yapıldığı yapılardı. Kayıtlara göre 1520'lerde bedestenin içinde 126, çevresinde ise 780'i aşkın dükkân vardı. Böylece iki bedestenin çevresinde, birbirine açılan sokaklardan oluşan dev bir çarşı ağı doğdu."
+        },
+        {
+          "baslik": "Her sokağın bir zanaatı",
+          "metin": "Kapalıçarşı'da sokak adları bugün bile eski düzeni anlatır: Kalpakçılar, Kuyumcular, Yağlıkçılar, Fesçiler, Yorgancılar, Aynacılar. Aynı işi yapan esnaf aynı sokakta toplanırdı. Bu, müşterinin işini kolaylaştırırdı ama asıl amacı denetimdi.\n\nOsmanlı esnafı, kökleri Anadolu'daki Ahilik geleneğine uzanan loncalar halinde örgütlenmişti. Her loncanın kethüda ve yiğitbaşı gibi yöneticileri, tecrübeli ustalardan oluşan bir ihtiyarlar heyeti vardı. Mesleğe çırak olarak girilir, kalfalıktan geçilir, sonunda ustalık hakkı kazanılırdı. Ustalığa geçiş, “şed kuşanma” denilen bir törenle kutlanırdı.\n\nFiyatlar serbest değildi. Kadı, temel mallar için “narh” denilen üst fiyatları belirler; muhtesip ya da ihtisap ağası denilen görevliler terazileri, ölçüleri ve malların kalitesini denetlerdi. Hileli mal satan esnaf cezalandırılırdı. Loncalar ayrıca kendi üyelerine yardım eder, hastalanan ya da iflas eden ustaya destek olurdu. 17. yüzyılda Evliya Çelebi, İstanbul esnafının padişah önünde yaptığı büyük geçit törenini anlatırken yüzlerce esnaf topluluğunu tek tek sayar; bu liste, çarşı hayatının ne kadar çeşitli olduğunu gösterir."
+        },
+        {
+          "baslik": "Yangınlar, deprem ve yeni çağ",
+          "metin": "Ahşap dükkânlar ve dar sokaklar, çarşıyı yangınlara karşı savunmasız kılıyordu. Kapalıçarşı yüzyıllar boyunca defalarca yandı ve her seferinde yeniden yapıldı. Zamanla sokakların üstü tonozlarla örtüldü; çarşıya “kapalı” adını veren bu çatılar, hem güneşten ve yağmurdan korudu hem de yangının yayılmasını zorlaştırmayı amaçladı. 1894'teki büyük İstanbul depremi çarşıya ağır zarar verdi; ardından 1898'e kadar süren kapsamlı bir onarım yapıldı.\n\n19. yüzyılda Avrupa fabrikalarında üretilen ucuz mallar, el emeğiyle çalışan esnafı zorladı. Loncaların eski gücü azaldı ve 1913'te loncalar resmen kaldırıldı. Ama sokakların düzeni, meslek adları ve ustadan çırağa geçen bilgi büyük ölçüde yaşamaya devam etti."
+        },
+        {
+          "baslik": "Yaşayan bir çarşının mirası",
+          "metin": "Bugün Kapalıçarşı, kaynaklara göre altmışı aşkın sokağı ve 3.000 ile 4.000 arasında dükkânıyla dünyanın en büyük ve en eski kapalı çarşılarından biri sayılır. Kalbinde hâlâ Fatih'in on beş kubbeli bedesteni durur.\n\nKapalıçarşı'nın asıl mirası taşlarında değil, kurduğu düzendedir. Bir şehrin ticaretini, güvenliğini, vakıflarını ve esnaf ahlâkını aynı yerde bir araya getiren bu çarşı, Osmanlı şehir hayatının nasıl işlediğini gösteren canlı bir ders kitabıdır. Kuyumcular sokağında bugün bir yüzük pazarlığı yapan biri, beş yüz yılı aşkın bir geleneğin içinde durur."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "1453",
+          "olay": "Fatih Sultan Mehmed İstanbul'u alır ve şehri yeniden canlandırmaya başlar."
+        },
+        {
+          "tarih": "1461 civarı",
+          "olay": "Geliri Ayasofya vakfına bağlanan Cevahir (İç) Bedesteni tamamlanır."
+        },
+        {
+          "tarih": "15.-16. yy",
+          "olay": "Sandal Bedesteni yapılır; tarihi Fatih ile Kanuni dönemleri arasında tartışmalıdır."
+        },
+        {
+          "tarih": "1520'ler",
+          "olay": "Bedestenin içinde 126, çevresinde 780'i aşkın dükkân kayda geçer."
+        },
+        {
+          "tarih": "17. yy",
+          "olay": "Evliya Çelebi İstanbul esnafını ve loncalarını ayrıntılı biçimde anlatır."
+        },
+        {
+          "tarih": "1894",
+          "olay": "Büyük İstanbul depremi Kapalıçarşı'ya ağır zarar verir; onarım yapılır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Bedestende dolap ve kasa kiralanabildiği için yapı, tüccarlar için bir tür banka gibi çalışıyordu.",
+        "Kapalıçarşı'daki Kalpakçılar, Kuyumcular ve Fesçiler gibi sokak adları, aynı mesleği yapan esnafın aynı sokakta toplandığı eski düzenden kalmadır.",
+        "Bedestenin kira gelirleri, camiye çevrilen Ayasofya'nın giderlerini karşılayan vakfa bağlanmıştı."
+      ],
+      "kaynaklar": [
+        "TDV İslâm Ansiklopedisi, “Bedesten” ve “Kapalıçarşı” maddeleri",
+        "İstanbul Tarihi (istanbultarihi.ist), “İstanbul'un Bedestenleri”",
+        "Halil İnalcık, The Ottoman Empire: The Classical Age 1300-1600",
+        "Evliya Çelebi, Seyahatnâme, I. cilt"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "istanbulda-ramazan-geceleri-1880",
+      "baslik": "Minareler Arasında Işıktan Yazı",
+      "altBaslik": "19. yüzyıl İstanbul'unda Ramazan, top sesiyle açılan sofralarla, mahyalarla ve Direklerarası'nda sabaha kadar süren eğlencelerle bir şehir şenliğine dönüşürdü.",
+      "yil": 1880,
+      "yilEtiketi": "19. yüzyılın ikinci yarısı",
+      "donem": "Yakın Çağ",
+      "yer": "Şehzadebaşı ve Sur içi, İstanbul",
+      "ozet": "Ramazan gelince İstanbul'un geceleri gündüze dönerdi: Minarelerin arasında yanan mahyalar, iftar topu, konak sofraları, Karagöz perdeleri ve Direklerarası'nın tiyatroları, kahvehaneleri.",
+      "sahne": "gokyuzu",
+      "bolumler": [
+        {
+          "baslik": "Top sesini beklerken",
+          "metin": "Aşağıdaki sahne, dönemin hatıratlarından yararlanılarak kurgulanmıştır.\n\nAkşamüstü Haliç'in üzerinde kızıl bir ışık var. Süleymaniye'nin minareleri arasında, henüz yakılmamış kandillerin asılı olduğu ipler belli belirsiz görünüyor. Aşağıda, mahalle fırınının önünde kuyruk uzamış; tepsilerden yeni çıkmış Ramazan pidelerinin sıcak, susamlı kokusu sokağa yayılıyor. Bir çocuk, annesinin verdiği bakır sahanı iki eliyle sıkı sıkı tutarak eve koşuyor.\n\nEvlerde sofralar kurulmuş. Ortada iftariyelik tabakları var: zeytin, peynir, hurma, reçel, pastırma. Biraz sonra güllaç gelecek, gül suyunun kokusu odayı dolduracak. Herkes sessiz; kulaklar dışarıda. Sonra uzaktan, boğuk bir gümbürtü duyuluyor: iftar topu. Aynı anda minarelerden ezan yükseliyor ve Süleymaniye'nin kandilleri birer birer yanarak gökyüzüne ışıktan bir yazı çiziyor."
+        },
+        {
+          "baslik": "Gökyüzüne yazılan mahya",
+          "metin": "Mahya, iki minare arasına gerilen iplere dizilen kandillerle yapılan ışıklı yazı ya da resimdir. Geleneğin ne zaman başladığı kesin bilinmez. 1578'de İstanbul'da bulunan Alman seyyah Salomon Schweigger'in kayıtları, mahyanın Osmanlı İstanbul'undaki en eski izlerinden biri sayılır. Rivayete göre ilk mahyayı I. Ahmed döneminde, Fatih Camii müezzinlerinden Hattat Hafız Ahmed Kefevî tasarlamış ve 1614'te Sultanahmet Camii'nde kurmuştur. 1722'de Sadrazam Nevşehirli Damad İbrahim Paşa, bütün selâtin camilerine mahya kurulmasını emretti.\n\nMahya yapmak ustalık isterdi. Mahyacı önce kareli bir kâğıda yazıyı çizer, her kandilin yerini ve her ipin boyunu hesaplardı. İki minare arasına bir taşıyıcı ip gerilir, kandiller makaralarla bu ipe asılırdı. Kandillerde zeytinyağı yanardı. Bu meslek çoğu zaman babadan oğula geçerdi.\n\nMahyalarda en çok “Hoş geldin ya şehr-i Ramazan”, “On bir ayın sultanı”, “Maşallah” gibi yazılar görülürdü. Ramazanın son günlerinde ise “Elveda” yazılırdı. 19. yüzyılda Süleymaniye'nin başmahyacısı Abdüllatif Efendi'nin, üzerinde arabaların, balıkların ve kayıkların hareket ettiği üç katlı bir mahya kurduğu anlatılır."
+        },
+        {
+          "baslik": "Açık kapılar, davul ve diş kirası",
+          "metin": "Ramazan, paylaşmanın ayıydı. Büyük konaklarda iftar vakti kapılar açık tutulur, misafirler ve yolda kalanlar sofraya buyur edilirdi. Bazı konaklarda iftara gelen konuklara, yemeğin ardından “diş kirası” denilen küçük bir hediye verilirdi; bu, ev sahibinin misafirin zahmetine teşekkürüydü.\n\nYemekten sonra camiler dolardı; teravih namazı kılınır, ardından sokaklar yeniden canlanırdı. Gece yarısını geçince mahalle davulcusu sokak sokak dolaşır, davulunu çalıp mâniler söyleyerek insanları sahura kaldırırdı. Bayramda da kapı kapı dolaşıp bahşişini toplardı.\n\nRamazanın on beşinde padişahın Topkapı Sarayı'ndaki Hırka-i Saadet'i ziyareti bir tören halinde yapılırdı. Halk ise Fatih'teki Hırka-i Şerif Camii'ne giderek orada saklanan hırkayı ziyaret ederdi; bu cami 1851'de Sultan Abdülmecid tarafından yaptırılmıştı. Kadir Gecesi'nde camiler kandillerle donatılır, sabaha kadar ibadet edilirdi."
+        },
+        {
+          "baslik": "Perdenin ardındaki Karagöz",
+          "metin": "Ramazan geceleri, Karagöz'ün en parlak mevsimiydi. Kahvehanelerde, konaklarda ve bazen sünnet düğünlerinde gergin beyaz bir perde kurulur, arkasına bir kandil konurdu. Hayalî denilen Karagöz ustası, deriden kesilip renklendirilmiş tasvirleri perdeye bastırarak oynatır, bütün karakterleri kendi sesiyle konuşturdu. Yanında nareke denilen düdüğü öttüren ve tef çalan bir yardımcısı olurdu.\n\nKaragöz'ün saf ama hazırcevap hali ile Hacivat'ın süslü, kitabi konuşması arasındaki çatışma seyirciyi kahkahaya boğardı. Oyunlarda Rum, Ermeni, Yahudi, Arap, Acem, Kastamonulu, Laz gibi şehrin bütün tipleri yer alırdı. Böylece perde, İstanbul'un renkli nüfusunun küçük bir aynasına dönüşürdü. Ramazan boyunca her gece farklı bir oyun oynanması gelenekti; çocuklar ve büyükler “Perde kalktı” sözünü merakla beklerdi.\n\nKaragöz'ün yanında meddahlar, yani tek başına hikâye anlatan sanatçılar, ve açık alanda oynanan orta oyunu da Ramazan gecelerinin vazgeçilmeziydi."
+        },
+        {
+          "baslik": "Direklerarası'nda sabaha kadar",
+          "metin": "Ramazan eğlencesinin merkezi, Şehzadebaşı'ndaki Direklerarası'ydı. Adını, Şehzade Camii'nin karşısındaki dükkânların önündeki revakları taşıyan alçak mermer direklerden alır. Bu dükkânları 18. yüzyılda Damad İbrahim Paşa, Şehzadebaşı'ndaki külliyesine gelir sağlamak için yaptırmıştı. Yayalar direklerin arasından yürür, bu ad zamanla bütün semte yayıldı.\n\n1826'da Yeniçeri Ocağı kaldırıldıktan sonra Direklerarası, İstanbul'un en canlı Ramazan eğlence yeri oldu. 1880'lerden itibaren burada tiyatrolar açıldı, büyük kahvehanelerde Karagöz, meddah ve orta oyunu sahnelendi. Kavuklu Hamdi Efendi gibi tuluat ustaları seyirciyi güldürdü, Peruz Hanım gibi şarkıcıların kantoları dillerde dolaştı. Fevziye Kıraathanesi Ramazan gecelerinde bir konser salonuna dönüşür, Tatyos Efendi ve Tanburi Cemil Bey gibi müzisyenlerin fasıllarına ev sahipliği yapardı. Hacı Reşid'in çay ocağı ise Muallim Naci ve Ahmed Midhat Efendi gibi yazarların buluşma yeriydi.\n\nSokaklarda şerbetçiler, macuncular ve kestaneciler dolaşır, kalabalık sahura kadar dağılmazdı."
+        },
+        {
+          "baslik": "Sönen kandiller, kalan gelenek",
+          "metin": "20. yüzyılın başında eğlence hayatının merkezi Beyoğlu'na kaydı ve Direklerarası yavaş yavaş unutuldu. Son kahvehaneleri 1960'lara kadar dayandı; bugün eski dükkânlardan yalnızca birkaçı, değişmiş halde, ayakta. Ahmet Rasim ve Sermet Muhtar Alus gibi yazarlar, bu kaybolan dünyayı hatıralarında yaşattı.\n\nYine de geleneğin bir kısmı sürüyor. Her Ramazan İstanbul'un selâtin camilerine hâlâ mahya asılıyor; kandiller yerini elektrik ampullerine bırakmış olsa da. Karagöz, 2009'da UNESCO İnsanlığın Somut Olmayan Kültürel Mirası listesine alındı. Ramazan pidesi kuyrukları, davulcunun sesi ve paylaşılan iftar sofraları, 19. yüzyılın o ışıklı gecelerinden bugüne uzanan ince bir ip gibi."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "1578",
+          "olay": "Salomon Schweigger'in kayıtlarında İstanbul'daki mahyanın ilk izlerinden biri görülür."
+        },
+        {
+          "tarih": "1603-1617",
+          "olay": "Rivayete göre I. Ahmed döneminde, 1614'te, ilk mahya Hafız Ahmed Kefevî tarafından Sultanahmet Camii'nde kurulur."
+        },
+        {
+          "tarih": "1722",
+          "olay": "Damad İbrahim Paşa bütün selâtin camilerine mahya kurulmasını emreder."
+        },
+        {
+          "tarih": "1826",
+          "olay": "Yeniçeri Ocağı kaldırılır; Direklerarası Ramazan eğlencelerinin merkezi olur."
+        },
+        {
+          "tarih": "1851",
+          "olay": "Sultan Abdülmecid, Fatih'te Hırka-i Şerif Camii'ni yaptırır."
+        },
+        {
+          "tarih": "1880'ler",
+          "olay": "Direklerarası'nda tiyatrolar ve büyük kıraathaneler açılır."
+        },
+        {
+          "tarih": "2009",
+          "olay": "Karagöz, UNESCO Somut Olmayan Kültürel Miras listesine girer."
+        }
+      ],
+      "biliyorMuydun": [
+        "Mahyacılar yazıyı önce kareli kâğıda çizip her kandilin yerini ve her ipin uzunluğunu tek tek hesaplardı.",
+        "Bazı İstanbul konaklarında iftara gelen misafirlere yemekten sonra “diş kirası” denilen bir hediye verilirdi.",
+        "Direklerarası adını, Şehzade Camii karşısındaki dükkânların önünde sıralanan alçak mermer direklerden alır."
+      ],
+      "kaynaklar": [
+        "TDV İslâm Ansiklopedisi, “Direklerarası” maddesi",
+        "TDV İslâm Ansiklopedisi, “Mahya” maddesi",
+        "Ahmet Rasim, Ramazan Karşılaması",
+        "Abdullah Uçman, “Eski Ramazanlarımız ve Ramazan Edebiyatı”"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "londranin-buyuk-kokusu-1858",
+      "baslik": "Nehir Kokunca Parlamento Uyandı",
+      "altBaslik": "1858'in sıcak yazında Thames'in pis kokusu Londra'yı felç etti; çözüm, Joseph Bazalgette'in yeraltına ördüğü dev kanalizasyon ağı oldu.",
+      "yil": 1858,
+      "yilEtiketi": "Haziran-Ağustos 1858",
+      "donem": "Yakın Çağ",
+      "yer": "Londra, İngiltere",
+      "ozet": "Lağımların doğrudan aktığı Thames, 1858 yazında öyle koktu ki milletvekilleri perdeleri kimyasala batırdı. Koku, on sekiz günde bir yasa çıkardı ve Londra'nın yeraltını değiştirdi.",
+      "sahne": "sehir",
+      "bolumler": [
+        {
+          "baslik": "Westminster'da bir haziran öğleden sonrası",
+          "metin": "Aşağıdaki sahne, dönemin gazete ve meclis kayıtlarından yararlanılarak kurgulanmıştır.\n\nHaziran 1858. Londra günlerdir alışık olmadığı bir sıcağın altında. Thames kıyısındaki yeni Parlamento binasında bir milletvekili pencereye yaklaşıyor ve hemen geri çekiliyor. Nehirden yükselen koku, çürük yumurta ile lağım karışımı, ağır ve yapışkan. Aşağıda çekilmiş suyun bıraktığı kara çamur güneşte kabarıyor. Buharlı yolcu vapurları çarklarını döndürdükçe suyun dibindeki pislik köpüklenip yüzeye çıkıyor.\n\nBinanın pencerelerine kalın perdeler asılmış. Görevliler bu perdeleri kireç klorürü denilen keskin kokulu bir kimyasala batırıyor; amaç kokuyu bastırmak. Koridorlarda mendillerini burunlarına bastıran adamlar geziyor. Gazeteler yaşananlara bir ad bile koymuş: “Büyük Koku”."
+        },
+        {
+          "baslik": "Bir şehrin lağımı, bir şehrin suyu",
+          "metin": "19. yüzyılın ortasında Londra, iki buçuk milyonu aşan nüfusuyla dünyanın en büyük şehirlerinden biriydi. Ama altyapısı hâlâ çok eski bir düzene dayanıyordu. Evlerin çoğunun altında fosseptik çukurları vardı; mevcut lağımlar ise yağmur suyunu taşımak için yapılmıştı ve doğrudan Thames'e açılıyordu.\n\nYeni bir icat işleri daha da kötüleştirdi: sifonlu tuvalet. Yaygınlaştıkça çok daha fazla atık su lağımlara, oradan da nehre aktı. 1840'ların sonunda alınan kararlarla evlerin atıklarının lağımlara bağlanması istenince, şehrin bütün pisliği Thames'e dökülmeye başladı. Üstelik nehir gelgitliydi: Denize gidemeyen atıklar her gelgitte şehrin ortasında ileri geri salınıyordu. Su şirketlerinin bir kısmı da içme suyunu yine bu nehirden çekiyordu.\n\n1855'te ünlü bilim insanı Michael Faraday, bir vapurdan nehre beyaz kartlar bırakıp ne kadar derine kadar görülebildiklerini denedi ve The Times gazetesine yazdığı mektupta suyun bulanıklığını anlattı. Mizah dergisi Punch da Thames'i ölümün ırmağı olarak resmeden karikatürler yayımladı."
+        },
+        {
+          "baslik": "Kolera ve kötü hava",
+          "metin": "Londra bu dönemde ölümcül kolera salgınları yaşadı. 1848-1849'daki ve 1853-1854'teki salgınlarda şehirde on binlerce kişi öldü. O zamanlar çoğu hekim ve yönetici, hastalığın “miasma” yani pis kokulu, bozuk havadan bulaştığına inanıyordu.\n\nHekim John Snow ise farklı düşünüyordu. 1854'te Soho'daki Broad Street'te patlayan salgında ölümlerin haritasını çıkardı ve vakaların bir su pompasının çevresinde toplandığını gösterdi. Pompanın kolu çıkarıldı. Ama Snow'un, koleranın kirli suyla bulaştığı fikri yıllarca genel kabul görmedi.\n\nTarihin ironisi şuydu: Londra, yanlış bir teoriye dayanarak doğru bir şey yapacaktı. Yetkililer kokuyu yok etmek istiyordu; kokunun kaynağı olan lağımı nehirden uzaklaştırmak, aynı zamanda içme suyunu kirleten mikrobu da uzaklaştıracaktı."
+        },
+        {
+          "baslik": "On sekiz günde bir yasa",
+          "metin": "Yıllardır tartışılan kanalizasyon planları, para ve yetki kavgaları yüzünden ilerlemiyordu. 1858 yazında ise koku, ülkeyi yönetenlerin burnunun dibine kadar geldi. Meclisin başka bir yere taşınması bile konuşuldu.\n\n15 Temmuz 1858'de Maliye Bakanı Benjamin Disraeli, Avam Kamarası'nda bir yasa tasarısı sundu ve nehri, eski Yunan mitolojisindeki ölüler ırmağı Styx'e benzetti. Tasarı yaklaşık on sekiz gün içinde görüşülüp kabul edildi ve 2 Ağustos 1858'de yasalaştı. Yasa, 1855'te kurulan Metropolitan İşler Kurulu'na büyük bir borçlanma yetkisi ve işi yapma sorumluluğu verdi.\n\nKurulun baş mühendisi Joseph Bazalgette'ti. Büyükbabası Fransa'dan İngiltere'ye gelmiş bir ailenin torunu olan bu mühendis, yıllardır şehrin kanalizasyon sorununu inceliyordu ve hazırda bir planı vardı."
+        },
+        {
+          "baslik": "Yeraltında bir tuğla nehri",
+          "metin": "Bazalgette'in fikri basitti ama ölçeği devasaydı. Thames'e dik inen eski lağımların ağzını kesecek, nehre paralel uzanan büyük “kesici kanallar” yapılacaktı. Bu kanallar atıkları, çoğunlukla eğimden yararlanarak, şehrin doğusuna, kuzeyde Beckton'a, güneyde Crossness'e taşıyacaktı. Atıklar orada depolanıp, gelgit denize doğru çekilirken nehre bırakılacaktı.\n\nÇalışmalar 1859'da başladı. Yaklaşık 82 millik, yani 130 kilometreyi aşan ana tuğla kanal ile bunları besleyen yaklaşık 1.100 millik, 1.700 kilometreyi aşan sokak lağımları inşa edildi. İnşaatta yaklaşık 318 milyon tuğla kullanıldı. Bazalgette, suya dayanıklı Portland çimentosunun kullanılmasında ısrar etti ve kanalları, o günün ihtiyacından daha büyük yaptırdı; şehrin büyüyeceğini hesaba katmıştı.\n\nAtıkları yükseltmek için dev pompa istasyonları kuruldu. Crossness Pompa İstasyonu, 4 Nisan 1865'te Galler Prensi Edward tarafından açıldı; buhar makinelerine Victoria, Prince Consort, Albert Edward ve Alexandra adları verilmişti. Kuzeydeki Abbey Mills istasyonu da süslü yapısıyla “kanalizasyon katedrali” diye anıldı. Kanalların bir bölümü, nehrin üzerine kazanılan yeni rıhtımların, örneğin 1870'te tamamlanan Victoria Rıhtımı'nın içine yerleştirildi. Sistem büyük ölçüde 1875'te tamamlandı."
+        },
+        {
+          "baslik": "Kokunun bıraktığı miras",
+          "metin": "1866'da Londra son büyük kolera salgınını yaşadı. Ölümlerin çoğu, doğu Londra'da sisteme henüz bağlanmamış bir bölgede görüldü. Bu, kirli suyla kolera arasındaki bağlantıyı tartışmasız hale getiren kanıtlardan biri oldu. Sonraki yıllarda kanalizasyon tamamlandıkça kolera Londra'dan çekildi.\n\nSistem kusursuz değildi; atıklar arıtılmadan nehre bırakılıyordu ve bu sorun sonraki on yıllarda arıtma tesisleriyle çözülmeye çalışıldı. Ama Bazalgette'in kanalları bugün bile Londra'nın atık sularının önemli bir kısmını taşıyor. Büyük Koku, modern şehirlerin halk sağlığını altyapıyla koruyabileceğini gösteren dönüm noktalarından biri olarak hatırlanıyor."
+        }
+      ],
+      "alinti": {
+        "metin": "Tarifsiz ve dayanılmaz dehşetler saçarak kokan, ölüler ırmağı Styx gibi bir gölcük.",
+        "kaynak": "Benjamin Disraeli, Avam Kamarası, 15 Temmuz 1858 (İngilizce aslı: “a Stygian pool, reeking with ineffable and intolerable horrors”)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1848-1849",
+          "olay": "Londra'da büyük bir kolera salgını yaşanır."
+        },
+        {
+          "tarih": "1854",
+          "olay": "John Snow, Broad Street salgınını bir su pompasına bağlar."
+        },
+        {
+          "tarih": "1855",
+          "olay": "Metropolitan İşler Kurulu kurulur; Faraday Thames'in kirliliğini The Times'a yazar."
+        },
+        {
+          "tarih": "Haziran-Temmuz 1858",
+          "olay": "Sıcak yaz boyunca Thames'in kokusu Londra'yı ve Parlamentoyu felç eder."
+        },
+        {
+          "tarih": "2 Ağustos 1858",
+          "olay": "Kanalizasyon yapımına yetki ve kaynak veren yasa çıkar."
+        },
+        {
+          "tarih": "4 Nisan 1865",
+          "olay": "Crossness Pompa İstasyonu Galler Prensi tarafından açılır."
+        },
+        {
+          "tarih": "1875",
+          "olay": "Bazalgette'in ana kanalizasyon sistemi büyük ölçüde tamamlanır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Parlamentodaki milletvekilleri kokuyu bastırmak için pencerelere kireç klorürüne batırılmış perdeler astırdı.",
+        "Bazalgette'in kanalizasyonunda yaklaşık 318 milyon tuğla kullanıldı.",
+        "Londra'nın kanalizasyonu, hastalığın kokudan bulaştığı yanlış inancıyla yapıldı ama asıl suçlu olan kirli suyu da ortadan kaldırdı."
+      ],
+      "kaynaklar": [
+        "Stephen Halliday, The Great Stink of London: Sir Joseph Bazalgette and the Cleansing of the Victorian Metropolis (1999)",
+        "Rosemary Ashton, One Hot Summer: Dickens, Darwin, Disraeli, and the Great Stink of 1858 (2017)",
+        "Steven Johnson, The Ghost Map (2006)",
+        "London Museum, “How Bazalgette built London's first super-sewer”"
+      ],
+      "kategori": "gundelik"
+    },
+    {
+      "id": "harf-devrimi-millet-mektepleri-1929",
+      "baslik": "Kara Tahtanın Başındaki Dedeler",
+      "altBaslik": "1928'de kabul edilen yeni Türk harfleriyle, Millet Mektepleri'nde yüz binlerce yetişkin hayatında ilk kez okuma yazma öğrendi.",
+      "yil": 1929,
+      "yilEtiketi": "1 Kasım 1928 - 1929",
+      "donem": "Çağdaş Dönem",
+      "yer": "Türkiye geneli",
+      "ozet": "Harf Devrimi'nin ardından 1 Ocak 1929'da açılan Millet Mektepleri'nde çiftçiler, esnaf, ev kadınları ve yaşlılar akşamları sıralara oturdu. İlk yıl yaklaşık bir milyon kişi kayıt yaptırdı.",
+      "sahne": "kitap",
+      "bolumler": [
+        {
+          "baslik": "Gaz lambasının altında bir akşam",
+          "metin": "Aşağıdaki sahne, dönemin anlatımlarından yararlanılarak kurgulanmıştır.\n\nOcak 1929'un soğuk bir akşamı. Bir Anadolu kasabasında okulun sınıfı gündüz çocuklarındı; şimdi yetişkinlere ait. Sobada odunlar çıtırdıyor, tavandan sarkan gaz lambası duvarlara titrek gölgeler düşürüyor. Sıralara sığmakta zorlanan adamlar oturmuş: bir nalbant, bir bakkal, sakalı ağarmış bir çiftçi. Kimisinin elleri tarladan nasırlı, kimisinin parmaklarında hâlâ boya izi var.\n\nÖğretmen kara tahtaya tebeşirle büyük harflerle yazıyor: A. Sonra B. Sonra bir kelime: BABA. Sınıf hep bir ağızdan heceliyor. Arka sıradaki yaşlı adam defterine eğilmiş, kurşunkalemi sıkıca kavrayarak ilk kez kendi adını yazmaya çalışıyor. Harfler eğri büğrü, ama okunuyor. Gülümsüyor."
+        },
+        {
+          "baslik": "Dile uymayan bir yazı",
+          "metin": "Osmanlı Türkçesi yüzyıllardır Arap alfabesiyle yazılıyordu. Bu yazı, sessiz harfleri güçlü biçimde gösteren Arapçaya uygundu; ama ünlüleri bol olan Türkçeye pek uymuyordu. Türkçede sekiz ünlü vardı, Arap alfabesinde ise bunları karşılayan birkaç işaret. Aynı yazılan bir kelime farklı okunabiliyordu; okumayı öğrenmek uzun zaman alıyordu.\n\nYeni Cumhuriyet'in 1927'deki ilk nüfus sayımına göre okuma yazma bilenlerin oranı yaklaşık yüzde 10 civarındaydı. Alfabe tartışması aslında yeni değildi; Tanzimat'tan beri bazı aydınlar harflerin ıslah edilmesini ya da değiştirilmesini önermişti. 1926'da Bakü'de toplanan Türkoloji Kongresi de Türk dilleri için Latin harflerinin kullanılmasını önermişti.\n\n1928 yazında kurulan Dil Encümeni, Latin harflerine dayanan ve Türkçenin seslerine göre düzenlenmiş yeni bir alfabe hazırladı. Ç, ğ, ı, ö, ş ve ü gibi harfler, Türkçenin kendine özgü seslerini göstermek için alfabeye eklendi."
+        },
+        {
+          "baslik": "Sarayburnu'ndan Meclis'e",
+          "metin": "9 Ağustos 1928 gecesi Mustafa Kemal, İstanbul'da Sarayburnu'ndaki Gülhane Parkı'nda düzenlenen bir eğlencede kalabalığa seslendi ve yeni harflerin kabul edileceğini duyurdu. Ardından aylarca Trakya'dan Anadolu'ya birçok şehri dolaştı. Kara tahtanın başına geçip kalabalıklara yeni harfleri bizzat gösterdi; bu fotoğraflar dönemin simgesi oldu.\n\nTürkiye Büyük Millet Meclisi, 1 Kasım 1928'de 1353 sayılı “Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun”u kabul etti. Kanun 3 Kasım 1928'de Resmî Gazete'de yayımlanarak yürürlüğe girdi. Geçiş için takvim belirlendi: Gazete ve dergiler 1 Aralık 1928'den itibaren yeni harflerle çıkacak, devlet daireleri 1 Ocak 1929'dan itibaren yeni harfleri kullanacak, halkın eski harflerle yazılmış dilekçeleri ise 1 Haziran 1929'a kadar kabul edilecekti.\n\nAma kanun tek başına yetmezdi. Yazının değişmesi, okuyabilen herkesi bir anda yeniden öğrenmeye, okuyamayan milyonları ise ilk kez öğrenmeye zorluyordu. Bunun için yeni bir okul türüne ihtiyaç vardı."
+        },
+        {
+          "baslik": "Millet Mektepleri açılıyor",
+          "metin": "11 Kasım 1928'de Millet Mektepleri Talimatnamesi yayımlandı. Talimatnameye göre bütün Türk vatandaşları bu okulların doğal üyesiydi ve teşkilatın genel başkanı Mustafa Kemal'di. 24 Kasım 1928'de “Başöğretmen” unvanını kabul etti. Yıllar sonra, 1981'den itibaren, bu tarih Türkiye'de Öğretmenler Günü olarak kutlanmaya başlandı.\n\nMillet Mektepleri 1 Ocak 1929'da kapılarını açtı. Okuma yazma öğreten A dershanelerinin yanında, öğrenilenleri ilerleten B dershaneleri de vardı. Kurslar, katılımcının önceki bilgisine göre iki ile dört ay arasında sürüyordu. Dersler genellikle akşamları, işten sonra yapılıyordu; kadınlar ve erkekler ayrı sınıflarda okuyordu. Okulu olmayan köylere gezici öğretmenler gönderildi; kışlalarda askerlere, cezaevlerinde mahkûmlara da dersler verildi. Kurs sonunda sınava girenlere belge verildi.\n\nİlk örnek dershanelerden biri Dolmabahçe Sarayı'nda açıldı. Okuyabilenler için de iş bitmemişti: Eski harflerle yazmaya alışmış memurlar, kâtipler ve gazeteciler, alışkanlıklarını bırakıp yeni harflerle yeniden yazmayı öğrenmek zorundaydı."
+        },
+        {
+          "baslik": "Rakamların arkasındaki insanlar",
+          "metin": "İlk ders yılında, 1928-1929'da, kaynaklara göre 20.487 dershanede yaklaşık 1.075.000 kişi kayıt yaptırdı. Bunlardan 597.010'u kursu bitirip belge aldı; belge alanların 111.378'i kadındı. Sonraki yıllarda da kurslar sürdü. Belge alanların toplam sayısı için kaynaklar farklı rakamlar verir; 1930'ların sonuna kadar yaklaşık 1,2 milyona ulaştığı aktarılır.\n\nBu rakamların arkasında gerçek insanlar vardı: tarlasının tapusunu ilk kez kendisi okuyan çiftçi, askerdeki oğlunun mektubunu başkasına okutmak zorunda kalmayan anne, dükkânının tabelasını kendi eliyle yazan esnaf. 1935 nüfus sayımında okuryazarlık oranı yaklaşık yüzde 20'ye yükselmişti. Ama ülkenin büyük kısmı hâlâ köylerde yaşıyordu ve oralarda okul açmak uzun yıllar alacaktı. Millet Mektepleri'nin etkisi zamanla azaldı; yetişkin eğitimi 1932'de kurulan Halkevleri gibi kurumlarla devam etti."
+        },
+        {
+          "baslik": "Yeni bir okuma çağı",
+          "metin": "Harf Devrimi, Türkiye'nin gündelik hayatını kökten değiştirdi. Gazeteler, kitaplar, tabelalar, resmî belgeler birkaç ay içinde yeni bir görünüme kavuştu. Okumayı öğrenmek kolaylaştı ve sonraki kuşaklarda okuryazarlık hızla arttı.\n\nDevrimin bir bedeli de oldu: Eski harflerle yazılmış yüzyıllık edebiyat, arşivler ve mezar taşları, yeni kuşaklar için okunması zor metinlere dönüştü. Bu yüzden tarihçiler Harf Devrimi'ni hem bir kazanç hem de dikkatle ele alınması gereken bir kopuş olarak tartışır. Ama o kış akşamlarında, gaz lambasının altında kendi adını ilk kez yazan insanlar için mesele basitti: Artık okuyabiliyorlardı."
+        }
+      ],
+      "alinti": {
+        "metin": "Bizim ahenktar, zengin lisanımız yeni Türk harfleriyle kendini gösterecektir.",
+        "kaynak": "Mustafa Kemal, Sarayburnu (Gülhane Parkı) konuşması, 9 Ağustos 1928"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1926",
+          "olay": "Bakü'deki Türkoloji Kongresi Latin harflerinin kullanılmasını önerir."
+        },
+        {
+          "tarih": "1927",
+          "olay": "İlk nüfus sayımında okuryazarlık oranı yaklaşık yüzde 10 çıkar."
+        },
+        {
+          "tarih": "9 Ağustos 1928",
+          "olay": "Mustafa Kemal, Sarayburnu'nda yeni harflerin kabul edileceğini duyurur."
+        },
+        {
+          "tarih": "1 Kasım 1928",
+          "olay": "TBMM, 1353 sayılı Türk Harfleri Kanunu'nu kabul eder; kanun 3 Kasım'da yürürlüğe girer."
+        },
+        {
+          "tarih": "11 ve 24 Kasım 1928",
+          "olay": "Millet Mektepleri Talimatnamesi yayımlanır; Mustafa Kemal “Başöğretmen” unvanını kabul eder."
+        },
+        {
+          "tarih": "1 Ocak 1929",
+          "olay": "Millet Mektepleri açılır."
+        },
+        {
+          "tarih": "1935",
+          "olay": "Nüfus sayımında okuryazarlık oranı yaklaşık yüzde 20'ye ulaşır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Öğretmenler Günü'nün 24 Kasım'da kutlanması, Mustafa Kemal'in 1928'de Millet Mektepleri'nin “Başöğretmen”i olmasından gelir.",
+        "Millet Mektepleri'nin ilk yılında belge alan 597.010 kişiden 111.378'i kadındı.",
+        "Gazeteler, kanunun yürürlüğe girmesinden yaklaşık bir ay sonra, 1 Aralık 1928'den itibaren tamamen yeni harflerle çıkmak zorundaydı."
+      ],
+      "kaynaklar": [
+        "Atatürk Ansiklopedisi, “Harf Devrimi” maddesi",
+        "Geoffrey Lewis, The Turkish Language Reform: A Catastrophic Success (1999)",
+        "Bernard Lewis, The Emergence of Modern Turkey",
+        "Falih Rıfkı Atay, Çankaya"
+      ],
+      "kategori": "gundelik"
+    }
+  ]
+}
