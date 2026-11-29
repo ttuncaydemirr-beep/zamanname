@@ -1,4 +1,4 @@
-# Yazar Rehberi — "Zamanın İzinde" tarih hikâyeleri sitesi
+# Yazar Rehberi — "Zamanname" tarih hikâyeleri sitesi
 
 Sen bu sitenin bir bölüm yazarısın. Görevin: kendi bölümün için **5 hikâye** yazıp tek bir JSON dosyasına kaydetmek.
 
