@@ -122,6 +122,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .r-head h1{font-size:clamp(38px,6.4vw,68px);margin-top:10px}
 .r-head .sub{font-style:italic;color:var(--muted);font-size:20px;margin:14px 0 0}
 .r-head .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;color:var(--muted)}
+.ad-slot{margin:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0 14px;text-align:center}
+.ad-slot .ad-lbl{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.ad-slot .ad-box{min-height:280px;display:flex;align-items:center;justify-content:center}
+.ad-side .ad-box{min-height:600px}
+.ad-prev .ad-box{border:1px dashed var(--line);color:var(--muted);font-size:13px}
+@media (max-width:860px){ .ad-side{display:none} }
 .r-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:40px}
 article{min-width:0;max-width:68ch}
 article h2{font-size:30px;margin:44px 0 14px}
@@ -616,6 +622,20 @@ function relatedHtml(h){
   const r=related(h);if(!r.length)return "";
   return `<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">${t("related")}</h2><div class="rel-grid">${r.map(({o,why})=>`<a class="rel" href="#h-${o.id}" style="${cc(o.kategori)}"><div class="rel-pic">${scene(o)}<span>${yearTxt(o.yil)}</span>${SEEN.has(o.id)?'<b class="seen">✓</b>':""}</div><div class="rel-body"><span class="label rel-cat">${esc(catName(o))}</span><h3 ${LA(o)}>${esc(o.baslik)}</h3><span class="rel-why">${esc(why)}</span></div></a>`).join("")}</div></section>`;
 }
+/* ---------- Reklam alanları (AdSense) ----------
+   Kurallar: Atatürk hikâyelerinde, testte, ana sayfada ve ilk ekranda reklam yok; yapışkan/tam ekran reklam yok.
+   client boşken hiçbir reklam alanı çıkmaz. Yerleşimi görmek için adrese ?reklam=onizle ekleyin. */
+const ADS={client:"",inArticle:"",sidebar:""};
+const AD_PREV=/[?&]reklam=onizle/.test(location.search);
+const AD_LBL={tr:"Reklam",en:"Advertisement",de:"Anzeige",ar:"إعلان"};
+const adOk=h=>(ADS.client||AD_PREV)&&h.kategori!=="ataturk"&&!ATA_EXTRA.has(h.id);
+function adSlot(kind,slot){
+  const lbl=`<span class="ad-lbl">${AD_LBL[LANG]||AD_LBL.tr}</span>`;
+  if(!ADS.client)return `<div class="ad-slot ad-${kind} ad-prev" aria-hidden="true">${lbl}<div class="ad-box">${kind==="in"?"336×280 / duyarlı":"300×600"}</div></div>`;
+  return `<div class="ad-slot ad-${kind}">${lbl}<div class="ad-box"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="${ADS.client}" data-ad-slot="${slot}" data-ad-format="${kind==="in"?"fluid":"auto"}"${kind==="in"?' data-ad-layout="in-article"':""}></ins></div></div>`}
+function fillAds(){if(!ADS.client)return;
+  if(!window.__adsLoaded){window.__adsLoaded=1;const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADS.client;document.head.appendChild(sc)}
+  document.querySelectorAll("#reader ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(el=>{if(el.offsetParent===null)return;try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
 /* ---------- Okuma ---------- */
 const paras=t=>String(t||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("");
 let io=null;
@@ -625,6 +645,7 @@ function openStory(id){
   const secs=(h.bolumler||[]).map((b,k)=>{
     let s=`<section class="fade pre"><h2><small>${String(k+1).padStart(2,"0")} / ${String(h.bolumler.length).padStart(2,"0")}</small>${esc(b.baslik)}</h2>${paras(b.metin)}</section>`;
     if(k===1&&h.alinti&&h.alinti.metin)s+=`<blockquote class="fade pre"><p>${esc(h.alinti.metin)}</p><cite class="label">${esc(h.alinti.kaynak)}</cite></blockquote>`;
+    if(k===2&&h.bolumler.length>=5&&adOk(h))s+=adSlot("in",ADS.inArticle);
     return s}).join("");
   $("#reader").innerHTML=`<div style="${cc(h.kategori)}">
    <div class="reader-top"><button class="back" id="back">${t("back")}</button><div class="rtools"><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="share">${t("share")}</button></div></div>
@@ -636,6 +657,7 @@ function openStory(id){
      ${h.kronoloji&&h.kronoloji.length?`<div><h4 class="label">${t("chrono")}</h4><ol class="chrono" ${LA(h)}>${h.kronoloji.map(k=>`<li><b>${esc(k.tarih)}</b>${esc(k.olay)}</li>`).join("")}</ol></div>`:""}
      ${h.biliyorMuydun&&h.biliyorMuydun.length?`<div class="dyk"><h4 class="label" style="color:var(--cc)">${t("dyk")}</h4><ul ${LA(h)}>${h.biliyorMuydun.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
      ${h.kaynaklar&&h.kaynaklar.length?`<div><h4 class="label">${t("sources")}</h4><ul class="src" ${LA(h)}>${h.kaynaklar.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+     ${adOk(h)?adSlot("side",ADS.sidebar):""}
    </aside></div>
    ${quizHtml(h)}
    ${relatedHtml(h)}
@@ -648,6 +670,7 @@ function openStory(id){
   $("#share").onclick=()=>{const u=location.href.split("#")[0]+"#h-"+h.id;const done=()=>toast(t("linkCopied"));try{navigator.clipboard.writeText(u).then(done,()=>toast(u))}catch(e){toast(u)}};
   bindQuiz(h);
   window.scrollTo(0,0);
+  fillAds();
   if(io)io.disconnect();
   if("IntersectionObserver" in window){io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
     document.querySelectorAll("#reader .fade").forEach(el=>io.observe(el));}
