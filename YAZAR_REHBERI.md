@@ -48,3 +48,7 @@ Dosyayı `/home/claude/tarih/data/<KATEGORİ_ANAHTARI>.json` yoluna, aşağıdak
 - `sahne`: hikâyenin görselini belirler; en uygun olanı seç.
 
 İşin bitince yalnızca kısa bir rapor ver: hangi 5 hikâyeyi yazdın ve emin olamadığın, editörün bakması gereken bir nokta varsa onu.
+
+## Konu sınırları (kullanıcı kararı, 30 Kasım 2026)
+- **Dinî konulu hikâye yazılmaz.** Konusu doğrudan din, dinî kişi, ibadet, tarikat veya dinî bayram olan hikâyeler seçilmez (ör. bir din büyüğünün hayatı, bir dinî gecenin anlamı). Dinin yalnızca tarihî olayın arka planında geçtiği hikâyeler (fetih, meclis açılışı, matbaa gibi) yazılabilir; bunlarda dinî unsurlar olgusal ve tarafsız anlatılır.
+- **Recep Tayyip Erdoğan dönemine (2003 ve sonrası) ait Türkiye siyasi/güncel konuları yazılmaz** ve metinlerde bu döneme dair siyasi değerlendirme yer almaz.
