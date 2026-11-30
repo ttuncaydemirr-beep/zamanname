@@ -43,10 +43,10 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Bağımlılıklar (playwright + Chromium, Pillow)
+      - name: Bağımlılıklar (playwright + Chromium, Pillow, oxipng)
         run: |
           python -m pip install --upgrade pip
-          pip install "playwright==1.63.0" "pillow>=11"
+          pip install "playwright==1.63.0" "pillow>=11" "pyoxipng>=9"
           python -m playwright install --with-deps chromium
 
       - name: Paylaşım görseli önbelleği
