@@ -22,6 +22,7 @@ ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı ki
 DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
 YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}
+LOGO = {"@type": "ImageObject", "url": "https://zamanname.com/icon-512.png", "width": 512, "height": 512}
 YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim]
     "tr": ["/gizlilik/", "/hakkimizda/", "/iletisim/"],
     "en": ["/en/privacy/", "/en/about/", "/en/contact/"],
@@ -30,7 +31,7 @@ YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim]
 }
 GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar"]
 LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji"]
-OG_SURUM = "og-v3"
+OG_SURUM = "og-v4"   # v4: oxipng ile kayıpsız ek sıkıştırma
 DIST = ROOT / "dist"
 ONBELLEK = ROOT / ".onbellek" / "og"
 
@@ -237,7 +238,18 @@ def png_kucult(png):
         im = Image.open(io.BytesIO(png)).convert("RGB")
         q = im.quantize(colors=64, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG)
         out = io.BytesIO(); q.save(out, format="PNG", optimize=True)
-        return out.getvalue() if out.tell() < len(png) else png
+        sonuc = out.getvalue() if out.tell() < len(png) else png
+    except Exception:
+        return png
+    return png_kayipsiz(sonuc)
+
+
+def png_kayipsiz(png):
+    """Kayıpsız ek sıkıştırma (oxipng; görüntü piksel piksel aynı kalır, ~%10 küçülür). Kurulu değilse dokunmaz."""
+    try:
+        import oxipng
+        out = oxipng.optimize_from_memory(png, level=2, strip=oxipng.StripChunks.safe())
+        return out if len(out) < len(png) else png
     except Exception:
         return png
 
@@ -383,6 +395,7 @@ def main():
 <meta property="og:description" content="{esc(aciklama)}">
 <meta property="og:url" content="{kanonik}">
 <meta property="og:image" content="{og_resim}">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(baslik)}">
@@ -407,7 +420,7 @@ def main():
         return jdump({"dil": l, "idx": idx_ad, "ov": ov_ad, "ara": ara_ad})
 
     def son(l, govde):
-        return f"{govde}\n<script>window.__ZN={ayar(l)};</script>\n<script src=\"/{js_ad}\"></script>\n</body>\n</html>\n"
+        return f"{govde}\n<script>window.__ZN={ayar(l)};</script>\n<script defer src=\"/{js_ad}\"></script>\n</body>\n</html>\n"
 
     def kisalt(s, n=160):
         s = re.sub(r"\s+", " ", str(s or "")).strip()
@@ -427,7 +440,9 @@ def main():
         og = f"{KOK}/og/{'' if l == 'tr' else l + '/'}zamanname.png"
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "WebSite", "@id": url(l) + "#site", "name": "Zamanname", "url": url(l), "inLanguage": l,
-             "description": aciklama, "publisher": YAYINCI}]}
+             "description": aciklama, "publisher": YAYINCI},
+            {"@type": "Organization", "@id": KOK + "/#zamanname", "name": "Zamanname", "url": KOK + "/", "logo": LOGO,
+             "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}]}
         def doldur(s, hp=hp):
             for k in ["stats", "ribbon", "chips"]:
                 kal = {"stats": '<div class="stats" id="stats"></div>', "ribbon": '<div class="ribbon" id="ribbon"></div>',
@@ -465,7 +480,7 @@ def main():
                 {"@type": "Article", "@id": kanonik + "#makale", "headline": st["baslik"][:110], "description": st["ozet"],
                  "image": [og], "inLanguage": l, "url": kanonik, "mainEntityOfPage": kanonik,
                  "articleSection": st["cat"], "datePublished": yayin.get(hid, bugun), "dateModified": tarih_d,
-                 "author": {"@type": "Organization", "name": "Zamanname", "url": url(l)},
+                 "author": {"@type": "Organization", "@id": KOK + "/#zamanname", "name": "Zamanname", "url": url(l), "logo": LOGO},
                  "publisher": YAYINCI, "isAccessibleForFree": True},
                 {"@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Zamanname", "item": url(l)},
