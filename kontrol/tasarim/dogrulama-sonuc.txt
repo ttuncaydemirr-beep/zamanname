@@ -73,7 +73,7 @@ GEÇTİ  raflar kayıyor /  ({'raf': 13, 'kayar': True, 'snap': 'x mandatory', '
 GEÇTİ  raflar klavyeyle geziliyor /  ({'i': 1, 'sl': 281})
 GEÇTİ  raf 'Tümü →' bölüm filtresini açar (ızgara) /  ({'chip': 'liderler', 'flat': True, 'grid': 'grid'})
 GEÇTİ  raflar kayıyor /ar/  ({'raf': 13, 'kayar': True, 'snap': 'x mandatory', 'ox': 'auto', 's0': 0, 's1': -281, 'heads': 13, 'sira': ['الحروب', 'ataturk', 'القادة']})
-GEÇTİ  raflar klavyeyle geziliyor /ar/  ({'i': 1, 'sl': -237})
+GEÇTİ  raflar klavyeyle geziliyor /ar/  ({'i': 1, 'sl': -266})
 GEÇTİ  raf 'Tümü →' bölüm filtresini açar (ızgara) /ar/  ({'chip': 'liderler', 'flat': True, 'grid': 'grid'})
 GEÇTİ  masaüstünde ızgara korunuyor
 GEÇTİ  reklam ana sayfa 390  (görünen reklam alanı: 0)

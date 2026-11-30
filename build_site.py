@@ -19,7 +19,7 @@ from zn_ortak import ROOT, veriyi_yukle, veri_json
 
 KOK = "https://zamanname.com"
 ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı kimliği
-UMAMI_ID = ""   # Umami Cloud "Website ID" (çerezsiz ziyaretçi ölçümü); boşsa ölçüm kodu eklenmez
+UMAMI_ID = "b15865dc-9d25-410f-8d03-90b09e52efb8"   # Umami Cloud "Website ID" (çerezsiz ziyaretçi ölçümü); boşsa ölçüm kodu eklenmez
 DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
 YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}
