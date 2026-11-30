@@ -1,0 +1,130 @@
+# Zamanname — otomatik derleme, denetim ve yayın
+#
+# Her push ve PR'da:   derle (build.py + build_site.py) → çeviri denetimi (en/de/ar) → 96 tasarım kontrolü.
+# Yalnızca şu durumlarda, denetimler geçerse dist/ içeriği `yayin` dalına yayınlanır (geçmiş korunur):
+#   - main dalına push
+#   - v ile başlayan bir etiket (ör. v12.1) push edildiğinde
+#   - Actions sekmesinden elle çalıştırıp "dry_run" kutusunun işaretini kaldırdığınızda (main veya v* etiketi seçiliyse)
+# Elle çalıştırmada "dry_run" işaretliyse (varsayılan) hiçbir şey yayınlanmaz; dist/ yalnızca indirilebilir artefakt olur.
+name: Derle, denetle, yayınla
+
+on:
+  push:
+    branches-ignore: [yayin, insta]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Deneme: yayınlama, dist/ klasörünü yalnızca artefakt olarak yükle"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zn-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  derle-denetle:
+    name: Derle ve denetle
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Depoyu al (tam geçmiş — sitemap tarihleri git geçmişinden okunur)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Bağımlılıklar (playwright + Chromium, Pillow)
+        run: |
+          python -m pip install --upgrade pip
+          pip install "playwright==1.63.0" "pillow>=11"
+          python -m playwright install --with-deps chromium
+
+      - name: Paylaşım görseli önbelleği
+        uses: actions/cache@v4
+        with:
+          path: .onbellek
+          key: og-${{ hashFiles('build_site.py', 'site.src.html', 'zn_ortak.py', 'data/**', 'statik/**') }}
+          restore-keys: og-
+
+      - name: Tek dosyalık önizleme (build.py)
+        run: python3 build.py
+
+      - name: Çok sayfalı site (build_site.py → dist/)
+        run: python3 build_site.py
+
+      - name: Çeviri denetimi (en, de, ar; bilinen yanlış alarmlar hariç)
+        run: python3 kontrol/ci/ceviri_ci.py
+
+      - name: Tasarım kontrolleri (96 kontrol, 0 kalmalı)
+        run: |
+          python3 kontrol/adim3/sunucu.py 8731 &
+          for i in $(seq 1 30); do curl -sf http://localhost:8731/ >/dev/null && break; sleep 1; done
+          python3 kontrol/tasarim/dogrula.py 8731
+
+      - name: Denetim sonuçlarını sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: denetim-sonuclari
+          path: |
+            kontrol/tasarim/dogrulama-sonuc.txt
+            kontrol/tasarim/sonra-*.png
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: dist/ klasörünü artefakt olarak yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          include-hidden-files: true   # .nojekyll kaybolmasın
+          retention-days: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && 14 || 3 }}
+          if-no-files-found: error
+
+  yayinla:
+    name: yayin dalına yayınla
+    needs: derle-denetle
+    if: >-
+      (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')) &&
+      (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: zn-yayin
+      cancel-in-progress: false
+    steps:
+      - name: Derlenmiş dist/ klasörünü indir
+        uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+
+      - name: Kontrol (CNAME ve ana sayfa var mı)
+        run: |
+          test -f dist/CNAME && test -f dist/index.html && test -f dist/sitemap.xml
+          echo "CNAME: $(cat dist/CNAME)"; echo "Dosya sayısı: $(find dist -type f | wc -l)"
+
+      - name: yayin dalına gönder (geçmiş korunur, force-orphan yok)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: yayin
+          publish_dir: ./dist
+          keep_files: false
+          force_orphan: false
+          enable_jekyll: false
+          user_name: 'github-actions[bot]'
+          user_email: '41898282+github-actions[bot]@users.noreply.github.com'
+          full_commit_message: "Yayın: ${{ github.ref_name }} @ ${{ github.sha }} (otomatik)"
