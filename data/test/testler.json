@@ -4163,5 +4163,495 @@
       "dogru": 0,
       "aciklama": "Metne göre 2012 görüntüleri Suomi NPP verilerinden birleştirilmiş kompozitlerdi; 1972 karesi ise elde tutulan bir kameranın tek pozlamasıydı."
     }
+  ],
+  "arpanet-ilk-mesaj-lo-1969": [
+    {
+      "soru": "29 Ekim 1969'daki ilk deneme neden yalnızca \"LO\" ile sonuçlandı?",
+      "secenekler": [
+        "Kline mesajı bilerek iki harfle sınırlamıştı",
+        "UCLA'daki IMP fiziksel olarak bozulmuştu",
+        "Telefon hattı kopunca ağ bağlantısı da kesilmişti",
+        "G harfi yazılırken SRI tarafında sistem çöktü"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Kline L ve O harflerini gönderdi, ikisi de ulaştı; G yazıldığında ise SRI tarafında bir hata çıktı ve sistem çöktü."
+    },
+    {
+      "soru": "Çöküşten sonra \"LOGIN\" sözcüğü eksiksiz olarak ne zaman iletildi?",
+      "secenekler": [
+        "Ertesi sabah, sistem yeniden başlatılınca",
+        "Bir saat kadar sonra, hata giderilince",
+        "Bir hafta sonra, yeni IMP kurulunca",
+        "Birkaç dakika içinde, ikinci denemede"
+      ],
+      "dogru": 1,
+      "aciklama": "Metin, hata giderildikten sonra, yaklaşık bir saat sonra LOGIN sözcüğünün eksiksiz iletildiğini söyler."
+    },
+    {
+      "soru": "\"ARPANET nükleer savaşa dayanmak için kuruldu\" iddiası için metin ne söylüyor?",
+      "secenekler": [
+        "Kuruluş belgelerinde açıkça yazıldığı için tartışmasızdır",
+        "Yalnızca 1983'te TCP/IP'ye geçildikten sonra ortaya çıkmıştır",
+        "Kaynaklar ayrışır; Internet Society bunu doğru bulmaz",
+        "Britannica ve Internet Society iddiayı tamamen doğrular"
+      ],
+      "dogru": 2,
+      "aciklama": "Internet Society bunun ARPANET için hiç doğru olmadığını, nükleer savaşı ele alan çalışmanın ilgisiz bir RAND araştırması olduğunu yazar; Britannica ise Baran'ın görevini nükleer saldırıdan sağ çıkacak ağ olarak anar."
+    }
+  ],
+  "kisisel-bilgisayar-ucluusu-1977": [
+    {
+      "soru": "1977'den önceki ev bilgisayarlarının çoğu kit olduğu için kullanıcıdan ne bekleniyordu?",
+      "secenekler": [
+        "Bilgisayarı yalnızca üreticinin yetkili servisinde kurdurması",
+        "Parçaları lehimleyip birleştirecek teknik bilgiye sahip olması",
+        "Programları yalnızca üreticinin sattığı kasetlerden yükleyebilmesi",
+        "Cihazı kullanmadan önce üreticiden izin belgesi alması"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre kit satın alanlar parçaları lehimleyip birleştirirdi ve bunun için teknik bilgi gerekirdi. Hazır bilgisayar fikri bu engeli ortadan kaldırmayı hedefliyordu."
+    },
+    {
+      "soru": "Apple II'nin 4 KB belleğe sahip modelinin fiyatı ne kadardı?",
+      "secenekler": [
+        "399 dolar, monitör dahil",
+        "2.638 dolar, 48 KB bellekle",
+        "599 dolar, monitör dahil",
+        "1.298 dolar, monitör hariç"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Apple II 4 KB belleklisi için 1.298 dolar, 48 KB belleklisi için 2.638 dolardı; monitör ve kasetçalar fiyata dahil değildi."
+    },
+    {
+      "soru": "VisiCalc, Apple II'nin yaygınlaşmasında neden önemli sayılır?",
+      "secenekler": [
+        "Birçok müşteri yalnızca onu çalıştırmak için Apple II satın aldı",
+        "Apple II'ye ilk kez renkli grafik desteğini o kazandırdı",
+        "Apple II'nin fiyatı onun çıkışıyla birlikte belirgin biçimde düştü",
+        "Apple II'yi okullarda ilk kez kullanıma sokan program o oldu"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre VisiCalc, kişisel bilgisayarlar için ilk elektronik tabloydu ve ilk olarak Apple II için çıktı; Computer History Museum buna Apple II'nin 'killer app'i der, çünkü birçok müşteri onu çalıştırmak için Apple II aldı."
+    }
+  ],
+  "kasparov-deep-blue-1997": [
+    {
+      "soru": "Kasparov ikinci oyunun ardından neden Deep Blue ekibinden şüphelendi?",
+      "secenekler": [
+        "Makine hamlelerini her seferinde süre sınırının dolmasına yakın oynadığı için",
+        "IBM maç başlamadan önce kuralları ona haber vermeden değiştirdiği için",
+        "37. hamleyi bir bilgisayar için fazla incelikli bulduğu için",
+        "Oyun sırasında makinenin ekranı yanlışlıkla ona gösterildiği için"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Kasparov, 37. hamledeki fil hamlesini bilgisayar için fazla incelikli buldu ve bir büyükustanın makineye yardım etmiş olabileceğini ileri sürdü. IBM suçlamayı reddetti."
+    },
+    {
+      "soru": "Şubat 1996'daki Philadelphia maçı nasıl sonuçlandı?",
+      "secenekler": [
+        "Kasparov maçı 4-2 kazandı",
+        "Deep Blue maçı 4-2 kazandı",
+        "Maç 3-3 berabere bitti",
+        "Deep Blue maçı 3,5-2,5 kazandı"
+      ],
+      "dogru": 0,
+      "aciklama": "İlk oyunu Deep Blue kazandı ama Kasparov sonraki beş oyunun üçünü aldı, ikisi berabere bitti ve maçı 4-2 kazandı."
+    },
+    {
+      "soru": "1997'deki altıncı oyunda Deep Blue sekizinci hamlede ne yaptı?",
+      "secenekler": [
+        "Vezirini bir kale karşılığında rakibine verdi",
+        "Kasparov'a beraberlik teklif etti",
+        "Oyunu hamle sınırı nedeniyle durdurdu",
+        "Atını bir piyon karşılığında feda etti"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Deep Blue sekizinci hamlede atını bir piyon karşılığında feda etti; Kasparov 19. hamleden sonra oyunu bıraktı."
+    }
+  ],
+  "gagarin-vostok-1-1961": [
+    {
+      "soru": "Aralık 1960'ta ilk uçuşa kimin gideceği konusunda ne yapıldı?",
+      "secenekler": [
+        "Hükûmet ilk uçacak adayı kurayla belirledi",
+        "Korolev kararı tek başına verip hepsine duyurdu",
+        "Yirmi kozmonot oy verdi, çoğunluk Gagarin'i seçti",
+        "Gagarin ile Titov simülatörde yarıştırılıp seçildi"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Aralık 1960'ta yirmi kozmonotun hepsi oy verdi ve çoğunluk Gagarin'i seçti; yine de resmî atama 8 Nisan 1961'de yapıldı."
+    },
+    {
+      "soru": "Gagarin neden kapsülün içinde değil, fırlayıp ayrı bir paraşütle indi?",
+      "secenekler": [
+        "Kapsülde insanı güvenle indirecek fren sistemi yoktu",
+        "Kapsülün kapağı kalkıştan sonra sızdırmaya başlamıştı",
+        "Sovyetler kapsülü gizlice denize indirmeyi planlamıştı",
+        "Gagarin paraşütle inmeyi rekor için kendisi seçmişti"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Vostok kapsülünün yumuşak iniş sistemi yoktu; pilot yaklaşık 7 kilometrede fırlayıp kendi paraşütüyle, kapsül ise ayrı iniyordu."
+    },
+    {
+      "soru": "Gagarin'in fırlayıp indiği ayrıntısı neden uzun süre açıkça anlatılmadı?",
+      "secenekler": [
+        "Sovyet yasaları uçuş ayrıntılarının yayımlanmasını yasaklıyordu",
+        "Kurallar bütün uzay uçuşlarının bir günden kısa sürmesini istiyordu",
+        "Amerikan hükûmeti rekoru onaylamayı reddetmişti",
+        "FAI, rekor için pilotun aracın içinde inmesini şart koşuyordu"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre FAI, rekorun geçerli sayılması için pilotun aracının içinde inmesini istiyordu; belgeler fırlamayı anmadan hazırlandı."
+    }
+  ],
+  "ilk-web-sitesi-cern-1991": [
+    {
+      "soru": "Berners-Lee'nin 1989 önerisine göre CERN'de bilgi neden sürekli kayboluyordu?",
+      "secenekler": [
+        "Bilgisayarlar belgeleri sık sık silip yeniden kuruyordu",
+        "Laboratuvar yeterli sayıda bilim insanı barındıramıyordu",
+        "Personel devri yüksek, tipik kalış süresi iki yıldı",
+        "Amirler belgelerin paylaşılmasını yasaklamıştı"
+      ],
+      "dogru": 2,
+      "aciklama": "Belgeye göre nedenlerden biri personel devrinin yüksekliğiydi: tipik kalış süresi iki yıl olunca bilgi sürekli kayboluyordu."
+    },
+    {
+      "soru": "Mike Sendall, Berners-Lee'nin önerisine hangi notu düştü?",
+      "secenekler": [
+        "\"Belirsiz ama heyecan verici\"",
+        "\"Açık, uygulanabilir, onaylanmalı\"",
+        "\"Çok pahalı ve zamansız bir fikir\"",
+        "\"Fizikçiler için gereksiz bir fikir\""
+      ],
+      "dogru": 0,
+      "aciklama": "CERN arşivinin aktardığına göre Sendall'ın genel yorumu \"Vague, but exciting…\", yani \"belirsiz ama heyecan verici\" idi."
+    },
+    {
+      "soru": "30 Nisan 1993 tarihli belgeyle CERN ne yaptı?",
+      "secenekler": [
+        "Web'i yalnızca üye ülkelerin üniversitelerine açtı",
+        "Yazılımı satmak için bir şirkete lisansladı",
+        "Mosaic'i yasaklayıp kendi tarayıcısını öne çıkardı",
+        "Kodun haklarından vazgeçip kullanımı herkese açtı"
+      ],
+      "dogru": 3,
+      "aciklama": "Belgeye göre CERN, kodun tüm fikrî mülkiyet haklarından vazgeçti ve herkesin kullanmasına, değiştirmesine ve yeniden dağıtmasına izin verdi."
+    }
+  ],
+  "laika-sputnik-2-1957": [
+    {
+      "soru": "Sputnik 2'ye neden bir geri dönüş sistemi konmadı?",
+      "secenekler": [
+        "Roket, bir dönüş kapsülünü taşıyamayacak kadar küçük ve zayıftı",
+        "Uydu, devrim yıl dönümüne yetişsin diye birkaç haftada yapıldı",
+        "Köpeğin yörüngede sonsuza kadar kalması bilerek planlanmıştı",
+        "Bilim insanları dönüşün köpek için daha riskli olacağını düşünmüştü"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre uydu, Kruşçev'in istediği devrim yıl dönümüne yetişsin diye üç-dört haftada hazırlandı. NASA'ya göre sınırlı geliştirme süresi yüzünden Laika'yı geri getirecek bir plan yoktu."
+    },
+    {
+      "soru": "Dimitri Malashenkov 2002'de ne açıkladı?",
+      "secenekler": [
+        "Laika'nın yaklaşık bir hafta yaşayıp zehirli yemekle uyutulduğunu",
+        "Laika'nın oksijen tükendiği için altıncı günde öldüğünü",
+        "Laika'nın uydudan ayrılıp Dünya'ya geri indiğini",
+        "Laika'nın stres ve aşırı ısınmadan birkaç saatte öldüğünü"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Malashenkov, Houston'daki kongrede Laika'nın stres ve aşırı ısınma yüzünden uçuştan birkaç saat sonra öldüğünü açıkladı. Öbür anlatımlar yıllarca süren eski Sovyet açıklamalarıdır."
+    },
+    {
+      "soru": "Belka ve Strelka'nın 1960 uçuşunu Laika'nınkinden ayıran en önemli fark neydi?",
+      "secenekler": [
+        "Yörüngede 18 tur atıp sağ salim Dünya'ya döndüler",
+        "Yörüngeye çıkmadan, yalnızca kısa bir roket uçuşu yaptılar",
+        "Bir insan mürettebatla birlikte, aynı kapsülde uçtular",
+        "Uzayda kapsülün dışına çıkıp yürüyüş yaptılar"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Belka ve Strelka Korabl-Sputnik 2 ile 18 tur atıp sağ salim döndü. Laika'nın uçuşu ise baştan geri dönüşsüz tasarlanmıştı."
+    }
+  ],
+  "nokia-snake-1998": [
+    {
+      "soru": "Nokia, 6110 için neden Tetris yerine Snake'i seçti?",
+      "secenekler": [
+        "Tetris'in küçük ekrana sığmayacağı anlaşıldı",
+        "Hak sahipleri her telefondan pay istedi",
+        "Pazarlama ekibi renkli oyun istiyordu",
+        "Armanto Tetris'i hiç denememişti"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre Armanto Tetris'i yazıp denedi ama hak sahipleri her telefondan pay istiyordu; Snake ise basitti ve hak sorunu olmadan sıfırdan yazılabiliyordu."
+    },
+    {
+      "soru": "Snake II hangi telefonda ortaya çıktı?",
+      "secenekler": [
+        "Nokia 6110",
+        "Nokia 9210 Communicator",
+        "Nokia 3310",
+        "Nokia 7110"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Snake II Nokia 7110'la (1999) geldi; 2000'de Nokia 3310'a taşındı."
+    },
+    {
+      "soru": "MoMA'nın 29 Kasım 2012 duyurusunda Snake'in durumu neydi?",
+      "secenekler": [
+        "Edinilmek istenen oyunlar listesindeydi",
+        "O gün koleksiyona giren 14 oyundan biriydi",
+        "MoMA yalnızca Tetris'i ve Snake'i aldı",
+        "Müzenin listesinde hiç yer almadı"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre MoMA 14 oyunu koleksiyonuna aldı (Pac-Man ve Tetris dahil, Snake hariç); Snake ise müzenin gelecekte edinmeyi umduğu yaklaşık 40 oyunluk listedeydi."
+    }
+  ],
+  "opportunity-mars-2004": [
+    {
+      "soru": "Opportunity ile temas Haziran 2018'de neden koptu?",
+      "secenekler": [
+        "Aracın antenine çarpan bir meteor iletişimi tamamen kesti",
+        "Araç Mars'ta bir kum çukurunda devrildi ve yan yattı",
+        "Gezegeni saran dev bir toz fırtınası güneş ışığını kesti",
+        "Dünya'daki bir istasyonun arızası bağlantıyı koparmıştı"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre 30 Mayıs 2018'de saptanan dev toz fırtınası büyüdü, aracın enerji düzeyi düştü ve son sinyal 10 Haziran 2018'de alındı."
+    },
+    {
+      "soru": "'Pilim zayıf ve hava kararıyor' cümlesi için metin ne söylüyor?",
+      "secenekler": [
+        "Bir gazetecinin yorumuydu; araç sayısal veri göndermişti",
+        "Aracın gönderdiği son mesajın kelimesi kelimesine çevirisiydi",
+        "Mühendislerin araca önceden yüklediği bir ses kaydıydı",
+        "NASA'nın görevi bitirme duyurusundaki resmî cümleydi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre cümle KPCC muhabiri Jacob Margolis'in yorumuydu; araç kelime değil, sayısal veri göndermişti."
+    },
+    {
+      "soru": "Opportunity, planlanan görev süresinin yaklaşık kaç katı çalıştı?",
+      "secenekler": [
+        "Yaklaşık 6 katı",
+        "Yaklaşık 15 katı",
+        "Yaklaşık 30 katı",
+        "Yaklaşık 60 katı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre görev 90 sol için planlanmıştı; Opportunity yaklaşık 15 yıl çalıştı ve NASA bunu planlanan ömrünün yaklaşık 60 katı olarak anlatır."
+    }
+  ],
+  "pluton-kesfi-1930": [
+    {
+      "soru": "Göz kırpma karşılaştırıcısı Tombaugh'un Plüton'u bulmasına nasıl yardımcı oldu?",
+      "secenekler": [
+        "Plaklardaki tüm yıldızları sayıp en parlak olanı ayırdı",
+        "Farklı günlerin plaklarını sırayla gösterip kayan noktayı belli etti",
+        "Pozlama süresini kısaltıp plaklardaki görüntüleri daha net hâle getirdi",
+        "Gezegenin yörüngesini plaklardan otomatik olarak hesapladı"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre cihaz, aynı gökyüzü bölgesinin farklı günlerde çekilmiş iki plağını sırayla gösteriyordu. Yıldızlar yerinde kalırken hareket eden cisim sıçrıyor, böylece fark ediliyordu."
+    },
+    {
+      "soru": "Venetia Burney'nin önerdiği 'Plüton' adı Lowell Gözlemevi'ne nasıl ulaştı?",
+      "secenekler": [
+        "Venetia, gözlemevine kendi yazdığı bir mektup gönderdi",
+        "Bir Oxford gazetesi, öneriyi duyurup Flagstaff'a haber olarak iletti",
+        "Gözlemevi müdürü Slipher, öneriyi Oxford'a gelip aldı",
+        "Madan, gökbilimci Turner'a yazdı; Turner Lowell'e telgraf çekti"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Falconer Madan dostu Herbert Hall Turner'a bir not gönderdi, Turner de öneriyi Lowell Gözlemevi'ndeki gökbilimcilere telgrafla iletti."
+    },
+    {
+      "soru": "IAU 2006'da Plüton'u neden gezegen değil, cüce gezegen saydı?",
+      "secenekler": [
+        "Yörüngesinin çevresini temizlemiş olma ölçütünü sağlamıyordu",
+        "Kendi kütleçekimiyle yuvarlaklaşabilecek kadar kütleye sahip değildi",
+        "Güneş'in değil, başka bir cismin çevresinde dönüyordu",
+        "Başka bir gezegenin uydusu olduğu sonucuna varıldı"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Plüton, gezegen ölçütlerinden Güneş çevresinde dönmeyi ve yaklaşık yuvarlak olmayı sağlıyor, yörüngesinin çevresini temizlemiş olma ölçütünü sağlamıyordu."
+    }
+  ],
+  "sputnik-1-1957": [
+    {
+      "soru": "Korolyov 1957 başında neden çok daha küçük bir \"Basit Uydu\" önerdi?",
+      "secenekler": [
+        "R-7 roketi büyük bir uyduyu kaldıracak güçte değildi",
+        "Uluslararası Jeofizik Yıl programı resmen iptal edilmişti",
+        "Nesne D gecikiyordu ve ABD'nin önce atacağı kaygısı vardı",
+        "Bakanlar Kurulu küçük uydu için bütçe ayırmayı reddetmişti"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Nesne D gecikiyordu. Korolyov'un ABD'nin önce uydu atacağı kaygısı kaynaklarda geçer; bu yüzden küçük PS-1 önerildi ve 15 Şubat 1957'de onaylandı."
+    },
+    {
+      "soru": "Sputnik 1 ABD'de neden \"şok\" etkisi yarattı?",
+      "secenekler": [
+        "Roketlerin nükleer silah taşıyabileceğinden korkuldu",
+        "Uydu ABD'deki radyo yayınlarını günlerce kesintiye uğrattı",
+        "Sovyetler uyduyu ABD'den çaldıkları parçalarla yapmıştı",
+        "Uydunun ABD şehirlerinin üzerine düşeceği sanıldı"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre çoğu Amerikalı kendi ülkesinin teknolojide önde olduğunu varsayıyordu ve halkın bir bölümü, roketlerin nükleer silah taşıyabileceğinden korktu."
+    },
+    {
+      "soru": "Sputnik 1'in pillerinin ömrü hakkında metne göre hangisi doğrudur?",
+      "secenekler": [
+        "Mühendisler 22 gün beklemişti, sinyal 92 gün sürdü",
+        "Yaklaşık iki hafta beklendi, sinyal 22 gün sürdü",
+        "Mühendisler üç ay beklemişti, sinyal bir hafta sürdü",
+        "Beklenti ve gerçek aynıydı: tam 45 gün"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre mühendisler pillerin yaklaşık iki hafta dayanacağını tahmin etmişti; sinyal 22 gün sürdü. 92 gün, uydunun uzayda kaldığı toplam süredir."
+    }
+  ],
+  "tereskova-vostok-6-1963": [
+    {
+      "soru": "Sovyetler Birliği kadın adayları seçerken neden paraşüt deneyimine bakıyordu?",
+      "secenekler": [
+        "Vostok kapsülünde pilotun uzay yürüyüşü yapması gerekiyordu",
+        "Kapsül yere inemiyordu; pilot fırlayıp paraşütle iniyordu",
+        "Paraşütçüler ağırlıksızlığa karşı doğuştan dayanıklı sayılıyordu",
+        "Adayların hepsi daha önce hava kuvvetlerinde görev yapmıştı"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre Vostok kapsülü yere inemiyordu; pilot yaklaşık 7 kilometrede fırlayıp paraşütle iniyordu. Bu yüzden paraşüt deneyimi önemliydi, Tereşkova ise pilot değildi."
+    },
+    {
+      "soru": "Tereşkova'nın anlatımına göre kalkıştan birkaç saat sonra neyi fark etti?",
+      "secenekler": [
+        "Telsizin yalnızca yer istasyonunu duyduğunu, Vostok 5'i duymadığını",
+        "Kapsülün kapağından hava sızdığını ve basıncın düştüğünü",
+        "Yönelim programının yörüngeyi alçaltmak yerine yükselttiğini",
+        "Yedek paraşütünün kapsüle yanlış yerleştirildiğini"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Tereşkova, yönelim programının yörüngeyi alçaltmak yerine yükselttiğini fark etti; yer kontrolü ona yeni veri girmesini söyledi. Metin bu konuda kaynakların ayrıştığını da belirtir."
+    },
+    {
+      "soru": "Tereşkova'dan sonra uzaya çıkan ikinci kadın kimdir ve ne zaman uçtu?",
+      "secenekler": [
+        "Valentina Ponomaryova, 1969",
+        "Irina Solovyova, 1975",
+        "Zhanna Yorkina, 1979",
+        "Svetlana Savitskaya, 1982"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Svetlana Savitskaya 19 Ağustos 1982'de Soyuz T-7 ile uçtu; bu, Tereşkova'nın uçuşundan 19 yıl sonraydı."
+    }
+  ],
+  "tetris-1984": [
+    {
+      "soru": "Pajitnov, parçaları neden beş kareden dört kareye indirdi?",
+      "secenekler": [
+        "Pentomino kuralları dört kareyi zorunlu kılıyordu",
+        "Elorg parça boyutunu sınırlamıştı",
+        "Düşen parçalarla bulmaca fazla zorlaşmıştı",
+        "Ekrana beş karelik şekil sığmıyordu"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre yerçekimi eklenince, yani parçalar düşünce bulmaca fazla zorlaştı; bu yüzden 12 şekil yerine 7 şekil kaldı."
+    },
+    {
+      "soru": "Robert Stein oyunu ilk olarak hangi ülkede gördü?",
+      "secenekler": [
+        "Macaristan'da",
+        "Japonya'da",
+        "Amerika Birleşik Devletleri'nde",
+        "İngiltere'de"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Stein, 1986 dolaylarında oyunu Macaristan'da gördü; Macarlar onu Moskova'yla görüşmeye yönlendirdi."
+    },
+    {
+      "soru": "Henk Rogers'ın Şubat 1989'daki Moskova ziyaretinin sonucu ne oldu?",
+      "secenekler": [
+        "Stein bütün hakları Nintendo'ya devretti",
+        "Atari Games, Game Boy haklarını Nintendo'dan aldı",
+        "Pajitnov hakları Mirrorsoft'a sattı",
+        "Elorg, Nintendo'ya el konsolu haklarını verdi"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Elorg, Nintendo'ya önce el konsolu haklarını, ardından konsol haklarını verdi; Game Boy da 1989'da çıktı ve Tetris, Amerika'da konsolun kutusundan çıkan oyundu."
+    }
+  ],
+  "attention-is-all-you-need-2017": [
+    {
+      "soru": "Google'ın blog yazısına göre RNN'lerin Transformer'a kıyasla temel donanım sorunu neydi?",
+      "secenekler": [
+        "Cümleleri yalnızca tek bir dil çiftinde işleyebiliyorlardı",
+        "Sıralı çalıştıkları için paralel donanıma uyumsuzdular",
+        "Eğitim için hiçbir çeviri verisine ihtiyaç duymuyorlardı",
+        "Çıktılarını yalnızca ses dosyası olarak verebiliyorlardı"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre RNN'ler her adımda bir öncekinin bitmesini bekler. Bu sıralı yapı GPU ve TPU gibi paralel donanımı kullanmayı zorlaştırıyordu."
+    },
+    {
+      "soru": "Öz-dikkat (self-attention) bir cümlede kelimeleri nasıl işler?",
+      "secenekler": [
+        "Kelimeleri yalnızca baştan sona, tek tek okur",
+        "Cümleyi sabit uzunlukta tek bir diziye sıkıştırır",
+        "Yalnızca en uzun kelimelere ağırlık verir",
+        "Her kelimeyi diğerleriyle karşılaştırıp puanlar"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Transformer her kelimeyi cümledeki diğer kelimelerle karşılaştırır ve çıkan puanlarla her kelimenin yeni bir temsilini kurar."
+    },
+    {
+      "soru": "Makalenin başlığı için anlatılan hikâyeye göre \"Attention Is All You Need\" neye gönderme yapar?",
+      "secenekler": [
+        "Beatles'ın \"All You Need Is Love\" şarkısına",
+        "Google'ın ilk reklam kampanyasının sloganına",
+        "Bahdanau'nun 2014 tarihli makalesinin başlığına",
+        "NIPS konferansının o yılki resmî temasına"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Jones, ekibin LSTM'lerden vazgeçip dikkate yaslandığını hatırlattı ve başlık Beatles şarkısına gönderme oldu; Jones bunu Forbes'a da söylemiş."
+    }
+  ],
+  "voyager-altin-plak-1977": [
+    {
+      "soru": "Kapağa küçük bir uranyum-238 örneği neden eklenmişti?",
+      "secenekler": [
+        "Plağın yönünü uzayda sabit tutan bir denge ağırlığı olarak",
+        "Plağı ısıtıp ses kaydını koruyan bir enerji kaynağı olarak",
+        "Yarı ömrü sayesinde plağın yaşını hesaplatan bir zaman ölçer olarak",
+        "Plağın çevresindeki toz ve parçacık yoğunluğunu ölçen bir sensör olarak"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre uranyum-238'in yarı ömrü yaklaşık 4,5 milyar yıldır; bozunma ürünlerini ölçen biri plağın ne kadar önce yola çıktığını hesaplayabilir ve bunu pulsar haritasındaki tarihle karşılaştırabilir."
+    },
+    {
+      "soru": "Beatles'ın 'Here Comes the Sun' şarkısının plakta yer almamasıyla ilgili anlatılar hakkında metin ne diyor?",
+      "secenekler": [
+        "Anlatılar çelişiyor: biri lisans engelini, öteki ciddiye alınmamayı öne sürüyor",
+        "Tüm kaynaklar, şarkının Beatles'ın kendi isteğiyle çıkarıldığı konusunda birleşiyor",
+        "Şarkı kaydedildi ama roket ağırlık sınırı yüzünden plaktan çıkarıldı",
+        "Komite şarkıyı seçti ve plağın ikinci yüzüne yerleştirdi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Druyan, EMI'nin para istediğini ve lisans yüzünden şarkının giremediğini anlatıyor; Ferris ise şarkının hiç ciddi biçimde düşünülmediğini söylemiş. Metin bu iki anlatıyı bağdaştıramadığını belirtiyor."
+    },
+    {
+      "soru": "Voyager 1 yıldızlararası uzaya hangi yıl geçti?",
+      "secenekler": [
+        "1989",
+        "2005",
+        "2018",
+        "2012"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Voyager 1, 25 Ağustos 2012'de yıldızlararası uzaya geçti; Voyager 2 aynı sınırı 5 Kasım 2018'de aştı."
+    }
   ]
 }

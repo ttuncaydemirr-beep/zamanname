@@ -217,5 +217,771 @@
         "aciklama": "According to the text, the 2012 images were composites stitched together from Suomi NPP data, while the 1972 frame was a single exposure from a hand-held camera."
       }
     ]
+  },
+  "gagarin-vostok-1-1961": {
+    "baslik": "Poyekhali! Gagarin's First Spaceflight",
+    "altBaslik": "A small sphere lifting off from Baikonur, a single orbit of the Earth, and a man who came down on a separate parachute: the first human spaceflight and the detail that went untold for so long.",
+    "ozet": "On 12 April 1961 Yuri Gagarin became the first human to circle the Earth in Vostok 1; the flight lasted 108 minutes in the official record. Gagarin did not land inside the capsule but ejected and came down under his own parachute, a detail that went untold for a long time because of record-keeping rules.",
+    "yer": "Baikonur and the Saratov region, Soviet Union",
+    "yilEtiketi": "12 April 1961",
+    "bolumler": [
+      {
+        "baslik": "Half Past Five in the Morning",
+        "metin": "12 April 1961, Baikonur, a secret launch site in the middle of the Kazakh steppe. At 5.30 Moscow time two men are woken: Yuri Gagarin and Gherman Titov. One will fly today, the other is his backup; both rise early. Half an hour before liftoff Gagarin's pulse is about 64 beats a minute. Redoing the hatch seal takes almost an hour.\n\nGagarin is 27. He was born on 9 March 1934 in the village of Klushino, about 200 kilometres west of Moscow, into the family of a collective-farm carpenter. Within a few hours he will be the first human to circle the Earth. In this story we tell of that flight and of a detail that went untold for years, and where sources differ we say so."
+      },
+      {
+        "baslik": "One of Twenty",
+        "metin": "In late 1959 the Soviet air force began looking for pilots to send into space. The files of pilots who met the age, weight and height criteria were reviewed; Smithsonian writes that the twenty were chosen from an initial pool of about 3,500 military pilots. According to NASA, 154 candidates were tested at the military aviation hospital in Moscow, 29 passed every test, and the first group was made up of 20 men. The selection was secret: the names of the cosmonauts who never flew were learned only in the 1980s, in the era of glasnost.\n\nOn 30 May 1960 managers set aside six of the twenty for intensive preparation for a Vostok flight; they are known as the \"Vanguard Six\". In December 1960 all twenty cosmonauts voted on who should fly first, and a majority chose Gagarin; sources differ on the count (between twelve and seventeen). On 18 January 1961 the examining board ranked three candidates: Gagarin first, Titov second, Grigori Nelyubov third. Titov was the main backup and Nelyubov the second backup. Smithsonian writes that the decision was held back almost until the last moment; the assignments were made official on 8 April, four days before the flight."
+      },
+      {
+        "baslik": "\"Poyekhali!\"",
+        "metin": "Liftoff came at 9.07 Moscow time (06.07 UTC) from Pad No. 1 at Baikonur. Chief Designer Sergey Korolev said over the radio, \"Lift off! We wish you a good flight!\" Gagarin's reply was \"Poyekhali!\", roughly \"Let's go!\" This exchange is recorded in ESA's flight chronology.\n\nThe rocket carried Vostok 1 into orbit in about eleven minutes (676 seconds). The flight was largely automatic; Gagarin had a code system that would let him take manual control in an emergency, but he did not need it. The orbit came out higher than planned: Britannica gives the highest point as about 301 kilometres, other sources 327 kilometres. Over the radio Gagarin reported, \"I feel fine\" and \"Everything is working very well.\" According to Britannica, the single circuit of the Earth took 1 hour 29 minutes."
+      },
+      {
+        "baslik": "The Return: Two Separate Landings",
+        "metin": "The riskiest part of the flight was the return. The retrorockets fired for about 42 seconds at 07.25 UTC, over West Africa near Angola. But the equipment module did not separate from the capsule at once; the two stayed joined by wires and the craft began to spin. According to ESA the separation came at about 07.35 UTC, over Egypt. Gagarin reported \"Everything is OK\" during this and withstood a deceleration of about 8g without losing consciousness.\n\nThe Vostok capsule had no soft-landing system that could bring a person down safely; according to Smithsonian, Soviet engineers had not yet perfected such a braking system. So the pilot was ejected through the hatch at about 7 kilometres and came down on his own parachute, while the capsule came down separately. According to ESA's chronology, Gagarin ejected from the capsule at 07.55 UTC. Gagarin's own parachute opened right after ejection; the main parachute of the empty capsule opened at about 2.5 kilometres. ESA writes that Gagarin landed at 08.05 UTC in the Saratov region, about 26 kilometres southwest of the city of Engels. But the landing time differs by about 10 minutes depending on the source: Britannica puts the landing at 10.55 Moscow time (07.55 UTC), and the official 108 minutes are counted from liftoff to landing; ESA's 08.05 does not fit that count.\n\nTwo people saw him first: a woman and a young girl. ESA says \"a farmer and her daughter\"; reports based on the girl's recollections years later make the woman her grandmother and the girl, about five years old, \"Rita\". The names are spelled differently depending on the source. In his own report Gagarin wrote that they backed away in fear when they saw his suit and trailing parachute. According to ESA he told them: \"Don't be afraid, I am a Soviet like you; I have come down from space and I must find a telephone to call Moscow!\" According to the girl's later account, when he said \"I came by ship\" the grandmother replied \"there is no sea here\", and he answered \"I came from the sky.\" This last detail is a memory told years later, not a documented report."
+      },
+      {
+        "baslik": "The Shadow of a Rule",
+        "metin": "Here a rule came into play. The International Aeronautical Federation (FAI), which certifies aviation and space records, had carried over a rule for aircraft pilots into space: for a record to be valid, the pilot had to land inside the craft. According to Smithsonian, Soviet engineers had not discussed this shortcoming with the Soviet FAI delegates and prepared the documents without mentioning the ejection. This created the impression that Gagarin had landed with the capsule; according to BBC Sky at Night magazine, the official account for years was that Gagarin had landed inside the capsule.\n\nBoth sides of the space race measured success in records and prestige; the American Alan Shepard, three weeks later, on 5 May 1961, made a short flight that did not reach orbit. In August 1961 Titov made the first day-long flight in Vostok 2 and disclosed that he too had ejected during his landing. The FAI held a special meeting; the delegates redefined the achievement as \"the launch, orbiting and safe return of the human\", and the records of Gagarin and Titov stood. Sources differ here: Smithsonian writes that the detail came out with Titov's statement in 1961, while some sources give 1971 as the year the Soviet Union officially acknowledged that Gagarin had ejected."
+      },
+      {
+        "baslik": "World Tour and the Last Flight",
+        "metin": "Within days Gagarin became one of the best-known people in the world; he received the title Hero of the Soviet Union and the Order of Lenin, and from 1962 he served as a deputy in the Supreme Soviet. Invitations came from many countries. He visited Britain on 11-15 July 1961; the government was reluctant to extend an official invitation, and the visit took place on an invitation from trade unions and in connection with a Soviet trade exhibition. In Manchester, for the crowds waiting in the rain, he is said to have had the roof of his car lowered, saying \"It is the least I can do to get wet too.\"\n\nHe never flew in space again. On 27 March 1968 he took off with instructor Vladimir Seryogin in a MiG-15UTI on a routine training flight; the aircraft crashed near the town of Kirzhach and both men died. Gagarin was 34, and his ashes were placed in the Kremlin wall. The official investigation said the aircraft went out of control while avoiding an object such as a bird or a weather balloon; many aviators found this insufficient. In 2013 Alexei Leonov, citing a report that had been made public, said that the wake of a Su-15 passing close by had sent the MiG into a dive. The exact cause is still debated. The flight of 12 April 1961, for its part, showed that a human could go into space and return, and it accelerated the space race."
+      }
+    ],
+    "alinti": {
+      "metin": "Poyekhali! (Let's go!)",
+      "kaynak": "Yuri Gagarin, at liftoff, 12 April 1961 (ESA, Vostok 1 flight chronology; \"Off we go!\" in ESA's English)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "09 March 1934",
+        "olay": "Yuri Gagarin is born in the village of Klushino, west of Moscow."
+      },
+      {
+        "tarih": "18 January 1961",
+        "olay": "The examining board sets the ranking: Gagarin, Titov, Nelyubov."
+      },
+      {
+        "tarih": "08 April 1961",
+        "olay": "The mission assignments are made official; Gagarin is the prime pilot, Titov and Nelyubov the backups."
+      },
+      {
+        "tarih": "12 April 1961",
+        "olay": "Vostok 1 lifts off from Baikonur at 9.07 Moscow time; Gagarin ejects and lands by parachute in the Saratov region."
+      },
+      {
+        "tarih": "11-15 July 1961",
+        "olay": "Gagarin visits Britain; on 12 July he is in Manchester."
+      },
+      {
+        "tarih": "06 August 1961",
+        "olay": "Titov launches the first day-long flight in Vostok 2."
+      },
+      {
+        "tarih": "27 March 1968",
+        "olay": "Gagarin dies when his MiG-15UTI training aircraft crashes."
+      }
+    ],
+    "biliyorMuydun": [
+      "For years the flight time was given as 108 minutes; Anatoly Zak's RussianSpaceWeb page argues it was 106 minutes. The figure depends on the moment up to which the flight is counted.",
+      "The FAI created a Gagarin Medal, awarded every year in his memory.",
+      "It is said that in the weigh-in the night before liftoff the total weight came out 13 kilograms over the limit, and that some equipment was removed during the night."
+    ],
+    "kaynaklar": [
+      "ESA: Yuri Gagarin and The flight of Vostok 1 (50 Years of Humans in Space)",
+      "NASA: 60 Years Ago, Soviets Select Their First Cosmonauts",
+      "Smithsonian National Air and Space Museum: Why Yuri Gagarin Remains the First Man in Space; Smithsonian Magazine: How Yuri Gagarin Was Picked to Be First in Space",
+      "Britannica: Yuri Gagarin; BBC Sky at Night Magazine: Yuri Gagarin, the first human in space; Anatoly Zak, RussianSpaceWeb: Vostok-1"
+    ],
+    "test": [
+      {
+        "soru": "In December 1960, what was done to decide who would make the first flight?",
+        "secenekler": [
+          "The government drew lots to choose the candidate",
+          "Korolev decided alone and announced it to everyone",
+          "Twenty cosmonauts voted, and a majority chose Gagarin",
+          "Gagarin and Titov were put through a simulator race"
+        ],
+        "aciklama": "According to the text, in December 1960 all twenty cosmonauts voted and a majority chose Gagarin; even so, the official assignment was made on 8 April 1961."
+      },
+      {
+        "soru": "Why did Gagarin come down on a separate parachute rather than inside the capsule?",
+        "secenekler": [
+          "The capsule had no braking system to land a person safely",
+          "The capsule's hatch had begun to leak after liftoff",
+          "The Soviets had secretly planned to splash down at sea",
+          "Gagarin had chosen the parachute himself for the record"
+        ],
+        "aciklama": "According to the text, the Vostok capsule had no soft-landing system; the pilot ejected at about 7 kilometres and came down on his own parachute, and the capsule came down separately."
+      },
+      {
+        "soru": "Why was the fact that Gagarin ejected and landed not openly told for a long time?",
+        "secenekler": [
+          "Soviet law forbade publishing details of the flight",
+          "The rules wanted every spaceflight to last under a day",
+          "The American government had refused to certify the record",
+          "The FAI required the pilot to land inside the craft for a record"
+        ],
+        "aciklama": "According to the text, the FAI required the pilot to land inside the craft for the record to be valid; the documents were prepared without mentioning the ejection."
+      }
+    ]
+  },
+  "laika-sputnik-2-1957": {
+    "baslik": "Laika: From the Street to Orbit, a Flight with No Return",
+    "altBaslik": "A dog picked from the streets of Moscow, a satellite built in a few weeks, and a truth that came out more than forty years later.",
+    "ozet": "Laika, launched into orbit aboard Sputnik 2 on 3 November 1957, was the first animal to orbit the Earth. The flight was designed with no return; that she died a few hours into the flight was disclosed only in 2002.",
+    "yer": "Soviet launch site (in present-day Kazakhstan) and Earth orbit",
+    "yilEtiketi": "3 November 1957",
+    "bolumler": [
+      {
+        "baslik": "Three Dogs from the Street",
+        "metin": "Autumn 1957, Moscow. Some of the stray dogs roaming the city's streets are caught and taken to a research institute. It was not a random choice: Soviet scientists thought street dogs would be hardier against cold and hunger. They preferred females; it is reported that a special suit and waste-collection system were easier to make for them. The dogs also had to be small (about 6-7 kg) and light-coloured, since a pale coat would show up better on the camera inside the cabin.\n\nThe training was demanding. The dogs were kept in ever smaller cages, sometimes for up to twenty days, spun in a centrifuge and accustomed to a noise simulator and to food in gel form. Three dogs stood out. Laika became the flight dog; she is reported to have been chosen about ten days before the launch. Albina was her backup and had already flown twice on high-altitude rockets. Mushka stayed on the ground as a \"control\" dog, testing the instruments and the life-support system; some sources spell her name \"Mukha\". Laika's age and weight vary by source (two to three years old, around 5-6 kg). Her name comes from the Russian verb for \"to bark\", and the team also called her Kudryavka (\"Little Curly\"). A scientist who took part in her training described her as \"quiet and charming\"."
+      },
+      {
+        "baslik": "A Satellite Built in a Few Weeks",
+        "metin": "Soviet leader Nikita Khrushchev wanted a second satellite ready for the 40th anniversary of the October Revolution, that is, 7 November 1957. NASA notes that Sputnik 2 was launched less than a month after the first satellite. Sources put the preparation time at three to four weeks. The engineer Boris Chertok later recalled that the satellite was put together in haste, without a preliminary design.\n\nThat speed had a cost: the satellite had no recovery system. NASA states that, because development time was so limited, there was no plan to bring Laika back. The flight was one-way from the start. According to the reported plan, the dog would live for a few days and then be put to sleep, without suffering, with a poisoned meal; the details of this plan are disputed in the sources. Later recollections include one team member taking Laika home to play with his children, and another saying he apologised to her before the hatches were closed."
+      },
+      {
+        "baslik": "3 November 1957",
+        "metin": "Sputnik 2 lifted off on 3 November 1957 from the launch site in what is now Kazakhstan. Sources differ on when Laika was placed in her container (a few days or only a few hours before launch). The satellite weighed about 508 kg; NASA notes that it was much heavier than the first Sputnik. According to Britannica, Laika's pulse tripled at liftoff. During the first hours of the flight, her heartbeat, cabin pressure and oxygen level appeared normal.\n\nThen the problems began. The satellite stayed attached to the rocket's core stage (according to some sources this was a failure, according to others it was designed that way from the start); part of the thermal insulation was lost and the cabin heated up. The engine also shut down later than planned, which put the satellite into a higher orbit; this made tracking from the ground harder and left scientists with only fragmentary data. It is also said that the long stretches of the orbit spent in sunlight may have overwhelmed the cabin's cooling system; this is an assessment, not an established finding."
+      },
+      {
+        "baslik": "Days or Hours?",
+        "metin": "For years the Soviets told the story of Laika's fate in changing versions. The first reports suggested the dog was alive: Western newspapers, relying on Soviet announcements, wrote that she was still alive on 7 November, while Soviet bulletins stopped mentioning the dog on 8 November. Later accounts were inconsistent: euthanasia with poisoned food, asphyxiation when the batteries failed, oxygen running out after about a week. It has been written that for forty years the Kremlin let the world believe that Laika lived until the anniversary of the Revolution and then \"died peacefully\".\n\nThe truth emerged in October 2002 at the World Space Congress in Houston. Dimitri Malashenkov of Russia's Institute of Biomedical Problems said that Laika had died a few hours after launch from stress and overheating. Sources give the time as five to seven hours, or at most seven hours; one account places her death in the fourth orbit. NASA likewise says she may have survived only a few hours after reaching orbit.\n\nThe details are still not entirely clear. A document published in 2011, dated 10 November 1957 and signed by officials including Sergey Korolev, states that during the first three orbits (about four and a half hours) breathing and heartbeat were normal and the cabin temperature rose to 43 degrees Celsius, and that on the second day these data could not be obtained. In short, the sources agree on \"a few hours\", while the exact time and the details remain disputed. What does not change is this: Laika died during the flight, and there was never any plan for her return."
+      },
+      {
+        "baslik": "The World Reacts",
+        "metin": "Reactions rose as soon as the news broke. In London the Daily Mirror ran the headline \"The dog will die, we can't save it\"; according to TIME magazine, more than fifty angry calls jammed the BBC switchboard, and the lines of the Royal Society for the Prevention of Cruelty to Animals (RSPCA) were swamped too. The National Canine Defence League called on dog owners to observe a minute of silence. Yuri Modin of the Soviet embassy defended the mission, saying it served humanity and was not cruel. According to TIME, the Germans gave Laika the name \"Himmelshündin\" (\"the she-hound of heaven\"), while the Stuttgarter Zeitung wrote that the flight had united the world for a few days in compassion for this small creature circling helplessly over their heads. The American press nicknamed her \"Muttnik\".\n\nAccording to Britannica, the flight set off a worldwide debate about animal experimentation. That debate continues today."
+      },
+      {
+        "baslik": "Belka, Strelka and a Monument",
+        "metin": "After Laika, the Soviets did not put another animal into orbit for nearly three years. Two dogs, Belka and Strelka, launched on 19 August 1960 aboard Korabl-Sputnik 2, made 18 orbits and returned safely to Earth the next day, on 20 August, along with a rabbit, mice and other living things. This return was an important step on the road to human spaceflight: Yuri Gagarin went into orbit in April 1961. Sputnik 2 itself entered the atmosphere and burned up on 14 April 1958.\n\nOleg Gazenko, one of the scientists who prepared the flight, expressed his regret in 1998 (see the quotation). On 11 April 2008 a monument was unveiled in Moscow near the military research facility that had prepared Laika's flight: a dog standing on top of a rocket. Laika's story is also a reminder of the cost of the first steps of the space age."
+      }
+    ],
+    "alinti": {
+      "metin": "The more time passes, the more I'm sorry about it. We shouldn't have done it. We did not learn enough from this mission to justify the death of the dog.",
+      "kaynak": "Oleg Gazenko, 1998 (said to have been spoken at a press conference in Moscow; the three sentences come from the same speech, with other remarks omitted in between; translated from English-language sources)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "3 November 1957",
+        "olay": "Sputnik 2 lifts off with Laika from the launch site in Kazakhstan."
+      },
+      {
+        "tarih": "7 November 1957",
+        "olay": "Western newspapers, relying on Soviet announcements, report Laika still alive; the next day Soviet bulletins stop mentioning the dog."
+      },
+      {
+        "tarih": "10 November 1957",
+        "olay": "According to NASA, the satellite's batteries run out and the flow of scientific data stops."
+      },
+      {
+        "tarih": "14 April 1958",
+        "olay": "Sputnik 2 enters the atmosphere and burns up."
+      },
+      {
+        "tarih": "19-20 August 1960",
+        "olay": "Belka and Strelka go into orbit and return safely the next day."
+      },
+      {
+        "tarih": "October 2002",
+        "olay": "Dimitri Malashenkov tells a congress in Houston that Laika died within a few hours."
+      },
+      {
+        "tarih": "11 April 2008",
+        "olay": "A monument to Laika is unveiled in Moscow."
+      }
+    ],
+    "biliyorMuydun": [
+      "Laika's name comes from the Russian verb for \"to bark\"; the team also called her \"Kudryavka\" (Little Curly).",
+      "After its launch on 3 November 1957, Sputnik 2 stayed in orbit until 14 April 1958, about 162 days.",
+      "The American press nicknamed Laika \"Muttnik\", a blend of \"mutt\" and \"Sputnik\"."
+    ],
+    "kaynaklar": [
+      "NASA History: 60 Years Ago: The First Animal in Orbit (nasa.gov)",
+      "Britannica: Laika",
+      "Smithsonian Air & Space Magazine: Laika Declassified",
+      "Radio Free Europe/Radio Liberty: Laika ve Sputnik 2 üzerine yazılar (rferl.org)"
+    ],
+    "test": [
+      {
+        "soru": "Why was no return system fitted to Sputnik 2?",
+        "secenekler": [
+          "The rocket was too small and weak to carry a return capsule",
+          "The satellite was built in a few weeks to meet the anniversary of the Revolution",
+          "It had been deliberately planned for the dog to stay in orbit forever",
+          "The scientists believed that returning would be riskier for the dog"
+        ],
+        "aciklama": "According to the text, the satellite was prepared in three to four weeks so as to be ready for the anniversary of the Revolution that Khrushchev wanted. NASA says that because development time was so limited, there was no plan to bring Laika back."
+      },
+      {
+        "soru": "What did Dimitri Malashenkov reveal in 2002?",
+        "secenekler": [
+          "That Laika lived for about a week and was put to sleep with poisoned food",
+          "That Laika died on the sixth day because the oxygen ran out",
+          "That Laika separated from the satellite and landed back on Earth",
+          "That Laika died within a few hours from stress and overheating"
+        ],
+        "aciklama": "According to the text, Malashenkov told the congress in Houston that Laika died a few hours after launch from stress and overheating. The other accounts are older Soviet explanations that stood for years."
+      },
+      {
+        "soru": "What was the most important difference between the 1960 flight of Belka and Strelka and Laika's flight?",
+        "secenekler": [
+          "They made 18 orbits and returned safely to Earth",
+          "They made only a short rocket flight without reaching orbit",
+          "They flew in the same capsule together with a human crew",
+          "They left the capsule and took a walk in space"
+        ],
+        "aciklama": "According to the text, Belka and Strelka made 18 orbits aboard Korabl-Sputnik 2 and returned safely. Laika's flight, by contrast, was designed with no return from the start."
+      }
+    ]
+  },
+  "opportunity-mars-2004": {
+    "baslik": "Opportunity: A 90-Day Mission, a 15-Year Journey",
+    "altBaslik": "The story of a Mars rover that began with a hole-in-one, fell silent in a dust storm and drove about 45 kilometres.",
+    "ozet": "Opportunity landed on airbags at Meridiani Planum on Mars on 25 January 2004 (Greenwich time). Designed for a 90-day mission, the rover worked for about 15 years; it fell silent in the dust storm of June 2018, and NASA declared the mission complete on 13 February 2019.",
+    "yer": "Meridiani Planum (Eagle Crater), Mars",
+    "yilEtiketi": "25 January 2004",
+    "bolumler": [
+      {
+        "baslik": "A 300-Million-Mile Hole",
+        "metin": "Evening of 24 January 2004, California. At JPL (NASA's Jet Propulsion Laboratory), engineers are waiting for a signal. Opportunity had been launched on 7 July 2003 and had reached Mars at the end of a journey of roughly 300 million miles, about seven months long. Its landing system consisted of a parachute and airbags: the vehicle slowed on its parachute in the thin atmosphere and came to rest bouncing on inflated cushions. By Greenwich time this was 25 January 2004, and the event is usually remembered by that date.\n\nOpportunity's twin, Spirit, had landed in Gusev Crater about three weeks earlier; the two vehicles had been sent to opposite sides of Mars. Both were solar-powered, six-wheeled rovers about the size of a golf cart, designed to last 90 sols, or roughly three Earth months (a sol is a Martian day). Meridiani Planum was chosen for Opportunity because of a mineral, hematite: it generally forms in the presence of water, and the region had a large deposit of it. The rover came to rest inside a small impact crater on the plain. Steve Squyres, the scientist leading the team, estimated that the crater was about 20 metres across and probably 2 metres deep; it was later named Eagle. A light-coloured, fractured layer of rock showed in its side wall. Squyres described the stroke of luck with a golf term, \"hole-in-one\"."
+      },
+      {
+        "baslik": "Blueberries and the Traces of Water",
+        "metin": "Examining the rock outcrop in Eagle Crater, Opportunity found tiny spherules: grains of hematite the size of a BB (an air-gun pellet), embedded in the soil and the rocks. The science team nicknamed them \"blueberries\". According to NASA, these spherules formed later, from rising acidic groundwater. During the three-month prime mission, the team found evidence of environments where the ground had once been soaked with liquid water and where water had flowed on the surface.\n\nThe start was not easy: when the rover first tried to leave Eagle Crater, its wheels slipped on the crater's loose slopes. Even so, according to NASA, Opportunity became the first rover to identify and examine sedimentary rocks on another planet; these rocks had formed in ancient, ephemeral lake basins (playas). In later years gypsum veins and clay minerals formed in water of neutral pH were found at Endeavour Crater as well. In Squyres's words, Opportunity delivered \"from the get-go\" in the search for evidence of water."
+      },
+      {
+        "baslik": "Sixty Times the Plan",
+        "metin": "The planned duration was 90 sols; Opportunity worked for about 15 years. NASA describes this as about 60 times its planned life. The road was not smooth. On 26 April 2005 it was stuck for weeks in a sand drift called \"Purgatory Dune\". Because its right-front wheel drew extra current, engineers sometimes drove the rover backwards. It survived the dust storm of 2007 by cutting back its activity and conserving battery power. After 2011 it examined the rim of Endeavour Crater.\n\nAccording to NASA, in 2014 Opportunity broke the record for the longest drive on another world. On 24 March 2015, on sol 3,968, it passed 26.219 miles (42.195 km) of total driving, the distance of a marathon. Project manager John Callas described it as the first time a human enterprise had exceeded the marathon distance on the surface of another world. NASA gives the total driven when the mission ended as 28.06 miles, or 45.16 kilometres, more than twice the distance covered by its twin Spirit."
+      },
+      {
+        "baslik": "June 2018: Storm and Silence",
+        "metin": "On 30 May 2018, NASA's Mars Reconnaissance Orbiter detected a new dust storm. It grew; by 12 June it covered about 35 million square kilometres, roughly a quarter of the planet. At that time Opportunity was halfway down Perseverance Valley, on the western rim of Endeavour Crater. By 6 June its power level had dropped markedly and the rover had gone into minimal operations. NASA gives the estimated dust opacity (tau) for the morning of 10 June as 10.8; in the 2007 storm the value was above 5.5. The rover's last signal was received on 10 June 2018.\n\nThen the wait began. On 11 September, when tau fell below 1.5 in two consecutive measurements, commands began to be sent several times a day instead of three times a week. The plan was to assume, if there was no reply after 45 days, that the rover had suffered a fault it could not recover from; even so, listening continued, because the wind might clean the panels. Over the eight months of effort, more than a thousand commands were sent to the rover. The last commands went out late on 12 February 2019; there was no reply. On 13 February 2019 NASA announced that the Opportunity mission was complete."
+      },
+      {
+        "baslik": "A Sentence, a Song",
+        "metin": "Opportunity's silence spread most of all through one sentence: \"My battery is low and it's getting dark.\" The sentence circulated as if it were the rover's last message. According to Snopes's account, however, it was a comment written by KPCC reporter Jacob Margolis in a Twitter thread. Margolis had said that the rover's last transmission could \"basically\" be translated that way, and a few days later wrote that it was an interpretation of what two scientists from the rover team had told him. The rover had sent numerical data, not words. The last transmission, on 10 June 2018, was a bare-bones data packet reporting that the dust storm was turning day into night around Endeavour Crater. In the words of Deputy Project Scientist Abigail Fraeman, it \"basically said we had no power left\"; John Callas said it also reported that the sky was so dark that no sunlight got through. The image NASA published under the title \"last message\" is a dark, noisy, incomplete frame taken by a camera pointed at the Sun.\n\nAccording to the Planetary Society, on 12 February 2019, around eight in the evening Pacific time, as the final commands were being sent, Billie Holiday's \"I'll Be Seeing You\" played in the control room at JPL. Those present heard only the hiss of static in reply."
+      },
+      {
+        "baslik": "Legacy: A Rover in Pursuit of Water",
+        "metin": "Spirit communicated for the last time on 22 March 2010; NASA ended its attempts to contact it in May 2011. Opportunity lasted about 15 years. NASA's announcement ending the mission called it \"one of the most successful and enduring feats of interplanetary exploration\". Squyres said that the twin rovers found \"compelling evidence\" for liquid water both below the surface and at the surface of Mars.\n\nAccording to NASA, these rovers helped the Mars programme grow; the Curiosity and Mars 2020 missions build on their lessons. The story also has an honest footnote: the sentence that circulated as Opportunity's last words was a poetic interpretation; what actually happened was a dust storm, falling power and a numerical data transmission. Alongside that, the journey's scale and its meaning were real: a 90-day plan, a 45-kilometre track and a new question about a planet's past."
+      }
+    ],
+    "alinti": {
+      "metin": "We have scored a 300-million-mile, interplanetary hole-in-one and we are actually inside a small impact crater!",
+      "kaynak": "Steve Squyres, 25 January 2004 (as reported by Spaceflight Now)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "4 January 2004",
+        "olay": "Its twin Spirit lands in Gusev Crater (Greenwich time; 3 January Pacific time)."
+      },
+      {
+        "tarih": "25 January 2004",
+        "olay": "Opportunity lands on airbags inside a small crater at Meridiani Planum (Greenwich time; 24 January Pacific time)."
+      },
+      {
+        "tarih": "26 April 2005",
+        "olay": "It gets stuck in Purgatory Dune; getting free takes weeks."
+      },
+      {
+        "tarih": "24 March 2015",
+        "olay": "Its total driving passes 26.219 miles (42.195 km), the distance of a marathon."
+      },
+      {
+        "tarih": "10 June 2018",
+        "olay": "The rover's last signal is received during the giant dust storm."
+      },
+      {
+        "tarih": "12 February 2019",
+        "olay": "JPL sends Opportunity its last commands; there is no reply."
+      },
+      {
+        "tarih": "13 February 2019",
+        "olay": "NASA announces that the Opportunity mission is complete."
+      }
+    ],
+    "biliyorMuydun": [
+      "In January 2005 Opportunity found an iron-nickel meteorite, known as \"Heat Shield Rock\".",
+      "According to NASA, on 10 March 2016 Opportunity set the record for the steepest slope driven by a Mars rover, at 32 degrees.",
+      "Spirit and Opportunity together sent back more than 342,000 raw images and 31 colour panoramas of 360 degrees."
+    ],
+    "kaynaklar": [
+      "NASA JPL: NASA's Opportunity Rover Mission on Mars Comes to End (13 Şubat 2019)",
+      "NASA Mars Exploration / NASA Science: Opportunity (Mars Exploration Rover B) görev sayfası ve 'Six Things to Know About NASA's Opportunity Mars Rover'",
+      "Smithsonian National Air and Space Museum: Spirit and Opportunity: 10 Years Roving Across Mars",
+      "Britannica: Opportunity (Mars rover)"
+    ],
+    "test": [
+      {
+        "soru": "Why did contact with Opportunity break off in June 2018?",
+        "secenekler": [
+          "A meteor hitting the rover's antenna cut communications completely",
+          "The rover tipped over into a sand pit on Mars and lay on its side",
+          "A giant dust storm engulfing the planet blocked the sunlight",
+          "A fault at a station on Earth had severed the link"
+        ],
+        "aciklama": "According to the text, the giant dust storm detected on 30 May 2018 grew, the rover's power level fell, and its last signal was received on 10 June 2018."
+      },
+      {
+        "soru": "What does the text say about the sentence \"My battery is low and it's getting dark\"?",
+        "secenekler": [
+          "It was a journalist's comment; the rover had sent numerical data",
+          "It was a word-for-word translation of the last message the rover sent",
+          "It was a voice recording that engineers had loaded onto the rover beforehand",
+          "It was the official sentence in NASA's announcement ending the mission"
+        ],
+        "aciklama": "According to the text, the sentence was a comment by KPCC reporter Jacob Margolis; the rover had sent numerical data, not words."
+      },
+      {
+        "soru": "About how many times its planned mission length did Opportunity work?",
+        "secenekler": [
+          "About 6 times",
+          "About 15 times",
+          "About 30 times",
+          "About 60 times"
+        ],
+        "aciklama": "According to the text, the mission had been planned for 90 sols; Opportunity worked for about 15 years, and NASA describes this as about 60 times its planned life."
+      }
+    ]
+  },
+  "pluton-kesfi-1930": {
+    "baslik": "Blinking Plates and a Schoolgirl's Name: The Discovery of Pluto",
+    "altBaslik": "On 18 February 1930 a farm boy found the ninth planet at Flagstaff; a few weeks later its name was born at an Oxford breakfast table, from an 11-year-old girl.",
+    "ozet": "At Lowell Observatory, Clyde Tombaugh used a blink comparator to find the 'Planet X' that Percival Lowell had searched for; the discovery was announced on 13 March 1930. The name was suggested by 11-year-old Venetia Burney of Oxford. Pluto was classed as a dwarf planet in 2006 and was seen up close for the first time by New Horizons in 2015.",
+    "yer": "Flagstaff (Arizona, USA) and Oxford (England)",
+    "yilEtiketi": "18 February 1930",
+    "bolumler": [
+      {
+        "baslik": "18 February 1930, Afternoon",
+        "metin": "Flagstaff, Arizona. At Lowell Observatory, 24-year-old Clyde Tombaugh is sitting at a blink comparator. The device shows two photographic plates of the same patch of sky, taken on different days, one after the other through a single eyepiece. The stars stay where they are; if some body has moved in between, its dot seems to jump, as if winking. On 21, 23 and 29 January, Tombaugh had photographed the region around Delta Geminorum in the constellation Gemini. He began examining the plates only about three weeks later, between other jobs.\n\nOn 18 February, at around 16.00 (4 p.m.), he noticed a dot that had shifted. He first took measurements and compared other plates from the same week, then reported it to Lampland at the observatory and to its director, V. M. Slipher. We cannot know what the mood in the room was at that moment; but what lay before them was the end of a search that had lasted about twenty-five years."
+      },
+      {
+        "baslik": "In Pursuit of Planet X",
+        "metin": "The search goes back to 1905. Percival Lowell, a diplomat and astronomer from a wealthy Boston family, began looking for a ninth planet beyond Neptune at the observatory he had founded at Flagstaff. From deviations in the motions of the outer planets he had concluded that the gravity of some body out there was at work, and he called it 'Planet X'. Sources describe the expected mass differently: one speaks of a gas giant close to Neptune in mass, another of a body about the mass of the Earth. In 1911 the observatory bought a blink comparator, but no planet was found.\n\nLowell died unexpectedly in 1916. The observatory became embroiled in an expensive legal battle with his widow that lasted about ten years, and the search was suspended. Preparations for the search resumed under V. M. Slipher after 1927; with the support of Percival's brother A. Lawrence Lowell, a 13-inch telescope was built. Now someone was needed to photograph the sky and examine the plates one by one."
+      },
+      {
+        "baslik": "A Letter from Kansas",
+        "metin": "In those years, on a farm near Burdett, Kansas, lived 22-year-old Clyde Tombaugh, the eldest of six children. He had taught himself astronomy and built ever more powerful telescopes. In 1928 he sent Slipher drawings of Mars and Jupiter that he had made with his 9-inch telescope. Slipher offered him a trial job at Flagstaff; Tombaugh arrived there on 15 January 1929.\n\nThe method was this: on clear, moonless nights the observatory's 13-inch telescope photographed the sky onto 14 × 17-inch plates, with exposures of about three hours. The regions chosen lay directly opposite the Sun, because a planet's apparent retrograde motion is fastest there and helps in estimating its distance. Each region was photographed twice, a few days apart, and the plates were viewed in turn in the comparator. In June 1929 the examination of the plates was also given to Tombaugh; on some days he stayed at the comparator for up to nine hours. Most of the moving objects he found were too close to Earth, and he set them aside as asteroids. By his own estimate, by January 1930 he had scanned about 1,500,000 stars."
+      },
+      {
+        "baslik": "13 March: The Announcement",
+        "metin": "The observatory did not announce the news at once. An asteroid had earlier been mistaken for Planet X, so the discovery was kept quiet while further images and measurements were taken. Roger Putnam, the observatory's trustee, sent a telegram to Harvard College Observatory on 12 March 1930, and the discovery was announced on 13 March. The date was chosen deliberately: it was Percival Lowell's birthday. One source adds that it was also the anniversary of William Herschel's discovery of Uranus in 1781. The observatory's statement presented the find as a vindication of Lowell's predictions.\n\nNewspapers competed for information from the observatory. But the new body had no name yet; it was still called 'Planet X'."
+      },
+      {
+        "baslik": "A Breakfast in Oxford",
+        "metin": "The next morning, 14 March 1930, a breakfast table in Oxford. Falconer Madan, retired head librarian of the university's Bodleian Library, reads the newspaper report of the discovery aloud and wonders what the new planet will be called. At the table are his daughter and his granddaughter, 11-year-old Venetia Burney. After a short pause Venetia says: 'Why not call it Pluto?' Years later she would explain that she knew the Greek and Roman myths from children's books and assumed the name had not been used before. The rest, in her own words, was 'entirely my grandfather's work'.\n\nMadan sent a note to his friend Herbert Hall Turner, an astronomer at Oxford, and Turner cabled the idea to the American astronomers at Lowell Observatory. Other candidates included Minerva and Cronus. The observatory staff's first choice was Minerva, but that name had already been given to an asteroid. When the options had been narrowed to Minerva, Cronus and Pluto, Pluto won a majority in a vote of the observatory staff, and the name was announced in the observatory circular of 1 May 1930. The date of the vote is not clear in the sources."
+      },
+      {
+        "baslik": "Two Letters and a Shrinking World",
+        "metin": "Pluto's symbol is made of the letters P and L: the first two letters of the name, and also the initials of Percival Lowell. Later measurements, however, undercut Lowell's expectation. Pluto was only a point of light; after the discovery of Charon in 1978, its mass was calculated to be less than 0.25 percent of the Earth's. The 1989 Voyager 2 flyby then showed that Neptune's mass accounted for the deviations; a ninth planet was no longer needed.\n\nOn 24 August 2006, in Prague, the General Assembly of the International Astronomical Union (IAU) set three criteria for a planet: it must orbit the Sun, have enough mass for its own gravity to make it nearly round, and have cleared the neighbourhood around its orbit. Pluto met the first two but not the third. Under Resolution 6A it was classed as a 'dwarf planet'; the vote was 237 in favour, 157 against and 17 abstentions. The number of planets fell to eight.\n\nTombaugh's story did not end there. On the upper deck of New Horizons, launched on 19 January 2006, sat a small aluminium canister holding some of his ashes. On 14 July 2015 the spacecraft passed within about 8,000 miles of Pluto; the team referred to the heart-shaped bright region on the surface of the dwarf planet as 'Tombaugh Regio'; the IAU officially approved the name on 7 September 2017. Tombaugh's daughter, Annette Tombaugh-Sitze, said: 'I love the heart and the fact that it is now named after my dad.'"
+      }
+    ],
+    "alinti": {
+      "metin": "Why not call it Pluto?",
+      "kaynak": "Venetia Burney (Phair), recalling the breakfast of 14 March 1930; NASA, 'Venetia Burney Phair'"
+    },
+    "kronoloji": [
+      {
+        "tarih": "15 January 1929",
+        "olay": "Clyde Tombaugh arrives at Flagstaff to begin the trial job Slipher had offered him."
+      },
+      {
+        "tarih": "18 February 1930",
+        "olay": "Examining plates taken in January in the blink comparator, Tombaugh notices a dot that has shifted; the body Lowell had sought has been found."
+      },
+      {
+        "tarih": "13 March 1930",
+        "olay": "The discovery is announced through Harvard on Percival Lowell's birthday."
+      },
+      {
+        "tarih": "14 March 1930",
+        "olay": "At breakfast in Oxford, 11-year-old Venetia Burney suggests the name 'Pluto'; through her grandfather Falconer Madan the suggestion reaches Lowell Observatory."
+      },
+      {
+        "tarih": "1 May 1930",
+        "olay": "The name Pluto is officially announced in the observatory circular."
+      },
+      {
+        "tarih": "24 August 2006",
+        "olay": "The IAU General Assembly in Prague classifies Pluto as a 'dwarf planet'; the number of planets falls to eight."
+      },
+      {
+        "tarih": "14 July 2015",
+        "olay": "New Horizons, carrying some of Tombaugh's ashes, flies past Pluto."
+      }
+    ],
+    "biliyorMuydun": [
+      "Pluto takes about 248 years to orbit the Sun, so it has not yet completed a single full orbit since its discovery in 1930.",
+      "New Horizons carries a dust counter named after Venetia Burney, designed by University of Colorado students. So both the discoverer of Pluto and the girl who named it are part of the spacecraft.",
+      "According to NASA, Pluto is about 2,377 kilometres across, roughly one-fifth the width of the Earth; it has five known moons: Charon, Nix, Hydra, Kerberos and Styx."
+    ],
+    "kaynaklar": [
+      "NASA Science: Venetia Burney Phair and Pluto Facts pages",
+      "Lowell Observatory Archives: Pluto exhibit (The Discovery, Public Reaction)",
+      "International Astronomical Union (IAU): 2006 General Assembly press releases (iau0602, iau0603) ve 2017 yüzey adları bildirisi (iau1704)",
+      "Johns Hopkins APL / NASA New Horizons: Tombaugh's ashes; Smithsonian Magazine: How Pluto Got Its Name"
+    ],
+    "test": [
+      {
+        "soru": "How did the blink comparator help Tombaugh find Pluto?",
+        "secenekler": [
+          "It counted all the stars on the plates and picked out the brightest one",
+          "It showed plates from different days in turn, making the moving dot stand out",
+          "It shortened the exposure time, making the images on the plates sharper",
+          "It calculated the planet's orbit from the plates automatically"
+        ],
+        "aciklama": "According to the text, the device showed two plates of the same patch of sky, taken on different days, one after the other. The stars stayed put while the moving body seemed to jump, and so it was noticed."
+      },
+      {
+        "soru": "How did the name 'Pluto' suggested by Venetia Burney reach Lowell Observatory?",
+        "secenekler": [
+          "Venetia sent a letter she had written herself to the observatory",
+          "An Oxford newspaper announced the idea and passed it on to Flagstaff as news",
+          "The observatory's director, Slipher, travelled to Oxford and took it down",
+          "Madan wrote to the astronomer Turner, and Turner cabled Lowell"
+        ],
+        "aciklama": "According to the text, Falconer Madan sent a note to his friend Herbert Hall Turner, and Turner cabled the idea to the astronomers at Lowell Observatory."
+      },
+      {
+        "soru": "Why did the IAU in 2006 classify Pluto as a dwarf planet rather than a planet?",
+        "secenekler": [
+          "It did not meet the criterion of having cleared its orbital neighbourhood",
+          "It did not have enough mass for its own gravity to make it round",
+          "It orbited some other body rather than the Sun",
+          "It was concluded that it was a moon of another planet"
+        ],
+        "aciklama": "According to the text, of the planet criteria Pluto met orbiting the Sun and being nearly round, but not having cleared the neighbourhood around its orbit."
+      }
+    ]
+  },
+  "sputnik-1-1957": {
+    "baslik": "Beep Beep: Sputnik 1 and the First Sound of the Space Age",
+    "altBaslik": "A polished metal sphere, four antennas and short clicks on the radio: an 83.6-kilogram satellite changed how the world looked at the sky.",
+    "ozet": "On 4 October 1957 the Soviet Union put a 58-centimetre sphere, built by Sergey Korolev's team, into orbit on an R-7 rocket. Sputnik 1 transmitted for only 22 days, but it set off the \"Sputnik shock\" in the United States and opened the road to the founding of NASA.",
+    "yer": "Tyuratam (Baikonur) Cosmodrome, Soviet Union; Earth orbit",
+    "yilEtiketi": "4 October 1957",
+    "bolumler": [
+      {
+        "baslik": "A Click on the Radio",
+        "metin": "The evening of 4 October 1957, at 22:28 Moscow time, a rocket lifts off from the launch site at Tyuratam on the Central Asian steppe (known as the Baikonur Cosmodrome). Soon afterwards the bright sphere it carries reaches orbit and begins to broadcast short, regular clicks by radio.\n\nWe can guess what someone sitting at a receiver tuned near 20 and 40 megahertz heard on Earth: evenly spaced \"beep beep\" sounds out of the steady static. What is documented is this: a station on Kamchatka was the first to pick up the signal; Korolev asked for caution until the next pass, and that pass confirmed it. This is the story not only of a satellite but of its sound travelling across the world."
+      },
+      {
+        "baslik": "Korolev, the R-7 and a Hasty Decision",
+        "metin": "The name behind the satellite was Sergey Korolev. Drawing on Mikhail Tikhonravov's 1954 \"Report on an Artificial Satellite of the Earth\", he argued for the idea. When the White House announced on 29 July 1955 that it would launch \"small Earth-circling satellites\" for the International Geophysical Year, Korolev used it as a reason to hurry. On 30 January 1956 \"Object D\", a scientific satellite of 1,000-1,400 kilograms, was approved.\n\nBut Object D was running late. In January 1957 Korolev proposed a much smaller \"Simple Satellite\"; the Council of Ministers approved PS-1 and PS-2 on 15 February 1957, and Object D was pushed back to April 1958. Korolev's worry that the United States would launch first appears in the sources; but historian Asif Siddiqi notes that his information about a US attempt may have been mistaken. The launcher was the R-7, developed as an intercontinental ballistic missile. The tests of May, June and July 1957 failed; the fourth, on 21 August 1957, succeeded. Korolev's name was not made public at the time; he signed his writings with the pseudonym \"Professor K. Sergeyev\"."
+      },
+      {
+        "baslik": "The Sphere and Four Antennas",
+        "metin": "PS-1 was a pressurized sphere of aluminium alloy, filled with nitrogen. According to NASA it was 58 centimetres in diameter and had a total mass of 83.6 kilograms, of which 51 kilograms were silver-zinc batteries. The Smithsonian's National Air and Space Museum gives the diameter as 58.3 centimetres, a small discrepancy. According to the Smithsonian, the surface was polished to reduce drag and to reflect sunlight well. Four swept-back antennas projected from the sphere: two were 2.4 metres long and two were 2.9 metres.\n\nInside were two transmitters, at 20.005 and 40.002 megahertz. The \"beep beep\" signals carried information about internal pressure and temperature, and amateur radio operators followed the orbit by the spacing of the beeps. Radio Moscow had announced the frequencies on 1 October 1957. The satellite settled into a 228 x 947 kilometre orbit, and one lap took about 96 minutes (NASA's general page says \"about 98\"; Siddiqi's page gives 96.17). Engineers had estimated that the batteries would last about two weeks; the signal lasted 22 days."
+      },
+      {
+        "baslik": "The World Listens",
+        "metin": "On 5 October TASS and Pravda published a short, calm communiqué: the first artificial satellite had been \"created\" and could be seen with simple optical instruments. The names of Korolev and the other designers did not appear. According to Siddiqi, Khrushchev later said that he congratulated the team and went calmly to bed.\n\nThe rest of the world was far more interested. In NASA's words the satellite \"caught the world's attention\". Because 20 megahertz falls in an amateur radio band, radio amateurs all over the world could listen to the signal at home. The rocket's upper stage, because it reflected light, could be seen with the naked eye in the right conditions. On 3 November 1957 the Soviet Union launched Sputnik 2, carrying a dog named Laika; its payload was about 508 kilograms, more than six times that of Sputnik 1."
+      },
+      {
+        "baslik": "The \"Sputnik Shock\" in the United States",
+        "metin": "The first reaction in the United States was mixed. Both countries had drawn on German rocket engineers after the war, but most Americans had assumed their own country was ahead in technology. Part of the public feared that such rockets could carry nuclear weapons. On 9 October 1957 President Eisenhower told the press that the satellite posed \"no additional threat\" to the United States. Secretary of State Dulles, in a note dated 8 October, pointed to the event's technical and scientific importance while warning against exaggerating it. Senator Richard Russell, on the other hand, said the Soviets had \"the ultimate weapon\".\n\nThe subcommittee of Senate Majority Leader Lyndon Johnson began hearings on 25 November 1957; 73 witnesses were heard and more than 1,300 pages of testimony were collected. On 6 December 1957 the rocket of Vanguard, the US civilian satellite programme, lost thrust and exploded a few seconds after rising only about a metre off the ground; the satellite it was to carry weighed about one and a half kilograms. Historian Roger Launius says that the public reaction was out of proportion to the satellite itself. The shock also eased the passage in 1958 of the National Defense Education Act, which supported education in science, mathematics and foreign languages."
+      },
+      {
+        "baslik": "Burn-up, Explorer 1 and NASA",
+        "metin": "Sputnik 1 entered the atmosphere and burned up on 4 January 1958, after about 92 days in space and 1,440 orbits. A few weeks later, on 31 January 1958 (NASA gives this date; the Smithsonian says 1 February), the first US satellite, Explorer 1, was launched from Cape Canaveral on the Army's Juno 1 rocket. The instrument it carried, designed by James Van Allen, revealed the Van Allen radiation belts; the satellite weighed about 14 kilograms.\n\nOn 4 February 1958 Eisenhower asked his science adviser James Killian to convene an advisory committee, which proposed expanding NACA into a new space agency. Eisenhower signed the National Aeronautics and Space Act on 29 July 1958. NASA began operating on 1 October 1958. The space race went on in the following years as a rivalry between the two countries. As the Smithsonian notes, in the West the most enduring memory of Sputnik remained that \"beep beep\": proof that anyone could hear on their own radio."
+      }
+    ],
+    "alinti": {
+      "metin": "From what [the Soviets] say, they have put one small ball in the air.",
+      "kaynak": "President Dwight D. Eisenhower, press conference, 9 October 1957 (as quoted in NASA, Monographs in Aerospace History No. 10)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "21 August 1957",
+        "olay": "The fourth test of the R-7 rocket succeeds."
+      },
+      {
+        "tarih": "4 October 1957",
+        "olay": "Sputnik 1 is launched from Tyuratam (22:28 Moscow time)."
+      },
+      {
+        "tarih": "9 October 1957",
+        "olay": "Eisenhower says the satellite is no additional threat."
+      },
+      {
+        "tarih": "6 December 1957",
+        "olay": "The US Vanguard test explodes shortly after launch."
+      },
+      {
+        "tarih": "4 January 1958",
+        "olay": "Sputnik 1 enters the atmosphere and burns up."
+      },
+      {
+        "tarih": "31 January 1958",
+        "olay": "The US launches its first satellite, Explorer 1."
+      },
+      {
+        "tarih": "29 July 1958",
+        "olay": "Eisenhower signs the National Aeronautics and Space Act; NASA begins operating on 1 October 1958."
+      }
+    ],
+    "biliyorMuydun": [
+      "The launch took place on the evening of 4 October Moscow time; by the local calendar at Tyuratam it was already 5 October. The sources still take 4 October 1957 as the date.",
+      "Engineers had estimated that the batteries would last about two weeks; Sputnik 1 kept transmitting for 22 days.",
+      "Korolev's name was kept secret in those years; he signed his writings with the pseudonym \"Professor K. Sergeyev\"."
+    ],
+    "kaynaklar": [
+      "Asif A. Siddiqi, \"Korolev, Sputnik, and the International Geophysical Year\", NASA History",
+      "Roger D. Launius, \"NASA's Origins & the Dawn of the Space Age\", NASA Monographs in Aerospace History No. 10 (1998)",
+      "Smithsonian National Air and Space Museum, \"Sputnik and the Space Age at 60\" (2017)",
+      "Anatoly Zak, RussianSpaceWeb.com, Sputnik mission and pre-flight pages"
+    ],
+    "test": [
+      {
+        "soru": "Why did Korolev propose a much smaller \"Simple Satellite\" in early 1957?",
+        "secenekler": [
+          "The R-7 rocket was not powerful enough to lift a large satellite",
+          "The International Geophysical Year programme had been formally cancelled",
+          "Object D was running late and he feared the US would launch first",
+          "The Council of Ministers had refused to fund a small satellite"
+        ],
+        "aciklama": "According to the text, Object D was running late. Korolev's worry that the United States would launch a satellite first appears in the sources, so the small PS-1 was proposed and approved on 15 February 1957."
+      },
+      {
+        "soru": "Why did Sputnik 1 cause a \"shock\" in the United States?",
+        "secenekler": [
+          "People feared that rockets could carry nuclear weapons",
+          "The satellite cut off US radio broadcasts for days",
+          "The Soviets had built the satellite from parts taken from the US",
+          "People thought the satellite would fall on US cities"
+        ],
+        "aciklama": "According to the text, most Americans had assumed their country was ahead in technology, and part of the public feared that rockets could carry nuclear weapons."
+      },
+      {
+        "soru": "Which statement about the life of Sputnik 1's batteries is correct, according to the text?",
+        "secenekler": [
+          "Engineers expected 22 days; the signal lasted 92 days",
+          "About two weeks was expected; the signal lasted 22 days",
+          "Engineers expected three months; the signal lasted a week",
+          "Expectation and reality matched: exactly 45 days"
+        ],
+        "aciklama": "According to the text, engineers estimated that the batteries would last about two weeks; the signal lasted 22 days. The 92 days is the total time the satellite spent in space."
+      }
+    ]
+  },
+  "tereskova-vostok-6-1963": {
+    "baslik": "Chaika: Valentina Tereshkova's Three Days",
+    "altBaslik": "A textile-mill worker, a parachute club and the first woman in orbit under the call sign \"Seagull\": the story of a brilliant achievement and the accounts that disagree about it.",
+    "ozet": "On 16 June 1963 Valentina Tereshkova became the first woman in space in Vostok 6, circling the Earth 48 times in about 71 hours. The second woman flew only in 1982. Sources disagree about the difficulties of the flight.",
+    "yer": "Baikonur and the Kazakhstan–Altai border region, Soviet Union",
+    "yilEtiketi": "16-19 June 1963",
+    "bolumler": [
+      {
+        "baslik": "The Voice of a Seagull",
+        "metin": "16 June 1963, Baikonur. After a two-hour countdown Vostok 6 leaves the pad at around 12.30 Moscow time. In the capsule is a 26-year-old woman whose radio call sign is \"Chaika\": Seagull. The words she is reported to have said at liftoff are still her best-known sentence: \"Hey sky, take off your hat, I'm coming!\"\n\nThis story carries two things together. The first is the achievement that is certain and documented: a woman went into space for the first time. The second is the details of the flight's difficulties, kept secret for years and then told in contradictory ways. We will mark the places where accounts diverge from the start."
+      },
+      {
+        "baslik": "From the Mill to the Parachute",
+        "metin": "Valentina Tereshkova was born on 6 March 1937 in the village of Maslennikovo near Yaroslavl. According to ESA her father was a tractor driver and her mother a textile-factory worker; BBC Sky at Night adds that her father died in the war. She left school early and began working in a textile factory, continuing to study by correspondence.\n\nIn May 1959, aged 22, she made her first parachute jump at the local flying club. That interest was going to change her life: the Vostok capsule could not land, and the pilot ejected at about 7 kilometres and came down by parachute. So the Soviet Union looked above all for parachuting experience in women candidates. Tereshkova was not a pilot; but she had made dozens of jumps at the club (sources give figures between 70 and 126)."
+      },
+      {
+        "baslik": "Five Women",
+        "metin": "After Gagarin's flight the Soviet government allowed the selection of women cosmonaut candidates. According to BBC Sky at Night, the search for women candidates was started by Nikolai Kamanin, who ran cosmonaut training; the magazine reports that Kamanin wrote in his diary \"We cannot allow the first woman in space to be American\"; Cold War rivalry was in the background of the selection. Candidates had to be parachutists, under 30 years old and of short stature.\n\nAccording to ESA there were more than 400 applications; NASA writes that in January 1962, 40 candidates were called to Moscow for interviews and medical tests. On 16 February 1962 five women were chosen: Tatyana Kuznetsova, Irina Solovyova, Zhanna Yorkina, Valentina Ponomaryova and Tereshkova. Their training covered weightless flights, isolation and centrifuge tests, jet piloting and 120 parachute jumps. In November 1962 four candidates passed the exams and became lieutenants; ESA notes that these ranks were in practice honorary.\n\nThe plan at first was for two women to make two solo Vostok flights on consecutive days. In March 1963 it changed: Valeri Bykovsky would fly Vostok 5 and Tereshkova would be assigned to Vostok 6. According to NASA the final choice was made by Nikita Khrushchev; RussianSpaceWeb calls this an oversimplified account. Solovyova was the first backup and Ponomaryova the second."
+      },
+      {
+        "baslik": "Three Days, Forty-Eight Orbits",
+        "metin": "Bykovsky had flown Vostok 5 on 14 June; the planned flight of about a week was cut to about five days because of a shortfall in the rocket's performance. According to official Soviet sources, on its first orbit Tereshkova's Vostok 6 came within about 5 kilometres of him. The two craft did not meet but flew in parallel orbits; the two cosmonauts spoke by radio soon afterwards: RussianSpaceWeb writes that this was half an hour after liftoff, while ESA says within a few hours. ESA records this as the second time two crewed craft were in space at once.\n\nThe flight lasted about 71 hours and made 48 orbits; by ESA's reckoning this single flight exceeded the total flight time of all the American Mercury astronauts to that date. Tereshkova kept a log, collected data on her body's reactions, took photographs of the Earth and spoke with Khrushchev by radio."
+      },
+      {
+        "baslik": "Where the Accounts Conflict",
+        "metin": "On the difficulties of the flight, sources diverge. According to Tereshkova's own account, a few hours after liftoff she noticed that the craft's orientation program would raise the orbit instead of lowering it; ground control told her to enter new data and the problem was solved. This detail was kept secret for years (sources give different lengths of time). RussianSpaceWeb, for its part, does not identify the cause as a software error; it writes that her journal says the craft \"tumbled along its bank axis\". The first two manual orientation attempts failed; Tereshkova reported completing the exercise on the 45th orbit. According to Smithsonian her journal records a 25-minute hold on the 45th orbit, but its last note says the craft kept drifting; so the older account and the journal do not fully match.\n\nShe felt nauseous during the flight; she vomited once, which she put down to the food, and she ate about half of it. Some Soviet space workers later criticised her harshly; an article in the Christian Science Monitor reminds readers that some of these accounts are anonymous and that space nausea is a known, documented problem. RussianSpaceWeb, too, notes that contemporaries' memoirs are exaggerated and contradictory, mixing fact and fiction. For that reason the true picture of the flight is still not wholly certain; what is certain is that the flight was completed and that Tereshkova returned safely."
+      },
+      {
+        "baslik": "Landing, Fame and a Twenty-Year Gap",
+        "metin": "Like Gagarin, Tereshkova ejected from the capsule at about 7 kilometres and came down by parachute. Sources give different landing places: RussianSpaceWeb writes about 620 kilometres northeast of Karaganda, other sources the Altai region about 200 kilometres west of Barnaul. According to RussianSpaceWeb she landed on her back, her helmet struck her face and made her nose bleed; local people rushed to help her. Bykovsky returned about three hours later, the same day.\n\nShe was welcomed in the celebrations on Red Square and received the title Hero of the Soviet Union. In November 1963 she married the cosmonaut Andriyan Nikolayev, their daughter was born in 1964, and the couple divorced in 1982. From 1966 she sat in the Supreme Soviet, in 1968 she headed the Soviet Women's Committee, and in 1969 she graduated from the Zhukovsky Air Force Engineering Academy. She never flew again: the Vostok programme had ended and the women cosmonaut group was disbanded in October 1969. It is written that Korolev planned a Voskhod mission with a woman crew member, but the plan ended with Korolev's death in 1966 and the cancellation of the project; other accounts say he was not warm to the idea of women flying again.\n\nThe second woman, Svetlana Savitskaya, flew on Soyuz T-7 on 19 August 1982; 19 years after Tereshkova's flight. Savitskaya also became the first woman to make a spacewalk, on 25 July 1984. Tereshkova remained the only woman to have flown in space alone."
+      }
+    ],
+    "alinti": {
+      "metin": "Hey sky, take off your hat, I'm coming!",
+      "kaynak": "Valentina Tereshkova, at liftoff, 16 June 1963 (as reported by BBC Sky at Night Magazine and Universe Today; slight variations exist between versions)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "06 March 1937",
+        "olay": "Valentina Tereshkova is born in the village of Maslennikovo near Yaroslavl."
+      },
+      {
+        "tarih": "16 February 1962",
+        "olay": "Five women cosmonaut candidates are chosen."
+      },
+      {
+        "tarih": "14 June 1963",
+        "olay": "Valeri Bykovsky flies into space in Vostok 5."
+      },
+      {
+        "tarih": "16 June 1963",
+        "olay": "Tereshkova lifts off from Baikonur in Vostok 6 at around 12.30 Moscow time."
+      },
+      {
+        "tarih": "19 June 1963",
+        "olay": "After 48 orbits Tereshkova ejects and lands by parachute; Bykovsky returns about three hours later."
+      },
+      {
+        "tarih": "October 1969",
+        "olay": "The women cosmonaut group is formally disbanded."
+      },
+      {
+        "tarih": "19 August 1982",
+        "olay": "Svetlana Savitskaya becomes the second woman to fly, in Soyuz T-7."
+      }
+    ],
+    "biliyorMuydun": [
+      "The flight time is given by sources as anywhere from 70 hours 50 minutes to 71 hours 12 minutes; all of it means \"about three days\".",
+      "Vostok cosmonauts used plant-name code words rather than saying health or technical problems openly: \"palm\" meant not feeling well, \"rowan\" vomiting, \"elm\" a braking-engine misfire, \"alder\" an orientation-system malfunction. According to Smithsonian, Tereshkova did not use any of them in flight.",
+      "The daughter of Tereshkova and Nikolayev is described as the first child born to two people who had both flown in space."
+    ],
+    "kaynaklar": [
+      "ESA: First woman in space, Valentina (50 Years of Humans in Space)",
+      "NASA: Valentina Tereshkova and Sally Ride - Women Space Pioneers; Britannica: Valentina Tereshkova, Svetlana Savitskaya",
+      "Smithsonian Air & Space Magazine: Valentina Tereshkova's Journal Sheds New Light on Her Historic Spaceflight",
+      "BBC Sky at Night Magazine: Valentina Tereshkova; Anatoly Zak, RussianSpaceWeb: Vostok-6"
+    ],
+    "test": [
+      {
+        "soru": "Why did the Soviet Union look at parachuting experience when choosing women candidates?",
+        "secenekler": [
+          "The Vostok pilot had to make a spacewalk",
+          "The capsule could not land; the pilot ejected and used a parachute",
+          "Parachutists were thought born resistant to weightlessness",
+          "All the candidates had earlier served in the air force"
+        ],
+        "aciklama": "According to the text, the Vostok capsule could not land; the pilot ejected at about 7 kilometres and came down by parachute. That is why parachuting experience mattered, while Tereshkova was not a pilot."
+      },
+      {
+        "soru": "According to Tereshkova's account, what did she notice a few hours after liftoff?",
+        "secenekler": [
+          "That the radio heard only the ground station, not Vostok 5",
+          "That air was leaking from the capsule hatch and pressure was falling",
+          "That the orientation program would raise the orbit instead of lowering it",
+          "That the reserve parachute had been fitted in the wrong place"
+        ],
+        "aciklama": "According to the text, Tereshkova noticed that the orientation program would raise the orbit instead of lowering it; ground control told her to enter new data. The text also notes that sources diverge on this."
+      },
+      {
+        "soru": "Who was the second woman to go into space, and when did she fly?",
+        "secenekler": [
+          "Valentina Ponomaryova, 1969",
+          "Irina Solovyova, 1975",
+          "Zhanna Yorkina, 1979",
+          "Svetlana Savitskaya, 1982"
+        ],
+        "aciklama": "According to the text, Svetlana Savitskaya flew on Soyuz T-7 on 19 August 1982; that was 19 years after Tereshkova's flight."
+      }
+    ]
+  },
+  "voyager-altin-plak-1977": {
+    "baslik": "Greetings from Earth: The Voyager Golden Records",
+    "altBaslik": "In 1977 two spacecraft were fitted with a record each; on it were greetings in 55 languages, 115 images and about 90 minutes of music.",
+    "ozet": "Voyager 2 was launched on 20 August and Voyager 1 on 5 September 1977; both carry a gold-plated copper record prepared by a committee chaired by Carl Sagan. It holds greetings in 55 languages, 115 images, natural sounds and 90 minutes of music; Voyager 1 crossed into interstellar space in 2012.",
+    "yer": "Cape Canaveral (Florida, USA) and interstellar space",
+    "yilEtiketi": "20 August and 5 September 1977",
+    "bolumler": [
+      {
+        "baslik": "Cape Canaveral, August 1977",
+        "metin": "At Cape Canaveral in Florida a Titan-Centaur rocket stands ready. Voyager 2 on top of it will lift off on 20 August 1977; its twin, Voyager 1, will set out 16 days later, on 5 September. We do not know what the weather was like on the pad that morning, but the cargo the craft carried is documented: each has a 12-inch (30-centimetre) gold-plated copper record attached. In NASA's description, the sounds and images engraved on it were chosen to portray the diversity of life and culture on Earth.\n\nThe craft would first pass the giant planets, then glide out of the Solar System. The record was conceived as a greeting to whatever form of life they might meet along the way."
+      },
+      {
+        "baslik": "Sagan's Committee",
+        "metin": "Choosing the contents was entrusted to a committee chaired by Carl Sagan of Cornell University. According to the Smithsonian, Sagan and Frank Drake came up with the idea, building on the plaques on the Pioneer probes. The team included creative director Ann Druyan, artist Jon Lomberg, artist and writer Linda Salzman Sagan, and the record's producer, Timothy Ferris. The ethnomusicologist Alan Lomax also contributed to the music selection: according to the Library of Congress, Sagan approached him in 1977, and Lomax proposed about fifteen of the 27 musical pieces. Time was short; according to the Smithsonian, the team had about six months and the work was largely unpaid.\n\nImages were chosen not because they were beautiful but because they carried information. Pictures of war, disease, crime and poverty were left out; the team also tried to stay away from politics and religion."
+      },
+      {
+        "baslik": "Greetings, Images, the Sounds of Earth",
+        "metin": "The record holds greetings in 55 languages. The list is alphabetical: it begins with Akkadian and ends with Wu Chinese, and among them are dead languages such as Sumerian and Hittite. In NASA's list, Turkish is included, in 50th place. Its English rendering is given as 'Dear Turkish-speaking friends, may the honors of the morning be upon your heads'. This is our translation of that English rendering; for the original Turkish words one has to consult the book Murmurs of Earth, which also names the speakers of the greetings. The English greeting was 'Hello from the children of planet Earth'; Arabic and German greetings are also on the list.\n\nThere are images too: 115 photographs and drawings, encoded as analog signals; according to Smithsonian magazine there is also a calibration image. The roughly 12-minute 'sounds of Earth' section includes wind, surf, thunder, bird and whale calls, children's laughter, footsteps and Morse code. There is also a message from UN Secretary-General Kurt Waldheim, and a message from President Jimmy Carter, encoded on the record as an image."
+      },
+      {
+        "baslik": "Ninety Minutes of Music, and the Missing Beatles",
+        "metin": "Music takes up about three-quarters of the record: 27 pieces, 90 minutes in all. The first is the opening movement of Bach's Brandenburg Concerto No. 2. Then come Javanese gamelan, Senegalese percussion, the first movement of Beethoven's Fifth Symphony and the Cavatina from his String Quartet No. 13, Mozart, Stravinsky, Louis Armstrong, a piece from China played on a stringed instrument called the ch'in, the Bulgarian singer Valya Balkanska and Chuck Berry's 'Johnny B. Goode'.\n\nOne song that is not on the list is often mentioned: the Beatles' 'Here Comes the Sun'. The accounts conflict. According to Ann Druyan, the song could not be included because of licensing: the record company EMI asked for money; a telegram quoted $50,000 per record for two records, though the whole record had cost $18,000 to make. Druyan says all four Beatles agreed to the request at once. Ferris, for his part, said in 2017 that the song was never seriously considered and was not the Beatles' strongest work. With the sources we have, we cannot reconcile these two accounts, so we do not treat either as settled."
+      },
+      {
+        "baslik": "The Instructions on the Cover",
+        "metin": "How would someone who finds the record play it? An instruction guide is engraved on the aluminium cover for that purpose. A drawing shows how to place the stylus on the record. A note in binary numbers gives the duration of one rotation as 3.6 seconds, expressed in terms of the time of the transition between two energy levels of the hydrogen atom. Another diagram explains how to rebuild the images: each picture consists of 512 scan lines, and a circle is provided as a test image for checking the correct proportions. The record was designed to be played at 16⅔ revolutions per minute.\n\nThe cover also carries a map showing the position of the Solar System in relation to 14 pulsars; a similar map was on the plaques of Pioneer 10 and 11. There is also a small sample of uranium-238, added by electroplating: since its half-life is about 4.5 billion years, someone who measures its decay products can work out how long ago the record set out, and compare it with the date given by the pulsar map."
+      },
+      {
+        "baslik": "In Interstellar Space",
+        "metin": "Voyager 1 crossed into interstellar space on 25 August 2012. The Voyager team generally accepts this date, based on abrupt and lasting changes in particle density; the findings were announced on 12 September 2013. Voyager 2 crossed the same boundary on 5 November 2018. Yet it will take them about 40,000 years to approach another star: according to National Geographic, Voyager 1 will come within 1.6 light-years of Gliese 445 and Voyager 2 within 1.7 light-years of Ross 248.\n\nThe record could last far longer than that; but this is an estimate, not a measured value. Suzy Dodd of the Voyager team says 'millions and even billions of years'. Ferris, half in jest, said the outer side would last at least a billion years. Who will find the record, or whether anyone will, is unknown. But what was chosen remains a document of how humanity wanted to describe itself in 1977."
+      }
+    ],
+    "alinti": {
+      "metin": "We are attempting to survive our time so we may live into yours.",
+      "kaynak": "Jimmy Carter, 'Voyager Spacecraft Statement by the President', 29 July 1977; The American Presidency Project"
+    },
+    "kronoloji": [
+      {
+        "tarih": "29 July 1977",
+        "olay": "President Jimmy Carter issues his statement on the message carried by the Voyager craft."
+      },
+      {
+        "tarih": "20 August 1977",
+        "olay": "Voyager 2 is launched from Cape Canaveral on a Titan-Centaur rocket."
+      },
+      {
+        "tarih": "5 September 1977",
+        "olay": "Voyager 1 is launched from Cape Canaveral."
+      },
+      {
+        "tarih": "25 August 2012",
+        "olay": "Voyager 1 crosses into interstellar space, judging by changes in particle density."
+      },
+      {
+        "tarih": "12 September 2013",
+        "olay": "Voyager 1's crossing into interstellar space is announced, with findings published in the journal Science."
+      },
+      {
+        "tarih": "5 November 2018",
+        "olay": "Voyager 2 crosses into interstellar space."
+      }
+    ],
+    "biliyorMuydun": [
+      "The words 'To the makers of music – all worlds, all times' are hand-etched on the surface of the record.",
+      "According to Smithsonian magazine, Alan Lomax opposed the inclusion of 'Johnny B. Goode'; Sagan's reply is said to have been 'There are a lot of adolescents on the planet'.",
+      "Ann Druyan's brain waves, recorded with an electroencephalogram, were also added to the sounds of Earth; according to Druyan, the recording was made two days after she and Sagan had declared their feelings for each other."
+    ],
+    "kaynaklar": [
+      "NASA Science / JPL: Voyager Golden Record (Greetings, Cover, Making of, Sounds and Music pages) and Voyager Fast Facts",
+      "Smithsonian Magazine: What Is on Voyager's Golden Record? (2012) and Smithsonian Sidedoor: Space Jams",
+      "Library of Congress Folklife Today: Alan Lomax and the Voyager Golden Records",
+      "The American Presidency Project: Voyager Spacecraft Statement by the President (29 July 1977); National Geographic: The Golden Records"
+    ],
+    "test": [
+      {
+        "soru": "Why was a small sample of uranium-238 added to the cover?",
+        "secenekler": [
+          "As a balance weight to keep the record's orientation steady in space",
+          "As an energy source to warm the record and preserve the recording",
+          "As a clock that, through its half-life, lets one work out the record's age",
+          "As a sensor measuring the density of dust and particles around the record"
+        ],
+        "aciklama": "According to the text, uranium-238 has a half-life of about 4.5 billion years; someone who measures its decay products can work out how long ago the record set out and compare it with the date on the pulsar map."
+      },
+      {
+        "soru": "What does the text say about the accounts of why the Beatles' 'Here Comes the Sun' is not on the record?",
+        "secenekler": [
+          "The accounts conflict: one cites a licensing obstacle, the other a lack of serious consideration",
+          "All sources agree the song was withdrawn at the Beatles' own wish",
+          "The song was recorded but removed because of the rocket's weight limit",
+          "The committee chose the song and placed it on the record's second side"
+        ],
+        "aciklama": "According to the text, Druyan says EMI asked for money and the song could not be included over licensing; Ferris says it was never seriously considered. The text says it cannot reconcile the two accounts."
+      },
+      {
+        "soru": "In which year did Voyager 1 cross into interstellar space?",
+        "secenekler": [
+          "1989",
+          "2005",
+          "2018",
+          "2012"
+        ],
+        "aciklama": "According to the text, Voyager 1 crossed into interstellar space on 25 August 2012; Voyager 2 crossed the same boundary on 5 November 2018."
+      }
+    ]
   }
 }

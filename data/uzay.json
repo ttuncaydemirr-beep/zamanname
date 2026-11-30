@@ -165,6 +165,583 @@
         "Outside: The Mystery Behind Who Took the Blue Marble Photo (Erin Berger, 6 Aralık 2017)",
         "NASA: 50 Years Ago: Apollo 17 Lights Up the Night Sky on its Way to the Moon"
       ]
+    },
+    {
+      "id": "gagarin-vostok-1-1961",
+      "baslik": "Poyekhali! Gagarin'in İlk Uzay Uçuşu",
+      "altBaslik": "Baykonur'dan kalkan küçük bir küre, Dünya çevresinde tek bir tur ve yere ayrı bir paraşütle inen adam: insanlığın ilk uzay uçuşu ve uzun süre anlatılmayan ayrıntısı.",
+      "yil": 1961,
+      "yilEtiketi": "12 Nisan 1961",
+      "donem": "Çağdaş Dönem",
+      "yer": "Baykonur ve Saratov bölgesi, Sovyetler Birliği",
+      "ozet": "12 Nisan 1961'de Yuri Gagarin, Vostok 1 ile Dünya'nın çevresinde bir tur atan ilk insan oldu; uçuş resmî kayıtlarda 108 dakika sürdü. Gagarin yere kapsülün içinde değil, fırlayıp kendi paraşütüyle indi; bu ayrıntı rekor kuralları yüzünden uzun süre anlatılmadı.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Sabahın Beşbuçuğu",
+          "metin": "12 Nisan 1961, Kazak bozkırının ortasındaki gizli fırlatma üssü Baykonur. Moskova saatiyle 5.30'da iki adam uyandırılır: Yuri Gagarin ve Gherman Titov. Biri bugün uçacak, öbürü yedeği; ikisi de erkenden kalkar. Kalkıştan yarım saat önce Gagarin'in nabzı dakikada yaklaşık 64'tür. Kapağın contası yeniden takılırken neredeyse bir saat gider.\n\nGagarin 27 yaşındadır. 9 Mart 1934'te Moskova'nın yaklaşık 200 kilometre batısındaki Klushino köyünde, bir kolhoz marangozunun ailesinde doğmuştur. Birkaç saat sonra Dünya'nın çevresini dolanan ilk insan olacaktır. Bu hikâyede o uçuşu ve yıllarca tam anlatılmayan bir ayrıntıyı, kaynaklar ayrıştığında bunu belirterek anlatacağız."
+        },
+        {
+          "baslik": "Yirmi Kişiden Biri",
+          "metin": "Sovyet hava kuvvetleri 1959'un sonlarında uzaya gidecek pilotlar aramaya başladı. Yaş, ağırlık ve boy ölçütlerine uyan pilotların dosyaları incelendi; Smithsonian'a göre yirmi kişi, yaklaşık 3.500 askerî pilottan oluşan ilk havuzdan seçildi. NASA'ya göre Moskova'daki askerî havacılık hastanesinde 154 aday sınandı, 29'u tüm testleri geçti ve ilk grup 20 kişiden oluştu. Seçim gizliydi: uçmayan kozmonotların adları ancak 1980'lerdeki glasnost döneminde öğrenildi.\n\n30 Mayıs 1960'ta yöneticiler yirmi kişiden altısını Vostok uçuşuna yoğun hazırlık için ayırdı; buna \"Vanguard Six\" (Öncü Altı) denir. Aralık 1960'ta yirmi kozmonotun hepsi, ilk kimin uçması gerektiğine oy verdi ve çoğunluk Gagarin'i seçti; kaynaklar oy sayısında ayrışıyor (on iki ile on yedi arası). 18 Ocak 1961'de sınav kurulu üç adayı sıraladı: Gagarin birinci, Titov ikinci, Grigori Nelyubov üçüncü. Titov asıl yedek, Nelyubov ikinci yedekti. Smithsonian, kararın neredeyse son ana kadar bekletildiğini yazar; atamalar 8 Nisan'da, uçuştan dört gün önce resmen yapıldı."
+        },
+        {
+          "baslik": "\"Poyekhali!\"",
+          "metin": "Kalkış, Moskova saatiyle 9.07'de (06.07 UTC), Baykonur'daki 1 numaralı rampadan yapıldı. Baş Tasarımcı Sergey Korolev telsizden \"Kalkış! İyi uçuşlar dileriz!\" dedi. Gagarin'in yanıtı \"Poyekhali!\" oldu: yaklaşık olarak \"Haydi gidelim!\" Bu konuşma ESA'nın uçuş kronolojisinde kayıtlıdır.\n\nRoket, Vostok 1'i yaklaşık on bir dakikada (676 saniye) yörüngeye taşıdı. Uçuş büyük ölçüde otomatikti; Gagarin'in acil durumda elle kontrole geçmesini sağlayacak bir kod sistemi vardı ama kullanması gerekmedi. Yörünge planlanandan yüksek çıktı: Britannica en yüksek noktayı yaklaşık 301 kilometre, başka kaynaklar 327 kilometre olarak verir. Gagarin telsizle \"Kendimi iyi hissediyorum\" ve \"Her şey çok iyi çalışıyor\" diye bildirdi. Dünya çevresindeki tek tur Britannica'ya göre 1 saat 29 dakika sürdü."
+        },
+        {
+          "baslik": "Dönüş: İki Ayrı İniş",
+          "metin": "Uçuşun en riskli kısmı dönüştü. Fren roketleri 07.25 UTC'de, Afrika'nın batısında, Angola yakınlarında yaklaşık 42 saniye çalıştı. Ama ekipman bölümü kapsülden hemen ayrılmadı; ikisi tellerle bağlı kaldı ve araç dönmeye başladı. ESA'ya göre ayrılma yaklaşık 07.35 UTC'de, Mısır üzerinde oldu. Gagarin bu sırada \"Her şey yolunda\" diye bildirdi ve yaklaşık 8g'lik yavaşlamayı bilincini kaybetmeden atlattı.\n\nVostok kapsülünün insanı güvenle indirecek bir yumuşak iniş sistemi yoktu; Smithsonian'a göre Sovyet mühendisler henüz böyle bir fren sistemini mükemmelleştirememişti. Bu yüzden pilot yaklaşık 7 kilometre yükseklikte kapaktan fırlatılıyor ve kendi paraşütüyle iniyordu, kapsül ise ayrı iniyordu. ESA'nın kronolojisine göre Gagarin 07.55 UTC'de kapsülden fırladı. Gagarin'in paraşütü fırlamadan hemen sonra açıldı; boş kapsülün ana paraşütü ise yaklaşık 2,5 kilometrede açıldı. ESA, Gagarin'in 08.05 UTC'de Saratov bölgesinde, Engels kentinin yaklaşık 26 kilometre güneybatısında yere indiğini yazar. Ancak iniş saati kaynaklara göre yaklaşık 10 dakika ayrışır: Britannica inişi Moskova saatiyle 10.55'e (07.55 UTC) koyar, resmî 108 dakika da kalkıştan yere inişe kadar sayılır; ESA'nın 08.05'i bu hesapla uyuşmaz.\n\nİlk gören iki kişi oldu: bir kadın ve küçük bir kız. ESA \"bir çiftçi kadın ve kızı\" der; kızın yıllar sonra anlattıklarına dayanan haberlerde ise kadın büyükannesi, kız da yaklaşık beş yaşında \"Rita\"dır. Adlar kaynaklara göre farklı yazılıyor. Gagarin, kendi raporunda onların giysisini ve sürüklenen paraşütünü görünce korkuyla geri çekildiğini yazdı. ESA'nın aktardığına göre onlara şunu söyledi: \"Korkmayın, ben de sizin gibi bir Sovyet'im; uzaydan indim ve Moskova'yı aramak için bir telefon bulmam gerek!\" Kızın sonradan anlattığına göre \"gemiyle geldim\" deyince büyükanne \"burada deniz yok\" demiş, o da \"gökyüzünden geldim\" diye karşılık vermiş. Bu son ayrıntı yıllar sonra anlatılmış bir anıdır, belgelenmiş bir rapor değil."
+        },
+        {
+          "baslik": "Bir Kuralın Gölgesi",
+          "metin": "Burada bir kural devreye girdi. Havacılık ve uzay rekorlarını onaylayan Uluslararası Havacılık Federasyonu (FAI), uçak pilotları için geçerli bir kuralı uzaya da taşımıştı: Rekorun geçerli sayılması için pilot, aracının içinde inmeliydi. Smithsonian'a göre Sovyet mühendisler bu eksiği Sovyet FAI delegeleriyle konuşmamış, belgeleri fırlamayı anmadan hazırlamıştı. Böylece Gagarin'in kapsülle indiği izlenimi doğdu; BBC Sky at Night dergisine göre resmî anlatım yıllarca Gagarin'in kapsülün içinde indiği yönündeydi.\n\nUzay yarışının iki tarafı da başarıyı rekor ve prestij üzerinden ölçüyordu; Amerikalı Alan Shepard üç hafta sonra, 5 Mayıs 1961'de, yörüngeye çıkmayan kısa bir uçuş yaptı. Ağustos 1961'de Titov, Vostok 2 ile ilk gün boyu süren uçuşu yaptı ve kendi inişinde de fırladığını açıkladı. FAI özel bir toplantı yaptı; delegeler başarıyı \"insanın fırlatılması, yörüngede dolanması ve güvenle dönmesi\" olarak yeniden tanımladı ve Gagarin ile Titov'un rekorları geçerli kaldı. Kaynaklar burada ayrışıyor: Smithsonian ayrıntının Titov'un 1961'deki açıklamasıyla ortaya çıktığını yazarken, bazı kaynaklar Sovyetler Birliği'nin Gagarin'in fırladığını resmen kabul ettiği yılı 1971 olarak verir."
+        },
+        {
+          "baslik": "Dünya Turu ve Son Uçuş",
+          "metin": "Gagarin birkaç gün içinde dünyanın en tanınmış insanlarından biri oldu; Sovyetler Birliği Kahramanı unvanını ve Lenin Nişanı'nı aldı, 1962'den itibaren Yüksek Sovyet milletvekilliği yaptı. Davetler birçok ülkeden geldi. Britanya'ya 11-15 Temmuz 1961'de geldi; hükûmet resmî davet konusunda isteksizdi, ziyaret sendikaların daveti ve bir Sovyet ticaret fuarı çerçevesinde yapıldı. Manchester'da yağmurda bekleyen kalabalık için arabasının tavanını indirtip \"Islanmak için yapabileceğim en az şey bu\" dediği anlatılır.\n\nBir daha uzaya çıkamadı. 27 Mart 1968'de, eğitmen Vladimir Seryogin'le birlikte bir MiG-15UTI ile rutin bir eğitim uçuşuna kalktı; uçak Kirzhach kasabası yakınında düştü ve ikisi de öldü. Gagarin 34 yaşındaydı, külleri Kremlin duvarına konuldu. Resmî soruşturma, uçağın bir kuş ya da hava balonu gibi bir nesneden kaçınırken kontrolden çıktığını söyledi; birçok havacı bunu yeterli bulmadı. 2013'te Alexei Leonov, açıklanan bir rapora dayanarak, yakından geçen bir Su-15'in sürüklenme izinin MiG'i dalışa soktuğunu söyledi. Kesin neden hâlâ tartışılıyor. 12 Nisan 1961'deki uçuş ise insanın uzaya gidip dönebileceğini gösterdi ve uzay yarışını hızlandırdı."
+        }
+      ],
+      "alinti": {
+        "metin": "Poyekhali! (Haydi gidelim!)",
+        "kaynak": "Yuri Gagarin, kalkış anında, 12 Nisan 1961 (ESA, Vostok 1 uçuş kronolojisi; Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "09 Mart 1934",
+          "olay": "Yuri Gagarin, Moskova'nın batısındaki Klushino köyünde doğar."
+        },
+        {
+          "tarih": "18 Ocak 1961",
+          "olay": "Sınav kurulu sıralamayı belirler: Gagarin, Titov, Nelyubov."
+        },
+        {
+          "tarih": "08 Nisan 1961",
+          "olay": "Görev atamaları resmen yapılır; Gagarin asıl, Titov ve Nelyubov yedek pilot olur."
+        },
+        {
+          "tarih": "12 Nisan 1961",
+          "olay": "Vostok 1, Moskova saatiyle 9.07'de Baykonur'dan kalkar; Gagarin fırlayıp Saratov bölgesinde paraşütle iner."
+        },
+        {
+          "tarih": "11-15 Temmuz 1961",
+          "olay": "Gagarin Britanya'yı ziyaret eder; 12 Temmuz'da Manchester'dadır."
+        },
+        {
+          "tarih": "06 Ağustos 1961",
+          "olay": "Titov, Vostok 2 ile ilk gün boyu süren uçuşu başlatır."
+        },
+        {
+          "tarih": "27 Mart 1968",
+          "olay": "Gagarin, MiG-15UTI eğitim uçağının düşmesiyle hayatını kaybeder."
+        }
+      ],
+      "biliyorMuydun": [
+        "Uçuş süresi yıllarca 108 dakika olarak bildirildi; Anatoly Zak'ın RussianSpaceWeb sayfası bunun 106 dakika olduğunu savunur. Rakam, kalkıştan hangi ana kadar sayıldığına göre değişiyor.",
+        "FAI, Gagarin'in anısına her yıl verilen bir Gagarin Madalyası kurdu.",
+        "Kalkıştan önceki gece yapılan tartıda toplam ağırlığın sınırın 13 kilogram üzerinde çıktığı, gece boyunca bazı donanımların çıkarıldığı anlatılır."
+      ],
+      "kaynaklar": [
+        "ESA: Yuri Gagarin ve The flight of Vostok 1 (50 Years of Humans in Space)",
+        "NASA: 60 Years Ago, Soviets Select Their First Cosmonauts",
+        "Smithsonian National Air and Space Museum: Why Yuri Gagarin Remains the First Man in Space; Smithsonian Magazine: How Yuri Gagarin Was Picked to Be First in Space",
+        "Britannica: Yuri Gagarin; BBC Sky at Night Magazine: Yuri Gagarin, the first human in space; Anatoly Zak, RussianSpaceWeb: Vostok-1"
+      ]
+    },
+    {
+      "id": "laika-sputnik-2-1957",
+      "baslik": "Laika: Sokaktan Yörüngeye, Dönüşü Olmayan Bir Uçuş",
+      "altBaslik": "Moskova sokaklarından seçilen bir köpek, birkaç haftada hazırlanan bir uydu ve kırk yıldan fazla sonra açıklanan gerçek.",
+      "yil": 1957,
+      "yilEtiketi": "3 Kasım 1957",
+      "donem": "Çağdaş Dönem",
+      "yer": "Sovyet fırlatma alanı (bugünkü Kazakistan) ve Dünya yörüngesi",
+      "ozet": "3 Kasım 1957'de Sputnik 2 ile yörüngeye çıkan Laika, Dünya çevresinde dönen ilk hayvandı. Uçuş baştan geri dönüşsüz tasarlanmıştı; Laika'nın uçuştan birkaç saat sonra öldüğü ise ancak 2002'de açıklandı.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Sokaktan Gelen Üç Köpek",
+          "metin": "Sonbahar 1957, Moskova. Şehrin sokaklarında dolaşan başıboş köpeklerden bazıları yakalanıp bir araştırma kurumuna götürülür. Bu rastgele bir seçim değildi: Sovyet bilim insanları sokak köpeklerinin soğuğa ve açlığa daha dayanıklı olacağını düşünüyordu. Dişileri tercih ettiler; aktarıldığına göre onlar için özel giysi ve atık toplama düzeneği hazırlamak daha kolaydı. Köpeklerin küçük (yaklaşık 6-7 kg) ve açık tüylü olması da aranıyordu; açık renk, kabindeki kamerada daha iyi seçilecekti.\n\nEğitim zahmetliydi. Köpekler giderek küçülen kafeslerde, bazen yirmi güne varan sürelerle tutuldu; santrifüjde döndürüldü, gürültü simülatörüne ve jel biçimindeki yiyeceğe alıştırıldı. Üç köpek öne çıktı. Laika uçuş köpeği oldu; fırlatmadan yaklaşık on gün önce seçildiği aktarılır. Albina onun yedeğiydi ve daha önce yüksek irtifa roketleriyle iki kez uçmuştu. Mushka ise yerde kalıp aletleri ve yaşam destek düzeneğini sınayan kontrol köpeğiydi; bazı kaynaklarda adı 'Mukha' yazılır. Laika'nın yaşı ve ağırlığı kaynaklara göre değişir (iki-üç yaş, 5-6 kg civarı). Adı Rusçada 'havlamak' fiilinden gelir; ekip ona 'Kudryavka' (Küçük Kıvırcık) da diyordu. Eğitimine katılan bir bilim insanı onu 'sakin ve sevimli' diye tarif etmişti."
+        },
+        {
+          "baslik": "Birkaç Haftada Yapılan Uydu",
+          "metin": "Sovyet lideri Nikita Kruşçev, ikinci bir uydunun Ekim Devrimi'nin 40. yıl dönümüne, yani 7 Kasım 1957'ye yetişmesini istiyordu. NASA, Sputnik 2'nin ilk uydudan bir aydan kısa süre sonra fırlatıldığını yazar. Kaynaklar hazırlık süresini üç ila dört hafta olarak verir. Mühendis Boris Çertok sonradan, uydunun ön tasarım yapılmadan, aceleyle ortaya çıkarıldığını anlattı.\n\nBu hızın bir bedeli vardı: Uydunun kurtarma sistemi yoktu. NASA, sınırlı geliştirme süresi yüzünden Laika'yı geri getirecek bir planın bulunmadığını belirtir. Uçuş baştan tek yönlüydü. Aktarılan plana göre köpek birkaç gün yaşayacak, ardından zehirli bir yemekle acı çekmeden uyutulacaktı; bu planın ayrıntıları kaynaklarda tartışmalıdır. Hazırlık sırasında ekipten birinin Laika'yı çocuklarıyla oynasın diye eve götürdüğü, bir başkasının da kapaklar kapanmadan önce ondan özür dilediğini söylediği sonradan anlatılanlar arasındadır."
+        },
+        {
+          "baslik": "3 Kasım 1957",
+          "metin": "Sputnik 2, 3 Kasım 1957'de bugünkü Kazakistan'daki fırlatma alanından kalktı. Kaynaklar, Laika'nın kapsüle ne zaman yerleştirildiğini farklı verir (fırlatmadan birkaç gün ya da yalnızca birkaç saat önce). Uydu yaklaşık 508 kg ağırlığındaydı; NASA'ya göre ilk Sputnik'ten çok daha ağırdı. Britannica'nın aktardığına göre Laika'nın nabzı kalkışta üç katına çıktı. Uçuşun ilk saatlerinde ise kalp atışı, kabin basıncı ve oksijen düzeyi normal görünüyordu.\n\nSonra sorunlar başladı. Uydu, roketin ana kademesine bağlı kaldı (bazı kaynaklara göre bu bir arızaydı, bazılarına göre baştan böyle tasarlanmıştı); ısı yalıtımının bir kısmı kayboldu ve kabin ısındı. Motorun planlanandan geç kapanması da uyduyu daha yüksek bir yörüngeye taşıdı; bu, yerden izlemeyi güçleştirdi ve bilim insanlarının elinde yalnızca parça parça veri kaldı. Yörüngenin büyük bölümünün güneş ışığında geçmesinin de kabinin soğutma düzeneğini aşmış olabileceği söylenir; bu bir değerlendirmedir, kesin bir bulgu değil."
+        },
+        {
+          "baslik": "Günlerce mi, Saatlerce mi?",
+          "metin": "Sovyetler Laika'nın akıbetini yıllarca değişen biçimlerde anlattı. İlk haberler köpeğin yaşadığını düşündürdü: Sovyet duyurularına dayanan Batı basını onun 7 Kasım'da hâlâ yaşadığını yazdı, Sovyet bildirileri ise 8 Kasım'da köpekten söz etmeyi bıraktı. Sonraki anlatımlar tutarsızdı: zehirli yemekle ötanazi, pillerin bitmesiyle boğulma, yaklaşık bir hafta sonra oksijenin tükenmesi. Kremlin'in kırk yıl boyunca dünyanın Laika'nın devrim yıl dönümüne kadar yaşayıp 'huzur içinde öldüğüne' inanmasına izin verdiği yazılmıştır.\n\nGerçek, Ekim 2002'de Houston'daki Dünya Uzay Kongresi'nde ortaya çıktı. Rusya'nın Biyomedikal Sorunlar Enstitüsü'nden Dimitri Malashenkov, Laika'nın stres ve aşırı ısınma yüzünden uçuştan birkaç saat sonra öldüğünü açıkladı. Kaynaklar süreyi beş-yedi saat ya da en fazla yedi saat olarak verir; bir anlatım ölümü dördüncü turda gösterir. NASA da onun yörüngeye çıktıktan yalnızca birkaç saat yaşamış olabileceğini belirtir.\n\nAyrıntılar bugün de tam net değil. 2011'de yayımlanan, 10 Kasım 1957 tarihli ve aralarında Sergey Korolyov'un da bulunduğu yetkililerce imzalanmış bir belgede, ilk üç turda (yaklaşık dört buçuk saat) solunum ve kalp atışının normal olduğu, kabin sıcaklığının 43 dereceye çıktığı, ikinci günde ise bu verilerin alınamadığı yazıyor. Kısacası kaynaklar 'birkaç saat' noktasında birleşiyor; kesin süre ve ayrıntılar tartışmalı kalıyor. Değişmeyen şu: Laika uçuşta öldü ve geri dönüş için hiçbir plan yoktu."
+        },
+        {
+          "baslik": "Dünyanın Tepkisi",
+          "metin": "Haber duyulur duyulmaz tepkiler yükseldi. Londra'da Daily Mirror 'Köpek ölecek, onu kurtaramayız' diye manşet attı; TIME dergisinin aktardığına göre BBC santraline elliden fazla öfkeli telefon geldi ve Kraliyet Hayvanları Koruma Derneği'nin (RSPCA) hatları da doldu. Ulusal Köpek Savunma Birliği köpek sahiplerini bir dakikalık sessizliğe çağırdı. Sovyet büyükelçiliğinden Yuri Modin, görevin insanlığa hizmet ettiğini, zalimce olmadığını savundu. TIME'ın aktardığına göre Almanlar Laika'ya 'Himmelshündin' (gökyüzünün dişi köpeği) adını taktı; Stuttgarter Zeitung ise uçuşun dünyayı birkaç günlüğüne, başlarının üzerinde çaresizce dönen bu küçük canlıya duyulan şefkatte birleştirdiğini yazdı. Amerikan basını ona 'Muttnik' adını taktı.\n\nBritannica'ya göre uçuş, hayvan deneyleri üzerine dünya çapında bir tartışma başlattı. Bu tartışma bugün de sürüyor."
+        },
+        {
+          "baslik": "Belka, Strelka ve Bir Anıt",
+          "metin": "Laika'dan sonra Sovyetler yaklaşık üç yıl boyunca başka bir hayvanı yörüngeye çıkarmadı. 19 Ağustos 1960'ta fırlatılan Belka ve Strelka adlı iki köpek, Korabl-Sputnik 2 ile 18 tur attıktan sonra ertesi gün, 20 Ağustos'ta sağ salim Dünya'ya döndü; yanlarında bir tavşan, fareler ve başka canlılar da vardı. Bu dönüş insanlı uçuşa giden yolda önemli bir basamaktı: Yuri Gagarin Nisan 1961'de yörüngeye çıktı. Sputnik 2 ise 14 Nisan 1958'de atmosfere girip yandı.\n\nUçuşu hazırlayan bilim insanlarından Oleg Gazenko, 1998'de pişmanlığını dile getirdi (alıntıya bakınız). 11 Nisan 2008'de Moskova'da, Laika'nın uçuşunu hazırlayan askerî araştırma tesisinin yakınında bir anıt açıldı: roketin tepesinde duran bir köpek. Laika'nın hikâyesi, uzay çağının ilk adımlarının bedelini de hatırlatır."
+        }
+      ],
+      "alinti": {
+        "metin": "Zaman geçtikçe buna daha çok üzülüyorum. Bunu yapmamalıydık. Bu görevden, bir köpeğin ölümünü haklı çıkaracak kadar şey öğrenmedik.",
+        "kaynak": "Oleg Gazenko, 1998 (Moskova'daki bir basın toplantısında söylediği aktarılır; üç cümle aynı konuşmadan, aradaki başka sözler atlanarak alınmıştır; İngilizce kaynaklardan çevrilmiştir)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "3 Kasım 1957",
+          "olay": "Sputnik 2, Laika ile birlikte Kazakistan'daki fırlatma alanından kalkar."
+        },
+        {
+          "tarih": "7 Kasım 1957",
+          "olay": "Sovyet duyurularına dayanan Batı basını Laika'nın hâlâ yaşadığını yazar; ertesi gün Sovyet bildirileri köpekten söz etmeyi bırakır."
+        },
+        {
+          "tarih": "10 Kasım 1957",
+          "olay": "NASA'ya göre uydunun pilleri biter ve bilimsel veri akışı kesilir."
+        },
+        {
+          "tarih": "14 Nisan 1958",
+          "olay": "Sputnik 2 atmosfere girip yanar."
+        },
+        {
+          "tarih": "19-20 Ağustos 1960",
+          "olay": "Belka ve Strelka yörüngeye çıkar ve ertesi gün sağ salim döner."
+        },
+        {
+          "tarih": "Ekim 2002",
+          "olay": "Dimitri Malashenkov, Houston'daki kongrede Laika'nın birkaç saat içinde öldüğünü açıklar."
+        },
+        {
+          "tarih": "11 Nisan 2008",
+          "olay": "Moskova'da Laika anıtı açılır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Laika'nın adı Rusçada 'havlamak' fiilinden gelir; ekip ona 'Kudryavka' (Küçük Kıvırcık) diye de seslenirdi.",
+        "Sputnik 2, 3 Kasım 1957'de fırlatıldıktan sonra 14 Nisan 1958'e kadar, yaklaşık 162 gün yörüngede kaldı.",
+        "Amerikan basını Laika'ya 'Muttnik' adını taktı: 'mutt' (melez köpek) ile 'Sputnik' sözcüklerinin birleşimi."
+      ],
+      "kaynaklar": [
+        "NASA History: 60 Years Ago: The First Animal in Orbit (nasa.gov)",
+        "Britannica: Laika",
+        "Smithsonian Air & Space Magazine: Laika Declassified",
+        "Radio Free Europe/Radio Liberty: Laika ve Sputnik 2 üzerine yazılar (rferl.org)"
+      ]
+    },
+    {
+      "id": "opportunity-mars-2004",
+      "baslik": "Opportunity: Doksan Günlük Görev, On Beş Yıllık Yolculuk",
+      "altBaslik": "Hole-in-one ile başlayan, bir toz fırtınasında susan ve yaklaşık 45 kilometre yol yapan bir Mars aracının hikâyesi.",
+      "yil": 2004,
+      "yilEtiketi": "25 Ocak 2004",
+      "donem": "Çağdaş Dönem",
+      "yer": "Meridiani Planum (Eagle Krateri), Mars",
+      "ozet": "Opportunity, 25 Ocak 2004'te (Greenwich saatiyle) Mars'ta Meridiani Planum'a hava yastıklarıyla indi. 90 günlük görev için tasarlanan araç yaklaşık 15 yıl çalıştı; Haziran 2018'deki toz fırtınasında sustu ve NASA görevi 13 Şubat 2019'da tamamlandı ilan etti.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Üç Yüz Milyon Millik Delik",
+          "metin": "24 Ocak 2004 akşamı, California. JPL'de (NASA'nın Jet Propulsion Laboratory'si) mühendisler bir sinyal bekliyor. Opportunity 7 Temmuz 2003'te fırlatılmış, kabaca 300 milyon millik, yaklaşık yedi aylık bir yolculuğun sonunda Mars'a varmıştı. İniş sistemi paraşüt ve hava yastığından oluşuyordu: araç ince atmosferde paraşütle yavaşladı, şişirilmiş yastıklarla zıplayarak durdu. Greenwich saatiyle bu 25 Ocak 2004'tü; olay genellikle bu tarihle anılır.\n\nOpportunity'nin ikizi Spirit, Gusev Krateri'ne yaklaşık üç hafta önce inmişti; iki araç Mars'ın karşıt yüzlerine gönderilmişti. İkisi de golf arabası boyunda, güneş enerjisiyle çalışan altı tekerlekli araçlardı ve tasarım ömürleri 90 sol, yani yaklaşık üç Dünya ayıydı (sol, Mars gününe verilen addır). Opportunity için Meridiani Planum'un seçilme nedeni hematit mineraliydi: genellikle suyun varlığında oluşur ve bölgede geniş bir birikimi vardı. Araç, ovadaki küçük bir çarpma kraterinin içinde durdu. Ekibin başındaki bilim insanı Steve Squyres, kraterin yaklaşık 20 metre genişliğinde, muhtemelen 2 metre derinliğinde olduğunu tahmin etti; krater sonradan Eagle adıyla anıldı. Yan duvarında açık renkli, çatlaklı bir kaya katmanı görünüyordu. Squyres bu şansı bir golf terimiyle, 'hole-in-one' (tek vuruşta deliğe sokmak) diye anlattı."
+        },
+        {
+          "baslik": "Yaban Mersinleri ve Suyun İzi",
+          "metin": "Opportunity Eagle Krateri'ndeki kaya çıkıntısını incelerken minik kürecikler buldu: toprağa ve kayalara gömülü, bir BB (hava tüfeği saçması) büyüklüğünde hematit taneleri. Bilim ekibi bunlara 'yaban mersini' (blueberries) adını verdi. NASA'ya göre bu kürecikler sonradan, yükselen asidik yeraltı suyundan oluştu. Üç aylık asıl görev sırasında ekip, toprağın bir zamanlar sıvı suyla ıslandığı ve yüzeyde suyun aktığı ortamlara dair kanıt buldu.\n\nBaşlangıç kolay değildi: araç Eagle Krateri'nden çıkmaya ilk çalıştığında tekerlekleri kraterin gevşek yamaçlarında kaydı. Yine de Opportunity, NASA'ya göre başka bir gezegende tortul kayaçları tanımlayıp inceleyen ilk araç oldu; bu kayaçlar eski, geçici göl havzalarında (playa) oluşmuştu. Sonraki yıllarda Endeavour Krateri'nde jips damarları ve nötr pH'lı suda oluşmuş kil mineralleri de bulundu. Squyres'in ifadesiyle Opportunity, suya dair kanıt arayışında 'en baştan' sonuç verdi."
+        },
+        {
+          "baslik": "Planın Altmış Katı",
+          "metin": "Planlanan süre 90 soldü; Opportunity yaklaşık 15 yıl çalıştı. NASA bunu planlanan ömrünün yaklaşık 60 katı olarak anlatır. Yol pürüzsüz değildi. 26 Nisan 2005'te 'Purgatory Dune' adlı kum yığınında haftalarca saplandı. Sağ ön tekerleği fazla akım çektiği için mühendisler aracı zaman zaman geri geri sürdü. 2007'deki toz fırtınasından, etkinliklerini azaltıp pil enerjisini koruyarak sağ çıktı. 2011'den sonra Endeavour Krateri'nin kenarını inceledi.\n\nNASA'ya göre Opportunity 2014'te başka bir dünyada en uzun sürüş mesafesi rekorunu kırdı. 24 Mart 2015'te, 3.968. solunda, toplam sürüşü 26,219 mili (42,195 km) aşarak bir maraton mesafesine ulaştı. Proje yöneticisi John Callas bunu, bir insan girişiminin başka bir dünyanın yüzeyinde maraton mesafesini ilk kez aşması diye niteledi. NASA görev bittiğinde toplam sürüşü 28,06 mil, yani 45,16 kilometre olarak verir; bu, ikizi Spirit'in katettiği yolun iki katından fazlaydı."
+        },
+        {
+          "baslik": "Haziran 2018: Fırtına ve Sessizlik",
+          "metin": "30 Mayıs 2018'de NASA'nın Mars Reconnaissance Orbiter uydusu yeni bir toz fırtınası saptadı. Fırtına büyüdü; 12 Haziran'a gelindiğinde yaklaşık 35 milyon kilometrekarelik bir alanı, gezegenin kabaca dörtte birini kaplıyordu. Opportunity o sırada Endeavour Krateri'nin batı kenarında, Perseverance Valley'in yarısına inmişti. 6 Haziran'a gelindiğinde enerji düzeyi belirgin biçimde düşmüş, araç asgari işleve geçmişti. NASA, 10 Haziran sabahı için tahmini toz opaklığını (tau) 10,8 olarak verir; 2007 fırtınasında bu değer 5,5'in üzerindeydi. Aracın son sinyali 10 Haziran 2018'de alındı.\n\nSonra bekleyiş başladı. 11 Eylül'de tau art arda iki ölçümde 1,5'in altına inince komutlar haftada üç kezden günde birkaç kez gönderilmeye başlandı. Plan, 45 gün yanıt gelmezse aracın kurtulamayacağı bir arızaya uğradığını varsaymaktı; yine de dinleme sürdü, çünkü rüzgârın panelleri temizlemesi mümkündü. Sekiz aylık çabada araca bin komutun üzerinde komut gönderildi. 12 Şubat 2019'un geç saatlerinde son komutlar yollandı; yanıt gelmedi. 13 Şubat 2019'da NASA, Opportunity görevinin tamamlandığını açıkladı."
+        },
+        {
+          "baslik": "Bir Cümle, Bir Şarkı",
+          "metin": "Opportunity'nin sessizliği en çok bir cümleyle yayıldı: 'Pilim zayıf ve hava kararıyor.' Cümle, aracın son mesajı gibi dolaştı. Oysa Snopes'un derlediğine göre bu söz, KPCC muhabiri Jacob Margolis'in bir Twitter dizisinde yazdığı yorumdu. Margolis aracın son aktarımının 'kabaca' böyle çevrilebileceğini söylemiş, birkaç gün sonra bunun Mars aracı ekibinden iki bilim insanından duyduklarının bir yorumu olduğunu yazmıştı. Araç ise kelime değil, sayısal veri göndermişti. 10 Haziran 2018'deki son aktarım, toz fırtınasının Endeavour Krateri çevresinde gündüzü geceye çevirdiğini bildiren çıplak bir veri paketiydi. Yardımcı proje bilimcisi Abigail Fraeman'ın sözleriyle bu aktarım 'kabaca, enerjimiz kalmadı' diyordu; John Callas ise gökyüzünün güneş ışığının geçmediği kadar karanlık olduğunu da bildirdiğini söylemişti. NASA'nın 'son mesaj' başlığıyla yayımladığı görüntü, güneşe çevrilmiş kameranın çektiği karanlık, gürültülü ve yarım kalmış bir karedir.\n\nPlanetary Society'nin aktardığına göre 12 Şubat 2019'da, Pasifik saatiyle akşam sekiz sularında son komutlar gönderilirken JPL'deki kontrol salonunda Billie Holiday'in 'I'll Be Seeing You' (Seni Görüyor Olacağım) şarkısı çaldı. Orada bulunanlar, yanıt olarak yalnızca statik uğultusu duydu."
+        },
+        {
+          "baslik": "Miras: Suyun Peşindeki Araç",
+          "metin": "Spirit 22 Mart 2010'da son kez haberleşti; NASA Mayıs 2011'de onunla temas denemelerini bitirdi. Opportunity ise yaklaşık 15 yıl sürdü. NASA'nın görevi bitirme duyurusu onu 'gezegenler arası keşfin en başarılı ve kalıcı işlerinden biri' diye niteledi. Squyres, ikiz araçların Mars'ta hem yüzeyin altında hem yüzeyde sıvı suya dair 'ikna edici kanıt' bulduğunu söyledi.\n\nNASA'ya göre bu araçlar Mars programının büyümesine yardımcı oldu; Curiosity ve Mars 2020 görevleri onların derslerinin üzerine kuruldu. Hikâyenin dürüst bir notu da şu: Opportunity'nin son sözleri diye dolaşan cümle şiirsel bir yorumdu; gerçekte olan, bir toz fırtınası, azalan enerji ve sayısal bir veri aktarımıydı. Bunun yanında bir yolculuğun hem ölçüsü hem de anlamı gerçekti: 90 günlük bir plan, 45 kilometrelik bir iz ve bir gezegenin geçmişine dair yeni bir soru."
+        }
+      ],
+      "alinti": {
+        "metin": "300 milyon millik, gezegenlerarası bir hole-in-one yaptık ve küçük bir çarpma kraterinin içindeyiz!",
+        "kaynak": "Steve Squyres, 25 Ocak 2004 (Spaceflight Now aktarımı; İngilizceden çevrilmiştir)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "4 Ocak 2004",
+          "olay": "İkiz Spirit, Gusev Krateri'ne iner (Greenwich saati; Pasifik saatiyle 3 Ocak)."
+        },
+        {
+          "tarih": "25 Ocak 2004",
+          "olay": "Opportunity, Meridiani Planum'da küçük bir kraterin içine hava yastıklarıyla iner (Greenwich saati; Pasifik saatiyle 24 Ocak)."
+        },
+        {
+          "tarih": "26 Nisan 2005",
+          "olay": "Purgatory Dune'da saplanır; kurtulması haftalar sürer."
+        },
+        {
+          "tarih": "24 Mart 2015",
+          "olay": "Toplam sürüşü 26,219 mili (42,195 km) aşarak maraton mesafesine ulaşır."
+        },
+        {
+          "tarih": "10 Haziran 2018",
+          "olay": "Dev toz fırtınası sırasında aracın son sinyali alınır."
+        },
+        {
+          "tarih": "12 Şubat 2019",
+          "olay": "JPL, Opportunity'ye son komutları gönderir; yanıt gelmez."
+        },
+        {
+          "tarih": "13 Şubat 2019",
+          "olay": "NASA, Opportunity görevinin tamamlandığını açıklar."
+        }
+      ],
+      "biliyorMuydun": [
+        "Opportunity, Ocak 2005'te bir demir-nikel göktaşı buldu; bu kaya 'Heat Shield Rock' (Isı Kalkanı Kayası) adıyla anılır.",
+        "NASA'ya göre Opportunity, 10 Mart 2016'da 32 derecelik eğimle bir Mars aracının sürdüğü en dik yamaç rekorunu kurdu.",
+        "Spirit ve Opportunity birlikte 342.000'den fazla ham görüntü ve 31 adet 360 derecelik renkli panorama gönderdi."
+      ],
+      "kaynaklar": [
+        "NASA JPL: NASA's Opportunity Rover Mission on Mars Comes to End (13 Şubat 2019)",
+        "NASA Mars Exploration / NASA Science: Opportunity (Mars Exploration Rover B) görev sayfası ve 'Six Things to Know About NASA's Opportunity Mars Rover'",
+        "Smithsonian National Air and Space Museum: Spirit and Opportunity: 10 Years Roving Across Mars",
+        "Britannica: Opportunity (Mars rover)"
+      ]
+    },
+    {
+      "id": "pluton-kesfi-1930",
+      "baslik": "Göz Kırpan Plaklar ve Bir Okul Çocuğunun Önerdiği Ad: Plüton'un Keşfi",
+      "altBaslik": "18 Şubat 1930'da Flagstaff'ta bir çiftçi çocuğu dokuzuncu gezegeni buldu; adı birkaç hafta sonra Oxford'da 11 yaşındaki bir kızın kahvaltı sofrasında doğdu.",
+      "yil": 1930,
+      "yilEtiketi": "18 Şubat 1930",
+      "donem": "Çağdaş Dönem",
+      "yer": "Flagstaff (Arizona, ABD) ve Oxford (İngiltere)",
+      "ozet": "Clyde Tombaugh, Lowell Gözlemevi'nde göz kırpma karşılaştırıcısıyla Percival Lowell'in aradığı 'Gezegen X'i buldu; keşif 13 Mart 1930'da duyuruldu. Adı, Oxford'lu 11 yaşındaki Venetia Burney önerdi. Plüton 2006'da cüce gezegen sayıldı, 2015'te New Horizons'la ilk kez yakından görüldü.",
+      "kategori": "uzay",
+      "sahne": "gokyuzu",
+      "bolumler": [
+        {
+          "baslik": "18 Şubat 1930, Öğleden Sonra",
+          "metin": "Flagstaff, Arizona. Lowell Gözlemevi'nde 24 yaşındaki Clyde Tombaugh, göz kırpma karşılaştırıcısının (blink comparator) başında oturuyor. Cihaz, gökyüzünün aynı bölgesinin farklı günlerde çekilmiş iki fotoğraf plağını bir mikroskoptan sırayla gösteriyor. Yıldızlar yerinde durur; arada hareket eden bir cisim varsa o nokta, göz kırpar gibi sıçrar. Tombaugh, 21, 23 ve 29 Ocak'ta İkizler takımyıldızındaki Delta Geminorum çevresini fotoğraflamıştı. Plakları, aradan yaklaşık üç hafta geçtikten sonra, başka işlerin arasında incelemeye başladı.\n\n18 Şubat'ta, saat 16.00 sularında, bir noktanın kaydığını fark etti. Önce ölçüm yaptı, aynı haftaya ait başka plakları karşılaştırdı, sonra durumu gözlemevinden Lampland'a ve müdür V. M. Slipher'e bildirdi. O anda odada neler hissedildiğini bilemeyiz; ama ortada yaklaşık yirmi beş yıllık bir arayışın sonu vardı."
+        },
+        {
+          "baslik": "Gezegen X'in Peşinde",
+          "metin": "Arayış 1905'e uzanır. Zengin bir Boston ailesinden gelen diplomat ve gökbilimci Percival Lowell, Flagstaff'ta kurduğu gözlemevinde Neptün'ün ötesinde bir dokuzuncu gezegen aramaya başladı. Dış gezegenlerin hareketlerindeki sapmalardan, ötede bir cismin çekim etkisi bulunduğu sonucuna varmış ve ona 'Gezegen X' adını vermişti. Beklenen cismin kütlesi kaynaklarda farklı aktarılıyor: biri Neptün'e yakın kütlede bir gaz devinden, bir diğeri Dünya kütlesinde bir cisimden söz ediyor. 1911'de gözlemevi bir göz kırpma karşılaştırıcısı satın aldı, ama gezegen bulunamadı.\n\nLowell 1916'da beklenmedik biçimde öldü. Gözlemevi, onun dul eşiyle yaklaşık on yıl süren pahalı bir hukuk mücadelesine girdi ve arama askıya alındı. Arama hazırlıkları 1927'den sonra V. M. Slipher yönetiminde yeniden başladı; Percival'ın kardeşi A. Lawrence Lowell'in desteğiyle 13 inçlik bir teleskop yaptırıldı. Şimdi gökyüzünü fotoğraflayacak ve plakları tek tek inceleyecek birine ihtiyaç vardı."
+        },
+        {
+          "baslik": "Kansas'tan Gelen Mektup",
+          "metin": "O yıllarda Kansas'ta, Burdett yakınlarındaki bir çiftlikte, ailenin altı çocuğunun en büyüğü olan 22 yaşındaki Clyde Tombaugh yaşıyordu. Astronomiyi kendi kendine öğrenmiş, giderek güçlenen teleskoplar yapmıştı. 1928'de 9 inçlik teleskopuyla çizdiği Mars ve Jüpiter çizimlerini Slipher'e gönderdi. Slipher ona Flagstaff'ta deneme süreli bir iş önerdi; Tombaugh oraya 15 Ocak 1929'da vardı.\n\nYöntem şöyleydi: Açık, Ay'sız gecelerde gözlemevinin 13 inçlik teleskopuyla, yaklaşık üç saatlik pozlamalarla, 14 × 17 inçlik plaklara gökyüzü çekiliyordu. Bakılan bölgeler Güneş'in tam karşısındaki alanlardı; çünkü bir gezegenin görünür geri hareketi orada en hızlıdır ve uzaklığı kestirmeye yardım eder. Aynı bölge birkaç gün arayla iki kez çekilir, plaklar karşılaştırıcıda sırayla izlenirdi. Haziran 1929'da plakları incelemek de Tombaugh'a verildi; kimi günler dokuz saate kadar karşılaştırıcının başında kaldı. Bulduğu hareketli cisimlerin çoğu Dünya'ya fazla yakındı, onları asteroit diye ayırdı. Kendi tahminine göre Ocak 1930'a gelindiğinde yaklaşık 1,5 milyon yıldızı taramıştı."
+        },
+        {
+          "baslik": "13 Mart: Duyuru",
+          "metin": "Gözlemevi haberi hemen vermedi. Daha önce bir asteroit de Gezegen X sanılmıştı; bu yüzden ek görüntüler ve ölçümler alınırken keşif sessizce tutuldu. Gözlemevinin mütevellisi Roger Putnam 12 Mart 1930'da Harvard Koleji Gözlemevi'ne telgraf çekti, keşif 13 Mart'ta duyuruldu. Tarih bilerek seçilmişti: Percival Lowell'in doğum günüydü. Kaynaklardan biri, bu günün William Herschel'in 1781'de Uranüs'ü bulduğu günün yıldönümü olduğunu da belirtir. Gözlemevinin bildirisi keşfi, Lowell'in öngörülerinin doğrulanması olarak sundu.\n\nGazeteler gözlemevinden bilgi almak için birbiriyle yarıştı. Ama yeni cismin henüz bir adı yoktu; hâlâ 'Gezegen X' diye anılıyordu."
+        },
+        {
+          "baslik": "Oxford'da Bir Kahvaltı",
+          "metin": "Ertesi sabah, 14 Mart 1930'da, Oxford'da bir kahvaltı sofrası. Üniversitenin Bodleian Kütüphanesi'nin emekli başkütüphanecisi Falconer Madan, gazetedeki keşif haberini yüksek sesle okuyor ve yeni gezegene ne ad verileceğini merak ediyor. Sofrada kızı ve torunu, 11 yaşındaki Venetia Burney de var. Kısa bir sessizlikten sonra Venetia şöyle der: 'Neden adını Plüton koymuyoruz?' Yıllar sonra, Yunan ve Roma efsanelerini çocuk kitaplarından bildiğini ve bu adın daha önce kullanılmadığını varsaydığını anlatacaktı. Gerisini ise, kendi deyişiyle, 'tamamen büyükbabasının işi' saymıştı.\n\nMadan, Oxford'da gökbilimci olan dostu Herbert Hall Turner'a bir not gönderdi; Turner fikri Lowell Gözlemevi'ndeki Amerikalı gökbilimcilere telgrafla iletti. Adaylar arasında Minerva ve Kronos da vardı. Gözlemevi çalışanlarının ilk tercihi Minerva'ydı, ama bu ad bir asteroite verilmişti. Seçenekler Minerva, Cronus ve Pluto'ya inince gözlemevi kadrosunun oylamasında Pluto çoğunluğu aldı ve ad 1 Mayıs 1930 tarihli gözlemevi bülteninde ilan edildi. Oylamanın tarihi kaynaklarda net değil."
+        },
+        {
+          "baslik": "İki Harf ve Küçülen Dünya",
+          "metin": "Plüton'un simgesi P ve L harflerinden oluşur: adın ilk iki harfi, aynı zamanda Percival Lowell'in baş harfleri. Ne var ki sonraki ölçümler Lowell'in beklentisini boşa çıkardı. Plüton bir ışık noktasından ibaretti; 1978'de Charon'un keşfinden sonra kütlesinin Dünya'nın yüzde 0,25'inden az olduğu hesaplandı. 1989'daki Voyager 2 geçişi ise Neptün'ün kütlesinin sapmaları açıkladığını gösterdi; dokuzuncu bir gezegene gerek kalmamıştı.\n\n24 Ağustos 2006'da Prag'da Uluslararası Astronomi Birliği (IAU) Genel Kurulu bir gezegenin üç ölçütünü belirledi: Güneş çevresinde dönmek, kendi kütleçekimiyle yaklaşık yuvarlak olacak kütleye sahip olmak ve yörüngesinin çevresini temizlemiş olmak. Plüton ilk ikisini sağlıyor, üçüncüsünü sağlamıyordu. 6A kararıyla 'cüce gezegen' sayıldı; oy sonucu 237 evet, 157 hayır, 17 çekimserdi. Gezegen sayısı sekize indi.\n\nTombaugh'un öyküsü orada bitmedi. 19 Ocak 2006'da fırlatılan New Horizons'un üst güvertesinde, onun küllerinden bir miktar taşıyan küçük bir alüminyum kutu bulunuyordu. Araç 14 Temmuz 2015'te Plüton'un yaklaşık 8.000 mil yakınından geçti; ekip, cüce gezegenin yüzeyindeki kalp biçimli parlak bölgeyi 'Tombaugh Regio' diye andı; IAU bu adı 7 Eylül 2017'de resmen onayladı. Tombaugh'un kızı Annette Tombaugh-Sitze, 'Kalbi ve artık babamın adını taşımasını seviyorum' dedi."
+        }
+      ],
+      "alinti": {
+        "metin": "Neden adını Plüton koymuyoruz?",
+        "kaynak": "Venetia Burney (Phair), 14 Mart 1930'daki kahvaltıyı anlatırken; NASA, 'Venetia Burney Phair' (Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "15 Ocak 1929",
+          "olay": "Clyde Tombaugh, Slipher'in önerdiği deneme süreli işe başlamak üzere Flagstaff'a varır."
+        },
+        {
+          "tarih": "18 Şubat 1930",
+          "olay": "Tombaugh, Ocak'ta çekilen plakları göz kırpma karşılaştırıcısında incelerken yer değiştiren bir nokta fark eder; Lowell'in aradığı cisim bulunmuştur."
+        },
+        {
+          "tarih": "13 Mart 1930",
+          "olay": "Keşif, Percival Lowell'in doğum gününde Harvard aracılığıyla duyurulur."
+        },
+        {
+          "tarih": "14 Mart 1930",
+          "olay": "Oxford'da 11 yaşındaki Venetia Burney kahvaltıda 'Plüton' adını önerir; büyükbabası Falconer Madan aracılığıyla öneri Lowell Gözlemevi'ne ulaşır."
+        },
+        {
+          "tarih": "1 Mayıs 1930",
+          "olay": "Pluto adı, gözlemevi bülteninde resmen ilan edilir."
+        },
+        {
+          "tarih": "24 Ağustos 2006",
+          "olay": "IAU Genel Kurulu Prag'da Plüton'u 'cüce gezegen' olarak sınıflandırır; gezegen sayısı sekize iner."
+        },
+        {
+          "tarih": "14 Temmuz 2015",
+          "olay": "New Horizons, Tombaugh'un küllerinden bir miktarı taşıyarak Plüton'un yakınından geçer."
+        }
+      ],
+      "biliyorMuydun": [
+        "Plüton'un Güneş çevresindeki turu yaklaşık 248 yıl sürer; yani 1930'daki keşfinden bu yana henüz bir tam tur atmamıştır.",
+        "New Horizons'ta, Venetia Burney'nin adını taşıyan bir toz sayacı bulunur; cihazı Colorado Üniversitesi öğrencileri tasarladı. Böylece Plüton'u keşfeden de adını koyan da aracın bir parçasıdır.",
+        "NASA'ya göre Plüton'un çapı yaklaşık 2.377 kilometredir, yani Dünya'nın çapının kabaca beşte biri; beş bilinen uydusu vardır: Charon, Nix, Hydra, Kerberos ve Styx."
+      ],
+      "kaynaklar": [
+        "NASA Science: Venetia Burney Phair ve Pluto Facts sayfaları",
+        "Lowell Observatory Archives: Pluto sergisi (The Discovery, Public Reaction)",
+        "Uluslararası Astronomi Birliği (IAU): 2006 Genel Kurul basın bildirileri (iau0602, iau0603) ve 2017 yüzey adları bildirisi (iau1704)",
+        "Johns Hopkins APL / NASA New Horizons: Tombaugh'un külleri; Smithsonian Magazine: How Pluto Got Its Name"
+      ]
+    },
+    {
+      "id": "sputnik-1-1957",
+      "baslik": "Bip Bip: Sputnik 1 ve Uzay Çağının İlk Sesi",
+      "altBaslik": "Parlak bir metal küre, dört anten ve radyoda duyulan kısa tıkırtılar: 83,6 kilogramlık bir uydu dünyanın gökyüzüne bakışını değiştirdi.",
+      "yil": 1957,
+      "yilEtiketi": "4 Ekim 1957",
+      "donem": "Çağdaş Dönem",
+      "yer": "Tyuratam (Baykonur) Kozmodromu, Sovyetler Birliği; Dünya yörüngesi",
+      "ozet": "4 Ekim 1957'de Sovyetler Birliği, Sergey Korolyov'un ekibinin yaptığı 58 santimlik küreyi R-7 roketiyle yörüngeye çıkardı. Sputnik 1 yalnızca 22 gün sinyal verdi; ama ABD'de \"Sputnik şoku\"nu başlattı ve NASA'nın kurulmasına giden yolu açtı.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Radyoda Bir Tıkırtı",
+          "metin": "4 Ekim 1957 akşamı, Moskova saatiyle 22.28'de, Orta Asya bozkırındaki Tyuratam fırlatma alanından (Baykonur Kozmodromu diye anılır) bir roket havalanır. Kısa süre sonra roketin taşıdığı parlak küre yörüngeye ulaşır ve radyo dalgalarıyla kısa, düzenli tıkırtılar yayınlamaya başlar.\n\nYeryüzünde, 20 ve 40 megahertz dolaylarına ayarlı bir alıcının başında oturan birinin ne duyduğunu tahmin edebiliriz: durağan cızırtının arasından sabit aralıklı \"bip bip\"ler. Belgelenmiş olan şu: ilk işareti Kamçatka'daki bir istasyon aldı; Korolyov, bir sonraki geçişte teyit gelene kadar temkinli davranılmasını istedi ve geçiş işareti doğruladı. Bu hikâye, yalnızca bir uydunun değil, sesinin de dünyaya yayılma hikâyesidir."
+        },
+        {
+          "baslik": "Korolyov, R-7 ve Aceleci Bir Karar",
+          "metin": "Uydunun arkasındaki isim Sergey Korolyov'du. Mikhail Tikhonravov'un 1954 tarihli \"Dünya'nın Yapay Uydusu Üzerine Rapor\"undan yola çıkarak uydu fikrini savundu. Beyaz Saray 29 Temmuz 1955'te Uluslararası Jeofizik Yıl için \"küçük, Dünya çevresinde dönen uydular\" fırlatacağını açıklayınca, Korolyov bunu hızlanma gerekçesi yaptı. 30 Ocak 1956'da 1.000-1.400 kilogramlık bilimsel bir uydu olan \"Nesne D\" onaylandı.\n\nAma Nesne D gecikiyordu. Korolyov, Ocak 1957'de çok daha küçük bir \"Basit Uydu\" önerdi; Bakanlar Kurulu 15 Şubat 1957'de PS-1 ve PS-2'yi onayladı, Nesne D ise Nisan 1958'e ertelendi. Korolyov'un ABD'nin önce atacağı kaygısı kaynaklarda geçer; ama tarihçi Asif Siddiqi, ABD'deki bir denemeyle ilgili bilgisinin hatalı olmuş olabileceğini not eder. Fırlatıcı, kıtalararası balistik füze olarak geliştirilen R-7'ydi. Mayıs, Haziran ve Temmuz 1957 denemeleri başarısız oldu; dördüncü deneme, 21 Ağustos 1957'de başarılı oldu. Korolyov'un adı o dönemde kamuoyuna açıklanmadı; yazılarını \"Profesör K. Sergeyev\" takma adıyla imzalardı."
+        },
+        {
+          "baslik": "Küre ve Dört Anten",
+          "metin": "PS-1, alüminyum alaşımlı, azotla doldurulmuş basınçlı bir küreydi. NASA'ya göre çapı 58 santimetre, toplam kütlesi 83,6 kilogramdı; bunun 51 kilogramı gümüş-çinko pillerdi. Smithsonian'ın Ulusal Hava ve Uzay Müzesi çapı 58,3 santimetre olarak verir; küçük bir ayrışma. Smithsonian'a göre yüzey, sürtünmeyi azaltmak ve güneş ışığını iyi yansıtmak için parlatılmıştı. Küreden geriye yatık dört anten çıkıyordu: ikisi 2,4, ikisi 2,9 metre uzunluğunda.\n\nİçinde iki verici vardı: 20,005 ve 40,002 megahertz. İşareti oluşturan \"bip bip\"ler, iç basınç ve sıcaklık hakkında bilgi taşıyordu; amatör telsizciler yörüngeyi bip aralıklarından izledi. Moskova Radyosu frekansları 1 Ekim 1957'de duyurmuştu. Uydu, 228 x 947 kilometrelik bir yörüngeye oturdu; bir turu yaklaşık 96 dakika sürdü (NASA'nın genel sayfası \"yaklaşık 98\" der, Siddiqi'nin sayfası 96,17 verir). Mühendisler pillerin yaklaşık iki hafta dayanacağını tahmin etmişti; sinyal 22 gün sürdü."
+        },
+        {
+          "baslik": "Dünya Dinliyor",
+          "metin": "TASS ve Pravda, 5 Ekim'de kısa ve sakin bir bildiri yayımladı: ilk yapay uydu \"yaratılmıştı\" ve basit optik aletlerle görülebiliyordu. Korolyov ve diğer tasarımcıların adı geçmedi. Siddiqi'nin aktardığına göre Kruşçev sonradan, ekibi kutladığını ve sakin sakin yatmaya gittiğini söylemiş.\n\nDünyanın geri kalanı ise çok daha ilgiliydi. NASA'nın ifadesiyle uydu \"dünyanın dikkatini çekti\". 20 megahertz, amatör telsiz bandına düştüğü için dünyanın dört bir yanındaki telsizciler sinyali kendi evlerinden dinleyebildi. Roketin üst kademesi, ışığı yansıttığı için, uygun koşullarda çıplak gözle görülebiliyordu. 3 Kasım 1957'de Sovyetler Birliği, Laika adlı köpeği taşıyan Sputnik 2'yi fırlattı; yükü yaklaşık 508 kilogramdı, yani Sputnik 1'in altı katından fazla."
+        },
+        {
+          "baslik": "ABD'de \"Sputnik Şoku\"",
+          "metin": "ABD'de ilk tepki karışıktı. Her iki ülke de savaş sonrasında Alman roket mühendislerinden yararlanmıştı; ama çoğu Amerikalı kendi ülkesinin teknolojide önde olduğunu varsayıyordu. Halkın bir bölümü, roketlerin nükleer silah taşıyabileceğinden korktu. Başkan Eisenhower 9 Ekim 1957'de basın karşısına çıkıp uydunun ABD için \"ek bir tehdit\" oluşturmadığını söyledi. Dışişleri Bakanı Dulles da 8 Ekim tarihli bir notunda olayın teknik ve bilimsel önemine dikkat çekerken abartılmaması konusunda uyardı. Senatör Richard Russell ise Sovyetlerin \"nihai silaha\" sahip olduğunu söylüyordu.\n\nSenato Çoğunluk Lideri Lyndon Johnson'ın alt komitesi 25 Kasım 1957'de duruşmalara başladı; 73 tanık dinlendi, 1.300'den fazla sayfa ifade toplandı. 6 Aralık 1957'de ABD'nin sivil uydu programı Vanguard'ın roketi, yerden ancak bir metre kadar yükseldikten birkaç saniye sonra itkisini kaybedip patladı; taşıyacağı uydu bir buçuk kilo kadardı. Tarihçi Roger Launius, kamuoyu tepkisinin uydunun kendisine göre orantısız büyüklükte olduğunu söyler. Bu şok, 1958'de bilim, matematik ve yabancı dil eğitimini destekleyen Ulusal Savunma Eğitimi Yasası'nın geçmesini de kolaylaştırdı."
+        },
+        {
+          "baslik": "Yanış, Explorer 1 ve NASA",
+          "metin": "Sputnik 1, 4 Ocak 1958'de atmosfere girip yandı; yaklaşık 92 gün uzayda kalmış ve 1.440 tur atmıştı. Birkaç hafta sonra, 31 Ocak 1958'de (NASA bu tarihi verir; Smithsonian 1 Şubat der) ABD'nin ilk uydusu Explorer 1, ordunun Juno 1 roketiyle Cape Canaveral'dan fırlatıldı. Yaklaşık 14 kilogram ağırlığındaki uydunun taşıdığı, James Van Allen'in tasarladığı cihaz, Van Allen radyasyon kuşaklarını ortaya çıkardı.\n\nEisenhower 4 Şubat 1958'de bilim danışmanı James Killian'dan bir danışma kurulu toplamasını istedi; kurul, NACA'nın genişletilerek yeni bir uzay ajansına dönüştürülmesini önerdi. Eisenhower, Ulusal Havacılık ve Uzay Yasası'nı 29 Temmuz 1958'de imzaladı. NASA 1 Ekim 1958'de çalışmaya başladı. Uzay yarışı sonraki yıllarda iki ülkenin rekabetiyle ilerledi. Smithsonian'ın belirttiği gibi, Batı'da Sputnik'in en kalıcı hatırası ise o \"bip bip\" sesi olarak kaldı: herkesin kendi radyosunda duyabildiği bir kanıt."
+        }
+      ],
+      "alinti": {
+        "metin": "Sovyetlerin söylediğine göre, havaya küçük bir top fırlatmışlar.",
+        "kaynak": "Başkan Dwight D. Eisenhower, basın toplantısı, 9 Ekim 1957 (NASA, Monographs in Aerospace History No. 10'da aktarıldığı biçimiyle; özgün metin: \"from what [the Soviets] say, they have put one small ball in the air\")"
+      },
+      "kronoloji": [
+        {
+          "tarih": "21 Ağustos 1957",
+          "olay": "R-7 roketinin dördüncü denemesi başarılı olur."
+        },
+        {
+          "tarih": "4 Ekim 1957",
+          "olay": "Sputnik 1, Tyuratam'dan fırlatılır (Moskova saatiyle 22.28)."
+        },
+        {
+          "tarih": "9 Ekim 1957",
+          "olay": "Eisenhower, uydunun ek bir tehdit olmadığını söyler."
+        },
+        {
+          "tarih": "6 Aralık 1957",
+          "olay": "ABD'nin Vanguard denemesi fırlatmadan kısa süre sonra patlar."
+        },
+        {
+          "tarih": "4 Ocak 1958",
+          "olay": "Sputnik 1 atmosfere girip yanar."
+        },
+        {
+          "tarih": "31 Ocak 1958",
+          "olay": "ABD, ilk uydusu Explorer 1'i fırlatır."
+        },
+        {
+          "tarih": "29 Temmuz 1958",
+          "olay": "Eisenhower Ulusal Havacılık ve Uzay Yasası'nı imzalar; NASA 1 Ekim 1958'de çalışmaya başlar."
+        }
+      ],
+      "biliyorMuydun": [
+        "Fırlatma Moskova saatiyle 4 Ekim akşamı yapıldı; Tyuratam'daki yerel takvim ise o sırada 5 Ekim'e geçmişti. Kaynaklar yine de 4 Ekim 1957'yi esas alır.",
+        "Mühendisler pillerin yaklaşık iki hafta dayanacağını tahmin etmişti; Sputnik 1 sinyal vermeyi 22 gün sürdürdü.",
+        "Korolyov'un adı o yıllarda gizli tutuldu; yazılarını \"Profesör K. Sergeyev\" takma adıyla imzalıyordu."
+      ],
+      "kaynaklar": [
+        "Asif A. Siddiqi, \"Korolev, Sputnik, and the International Geophysical Year\", NASA History",
+        "Roger D. Launius, \"NASA's Origins & the Dawn of the Space Age\", NASA Monographs in Aerospace History No. 10 (1998)",
+        "Smithsonian National Air and Space Museum, \"Sputnik and the Space Age at 60\" (2017)",
+        "Anatoly Zak, RussianSpaceWeb.com, Sputnik mission and pre-flight pages"
+      ]
+    },
+    {
+      "id": "tereskova-vostok-6-1963",
+      "baslik": "Çayka: Valentina Tereşkova'nın Üç Günü",
+      "altBaslik": "Bir dokuma fabrikası işçisi, bir paraşüt kulübü ve \"Martı\" çağrı adıyla yörüngeye çıkan ilk kadın: parlak bir başarı ile çelişen anlatımların hikâyesi.",
+      "yil": 1963,
+      "yilEtiketi": "16-19 Haziran 1963",
+      "donem": "Çağdaş Dönem",
+      "yer": "Baykonur ve Kazakistan–Altay sınır bölgesi, Sovyetler Birliği",
+      "ozet": "16 Haziran 1963'te Valentina Tereşkova, Vostok 6 ile uzaya çıkan ilk kadın oldu; yaklaşık 71 saatte Dünya'nın çevresini 48 kez dolandı. İkinci kadın ise ancak 1982'de uçtu. Uçuşun zorlukları konusunda kaynaklar birbirinden ayrışıyor.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Bir Martının Sesi",
+          "metin": "16 Haziran 1963, Baykonur. İki saatlik geri sayımın ardından Vostok 6, Moskova saatiyle 12.30 dolayında rampadan ayrılır. Kapsülde 26 yaşında bir kadın vardır ve telsiz çağrı adı \"Çayka\"dır: Martı. Kalkış anında söylediği aktarılan söz bugün de en çok anılan cümlesidir: \"Hey gökyüzü, şapkanı çıkar, ben geliyorum!\"\n\nBu hikâye iki şeyi birlikte taşıyor. Birincisi, belgelerle kesin olan başarı: bir kadın ilk kez uzaya çıktı. İkincisi, uçuşun zorlukları konusunda yıllarca gizli tutulan, sonra çelişkili biçimde anlatılan ayrıntılar. Ayrışan yerleri baştan işaretleyerek ilerleyeceğiz."
+        },
+        {
+          "baslik": "İplikhaneden Paraşüte",
+          "metin": "Valentina Tereşkova 6 Mart 1937'de Yaroslavl yakınındaki Maslennikovo köyünde doğdu. ESA'ya göre babası traktör sürücüsü, annesi tekstil fabrikası işçisiydi; BBC Sky at Night babasının savaşta öldüğünü ekler. Okulu erken bıraktı ve bir tekstil fabrikasında çalışmaya başladı; ders almayı uzaktan eğitimle sürdürdü.\n\nMayıs 1959'da, 22 yaşında, yerel havacılık kulübünde ilk paraşüt atlayışını yaptı. Bu merak, hayatını değiştirecekti: Vostok kapsülü yere inemiyordu, pilot yaklaşık 7 kilometrede fırlayıp paraşütle iniyordu. Bu yüzden Sovyetler Birliği kadın adaylarda en çok paraşüt deneyimine bakıyordu. Tereşkova pilot değildi; ama kulüpte onlarca atlayış yapmıştı (kaynaklar 70 ile 126 arasında sayılar verir)."
+        },
+        {
+          "baslik": "Beş Kadın",
+          "metin": "Gagarin'in uçuşundan sonra Sovyet hükûmeti kadın kozmonot adaylarının seçilmesine izin verdi. BBC Sky at Night dergisine göre kadın aday arayışını kozmonot eğitimini yöneten Nikolai Kamanin başlattı; dergi, Kamanin'in günlüğünde \"İlk kadının Amerikalı olmasına izin veremeyiz\" diye yazdığını aktarır; Soğuk Savaş rekabeti seçimin arka planındaydı. Adaylar paraşütçü olmalı, 30 yaşın altında ve kısa boylu olmalıydı.\n\nESA'ya göre 400'ü aşkın başvuru vardı; NASA, Ocak 1962'de 40 adayın Moskova'ya çağrılıp görüşmelerden ve tıbbi testlerden geçirildiğini yazar. 16 Şubat 1962'de beş kadın seçildi: Tatyana Kuznetsova, Irina Solovyova, Zhanna Yorkina, Valentina Ponomaryova ve Tereşkova. Eğitimleri ağırlıksızlık uçuşlarını, izolasyon ve santrifüj testlerini, jet pilotluğunu ve 120 paraşüt atlayışını kapsıyordu. Kasım 1962'de dört aday sınavları geçti ve teğmen oldu; ESA bu rütbelerin fiilen onursal olduğunu belirtir.\n\nPlan önce iki kadının art arda iki tek kişilik Vostok uçuşu yapmasıydı. Mart 1963'te değişti: Vostok 5'i Valeri Bykovsky uçuracak, Vostok 6'ya Tereşkova atanacaktı. NASA'ya göre son seçimi Nikita Hruşçov yaptı; RussianSpaceWeb ise bunu aşırı basitleştirilmiş bir anlatım sayar. Solovyova birinci, Ponomaryova ikinci yedekti."
+        },
+        {
+          "baslik": "Üç Gün, Kırk Sekiz Tur",
+          "metin": "Bykovsky, Vostok 5 ile 14 Haziran'da uçmuştu; planlanan uçuş yaklaşık bir hafta iken roketin eksik performansı nedeniyle yaklaşık beş güne indi. Resmî Sovyet kaynaklarına göre Tereşkova'nın Vostok 6'sı ilk turunda ona yaklaşık 5 kilometre kadar yaklaştı. İki araç buluşmadı, paralel yörüngelerde uçtu; iki kozmonot kısa süre içinde telsizle konuştu: RussianSpaceWeb bunun kalkıştan yarım saat sonra olduğunu yazar, ESA ise birkaç saat içinde der. ESA, bunu aynı anda iki insanlı aracın uzayda bulunduğu ikinci an olarak anar.\n\nUçuş yaklaşık 71 saat sürdü ve 48 tur attı; ESA'nın hesabına göre bu tek uçuş, o güne dek bütün Amerikan Mercury astronotlarının toplam uçuş süresinden fazlaydı. Tereşkova günlük tuttu, bedeninin tepkilerine ilişkin veri topladı, Dünya'nın fotoğraflarını çekti ve Hruşçov'la telsizle konuştu."
+        },
+        {
+          "baslik": "Anlatımların Çeliştiği Yer",
+          "metin": "Uçuşun zorlukları konusunda kaynaklar ayrışıyor. Tereşkova'nın kendi anlatımına göre kalkıştan birkaç saat sonra aracın yönelim programının yörüngeyi alçaltmak yerine yükselttiğini fark etti; yer kontrolü ona yeni veri girmesini söyledi ve sorun çözüldü. Bu ayrıntı yıllarca gizli tutuldu (kaynaklar süreyi farklı verir). RussianSpaceWeb ise bir yazılım hatasının nedenini göstermez; günlüğünde aracın \"yatış ekseni boyunca yalpaladığı\" yazar. Elle yönelim denemelerinin ilk ikisi başarısız oldu; Tereşkova 45. turda egzersizi tamamladığını bildirdi. Smithsonian'a göre günlüğü 45. turda 25 dakikalık bir tutuş kaydeder, ama son notu aracın yine sürekli sürüklendiğini söyler; yani eski anlatımla günlük tam örtüşmüyor.\n\nUçuş boyunca midesi bulandı; bir kez kustu, bunu yemeğe bağladı ve yemeğinin yaklaşık yarısını yedi. Bazı Sovyet uzay çalışanları sonradan onu sert biçimde eleştirdi; Christian Science Monitor'daki bir yazı bu anlatımların bir kısmının anonim olduğunu ve uzay mide bulantısının bilinen, belgelenmiş bir sorun olduğunu hatırlatır. RussianSpaceWeb de çağdaşların anılarının abartılı ve çelişkili olduğunu, olguyla kurguyu karıştırdığını belirtir. Bu yüzden uçuşun gerçek tablosu bugün de tam kesin değil; kesin olan, uçuşun tamamlanması ve Tereşkova'nın sağ salim dönmesidir."
+        },
+        {
+          "baslik": "İniş, Şöhret ve Yirmi Yıllık Boşluk",
+          "metin": "Tereşkova da Gagarin gibi yaklaşık 7 kilometrede kapsülden fırlayıp paraşütle indi. İniş yerini kaynaklar farklı veriyor: RussianSpaceWeb Karaganda'nın yaklaşık 620 kilometre kuzeydoğusunu, başka kaynaklar Barnaul'un yaklaşık 200 kilometre batısındaki Altay bölgesini yazar. RussianSpaceWeb'e göre sırtüstü indi, kaskı yüzüne çarpıp burnunu kanattı; yerel halk ona yardıma koştu. Bykovsky yaklaşık üç saat sonra, aynı gün döndü.\n\nKızıl Meydan'daki kutlamalarda karşılandı; Sovyetler Birliği Kahramanı unvanını aldı. Kasım 1963'te kozmonot Andriyan Nikolayev'le evlendi, 1964'te kızları doğdu; çift 1982'de boşandı. 1966'dan itibaren Yüksek Sovyet'te yer aldı, 1968'de Sovyet Kadınlar Komitesi'ni yönetti, 1969'da Zhukovsky Hava Kuvvetleri Mühendislik Akademisi'nden mezun oldu. Bir daha uçamadı: Vostok programı bitmiş, kadın kozmonot grubu Ekim 1969'da dağıtılmıştı. Korolev'in kadın mürettebatlı bir Voskhod görevi planladığı, ama planın 1966'da Korolev'in ölümü ve projenin iptaliyle sona erdiği yazılır; başka anlatımlar onun kadınların yeniden uçurulmasına sıcak bakmadığını söyler.\n\nİkinci kadın, Svetlana Savitskaya, 19 Ağustos 1982'de Soyuz T-7 ile uçtu; Tereşkova'nın uçuşundan 19 yıl sonra. Savitskaya 25 Temmuz 1984'te uzay yürüyüşü yapan ilk kadın da oldu. Tereşkova ise uzayda tek başına uçmuş tek kadın olarak kaldı."
+        }
+      ],
+      "alinti": {
+        "metin": "Hey gökyüzü, şapkanı çıkar, ben geliyorum!",
+        "kaynak": "Valentina Tereşkova, kalkış anında, 16 Haziran 1963 (BBC Sky at Night Magazine ve Universe Today'in aktardığı biçimde; Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "06 Mart 1937",
+          "olay": "Valentina Tereşkova, Yaroslavl yakınındaki Maslennikovo köyünde doğar."
+        },
+        {
+          "tarih": "16 Şubat 1962",
+          "olay": "Beş kadın kozmonot adayı seçilir."
+        },
+        {
+          "tarih": "14 Haziran 1963",
+          "olay": "Valeri Bykovsky, Vostok 5 ile uzaya çıkar."
+        },
+        {
+          "tarih": "16 Haziran 1963",
+          "olay": "Tereşkova, Vostok 6 ile Moskova saatiyle 12.30 dolayında Baykonur'dan kalkar."
+        },
+        {
+          "tarih": "19 Haziran 1963",
+          "olay": "48 turun ardından Tereşkova fırlayıp paraşütle iner; Bykovsky yaklaşık üç saat sonra döner."
+        },
+        {
+          "tarih": "Ekim 1969",
+          "olay": "Kadın kozmonot grubu resmen dağıtılır."
+        },
+        {
+          "tarih": "19 Ağustos 1982",
+          "olay": "Svetlana Savitskaya, Soyuz T-7 ile uçan ikinci kadın olur."
+        }
+      ],
+      "biliyorMuydun": [
+        "Uçuş süresi kaynaklara göre 70 saat 50 dakika ile 71 saat 12 dakika arasında veriliyor; hepsi \"yaklaşık üç gün\" demek.",
+        "Vostok kozmonotları sağlık veya teknik sorunları açıkça söylemek yerine bitki adlı kod sözcükler kullanırdı: \"palmiye\" kendini iyi hissetmemek, \"üvez\" kusmak, \"karaağaç\" fren motoru arızası, \"kızılağaç\" yönelim sistemi arızası demekti. Smithsonian'a göre Tereşkova bunların hiçbirini uçuşta kullanmadı.",
+        "Tereşkova ile Nikolayev'in kızı, ikisi de uzaya çıkmış iki kişiden doğan ilk çocuk olarak anılır."
+      ],
+      "kaynaklar": [
+        "ESA: First woman in space, Valentina (50 Years of Humans in Space)",
+        "NASA: Valentina Tereshkova and Sally Ride - Women Space Pioneers; Britannica: Valentina Tereshkova, Svetlana Savitskaya",
+        "Smithsonian Air & Space Magazine: Valentina Tereshkova's Journal Sheds New Light on Her Historic Spaceflight",
+        "BBC Sky at Night Magazine: Valentina Tereshkova; Anatoly Zak, RussianSpaceWeb: Vostok-6"
+      ]
+    },
+    {
+      "id": "voyager-altin-plak-1977",
+      "baslik": "Dünya'dan Selam: Voyager'ların Altın Plağı",
+      "altBaslik": "1977'de iki uzay aracına birer plak iliştirildi; içinde 55 dilde selam, 115 görüntü ve yaklaşık 90 dakikalık müzik vardı.",
+      "yil": 1977,
+      "yilEtiketi": "20 Ağustos ve 5 Eylül 1977",
+      "donem": "Çağdaş Dönem",
+      "yer": "Cape Canaveral (Florida, ABD) ve yıldızlararası uzay",
+      "ozet": "Voyager 2 20 Ağustos, Voyager 1 5 Eylül 1977'de fırlatıldı; ikisi de Carl Sagan başkanlığındaki bir komitenin hazırladığı altın kaplamalı bakır bir plak taşıyor. Plakta 55 dilde selam, 115 görüntü, doğa sesleri ve 90 dakikalık müzik var; Voyager 1 2012'de yıldızlararası uzaya geçti.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Cape Canaveral, Ağustos 1977",
+          "metin": "Florida'daki Cape Canaveral'da bir Titan-Centaur roketi hazır bekliyor. Tepesindeki Voyager 2, 20 Ağustos 1977'de havalanacak; ikizi Voyager 1 ise 16 gün sonra, 5 Eylül'de yola çıkacak. O sabah rampada havanın nasıl olduğunu bilmiyoruz, ama araçların taşıdığı yük belgelidir: her birine, 12 inç (30 santimetre) çapında, altın kaplamalı bakır bir plak iliştirilmiş. NASA'nın tanımıyla plağa, Dünya'daki yaşamın ve kültürün çeşitliliğini göstermek için seçilmiş sesler ve görüntüler kazınmıştır.\n\nAraçlar önce dev gezegenlerin yanından geçecek, sonra Güneş Sistemi'nin dışına süzülecekti. Plak, yolda karşılaşabilecekleri herhangi bir yaşam biçimine bir selam olarak düşünüldü."
+        },
+        {
+          "baslik": "Sagan'ın Komitesi",
+          "metin": "İçeriği seçme işi, Cornell Üniversitesi'nden Carl Sagan'ın başkanlık ettiği bir komiteye verildi. Smithsonian'a göre, Pioneer sondalarındaki plaketlerden yola çıkan fikri Sagan ile Frank Drake ortaya attı. Ekipte yaratıcı yönetmen Ann Druyan, sanatçı Jon Lomberg, sanatçı ve yazar Linda Salzman Sagan ve plağın yapımcısı Timothy Ferris vardı. Etnomüzikolog Alan Lomax da müzik seçimine katkı verdi: Kongre Kütüphanesi'ne göre Sagan 1977'de ona başvurdu ve Lomax, 27 müzik parçasının yaklaşık on beşini önerdi. Zaman kısıtlıydı; Smithsonian'a göre ekibin elinde yaklaşık altı ay vardı ve iş büyük ölçüde karşılıksız yapıldı.\n\nGörüntüler güzel oldukları için değil, bilgi taşıdıkları için seçildi. Savaş, hastalık, suç ve yoksulluk görüntüleri dışarıda bırakıldı; ekip siyaset ve din konularından da uzak durmaya çalıştı."
+        },
+        {
+          "baslik": "Selamlar, Görüntüler, Dünya'nın Sesleri",
+          "metin": "Plakta 55 dilde selam var. Liste alfabetiktir: Akadca ile başlar, Wu Çincesi ile biter; arada Sumerce ve Hititçe gibi ölü diller de bulunur. NASA'nın listesinde 50. sırada Türkçe de yer alıyor. İngilizce karşılığı 'Dear Turkish-speaking friends, may the honors of the morning be upon your heads' diye verilir; yani kabaca 'Türkçe konuşan dostlarımız, sabahın onurları başınızın üzerinde olsun'. Bu, İngilizce karşılığın bizim çevirimizdir; Türkçe sözlerin aslı için selamları okuyanların adlarının da yer aldığı Murmurs of Earth kitabına bakmak gerekir. İngilizce selam 'Hello from the children of planet Earth' idi; Arapça ve Almanca selamlar da listede.\n\nGörüntüler de var: 115 fotoğraf ve çizim, analog sinyal olarak kodlanmıştır; Smithsonian dergisine göre bir de kalibrasyon görüntüsü vardır. Yaklaşık 12 dakikalık 'Dünya'nın sesleri' bölümünde rüzgâr, deniz, gök gürültüsü, kuş ve balina sesleri, çocuk kahkahaları, ayak sesleri ve Morse kodu yer alır. Ayrıca BM Genel Sekreteri Kurt Waldheim'ın konuşması ve plağa görüntü olarak kodlanmış Başkan Jimmy Carter mesajı da vardır."
+        },
+        {
+          "baslik": "Doksan Dakika Müzik, Gelmeyen Beatles",
+          "metin": "Müzik, plağın yaklaşık dörtte üçünü kaplar: 27 parça, toplam 90 dakika. İlk parça Bach'ın Brandenburg Konçertosu No. 2'nin ilk bölümüdür. Sonra Cava gamelanı, Senegal perküsyonu, Beethoven'ın Beşinci Senfonisi'nin ilk bölümü ve 13. Yaylı Dörtlü'nün Cavatina'sı, Mozart, Stravinsky, Louis Armstrong, Çin'den, ch'in adlı telli bir çalgıyla çalınan bir parça, Bulgar şarkıcı Valya Balkanska ve Chuck Berry'nin 'Johnny B. Goode'u gelir.\n\nListede olmayan bir şarkı da sık anılır: Beatles'ın 'Here Comes the Sun'ı. Anlatılar çelişiyor. Ann Druyan'a göre şarkı lisans yüzünden giremedi: plak şirketi EMI para istedi; bir telgrafta iki plak için plak başına 50.000 dolar yazıyordu, oysa bütün plağın yapımı 18.000 dolara mal olmuştu. Druyan, dört Beatle'ın da isteği hemen kabul ettiğini anlatıyor. Ferris ise 2017'de şarkının hiç ciddi biçimde düşünülmediğini, Beatles'ın en güçlü işi olmadığını söylemiş. Elimizdeki kaynaklarla bu iki anlatıyı bağdaştıramıyoruz; bu yüzden birini kesin saymıyoruz."
+        },
+        {
+          "baslik": "Kapaktaki Kullanım Kılavuzu",
+          "metin": "Plağı bulan biri onu nasıl çalacak? Alüminyum kapağa bunun için bir kılavuz kazınmıştır. Bir çizim, iğnenin plağa nasıl yerleştirileceğini gösterir. İkili sayılarla yazılmış bir not, bir dönüşün süresini 3,6 saniye olarak, hidrojen atomunun iki enerji düzeyi arasındaki geçişin süresi cinsinden verir. Başka bir şema görüntülerin nasıl yeniden kurulacağını anlatır: her resim 512 tarama çizgisinden oluşur ve doğru oranı denetlemek için bir daire ölçüt görüntüsü verilmiştir. Plak, dakikada 16⅔ devirle çalınmak üzere tasarlandı.\n\nKapakta ayrıca Güneş Sistemi'nin yerini 14 atarca (pulsar) göre gösteren bir harita bulunur; benzer harita Pioneer 10 ve 11'in plaketlerinde de vardı. Bir de elektrokaplamayla eklenmiş küçük bir uranyum-238 örneği: yarı ömrü yaklaşık 4,5 milyar yıl olduğu için, bozunma ürünlerini ölçen biri plağın ne kadar önce yola çıktığını hesaplayabilir ve bunu pulsar haritasının verdiği tarihle karşılaştırabilir."
+        },
+        {
+          "baslik": "Yıldızlararası Uzayda",
+          "metin": "Voyager 1, 25 Ağustos 2012'de yıldızlararası uzaya geçti. Voyager ekibi bu tarihi, parçacık yoğunluğundaki ani ve kalıcı değişimlere dayanarak genel olarak kabul eder; bulgular 12 Eylül 2013'te duyuruldu. Voyager 2, 5 Kasım 2018'de aynı sınırı aştı. Ne var ki bir başka yıldızın yakınına varmaları yaklaşık 40.000 yıl sürecek: National Geographic'e göre Voyager 1 Gliese 445'e 1,6, Voyager 2 Ross 248'e 1,7 ışık yılı kadar yaklaşacak.\n\nPlak ise bu süreden çok daha uzun dayanabilir; ama bu, ölçülmüş bir değer değil, tahmindir. Voyager ekibinden Suzy Dodd 'milyonlarca, hatta milyarlarca yıl' diyor. Ferris, yarı şaka, dış yüzün en az bir milyar yıl dayanacağını söylemiştir. Plağı kimin bulacağı, hatta birinin bulup bulmayacağı belli değil. Ama seçilenler, 1977'de insanlığın kendini nasıl anlatmak istediğini gösteren bir belge olarak kaldı."
+        }
+      ],
+      "alinti": {
+        "metin": "Yaşadığımız zamanda ayakta kalmaya çalışıyoruz ki sizin zamanınızda da yaşayabilelim.",
+        "kaynak": "Jimmy Carter, 'Voyager Spacecraft Statement by the President', 29 Temmuz 1977; The American Presidency Project (Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "29 Temmuz 1977",
+          "olay": "Başkan Jimmy Carter, Voyager araçlarının taşıdığı mesaja ilişkin açıklamasını yayımlar."
+        },
+        {
+          "tarih": "20 Ağustos 1977",
+          "olay": "Voyager 2, Cape Canaveral'dan Titan-Centaur roketiyle fırlatılır."
+        },
+        {
+          "tarih": "5 Eylül 1977",
+          "olay": "Voyager 1, Cape Canaveral'dan fırlatılır."
+        },
+        {
+          "tarih": "25 Ağustos 2012",
+          "olay": "Voyager 1, parçacık yoğunluğundaki değişimlere göre yıldızlararası uzaya geçer."
+        },
+        {
+          "tarih": "12 Eylül 2013",
+          "olay": "Voyager 1'in yıldızlararası uzaya geçtiği, Science dergisinde yayımlanan bulgularla duyurulur."
+        },
+        {
+          "tarih": "5 Kasım 2018",
+          "olay": "Voyager 2 yıldızlararası uzaya geçer."
+        }
+      ],
+      "biliyorMuydun": [
+        "Plağın yüzeyine el yazısıyla 'To the makers of music – all worlds, all times' ('Müzik yapanlara, bütün dünyalardan, bütün zamanlardan') yazılmıştır.",
+        "Smithsonian dergisine göre Alan Lomax, 'Johnny B. Goode'un plakta yer almasına karşı çıktı; Sagan'ın yanıtı 'Gezegende çok sayıda ergen var' olmuş.",
+        "Ann Druyan'ın bir elektroansefalogramla kaydedilen beyin dalgaları da Dünya'nın sesleri bölümüne eklendi; kayıt, Druyan'ın anlattığına göre Sagan'la birbirlerine duygularını açtıkları günden iki gün sonra yapıldı."
+      ],
+      "kaynaklar": [
+        "NASA Science / JPL: Voyager Golden Record (Greetings, Cover, Making of, Sounds and Music sayfaları) ve Voyager Fast Facts",
+        "Smithsonian Magazine: What Is on Voyager's Golden Record? (2012) ve Smithsonian Sidedoor: Space Jams",
+        "Kongre Kütüphanesi (Library of Congress) Folklife Today: Alan Lomax and the Voyager Golden Records",
+        "The American Presidency Project: Voyager Spacecraft Statement by the President (29 Temmuz 1977); National Geographic: The Golden Records"
+      ]
     }
   ]
 }
