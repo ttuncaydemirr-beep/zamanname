@@ -342,7 +342,7 @@ const adOk=h=>(ADS.client||AD_PREV)&&h.kategori!=="ataturk"&&!ATA_EXTRA.has(h.id
 function adSlot(kind,slot){
   const lbl=`<span class="ad-lbl">${AD_LBL[LANG]||AD_LBL.tr}</span>`;
   if(!ADS.client)return `<div class="ad-slot ad-${kind} ad-prev" aria-hidden="true">${lbl}<div class="ad-box">${kind==="in"?"336×280 / duyarlı":"300×600"}</div></div>`;
-  return `<div class="ad-slot ad-${kind}">${lbl}<div class="ad-box"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="${ADS.client}" data-ad-slot="${slot}" data-ad-format="${kind==="in"?"fluid":"auto"}"${kind==="in"?' data-ad-layout="in-article"':""}></ins></div></div>`}
+  return `<div class="ad-slot ad-${kind}">${lbl}<div class="ad-box"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="${ADS.client}" data-ad-slot="${slot}" data-ad-format="${kind==="in"?"fluid":"auto"}"${kind==="in"?' data-ad-layout="in-article"':""}${document.dir==="rtl"?' data-full-width-responsive="false"':""}></ins></div></div>`}
 function fillAds(){if(!ADS.client)return;
   if(!window.__adsLoaded&&!document.querySelector('script[src*="adsbygoogle.js"]')){window.__adsLoaded=1;const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADS.client;document.head.appendChild(sc)}
   document.querySelectorAll("#reader ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(el=>{if(el.offsetParent===null)return;try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
@@ -365,7 +365,7 @@ function readerHtml(h,prev,next,ssr){
     if(k===2&&h.bolumler.length>=5&&adOk(h))s+=adSlot("in",ADS.inArticle);
     return s}).join("");
   return `<div style="${cc(h.kategori)}">
-   <div class="reader-top"><a class="back" id="back" href="${homeHref()}">${t("back")}</a><div class="rtools"><button type="button" class="tts" id="listen" hidden></button><button type="button" class="tts" id="ttsStop" hidden aria-label="${tt("stop")}"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" rx="1.5"/></svg></button><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="share" class="tts" aria-label="${t("share")}"><svg viewBox="0 0 16 16"><path d="M6.6 9.4a.75.75 0 0 1 0-1.06l2.8-2.8a.75.75 0 1 1 1.06 1.06l-2.8 2.8a.75.75 0 0 1-1.06 0zM4.9 12.6a2.4 2.4 0 0 1-1.7-4.1l1.6-1.6a.75.75 0 0 1 1.06 1.06L4.26 9.56a.9.9 0 0 0 1.27 1.27l1.6-1.6a.75.75 0 0 1 1.06 1.06l-1.6 1.6c-.47.47-1.08.71-1.7.71zm4.6-4.4a.75.75 0 0 1-.53-1.28l1.6-1.6a.9.9 0 0 0-1.27-1.27l-1.6 1.6A.75.75 0 1 1 6.64 4.6l1.6-1.6a2.4 2.4 0 0 1 3.4 3.4l-1.6 1.6a.75.75 0 0 1-.54.2z"/></svg><span class="tx">${t("share")}</span></button></div></div>
+   <div class="reader-top"><a class="back" id="back" href="${homeHref()}">${t("back")}</a><div class="rtools"><button type="button" class="tts" id="listen" data-bekle aria-hidden="true" tabindex="-1">${ICO_PLAY}${tt("listen")}</button><button type="button" class="tts" id="ttsStop" hidden aria-label="${tt("stop")}"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" rx="1.5"/></svg></button><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="share" class="tts" aria-label="${t("share")}"><svg viewBox="0 0 16 16"><path d="M6.6 9.4a.75.75 0 0 1 0-1.06l2.8-2.8a.75.75 0 1 1 1.06 1.06l-2.8 2.8a.75.75 0 0 1-1.06 0zM4.9 12.6a2.4 2.4 0 0 1-1.7-4.1l1.6-1.6a.75.75 0 0 1 1.06 1.06L4.26 9.56a.9.9 0 0 0 1.27 1.27l1.6-1.6a.75.75 0 0 1 1.06 1.06l-1.6 1.6c-.47.47-1.08.71-1.7.71zm4.6-4.4a.75.75 0 0 1-.53-1.28l1.6-1.6a.9.9 0 0 0-1.27-1.27l-1.6 1.6A.75.75 0 1 1 6.64 4.6l1.6-1.6a2.4 2.4 0 0 1 3.4 3.4l-1.6 1.6a.75.75 0 0 1-.54.2z"/></svg><span class="tx">${t("share")}</span></button></div></div>
    <div class="r-hero">${scene(h)}<span class="big">${yearTxt(h.yil)}</span></div>
    <div class="r-head">${LANG!=="tr"&&h._lang==="tr"?`<p class="trnote">${t("trOnly")}</p>`:""}<span class="label">${esc(c.ad)} · ${esc(eraName(h.donem))}</span><h1 ${LA(h)}>${esc(h.baslik)}</h1>${h.altBaslik?`<p class="sub" ${LA(h)}>${esc(h.altBaslik)}</p>`:""}
      <div class="facts"><span class="label" ${LA(h)}>${esc(h.yilEtiketi||yearTxt(h.yil))}</span><span class="label" ${LA(h)}>${esc(h.yer)}</span><span class="label">${t("readMin",{n:mins(h)})}</span></div></div>
@@ -444,8 +444,8 @@ function ttsToggle(){if(TTS.state==="playing"){TTS.gen++;TTS.state="paused";spee
   if(!ttsVoice(TTS_LANG[TTS.h._lang]||"tr-TR")&&speechSynthesis.getVoices().length){toast(tt("noVoice"));return}
   TTS.gen++;TTS.state="playing";speechSynthesis.cancel();ttsSpeak()}
 function ttsStop(){if(!TTS_OK)return;TTS.gen++;if(TTS.state!=="idle"){speechSynthesis.cancel()}TTS.state="idle";TTS.i=0;ttsUi()}
-function ttsBind(h){const b=$("#listen");if(!b||!TTS_OK)return;TTS={h,parts:ttsParts(h),i:0,state:"idle",gen:TTS.gen+1};
-  b.hidden=false;b.onclick=ttsToggle;$("#ttsStop").onclick=ttsStop;ttsUi();
+function ttsBind(h){const b=$("#listen");if(!b)return;if(!TTS_OK){b.hidden=true;return}TTS={h,parts:ttsParts(h),i:0,state:"idle",gen:TTS.gen+1};
+  b.hidden=false;b.removeAttribute("data-bekle");b.removeAttribute("aria-hidden");b.removeAttribute("tabindex");b.onclick=ttsToggle;$("#ttsStop").onclick=ttsStop;ttsUi();
   try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
 if(TTS_OK)addEventListener("pagehide",()=>{try{speechSynthesis.cancel()}catch(e){}});
 /* ---------- Kendini sına ---------- */
