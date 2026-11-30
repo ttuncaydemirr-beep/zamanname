@@ -69,7 +69,9 @@ jobs:
         run: |
           python3 kontrol/adim3/sunucu.py 8731 &
           for i in $(seq 1 30); do curl -sf http://localhost:8731/ >/dev/null && break; sleep 1; done
-          python3 kontrol/tasarim/dogrula.py 8731
+          python3 kontrol/tasarim/dogrula.py 8731 || {
+            echo "::group::Taşma teşhisi"; python3 kontrol/ci/tasma_teshis.py 8731 /ar/h/istanbulun-fethi-1453/ 360 390; echo "::endgroup::"
+            fc-match serif; fc-match -s serif | head -5; exit 1; }
 
       - name: Denetim sonuçlarını sakla
         if: always()
