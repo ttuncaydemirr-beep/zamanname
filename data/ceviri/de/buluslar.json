@@ -1056,5 +1056,222 @@
         "aciklama": "Laut Text erzeugt eine Seite mehr, die andere weniger Auftrieb, wenn man die beiden Enden der Tragflächen in entgegengesetzte Richtungen verwindet, und die Maschine lässt sich in die gewünschte Richtung neigen; das war die Lösung des Steuerungsproblems."
       }
     ]
+  },
+  "marconi-atlantik-sinyali-1901": {
+    "baslik": "Drei Punkte: Marconi und das Signal über den Ozean",
+    "altBaslik": "Auf einem windumtosten Hügel in Neufundland: ein Draht, den ein Drachen trägt, und drei schwache Klicks von der anderen Seite des Ozeans – ein Moment, über den bis heute gestritten wird.",
+    "ozet": "Am 12. Dezember 1901 meldete Marconi, in Neufundland den Morsebuchstaben „S“ gehört zu haben, der aus Cornwall gesendet wurde. Sein einziger Zeuge war sein Assistent, und es gab keine gedruckte Aufzeichnung; zwei Monate später zeigte jedoch ein dokumentierter Empfang auf einem Schiff, dass der Atlantik überbrückt werden konnte.",
+    "yer": "St. John's (Signal Hill), Neufundland, und Poldhu, Cornwall",
+    "yilEtiketi": "12. Dezember 1901",
+    "bolumler": [
+      {
+        "baslik": "Ein Drachen im Wind",
+        "metin": "Dezember 1901. An der felsigen Küste Neufundlands ist die Luft kalt, der Wind nass und heftig. Auf dem Signal Hill, hoch über dem Atlantik, sitzt in einem Gebäude ein junger Mann, einen Telefonhörer ans Ohr gepresst, fast regungslos, und wartet. Draußen hält ein Drachen am Himmel einen dünnen Draht in mehr als hundert Metern Höhe. Dieser Draht ist seine Antenne.\n\nSein Name ist Guglielmo Marconi, ein italienischer Erfinder, 1874 in Bologna geboren und jetzt 27 Jahre alt. Er wartet auf ein sehr schwaches Klicken von der anderen Seite des Ozeans, etwa 3.500 Kilometer entfernt: drei kurze Punkte im Morsecode. Hört er sie, hat er gezeigt, dass die drahtlose Telegrafie Ozeane überspannen kann. Diese Geschichte gehört zu den seltenen Erfindungsgeschichten, in denen sich gesicherte Fakten mit einer bis heute andauernden Debatte vermischen; deshalb versuchen wir, beides von Anfang an auseinanderzuhalten."
+      },
+      {
+        "baslik": "Von Cornwall nach Neufundland",
+        "metin": "Drahtlose Telegrafie bedeutete, Morsecode ohne Kabel mit Funkwellen zu senden. Marconi hatte das über kurze Entfernungen zum Laufen gebracht; nun war der Atlantik sein Ziel. Viele hielten das für unmöglich: Man glaubte, Funkwellen breiteten sich geradlinig aus, sodass die Erdkrümmung sie irgendwo über dem Meer verschlucken würde.\n\nDer Sender wurde in Poldhu in Cornwall, England, errichtet. John Ambrose Fleming entwarf die schwere Anlage, Marconi richtete die Antennenschaltkreise ein. Die erste Antenne bestand aus etwa 400 Drähten, die kegelförmig von einem Kreis aus Masten herabhingen; am 17. September 1901 zerstörte ein Sturm sie. Auf der amerikanischen Seite wurde auch die Antenne der Empfangsstation in Cape Cod (Massachusetts) am 26. November umgeweht. Die provisorische Antenne in Poldhu war nicht effizient genug, um Cape Cod zu erreichen; deshalb wählte Marconi einen viel näheren Ort: St. John's in Neufundland. Dort traf er am 6. Dezember mit seinen Assistenten George Kemp und Percy Paget ein."
+      },
+      {
+        "baslik": "12. Dezember: Drei Punkte",
+        "metin": "Der Aufbau auf dem Signal Hill war einfach, aber mühsam. Statt Masten sollten Ballons und Drachen die Antenne tragen; ein Ballon ging auf See verloren. Am Morgen des 12. Dezember riss eine heftige Böe die Leine des ersten Drachens ab. Der zweite Drachen blieb oben und hielt lange genug für den Empfang.\n\nMarconi hatte an den Empfänger statt eines Schreibers, der auf Papierstreifen aufzeichnet, einen Telefonhörer angeschlossen, weil er fürchtete, das ankommende Signal sei zu schwach für den Schreiber. Poldhu wiederholte derweil zu vorher vereinbarten Zeiten dasselbe Zeichen: den Buchstaben S im Morsecode, drei Punkte. Nach Marconis Tagebuch wurden Signale gegen 12:30, 1:10 und 2:20 Uhr gehört. Er reichte den Hörer auch an Kemp weiter, und Kemp gab an, das Signal ebenfalls gehört zu haben. Auch am nächsten Tag meldete Marconi Signale. Die Dokumente schildern nicht, wie diese Stunden auf dem Hügel vergingen. Wir können es aber vermuten: Vielleicht galt es, drei kurze Klicks aus dem Knistern im Hörer herauszuhören, bei jedem Ruck des Drachens die Antenne neu zu bedenken und immer wieder zu warten, um sicher zu sein, was er gehört hatte. Wenige Tage später, am 15. und 16. Dezember, gab er die Neuigkeit der Presse bekannt, und sie machte weltweit Schlagzeilen."
+      },
+      {
+        "baslik": "Zweifel und ein rechtliches Hindernis",
+        "metin": "Die Bekanntgabe brachte neben Beifall auch Zweifel, denn es gab keinen soliden Beweis: Der Einzige, der das Signal hörte, war Marconis eigener Assistent, das Signal war schwach, und es gab keine gedruckte Aufzeichnung. Manche Fachleute meinten, atmosphärische Störungen, also Blitze und elektrisches Knistern in der Luft, könnten drei Punkten geähnelt haben. Ein weiterer Einwand betraf den Zeitpunkt: Die von Marconi verwendeten Mittelwellen erreichen große Entfernungen meist nachts, das Signal wurde aber tagsüber empfangen. Der kanadische Forscher John Belrose hielt es in einer Analyse von 1995 für sehr unwahrscheinlich, dass diese Strecke bei Tageslicht überwunden wurde. Einige Historiker vermuten, Marconis ungestimmter Empfänger könnte eine hochfrequente Oberwelle aufgefangen haben. Das sind Hypothesen; keine davon ist eindeutig bewiesen.\n\nHinzu kam ein rechtliches Problem. In Neufundland lag das Telegrafenmonopol aufgrund eines Vertrags über 50 Jahre bei der Anglo-American Telegraph Company, und es bestand bis 1904. Am 16. Dezember übergab der Anwalt der Gesellschaft Marconi einen Brief, in dem es hieß, seine Arbeit verletze den Vertrag, und man werde vor Gericht ziehen, falls er fortfahre. Am 24. Dezember verließ Marconi St. John's in Richtung Nova Scotia."
+      },
+      {
+        "baslik": "Der Beweis von der Philadelphia",
+        "metin": "Den eigentlichen Beweis lieferte Marconi zwei Monate später. Im Februar 1902 fuhr er an Bord der SS Philadelphia von Cherbourg nach Westen, und diesmal ließ er die Signale aus Poldhu von einem Morseschreiber auf Papierstreifen drucken. An Bord waren Kapitän A. R. Mills und weitere Offiziere; Mills und der Erste Offizier unterschrieben und bestätigten die gedruckten Nachrichten und Signale. Auch Empfänge in 2.099 Meilen (etwa 3.400 Kilometern) Entfernung von Poldhu wurden aufgezeichnet.\n\nDas Experiment hielt eine weitere Überraschung bereit: Tagsüber reichte der Empfang nur etwa 700 Meilen weit, während die größten Entfernungen nachts überbrückt wurden. Marconi hatte das nicht erwartet. Der Befund ließ den Tagesempfang vom Dezember 1901 noch fragwürdiger erscheinen. Marconis eigener Bericht erschien im April 1902 in McClure's Magazine. Dennoch zeigte das Experiment dokumentiert, dass der Atlantik tatsächlich überbrückt werden konnte. Zwischen dem zweifelhaften Moment vom Dezember 1901 und den unterschriebenen Aufzeichnungen vom Februar 1902 besteht also ein wichtiger Unterschied."
+      },
+      {
+        "baslik": "Vermächtnis: Jenseits des Horizonts",
+        "metin": "Diese Versuche zeigten, dass Funkwellen nicht durch den Horizont begrenzt sind. 1902 vermuteten Arthur Kennelly und Oliver Heaviside, dass es hoch in der Atmosphäre eine elektrisch geladene Schicht geben könnte, die Wellen zur Erde zurückwirft; heute nennen wir sie Ionosphäre. Zu Marconis Zeit kannte man eine solche Schicht nicht. Ende 1902 wurde von der Station Glace Bay in Kanada die erste drahtlose Nachricht von Nordamerika nach Europa gesendet.\n\n1909 teilte sich Marconi den Nobelpreis für Physik mit dem deutschen Physiker Karl Ferdinand Braun; der Preis wurde für ihre Beiträge zur Entwicklung der drahtlosen Telegrafie verliehen. Was am 12. Dezember 1901 auf dem Signal Hill genau geschah, wird bis heute diskutiert. Dass drahtlose Kommunikation Ozeane überqueren kann, stand durch die folgenden dokumentierten Versuche jedoch fest. Der 12. Dezember 2026 ist der 125. Jahrestag dieses Moments."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "17. September 1901",
+        "olay": "Die riesige Antenne in Poldhu wird bei einem Sturm zerstört."
+      },
+      {
+        "tarih": "6. Dezember 1901",
+        "olay": "Marconi erreicht mit Kemp und Paget St. John's."
+      },
+      {
+        "tarih": "12. Dezember 1901",
+        "olay": "Marconi meldet, den aus Poldhu gesendeten Morsebuchstaben „S“ (drei Punkte) gehört zu haben."
+      },
+      {
+        "tarih": "16. Dezember 1901",
+        "olay": "Der Anwalt der Anglo-American Telegraph Company übergibt Marconi einen Brief mit einer Warnung vor rechtlichen Schritten."
+      },
+      {
+        "tarih": "22. Februar 1902",
+        "olay": "Die SS Philadelphia verlässt Cherbourg; in den folgenden Tagen wird aus Poldhu bis zu 2.099 Meilen weit dokumentiert empfangen."
+      },
+      {
+        "tarih": "1902",
+        "olay": "Kennelly und Heaviside schlagen eine Schicht in der Atmosphäre vor, die Wellen reflektiert."
+      },
+      {
+        "tarih": "1909",
+        "olay": "Marconi und Braun teilen sich den Nobelpreis für Physik."
+      }
+    ],
+    "biliyorMuydun": [
+      "Marconi erwog, den Cabot Tower auf dem Signal Hill zu nutzen, wählte aber ein anderes Gebäude in der Nähe, weil der Touristenverkehr seinen Zweck hätte verraten können.",
+      "Weil das Signal mit einem Telefonhörer abgehört wurde, gibt es von dem 12. Dezember 1901 keinerlei gedruckte Aufzeichnung.",
+      "Die IEEE-Milestone-Plakette zur Erinnerung an den Empfang auf dem Signal Hill wurde am 4. Oktober 1985 enthüllt."
+    ],
+    "kaynaklar": [
+      "IEEE Milestone: Reception of Transatlantic Radio Signals, 1901 (Engineering and Technology History Wiki)",
+      "The Canadian Encyclopedia: Guglielmo Marconi",
+      "Nobel Prize in Physics 1909 (nobelprize.org)",
+      "Museum of the History of Science, Oxford: Marconi exhibition, Atlantic crossing"
+    ],
+    "test": [
+      {
+        "soru": "Warum benutzte Marconi 1901 einen Telefonhörer statt eines Schreibers?",
+        "secenekler": [
+          "Der Schreiber war auf der Überfahrt auf See beschädigt worden",
+          "Er fürchtete, das Signal sei für den Schreiber zu schwach",
+          "Der Sender in Poldhu war nur für Sprachübertragungen gebaut",
+          "Die Telegrafengesellschaft hatte Aufzeichnungen gerichtlich verboten"
+        ],
+        "aciklama": "Laut Text fürchtete Marconi, das ankommende Signal sei zu schwach, um den Schreiber anzutreiben. Deshalb blieb auch keine gedruckte Aufzeichnung."
+      },
+      {
+        "soru": "Warum gilt der Empfang vom Dezember 1901 als umstritten?",
+        "secenekler": [
+          "Marconi bestritt später offiziell, das Signal gehört zu haben",
+          "Die Regierung Neufundlands hatte den Versuch an dem Tag verboten",
+          "Das Signal aus Poldhu war nur um Mitternacht hörbar",
+          "Nur Marconi und sein Assistent hörten es; nichts wurde gedruckt"
+        ],
+        "aciklama": "Laut Text war der Einzige, der das Signal hörte, Marconis eigener Assistent, das Signal war schwach und es gab keine gedruckte Aufzeichnung; auch der Empfang tagsüber stieß auf Einwände."
+      },
+      {
+        "soru": "Was war der überraschendste Befund der Versuche auf der SS Philadelphia?",
+        "secenekler": [
+          "Nachts wurden große Entfernungen viel besser überbrückt",
+          "Signale aus Poldhu waren auf See überhaupt nicht zu empfangen",
+          "Die Empfangsreichweite war tagsüber deutlich größer als nachts",
+          "Signale waren nur wenige Meilen vor dem Hafen zu hören"
+        ],
+        "aciklama": "Laut Text reichte der Empfang tagsüber nur etwa 700 Meilen weit, während die größten Entfernungen nachts überbrückt wurden; Marconi hatte das nicht erwartet."
+      }
+    ]
+  },
+  "ilk-nobel-toreni-1901": {
+    "baslik": "Vom geheimen Testament zu den ersten Preisen: Die Nobelfeier von 1901",
+    "altBaslik": "Ein Entschluss, den der Erfinder des Dynamits niemandem anvertraute, wurde fünf Jahre nach seinem Tod in Stockholm und Kristiania Wirklichkeit.",
+    "ozet": "Alfred Nobels Testament überraschte seine Familie, rief rechtliche Einwände hervor und brauchte Jahre, bis es in Kraft trat. Am 10. Dezember 1901 fanden in Stockholm und Kristiania die ersten Nobelpreise ihre Preisträger.",
+    "yer": "Stockholm, Schweden, und Kristiania (heute Oslo), Norwegen",
+    "yilEtiketi": "10. Dezember 1901",
+    "bolumler": [
+      {
+        "baslik": "Ein Saal am Nybroviken",
+        "metin": "Diese Eingangsszene ist eine Nachstellung, die sich auf einige in den Quellen belegte Einzelheiten stützt. 10. Dezember 1901, Stockholm. Der große Saal der Königlich Schwedischen Musikakademie am Nybroviken füllt sich langsam mit festlich gekleideten Menschen: Preisträger, Redner, Gelehrte, Beamte, Offiziere. Die Namen wurden nicht wie heute Monate im Voraus bekannt gegeben, sondern geheim gehalten; dennoch war es nicht schwer zu erraten, wer die drei deutschsprachigen Gelehrten waren, die einige Tage zuvor mit dem Zug angereist und im Grand Hotel untergekommen waren.\n\nAuf dem Platz des Königs sitzt jemand anderes. König Oscar II. ist nach Kristiania (dem heutigen Oslo) gereist, weil die Union zwischen Norwegen und Schweden zu zerbrechen droht; Diplome und Medaillen wird an seiner Stelle Kronprinz Gustaf überreichen. Der Tag hat noch eine schwerere Bedeutung: Genau fünf Jahre zuvor, am 10. Dezember 1896, war Alfred Nobel im italienischen San Remo gestorben. Diese Feier war die Folge eines Entschlusses, den er in den Monaten vor seinem Tod niemandem anvertraut hatte."
+      },
+      {
+        "baslik": "Das in Paris unterzeichnete Testament",
+        "metin": "Nobel war der Erfinder des Dynamits und hatte mit seinen Patenten und Fabriken ein großes Vermögen angehäuft. Sein drittes und letztes Testament unterzeichnete er am 27. November 1895 im Schwedisch-Norwegischen Club in Paris. Das Dokument wurde bei einer Bank in Stockholm hinterlegt. Als es geöffnet wurde, überraschte es seine Familie, seine Freunde und die Öffentlichkeit: Sein Vermögen von mehr als 31 Millionen schwedischen Kronen sollte in sichere Werte angelegt werden, und die jährlichen Erträge sollten als Preise an jene vergeben werden, die im vorangegangenen Jahr \"der Menschheit den größten Nutzen\" erbracht hatten.\n\nDie Erträge sollten in fünf gleiche Preise aufgeteilt werden: Physik, Chemie, Physiologie oder Medizin, Literatur und Frieden. Die Preise für Physik und Chemie sollte die Königlich Schwedische Akademie der Wissenschaften vergeben, den Medizinpreis das Karolinska-Institut, den Literaturpreis die Schwedische Akademie. Über den Friedenspreis sollte ein Komitee aus fünf Personen entscheiden, die vom norwegischen Parlament (dem Storting) gewählt würden. Ein Satz des Testaments war besonders bemerkenswert, denn er betraf die Staatsangehörigkeit: Den Preis sollte der Würdigste erhalten, ob Skandinavier oder nicht."
+      },
+      {
+        "baslik": "Die Geschichte vom \"Händler des Todes\"",
+        "metin": "Warum traf Nobel eine solche Entscheidung? Da er sie niemandem erklärte, können wir heute nur Vermutungen anstellen. Eine oft erzählte Geschichte lautet so: 1888 starb Nobels Bruder Ludvig in Frankreich; eine französische Zeitung hielt den Toten für Alfred und veröffentlichte einen Nachruf unter der Überschrift \"Le marchand de la mort est mort\" (\"Der Händler des Todes ist tot\"). Alfred habe daraufhin begonnen, darüber nachzudenken, wie man sich nach seinem Tod an ihn erinnern würde.\n\nDiese Darstellung ist umstritten. Historiker haben das Original des Nachrufs nicht gefunden; manche halten die Geschichte für einen Mythos, andere sehen darin einen von mehreren Faktoren, die Nobels Entschluss beeinflusst haben könnten. Sicher sind das Testament selbst und Nobels Entscheidung, sein Vermögen dem Frieden und der Wissenschaft zu widmen."
+      },
+      {
+        "baslik": "Vier Jahre gegen das Testament",
+        "metin": "Das Testament enttäuschte einige seiner Angehörigen. Manche Verwandte wollten es für ungültig erklären lassen; nach Angaben des Nobel-Friedenszentrums stellte sich König Oscar II. anfangs auf ihre Seite. Viele schwedische Konservative warfen dem Testament vor, \"unpatriotisch\" zu sein, da die Preise nicht unbedingt an Schweden gehen würden. Auch die Institutionen, die die Preise vergeben sollten, waren zunächst nicht bereit, die Aufgabe zu übernehmen. Das norwegische Parlament erklärte sich am 26. April 1897 bereit, sie zu übernehmen, doch Norwegens Friedenskomitee konnte erst zusammentreten, nachdem die Gültigkeit des Testaments drei Jahre später bestätigt worden war.\n\nDie Last trugen die Testamentsvollstrecker Ragnar Sohlman und Rudolf Lilljequist. Sohlman war ein junger Chemieingenieur, der in Nobels Labor in San Remo gearbeitet hatte. Nobels Vermögen war über mehrere Länder verstreut. Aus Furcht, die französischen Behörden könnten das Geld beschlagnahmen und die Überweisung verhindern, sammelten die beiden Vollstrecker Aktien, Anleihen und Dokumente aus Banken in Paris, verpackten sie in Kisten und schickten sie vom Gare du Nord als registriertes Reisegepäck nach Schweden. Nach langen Verhandlungen brauchten die Vollstrecker etwa vier Jahre, um die Parteien für den Willen des Testaments zu gewinnen. Am 29. Juni 1900 genehmigte König Oscar II. die Statuten der neu gegründeten Nobelstiftung."
+      },
+      {
+        "baslik": "Vier Preise in Stockholm, einer in Kristiania",
+        "metin": "Die Feier in Stockholm begann damit, dass das Königliche Orchester eine Festouvertüre von Ludwig Norman spielte. E. G. Boström, Vorsitzender der Nobelstiftung und ehemaliger Ministerpräsident, hielt eine lange Rede über Nobels Leben und Werk; C. D. af Wirsén, ständiger Sekretär der Schwedischen Akademie, las ein Gedicht vor. Dann wurden die Preise überreicht. Den Physikpreis erhielt der deutsche Physiker Wilhelm Conrad Röntgen, geboren in Lennep in Preußen; er war damals an der Universität München und hatte am 8. November 1895 in Würzburg die X-Strahlen entdeckt. Der Chemiepreis ging an den in Rotterdam geborenen Niederländer Jacobus H. van 't Hoff, für seine Arbeiten über die Gesetze der chemischen Dynamik und über den osmotischen Druck in Lösungen. Den Medizinpreis erhielt der Deutsche Emil von Behring von der Universität Marburg: Seine Serumtherapie gegen Diphtherie war zu einer Waffe gegen eine Krankheit geworden, die zuvor in Deutschland jedes Jahr mehr als 50.000 Kinder getötet hatte.\n\nDer Literaturpreis ging an den französischen Dichter Sully Prudhomme; da er krank war, nahm ein französischer Minister den Preis in seinem Namen entgegen. Die Entscheidung gefiel nicht allen. Nachdem der Preis nicht an Leo Tolstoi gegangen war, schickten 42 schwedische Schriftsteller und Künstler, darunter August Strindberg und Selma Lagerlöf, Tolstoi eine Huldigungsadresse. Manche Historiker weisen darauf hin, dass die Akademie die Formulierung \"in idealer Richtung\" aus dem Testament konservativ auslegte.\n\nAm selben Morgen um 10 Uhr war in Kristiania das norwegische Parlament zusammengetreten. An Stelle des Komiteevorsitzenden Getz, der einen Monat zuvor gestorben war, verkündete das Komiteemitglied Jørgen Løvland den Friedenspreis; die Feier dauerte etwa fünfzehn Minuten. Der Preis wurde zu gleichen Teilen auf zwei Personen aufgeteilt: Henry Dunant, den Gründer des Roten Kreuzes, und Frédéric Passy, den ältesten und bedeutendsten Vertreter der internationalen Friedensbewegung. Die Quellen vermerken nicht, dass einer von beiden bei der Feier anwesend war; beide baten darum, von einem Nobelvortrag befreit zu werden, und das Komitee stimmte zu. Dunant war auf den Gedanken des Roten Kreuzes gekommen, nachdem er nach der Schlacht von Solferino 1859 Tausende Tote und Zehntausende hilflos zurückgelassene Verwundete gesehen hatte; damals lebte er in einem Pflegeheim im schweizerischen Heiden. Damit Gläubiger nicht darauf zugreifen konnten, blieb sein Preisgeld bis zu seinem Tod 1910 unangetastet auf einer norwegischen Bank."
+      },
+      {
+        "baslik": "Das Vermächtnis",
+        "metin": "Die ersten Preise waren mit je 150.000 schwedischen Kronen dotiert. Das Mutigste an einem Testament, das einst als \"unpatriotisch\" kritisiert worden war, zeigte sich schon am ersten Tag: Unter den ersten sechs Preisträgern war kein einziger Skandinavier; ausgezeichnet wurden deutsche, niederländische, französische und schweizerische Wissenschaftler, ein Dichter und zwei Friedensfreunde.\n\nNobels unausgesprochene Absicht, die Geduld der Vollstrecker und zähe juristische Verhandlungen wurden zu Institutionen. Die Nobelpreise sind heute nicht mehr der Name eines Testaments, sondern einer Feier, die sich jeden Dezember wiederholt. Auch ihr Datum steht am richtigen Platz: der 10. Dezember, Nobels Todestag."
+      }
+    ],
+    "alinti": {
+      "metin": "…der Würdigste soll den Preis erhalten, ob er Skandinavier ist oder nicht.",
+      "kaynak": "Alfred Nobels Testament, Paris, 27. November 1895 (Übersetzung)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "8. November 1895",
+        "olay": "Röntgen entdeckt in Würzburg die X-Strahlen."
+      },
+      {
+        "tarih": "27. November 1895",
+        "olay": "Nobel unterzeichnet in Paris sein letztes Testament."
+      },
+      {
+        "tarih": "10. Dezember 1896",
+        "olay": "Nobel stirbt in San Remo."
+      },
+      {
+        "tarih": "26. April 1897",
+        "olay": "Das norwegische Parlament erklärt sich bereit, die im Testament übertragene Aufgabe zu übernehmen."
+      },
+      {
+        "tarih": "29. Juni 1900",
+        "olay": "König Oscar II. genehmigt die Statuten der Nobelstiftung."
+      },
+      {
+        "tarih": "10. Dezember 1901, morgens",
+        "olay": "Im norwegischen Parlament in Kristiania wird der erste Friedenspreis verkündet."
+      },
+      {
+        "tarih": "10. Dezember 1901",
+        "olay": "In der Musikakademie in Stockholm werden die Preise für Physik, Chemie, Medizin und Literatur überreicht."
+      }
+    ],
+    "biliyorMuydun": [
+      "Zwischen der Unterzeichnung des Testaments und der Überreichung der ersten Preise vergingen mehr als sechs Jahre.",
+      "Beim Bankett im Grand Hotel nach der Stockholmer Feier trugen zwei Marschälle van 't Hoff in den frühen Morgenstunden in einem goldfarbenen Stuhl durch den Saal.",
+      "Röntgen ließ die X-Strahlen bewusst nicht patentieren."
+    ],
+    "kaynaklar": [
+      "Nobel Prize Outreach, \"The very first Nobel Prizes\" und \"From the first Nobel Prize award ceremony, 1901\", nobelprize.org",
+      "Nobel Prize Outreach, \"The will of Alfred Nobel\" und \"Ragnar Sohlman – executor of the Will\", nobelprize.org",
+      "Encyclopaedia Britannica, \"Alfred Nobel\"",
+      "Stortinget (Norwegisches Parlament), \"Alfred Nobels testamente 1896\", stortinget.no"
+    ],
+    "test": [
+      {
+        "soru": "Warum sammelten die Testamentsvollstrecker Sohlman und Lilljequist Nobels Vermögen bei Banken in Paris, verpackten es in Kisten und schickten es nach Schweden?",
+        "secenekler": [
+          "Sie wollten die Aktien an der Stockholmer Börse verkaufen, um Bargeld für die Preise zu gewinnen",
+          "Nobels Verwandte versuchten, das Vermögen in Frankreich aufzuteilen",
+          "Sie fürchteten, die französischen Behörden könnten das Geld beschlagnahmen und die Überweisung verhindern",
+          "Das norwegische Parlament hatte zur Bedingung gemacht, das Vermögen nach Norwegen zu bringen"
+        ],
+        "aciklama": "Laut Text war Nobels Vermögen über mehrere Länder verstreut, und die Vollstrecker fürchteten, die französischen Behörden könnten das Geld beschlagnahmen und die Überweisung verhindern; deshalb sammelten sie die Unterlagen und schickten sie als registriertes Reisegepäck nach Schweden."
+      },
+      {
+        "soru": "Wo und an wen wurde der erste Friedensnobelpreis vergeben?",
+        "secenekler": [
+          "In Kristiania, im norwegischen Parlament; an Dunant und Passy",
+          "In Stockholm, im großen Saal der Musikakademie; nur an Dunant",
+          "In Stockholm, im großen Saal der Musikakademie; an Passy und Tolstoi",
+          "In Kristiania, im norwegischen Parlament; an Prudhomme und Dunant"
+        ],
+        "aciklama": "Laut Text wurde der Friedenspreis bei einer Sitzung des norwegischen Parlaments in Kristiania verkündet und zu gleichen Teilen auf Henry Dunant, den Gründer des Roten Kreuzes, und Frédéric Passy aufgeteilt."
+      },
+      {
+        "soru": "Was geschah, nachdem der Literaturpreis an Sully Prudhomme gegangen war?",
+        "secenekler": [
+          "Die Schwedische Akademie nahm die Entscheidung nach den Protesten zurück und gab den Preis an Tolstoi",
+          "42 schwedische Schriftsteller und Künstler schickten Tolstoi eine Huldigungsadresse",
+          "Prudhomme weigerte sich, den Preis anzunehmen, und spendete das Geld dem Roten Kreuz",
+          "Das norwegische Parlament bestätigte die Vergabe des Literaturpreises per Abstimmung"
+        ],
+        "aciklama": "Laut Text schickten 42 schwedische Schriftsteller und Künstler, darunter August Strindberg und Selma Lagerlöf, Tolstoi eine Huldigungsadresse, nachdem der Preis nicht an ihn gegangen war."
+      }
+    ]
   }
 }
