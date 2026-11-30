@@ -38,6 +38,15 @@ h1,h2,h3{font-family:var(--f-display);font-weight:500;text-wrap:balance;margin:0
 /* Başlık */
 header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px 10px;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+.brand-ico{width:30px;height:30px;border-radius:7px;align-self:center;flex:none}
+@media (max-width:520px){.brand{gap:8px}.brand-ico{width:24px;height:24px;border-radius:6px}}
+#secBtn .burger{display:none;width:16px;height:16px}
+@media (max-width:1200px){header.top .brand .label{display:none}}
+@media (max-width:360px){header.top #rnd{display:none}}
+@media (max-width:330px){header.top .brand b{font-size:15px!important}header.top .brand-ico{width:20px;height:20px}}
+@media (max-width:310px){header.top .brand-ico{display:none}}
+@media (max-width:640px){header.top .brand{gap:7px}header.top .brand-ico{width:24px;height:24px}header.top .brand b{font-size:18px!important}#secBtn .chev{display:none}#secBtn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#secBtn{position:relative}#secBtn .burger{display:block}#secBtn{width:34px!important;min-width:34px;height:34px;padding:0!important;justify-content:center;flex:none}}
+@media (max-width:350px){header.top .brand-ico{width:22px;height:22px}header.top .brand b{font-size:16.5px!important}}
 .brand b{font-family:var(--f-display);font-size:26px;font-weight:700;letter-spacing:.01em}
 .brand span{color:var(--muted)}
 .hero{padding-block:48px 28px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
@@ -437,6 +446,7 @@ header.top{position:relative}
   .tbtn.ico{width:34px;height:34px}
 }
 @media (max-width:420px){ header.top{gap:6px} .tools{gap:4px} .brand b{font-size:19px} #secBtn{padding:7px 10px} #secBtn .chev{display:none} .tbtn.ico{width:33px;height:33px} .langsel select,[dir="rtl"] .langsel select{width:46px;padding:7px 14px 7px 6px;background-position:calc(100% - 11px) 52%,calc(100% - 6px) 52%} .langsel .lcode,[dir="rtl"] .langsel .lcode{padding:0 9px 0 0} }
+@media (max-width:1000px){ header.top .tools{flex-wrap:nowrap} #rnd .txt{display:none} #rnd{padding:0;width:36px;height:36px;justify-content:center;flex:none} }
 @media (max-width:380px){ .brand b{font-size:17px} .tbtn.ico,#rnd{width:32px;height:32px} #secBtn{padding:6px 7px;font-size:13px} .langsel select,[dir="rtl"] .langsel select{width:44px} }
 @media (max-width:520px){ #rnd{padding:0;width:34px;height:34px;justify-content:center;flex:none} }
 @media (max-width:420px){ #rnd{width:33px;height:33px} }
