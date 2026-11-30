@@ -392,6 +392,37 @@ header.top{position:relative}
   .pick .pbtn{align-self:flex-start;min-width:240px}
 }
 
+
+/* ===== Günün sorusu, okuma listesi, yeni eklenenler, paylaşım, içindekiler ===== */
+.band.gs{min-height:300px}
+.band.gs h3{font-family:var(--f-body);font-weight:600;font-size:18px;line-height:1.4}
+.band.gs .opt{font-size:15px;padding:8px 12px;background:var(--bg)}
+.band.gs .why{margin:4px 0 0;font-size:15px;line-height:1.5}
+.band.gs .why strong{font-family:var(--f-label);letter-spacing:.04em}
+.gs-foot{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;font-size:14px;color:var(--muted);margin:0}
+.gs-foot a{color:var(--accent);font-family:var(--f-label);font-weight:600;text-decoration:none}
+.band.mylist button{align-self:flex-start;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:999px;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}
+.band.newest{grid-column:1/-1}
+@media (min-width:861px){.bands{grid-auto-flow:row dense}.band.gs{grid-row:span 2}.band.wide{grid-column:span 2}.band.newest:not(.full){grid-column:span 2}.band.newest:not(.full) ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.band.newest ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px 18px}
+.band.newest li a{display:flex;flex-direction:column;gap:4px;color:var(--fg);border-inline-start:3px solid var(--cc);padding-inline-start:10px}
+.band.newest li small{font-family:var(--f-label);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.band.newest li span{font-family:var(--f-display);font-size:19px;line-height:1.2}
+.band.newest li p{margin:0;font-size:14px;line-height:1.45;color:var(--muted)}
+@media(max-width:860px){.band.newest ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.band.newest li{flex:0 0 78%;scroll-snap-align:start}}
+#save svg{fill:none;stroke:currentColor;stroke-width:1.5}#save.on svg{fill:currentColor}
+@media(max-width:560px){.rtools #save .tx{display:none}.rtools #save{padding:0 11px}}
+@media(max-width:374px){.rtools{flex-wrap:wrap;justify-content:flex-end;row-gap:6px}.rtools button{min-width:34px;padding:0 9px}}
+.toc{margin-top:16px;border:1px solid var(--line);border-radius:4px;padding:10px 14px;background:var(--surface);max-width:640px}
+.toc summary{cursor:pointer;color:var(--accent)}
+.toc ol{margin:10px 0 2px;padding-inline-start:22px;display:flex;flex-direction:column;gap:6px}
+.toc a{color:var(--fg);text-decoration:none}.toc a:hover{text-decoration:underline}
+#reader article section{scroll-margin-top:84px}
+.sharebar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:8px 0 26px}
+.sharebar .label{color:var(--muted);margin-inline-end:4px}
+.sharebar a{display:inline-flex;align-items:center;gap:6px;min-height:40px;border:1px solid var(--line);border-radius:999px;padding:0 14px;color:var(--fg);text-decoration:none;font-family:var(--f-label);font-weight:600;font-size:14px}
+.sharebar a:hover{border-color:var(--cc,var(--fg));color:var(--cc,var(--fg))}
+.sharebar svg{width:15px;height:15px;fill:currentColor}
 /* ===== Hikâye sonu: Sıradaki hikâye ===== */
 .nextup{max-width:760px;margin:26px 0 34px}
 .nextup[hidden],.rel[hidden]{display:none}
