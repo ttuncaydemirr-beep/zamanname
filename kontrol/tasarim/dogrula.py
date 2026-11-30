@@ -49,7 +49,7 @@ with sync_playwright() as p:
                 kontrol(f"taşma/konsol {tema:5} {w:4} {yol}", ok, "" if ok else f"{r} {pg._hatalar[:2]}")
                 ctx.close()
 
-    # 2) Bölümler menüsü: açılır, 10 bölüm + alt bölüm + Tümü, sayı ve renk noktası; filtre uygular
+    # 2) Bölümler menüsü: açılır, dolu bölümler + alt bölüm + Tümü, sayı ve renk noktası; filtre uygular
     for w, yol, dil in [(390, "/", "tr"), (1440, "/", "tr"), (390, "/ar/", "ar")]:
         ctx, pg = sayfa(b, w, ls={})
         git(pg, yol)
@@ -58,7 +58,7 @@ with sync_playwright() as p:
           return {acik:!m.hidden,exp:document.querySelector('#secBtn').getAttribute('aria-expanded'),keys:its.map(a=>a.dataset.k),
             say:its.every(a=>/\\d/.test(a.querySelector('small').textContent)),nokta:its.slice(1).every(a=>getComputedStyle(a.querySelector('i')).backgroundColor!=='rgba(0, 0, 0, 0)'||getComputedStyle(a.querySelector('i')).borderTopWidth!=='0px'),
             sag:Math.round(m.getBoundingClientRect().right),sol:Math.round(m.getBoundingClientRect().left)}}""")
-        bekl = ["hepsi"] + [c["key"] for c in VERI["kategoriler"]]
+        bekl = ["hepsi"] + [c["key"] for c in VERI["kategoriler"] if any(h["kategori"] == c["key"] for h in HIK.values())]  # boş bölüm menüde yok
         ok = m["acik"] and m["exp"] == "true" and all(k in m["keys"] for k in bekl) and "savaslar/dunya-savaslari" in m["keys"] and m["say"] and m["nokta"] and m["sol"] >= 0 and m["sag"] <= w
         kontrol(f"menü açılıyor {w} {dil}", ok, f"{len(m['keys'])} seçenek: {', '.join(m['keys'])}")
         if w == 390: pg.screenshot(path=str(OUT / f"sonra-menu-acik-{dil}-390.png"))
@@ -223,7 +223,7 @@ with sync_playwright() as p:
         r = pg.evaluate("""()=>{const gs=[...document.querySelectorAll('.rails .grid')];const g=gs[0];const st=getComputedStyle(g);
           const s0=g.scrollLeft;g.scrollBy({left:(document.dir==='rtl'?-1:1)*300,behavior:'instant'});return {raf:gs.length,kayar:g.scrollWidth>g.clientWidth,snap:st.scrollSnapType,ox:st.overflowX,s0,s1:g.scrollLeft,
           heads:[...document.querySelectorAll('.rails .shelf-all')].length,sira:[...document.querySelectorAll('.rails > section')].map(x=>x.id||x.querySelector('h2').textContent).slice(0,3)}}""")
-        ok = r["raf"] == 11 and r["kayar"] and "x" in r["snap"] and r["ox"] == "auto" and r["s1"] != r["s0"] and r["heads"] == 11
+        ok = r["raf"] >= 11 and r["raf"] == r["heads"] and r["kayar"] and "x" in r["snap"] and r["ox"] == "auto" and r["s1"] != r["s0"]
         kontrol(f"raflar kayıyor {yol}", ok, str(r))
         # klavye
         pg.evaluate("document.querySelectorAll('.rails .grid')[0].scrollLeft=0")

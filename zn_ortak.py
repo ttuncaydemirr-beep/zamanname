@@ -4,7 +4,7 @@ Hikâyeleri, testleri ve çevirileri okur, denetler ve tek bir veri sözlüğü 
 import json, re, pathlib
 
 ROOT = pathlib.Path(__file__).parent
-SAHNELER = {"savas","kale","deniz","tac","kitap","bilim","gokyuzu","stadyum","kosu","dag","sehir","harita","piramit","sutun","siper","meclis"}
+SAHNELER = {"savas","kale","deniz","tac","kitap","bilim","gokyuzu","stadyum","kosu","dag","sehir","harita","piramit","sutun","siper","meclis","devre","roket"}
 DONEMLER = {"Antik Çağ","Orta Çağ","Yeni Çağ","Yakın Çağ","Çağdaş Dönem"}
 ALANLAR = ["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","test"]
 TR = str.maketrans("çğıöşüÇĞİÖŞÜâîû", "cgiosuCGIOSUaiu")

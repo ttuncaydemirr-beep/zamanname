@@ -56,6 +56,16 @@
       "key": "spor",
       "ad": "Spor",
       "aciklama": "Arenalar, pistler ve sahalar: sporun tarihe yazdığı anlar."
+    },
+    {
+      "key": "teknoloji",
+      "ad": "Teknoloji",
+      "aciklama": "Bilgisayardan internete, cebimizdeki telefondan yapay zekâya: hayatımızı değiştiren teknolojilerin ilk anları ve onları yapan insanlar."
+    },
+    {
+      "key": "uzay",
+      "ad": "Uzay",
+      "aciklama": "İlk uydudan Ay'a ve ötesine: insanın Dünya'dan dışarı baktığı, gökyüzüne uzandığı anlar."
     }
   ],
   "ataturkIlgili": [

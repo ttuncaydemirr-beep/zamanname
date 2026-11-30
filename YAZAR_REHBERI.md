@@ -29,7 +29,7 @@ Dosyayı `/home/claude/tarih/data/<KATEGORİ_ANAHTARI>.json` yoluna, aşağıdak
       "donem": "Antik Çağ | Orta Çağ | Yeni Çağ | Yakın Çağ | Çağdaş Dönem",
       "yer": "Şehir/bölge, ülke",
       "ozet": "Kartta görünecek 1-2 cümlelik özet.",
-      "sahne": "savas | kale | deniz | tac | kitap | bilim | gokyuzu | stadyum | kosu | dag | sehir | harita",
+      "sahne": "savas | kale | deniz | tac | kitap | bilim | gokyuzu | stadyum | kosu | dag | sehir | harita | devre | roket",
       "bolumler": [
         { "baslik": "Ara başlık", "metin": "Bir veya iki paragraf. Paragrafları \\n\\n ile ayır." }
       ],
