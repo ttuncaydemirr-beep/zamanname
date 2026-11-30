@@ -3883,5 +3883,180 @@
       "dogru": 3,
       "aciklama": "Metne göre Pasifik Filosu'nun üç uçak gemisi limandan uzaktı; petrol depoları, tersane onarım tesisleri ve denizaltı üssü saldırıdan kurtuldu, batan gemilerin birçoğu da onarılabildi."
     }
+  ],
+  "baird-ilk-televizyon-gosterimi-1926": [
+    {
+      "soru": "Baird 1925'te deneylerinde neden bir vantrilok kuklasının başını kullandı?",
+      "secenekler": [
+        "Yasalar o dönemde insanlar üzerinde deney yapılmasını yasaklıyordu",
+        "Royal Institution deneyde kukla kullanılmasını şart koşmuştu",
+        "Deney lambaları çok sıcaktı ve insan denek kullanılamıyordu",
+        "Kukla yüzü ekranda insan yüzünden daha büyük görünüyordu"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre deney lambaları o kadar sıcaktı ki insan denek kullanılamıyordu; bu yüzden Baird 'Stooky Bill' adıyla anılan kukla başını kullandı."
+    },
+    {
+      "soru": "The Times'ın 28 Ocak 1926 tarihli haberi Baird'in gösterisi hakkında ne dedi?",
+      "secenekler": [
+        "Soluk ve bulanıktı ama yüz ifadesinin iletildiğini destekledi",
+        "Görüntü kusursuzdu; gazete sistemin hemen satışa sunulmasını önerdi",
+        "Görüntü alınamadığı için gösteri tamamen başarısız sayıldı",
+        "Görüntü renkliydi, ancak ekran yalnızca birkaç saniye çalıştı"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre gazete görüntüyü 'soluk ve çoğu zaman bulanık' buldu, ama yüz ifadesinin ve hareketin anında iletilebildiği iddiasını destekledi. Haber 9. sayfada küçük bir haberdi."
+    },
+    {
+      "soru": "Metne göre BBC'nin 1936'da Alexandra Palace'ta dönüşümlü kullandığı iki sistemden hangisinin satır sayısı daha yüksekti?",
+      "secenekler": [
+        "Baird'in 1929'dan beri BBC deneme yayınlarında kullanılan eski 30 satırlık sistemi",
+        "Baird'in 240 satırlı mekanik tarama sistemi",
+        "İkisinin de satır sayısı aynıydı, fark yalnızca renkteydi",
+        "Marconi-EMI'nin 405 satırlı sistemi"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre BBC, 2 Kasım 1936'da Baird'in 240 satırlı sistemi ile Marconi-EMI'nin 405 satırlı elektronik sistemini dönüşümlü kullandı; satır sayısı daha yüksek olan Marconi-EMI'ydi. Şubat 1937'de BBC yalnızca Marconi-EMI'yi benimsedi. Metin, BBC'nin bu seçimdeki gerekçesini açıkça yazmaz."
+    }
+  ],
+  "canossa-yolu-1077": [
+    {
+      "soru": "Heinrich, 1076 sonunda neden kışın Alpler'i aşıp papanın yanına gitmeye karar verdi?",
+      "secenekler": [
+        "Roma halkı onu imparator ilan etmek üzere davet etmişti",
+        "Matilda ona Canossa Kalesi'ni bağışlamayı önermişti",
+        "Prensler aforozdan bir yıl içinde kurtulamazsa onu tanımayacaktı",
+        "Gregorius Worms'taki kararlar üzerine papalıktan istifa edeceğini bildirmişti"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Tribur'daki prensler, Heinrich 22 Şubat 1077'ye kadar aforozdan kurtulmazsa onu tanımayacaklarını ve yeni kral seçeceklerini bildirdi. Heinrich de papa Almanya'ya gelmeden ona gitmeye karar verdi."
+    },
+    {
+      "soru": "Canossa'daki bekleyişin süresi konusunda iki ana kaynak nasıl ayrışır?",
+      "secenekler": [
+        "Gregorius üç gün der, Lampert görüşmeyi dördüncü güne koyar",
+        "Gregorius tek bir günden, Lampert yedi günden söz eder",
+        "İkisi de kralın yalnızca bir gece beklediğini yazar",
+        "Lampert üç gün der, Gregorius görüşmenin ertesi yapıldığını yazar"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Gregorius'un mektubu kralın üç gün kapıda durduğunu söyler; Lampert ise görüşmenin dördüncü gün yapıldığını yazar. İki kaynak süreyi farklı sayıyor."
+    },
+    {
+      "soru": "Bismarck 1872'de 'Nach Canossa gehen wir nicht' derken ne anlatmak istedi?",
+      "secenekler": [
+        "Almanya'nın Roma'ya orduyla sefer düzenlemeyeceğini",
+        "Devletin papalığın baskısı karşısında boyun eğmeyeceğini",
+        "Heinrich'in yolculuğunun bir daha yapılmayacağını",
+        "Kardinal Hohenlohe'nin elçilik görevini kabul etmeyeceğini"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre 'nach Canossa gehen' boyun eğmek anlamına gelir. Papa Kardinal Hohenlohe'yi elçi olarak kabul etmeyince Bismarck, Almanya'nın ne bedenen ne ruhen boyun eğmeyeceğini söyledi."
+    }
+  ],
+  "concorde-ilk-yolcu-ucusu-1976": [
+    {
+      "soru": "Concorde ses hızını neden yalnızca denizler üzerinde aşabiliyordu?",
+      "secenekler": [
+        "Motorlar karada yeterli itki veremiyordu",
+        "Karadaki pistler kalkış için fazla kısaydı",
+        "Ses patlaması karadakileri rahatsız ediyordu",
+        "Yakıt yalnızca limanlarda ikmal edilebiliyordu"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre ses patlaması karadaki halkı rahatsız ediyordu ve ABD'de 27 Nisan 1973'te sivil uçakların karada sesten hızlı uçması yasaklandı. Bu yüzden Concorde ses hızını yalnızca denizler üzerinde aşabiliyordu."
+    },
+    {
+      "soru": "Tony Benn 11 Aralık 1967'de Toulouse'da ne açıkladı?",
+      "secenekler": [
+        "Uçağın adının “Super Caravelle” olacağını",
+        "Projenin maliyet yüzünden durdurulacağını",
+        "Uçağın yalnızca Fransa'da üretileceğini",
+        "Adın İngilizcede de “e” ile yazılacağını"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Teknoloji Bakanı Tony Benn, Britanya'da “Concord” diye anılan uçağın adının bundan böyle Fransızların kullandığı gibi “Concorde” diye “e” ile yazılacağını duyurdu."
+    },
+    {
+      "soru": "Yapılan 20 Concorde'un kaçı havayollarının yolcu hizmetine girdi?",
+      "secenekler": [
+        "7",
+        "14",
+        "16",
+        "20"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre toplam 20 Concorde yapıldı; bunların 14'ü yolcu hizmetine girdi, yedişi British Airways ve Air France'a verildi."
+    }
+  ],
+  "kanun-i-esasi-1876": [
+    {
+      "soru": "Osmanlı yönetimi, anayasanın Tersane Konferansı günü ilan edilmesini diplomatik olarak nasıl kullandı?",
+      "secenekler": [
+        "Avrupa'nın reform programını hiçbir değişiklik yapmadan kabul ettiğini duyurdu",
+        "Konferansın İstanbul dışında başka bir şehirde sürdürülmesini resmen talep etti",
+        "Reformların anayasayla güvenceye alındığını söyleyip toplantıyı gereksiz buldu",
+        "Rusya ile süren savaşın sona erdiğini ve barışın sağlandığını duyurdu"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Safvet Paşa, yeni rejimin halkın haklarını güvence altına aldığını ve bu yüzden yeni bir toplantıya gerek kalmadığını söyledi; ancak TDV'ye göre bu gösteri delegeler üzerinde beklenen etkiyi yapmadı."
+    },
+    {
+      "soru": "Padişah Şubat 1878'de Meclis-i Mebusan'ı hangi dayanakla tatil etti?",
+      "secenekler": [
+        "Anayasanın kendisine tanıdığı yetkiyle, süresiz olarak",
+        "Meclisin kendi iç tüzüğüne dayanan bir oylamayla aldığı kararla",
+        "Anayasayı tümüyle ve resmen yürürlükten kaldıran bir fermanla",
+        "Rusya ile imzalanan barış antlaşmasında yer alan bir şart gereğince"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre padişah anayasanın tanıdığı yetkiyle meclisi süresiz tatil etti; anayasa ise resmen kaldırılmadı ve salnamelerde yayımlanmaya devam etti."
+    },
+    {
+      "soru": "Kānûn-ı Esâsî'ye göre Heyet-i Âyan üyeleri nasıl belirleniyordu?",
+      "secenekler": [
+        "İki dereceli seçimle halk tarafından seçiliyorlardı",
+        "Mebuslar kendi aralarından belirliyordu",
+        "Her vilayetin yönetim meclisi gönderiyordu",
+        "Padişah atıyordu ve ömür boyu görev yapıyorlardı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Âyan üyelerini padişah atıyor ve bunlar ömür boyu görev yapıyordu; mebuslar ise iki dereceli seçimle geliyordu."
+    }
+  ],
+  "takvim-ve-saat-reformu-1926": [
+    {
+      "soru": "Alaturka saatin her gün yeniden ayarlanması gerekmesinin nedeni neydi?",
+      "secenekler": [
+        "Saatlerin yayları kışın daha çabuk gevşediği için bozuluyordu",
+        "Gün batımı 12 sayılıyor, batış anı ise yıl boyunca kayıyordu",
+        "Her kasaba saatini kendi camisinin müezzinine göre kuruyordu",
+        "Meclis her sabah resmî saati bütün illere telgrafla duyuruyordu"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre alaturka saatte gün güneşin batışıyla başlıyordu; batış anı yıl boyunca kaydığı için saatler her gün yeniden ayarlanmalı ve söylenen saat yaklaşık kalıyordu."
+    },
+    {
+      "soru": "Rumî takvimde 1917'de yapılan düzenlemede ne oldu?",
+      "secenekler": [
+        "15 Şubat 1332'den sonra 1 Mart 1333 geldi, 13 gün atlandı",
+        "Rumî takvim tümüyle kaldırılıp yalnızca Hicrî takvim kullanıldı",
+        "Rumî yılın başı Mart'tan Eylül'e alındı, yıllar yeniden sayıldı",
+        "Rumî ve Hicrî yıl numaraları eşitlenerek tek sayıya indirildi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Rumî takvim Miladî takvimle hizalandı: 15 Şubat 1332'yi 1 Mart 1333 izledi ve 13 gün atlandı. Yıl sayısı ise değişmedi."
+    },
+    {
+      "soru": "698 sayılı kanunun üçüncü maddesi Hicrî-kamerî takvim için ne öngörüyordu?",
+      "secenekler": [
+        "Bütün resmî yazışmalarda ve mahkeme kayıtlarında zorunlu kalmaya devam etmesi",
+        "Kullanımının tümüyle yasaklanıp cezai yaptırıma bağlanması",
+        "Resmî işlerde bırakılıp yalnızca medreselerde öğretilmesi",
+        "Özel işlerde sürmesi, ay başlarının rasathanece belirlenmesi"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Hicrî takvim yasaklanmadı; eskiden olduğu gibi özel durumlarda kullanılabilecek, Hicrî ayların başlangıcını ise rasathane resmen belirleyecekti."
+    }
   ]
 }
