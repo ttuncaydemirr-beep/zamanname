@@ -3813,5 +3813,75 @@
       "dogru": 1,
       "aciklama": "Metne göre ödülün Tolstoy'a verilmemesinin ardından aralarında August Strindberg ve Selma Lagerlöf'ün de bulunduğu 42 İsveçli yazar ve sanatçı ona bir saygı bildirisi gönderdi."
     }
+  ],
+  "dyatlov-gecidi-1959": [
+    {
+      "soru": "Yuri Yudin neden grubun geri kalanıyla birlikte son kampta bulunmadı?",
+      "secenekler": [
+        "Spor kulübüne haber vermek üzere önceden Vizhay'a gönderilmişti",
+        "Ormandaki vadide bırakılan malzemeleri korumakla görevlendirilmişti",
+        "Diz ve eklem ağrıları yüzünden 28 Ocak'ta geri döndü",
+        "Rotadan sapılınca yolculuğu yarıda bırakmaya karar verdi"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Yudin 28 Ocak'ta diz ve eklem ağrıları yüzünden geri döndü; kalan dokuz kişi yürümeye devam etti."
+    },
+    {
+      "soru": "1959'da kapatılan soruşturma ölümleri hangi sonuçla açıkladı?",
+      "secenekler": [
+        "İnsanın karşı koyamayacağı bir doğa gücü",
+        "Mansi avcılarının gece saldırısı",
+        "Askerî bir silah denemesinin etkisi",
+        "Grup içindeki bir anlaşmazlığın şiddetlenmesi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Mayıs 1959'da soruşturma suçlu bulunmadığı gerekçesiyle kapandı ve sonuç, grubun insanın karşı koyamayacağı bir doğa gücü yüzünden öldüğü yönündeydi."
+    },
+    {
+      "soru": "Gaume ve Puzrin'in modeline göre çığ neden çadır kurulduktan saatler sonra koptu?",
+      "secenekler": [
+        "Çadırın içindeki sıcaklık altındaki karı eritmişti",
+        "Yakındaki bir askerî deneme yamacı sarsmıştı",
+        "Kamp ateşinin dumanı kar tabakasını gevşetmişti",
+        "Rüzgârlar üstteki yamaca yavaş yavaş kar yığdı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre çadır için açılan kesi kar tabakasını zayıflattı, dağdan inen rüzgârlar üst yamaca yavaş yavaş kar yığdı ve saatler sonra küçük bir levha çığ koptu."
+    }
+  ],
+  "pearl-harbor-baskini-1941": [
+    {
+      "soru": "Opana radarının uyarısı neden harekete geçirilmedi?",
+      "secenekler": [
+        "Radar operatörleri izi bir arıza sanıp merkeze hiç bildirmedi",
+        "Merkezdeki subay uyarıyı komutanına iletti ama komutan görmezden geldi",
+        "Tyler izi, o sabah anakaradan beklenen B-17 uçuşu sandı",
+        "Telefon hatları kesik olduğu için çağrı merkeze ulaşmadı"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Elliott merkezi aradı; Teğmen Tyler izin, o sabah anakaradan gelmesi beklenen B-17 bombardıman uçaklarına ait olduğunu düşündü ve operatörlere endişelenmemelerini söyledi."
+    },
+    {
+      "soru": "USS Arizona'da 1.512 kişilik mürettebattan kaç kişi hayatını kaybetti?",
+      "secenekler": [
+        "1.250",
+        "1.177",
+        "1.035",
+        "1.302"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre gemide 1.512 mürettebat vardı; 335'i kurtuldu, 1.177'si öldü."
+    },
+    {
+      "soru": "Saldırı Japonya'nın uzun vadeli hedefleri açısından neden eksik kalmış sayılır?",
+      "secenekler": [
+        "Savaş gemilerinden hiçbirine isabet kaydedilemediği için",
+        "İkinci dalga uçakları hiç havalanamadığı için saldırı tek dalgada kaldı",
+        "Uçakların çoğu uçaksavar ateşiyle düşürüldüğü için saldırı yarım kaldı",
+        "Uçak gemileri limanda yoktu; yakıt depoları ve tersane ayakta kaldı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Pasifik Filosu'nun üç uçak gemisi limandan uzaktı; petrol depoları, tersane onarım tesisleri ve denizaltı üssü saldırıdan kurtuldu, batan gemilerin birçoğu da onarılabildi."
+    }
   ]
 }
