@@ -79,6 +79,593 @@
         "Fred Vogelstein, \"The Untold Story: How the iPhone Blew Up the Wireless Industry\", Wired, Ocak 2008",
         "Fred Vogelstein, \"And Then Steve Said, 'Let There Be an iPhone'\", The New York Times Magazine, Ekim 2013"
       ]
+    },
+    {
+      "id": "arpanet-ilk-mesaj-lo-1969",
+      "baslik": "Lo: İnternetin İlk Mesajı Neden Yarım Kaldı?",
+      "altBaslik": "29 Ekim 1969 akşamı UCLA'daki bir odada \"LOGIN\" yazılmaya çalışılırken sistem çöktü; ağa giden ilk iki harf \"lo\" oldu.",
+      "yil": 1969,
+      "yilEtiketi": "29 Ekim 1969",
+      "donem": "Çağdaş Dönem",
+      "yer": "UCLA, Los Angeles ve SRI, Menlo Park, Kaliforniya, ABD",
+      "ozet": "29 Ekim 1969'da UCLA'daki öğrenci programcı Charley Kline, ARPANET üzerinden Stanford Araştırma Enstitüsü'ndeki bilgisayara \"LOGIN\" yazmaya çalıştı; sistem çöktüğü için yalnızca \"LO\" ulaştı. Yaklaşık bir saat sonra bağlantı tam olarak kuruldu.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Akşam 22.30, 3420 Numaralı Oda",
+          "metin": "29 Ekim 1969, akşam. Los Angeles'ta, Kaliforniya Üniversitesi'nin (UCLA) Boelter Hall binasının üçüncü katında, 3420 numaralı odada birkaç kişi bir makinenin başında bekliyor. Makine buzdolabı boyutunda bir metal dolap: IMP, yani Interface Message Processor (arayüz mesaj işlemcisi). Görevi, odadaki bilgisayarı ağa bağlamak. Ağın öbür ucu yüzlerce kilometre ötede, San Francisco yakınlarındaki Menlo Park'ta, Stanford Araştırma Enstitüsü'nde (SRI).\n\nMasada profesör Leonard Kleinrock'un öğrencisi, o sırada 21 yaşındaki programcı Charley Kline var; SRI'da ise Bill Duvall. Hedef mütevazı: Kleinrock'un sonradan anlattığına göre, UCLA'daki bilgisayardan SRI'daki bilgisayara basit bir \"login\", yani oturum açma komutu göndermek. Odanın havasını belgeler anlatmıyor; ama tahmin edebiliriz: iki genç telefon kulaklığıyla konuşuyor, harfler tek tek yazılırken gözlerini ekrandan ayırmıyorlardır."
+        },
+        {
+          "baslik": "İki Harf: \"LO\"",
+          "metin": "Kline'ın NPR'a anlattığına göre ikisi telefonda konuşarak deniyordu; Kline'ın ilk yazdığı harf L oldu ve Duvall bunun ulaştığını bildirdi. Sonra O gitti, o da ulaştı. Üçüncü harf, G yazıldığında ise sistem çöktü: Kline'ın ifadesiyle SRI tarafında bir hata vardı. Çökmenin teknik ayrıntısı elimizdeki kaynaklarda yer almıyor. Böylece bir bilgisayardan ötekine ağ üzerinden giden ilk iki harf \"lo\" oldu. UCLA'da elle tutulan IMP kayıt defterinin o akşamki girdisi 22.30'a tarihleniyor; Kleinrock'un internet mirası sayfası bu girdinin taramasını yayımlıyor. Ancak 22.30'un neyin saati olduğu kaynaklarda ayrışıyor: Kleinrock'un sayfası ve IEEE kilometre taşı bunu ilk mesajın saati olarak verir; NPR'ın 2009 haberi ise tam LOGIN'i 22.30'a, ilk denemeyi yaklaşık bir saat öncesine koyuyor gibi okunur; kayıt defterindeki girdi de \"LO\"dan değil, SRI ile ana bilgisayardan ana bilgisayara konuşulduğundan söz eder.\n\nYaklaşık bir saat sonra sorun giderildi ve LOGIN sözcüğü eksiksiz iletildi. Aynı sayfa \"lo\"yu \"lo and behold\" (bakın hele) deyimiyle ilişkilendirir; ama bu bir plan değil, tesadüftü. Bir de ölçek meselesi var: bu, ARPANET'in ilk bilgisayardan bilgisayara mesajıdır. Bugün internet dediğimiz, ağları birbirine bağlayan yapı daha sonra, TCP/IP ile ortaya çıktı."
+        },
+        {
+          "baslik": "Paketler Fikri",
+          "metin": "O akşam iki harfin yolculuğunu mümkün kılan fikir, paket anahtarlamaydı. Telefon şebekesi devre anahtarlamayla çalışırdı: konuşma boyunca bir hat size ayrılırdı. Bilgisayarlar ise kısa, ani veri patlamalarıyla konuşur; sürekli açık bir hat çoğu zaman boşa giderdi. Paket anahtarlamada mesaj küçük parçalara bölünür, parçalar ağda ayrı ayrı yol bulur ve varış noktasında birleştirilir.\n\nInternet Society'ye göre Kleinrock, MIT'de bu konudaki ilk kuramsal makaleyi Temmuz 1961'de yayımladı; bu öncelik iddiası bazı tarihçilerce tartışılır. 1964'te konuyla ilgili ilk kitabı çıktı. Aynı dönemde ABD'de RAND'da Paul Baran, İngiltere'de Ulusal Fizik Laboratuvarı'nda (NPL) Donald Davies benzer fikirler geliştiriyordu ve kaynaklara göre birbirlerinden habersizdiler. 1967'deki bir konferansta ARPA'dan Larry Roberts, NPL'nin çalışmasından haberdar oldu; \"paket\" sözcüğü Davies'ten alındı, önerilen hat hızı da saniyede 2,4 kilobitten 50 kilobite çıkarıldı. Büyük ağ şirketleri paket anahtarlamayı başlangıçta uygulanamaz ve önemsiz bulmuştu."
+        },
+        {
+          "baslik": "Bir Dolap ve Bir Şirket: IMP ve BBN",
+          "metin": "ARPANET'in planını, Savunma Bakanlığı'na bağlı ARPA'da çalışan Larry Roberts 1967'de yayımladı. Aralık 1968'de Bolt Beranek and Newman (BBN) firmasında Frank Heart'ın başkanlığındaki ekip, IMP'leri yapma ihalesini kazandı; mimaride Bob Kahn önemli rol oynadı. IMP, bir Honeywell 516 minibilgisayarına dayanıyordu; Bilgisayar Tarihi Müzesi'ndeki erken bir örneğin belleği 12.000 kelime, fiyatı 82.200 dolardı.\n\nEylül 1969'da BBN ilk IMP'yi UCLA'ya kurdu ve ilk ana bilgisayar bağlandı. UCLA, Kleinrock'un paket anahtarlama çalışmaları ve Ağ Ölçüm Merkezi nedeniyle ilk düğüm seçilmişti; Kleinrock'un ekibi ağ ölçüm sistemini 1968'den beri bu ilk düğüm için hazırlıyordu. SRI bir ay sonra ikinci düğüm oldu; ardından Santa Barbara'daki Kaliforniya Üniversitesi ve Utah Üniversitesi geldi. 1969 biterken ağda dört bilgisayar vardı."
+        },
+        {
+          "baslik": "Nükleer Savaş Efsanesi mi?",
+          "metin": "Sık duyulan bir anlatı, ARPANET'in nükleer saldırıda ayakta kalabilsin diye kurulduğunu söyler. Kaynaklar burada ayrışıyor. Internet Society bunun ARPANET için hiçbir zaman doğru olmadığını, nükleer savaşı ele alan tek çalışmanın ilgisiz RAND araştırması (güvenli ses iletişimi) olduğunu yazar; ARPANET'in ve internetin başlangıçtaki ana motivasyonunun uzaktaki sistemlere erişim gibi kaynak paylaşımı olduğunu da ekler. Araştırmacı Larry Press de ARPANET makalelerinde en sık belirtilen amacın kaynak paylaşımı olduğunu yazmıştır.\n\nÖte yandan Britannica, Baran'ın nükleer saldırıdan sağ çıkacak bir ağ tasarlamakla görevlendirildiğini yazar; Baran'ın kendisi de paket anahtarlamanın kökeninin \"çok Soğuk Savaşa ait\" olduğunu söylemiş, ARPANET'in kökenini ise bir terminalden birçok bilgisayara erişme fikrine bağlamıştır. Birleştirince tablo şöyle görünüyor: paket anahtarlamanın düşünsel köklerinden biri savunma kaygısıdır; ARPANET'i kuranlar ise öncelikle araştırmacıların kaynaklarını paylaşmasını istiyordu. Dayanıklılık hedefi, Internet Society'ye göre, daha sonraki ağlar arası çalışmalarda öne çıktı."
+        },
+        {
+          "baslik": "Dört Düğümden TCP/IP'ye",
+          "metin": "Aralık 1970'te Network Working Group ilk ana bilgisayar protokolü NCP'yi tamamladı; siteler bunu 1971-1972'de uygulayınca kullanıcılar uygulama geliştirmeye başladı. 1970'lerin başında BBN'den Ray Tomlinson, e-postayı ağın başlıca uygulamalarından biri yapacak yazılımı geliştirdi; Ekim 1972'de Bob Kahn'ın düzenlediği büyük gösteri ARPANET'in ilk halka açık sunumuydu. TCP'nin ilk yazılı sürümü 1973'te dağıtıldı, geliştirilmiş sürümü 1974'te yayımlandı.\n\nARPANET, 1 Ocak 1983'te NCP'den TCP/IP'ye geçti. Bu, bütün bilgisayarların aynı anda dönüşmesi gereken bir \"bayrak günü\" geçişiydi; topluluk bunu yıllarca planlamıştı ve geçiş sorunsuz oldu. Britannica'ya göre aynı yıl ağ, askerî MILNET ve sivil bölüm olarak ikiye ayrıldı. ARPANET 1990'da kapatıldı. IEEE, 29 Ekim 2009'da 3420 numaralı odayı \"internetin doğum yeri\" kilometre taşı olarak anan bir tören yaptı."
+        }
+      ],
+      "alinti": {
+        "metin": "Hazırlanmış harika bir mesajımız olmalıydı.",
+        "kaynak": "Leonard Kleinrock, NPR röportajı, 29 Ekim 2009 (Türkçe çeviri; İngilizce aslı: \"We should have prepared a wonderful message.\")"
+      },
+      "kronoloji": [
+        {
+          "tarih": "Temmuz 1961",
+          "olay": "Kleinrock, MIT'de paket anahtarlama kuramı üzerine ilk makaleyi yayımlar (Internet Society'ye göre)."
+        },
+        {
+          "tarih": "Aralık 1968",
+          "olay": "BBN, IMP'leri yapma ihalesini kazanır."
+        },
+        {
+          "tarih": "Eylül 1969",
+          "olay": "İlk IMP UCLA'ya kurulur ve ilk ana bilgisayar bağlanır."
+        },
+        {
+          "tarih": "29 Ekim 1969",
+          "olay": "UCLA'dan SRI'ya ilk deneme: \"LO\" ulaşır, sistem çöker; yaklaşık bir saat sonra \"LOGIN\" tamamlanır. UCLA'nın kayıt defterindeki girdi 22.30 tarihlidir."
+        },
+        {
+          "tarih": "Ekim 1972",
+          "olay": "ARPANET'in ilk büyük halka açık gösterisi yapılır."
+        },
+        {
+          "tarih": "1 Ocak 1983",
+          "olay": "ARPANET, NCP'den TCP/IP'ye geçer."
+        },
+        {
+          "tarih": "1990",
+          "olay": "ARPANET kapatılır."
+        }
+      ],
+      "biliyorMuydun": [
+        "IEEE, UCLA'daki 3420 numaralı odayı 29 Ekim 2009'da \"Birthplace of the Internet, 1969\" (internetin doğum yeri) kilometre taşı olarak anan bir törenle onurlandırdı.",
+        "Kleinrock'a göre Morse ve Bell gibi öncüler önceden ünlü cümleler hazırlamıştı; UCLA ekibinin böyle bir cümlesi yoktu, ilk mesaj kazara doğan iki harf oldu."
+      ],
+      "kaynaklar": [
+        "Leonard Kleinrock, UCLA Internet Heritage: \"The Birth of the Internet\" (IMP Log)",
+        "IEEE Milestone: \"Birthplace of the Internet, 1969\" (ETHW)",
+        "Internet Society: \"A Brief History of the Internet\"",
+        "Computer History Museum: Internet History of the 1960s; \"Networking Takes Off\"",
+        "Britannica: ARPANET"
+      ]
+    },
+    {
+      "id": "kisisel-bilgisayar-ucluusu-1977",
+      "baslik": "Prize Takıp Kullanmak: 1977'nin Üç Bilgisayarı",
+      "altBaslik": "Apple II, Commodore PET ve TRS-80, aynı yılın birkaç ayı içinde hazır bilgisayar fikrini üç ayrı yoldan sundu.",
+      "yil": 1977,
+      "yilEtiketi": "Ocak–Ağustos 1977",
+      "donem": "Çağdaş Dönem",
+      "yer": "San Francisco, Chicago ve Fort Worth, ABD",
+      "ozet": "1977'de Commodore PET (Ocak'ta CES'te gösterildi), Apple II (Nisan'da West Coast Computer Faire'de tanıtıldı) ve TRS-80 (3 Ağustos'ta duyuruldu) kit değil, hazır bilgisayar fikrini piyasaya sürdü. Kimi kaynaklara göre Byte dergisinin sonradan \"Trinity\" dediği bu üçlü, bilgisayarı hobicilerin dışına taşıyan makineler arasında anılır.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Nisan 1977, San Francisco",
+          "metin": "Nisan 1977, San Francisco. Civic Auditorium'da ilk West Coast Computer Faire düzenleniyor. Etkinliği Jim Warren ile Bob Reiling kurmuş; gelen kalabalık Warren'ın beklentisinin yaklaşık iki katı, 12.000'den fazla kişi. Binlerce kişi içeri girmek için bekliyor. Yaklaşık 180 katılımcı firma var. Bir standda 22 yaşındaki Steve Jobs ile 26 yaşındaki Steve Wozniak Apple II'yi gösteriyor; Commodore PET'i ise Chuck Peddle sergiliyor.\n\nApple II'nin tanıtım gününü kaynaklar farklı veriyor: kimi 16, kimi 17 Nisan diyor; Faire'in kendisi 15-17 Nisan arasındaydı. Biz yalnızca \"Nisan 1977\" diyeceğiz. Bu hikâye, o salonda gösterilen iki makinenin ve onlara Ağustos'ta katılan üçüncünün hikâyesi."
+        },
+        {
+          "baslik": "Lehimden Prize",
+          "metin": "1977'den önce evde kullanılan bilgisayarların çoğu kitti: parçaları satın alır, lehimleyip birleştirirsiniz; bunun için teknik bilgi gerekirdi. Bu alanı genellikle 1975'te Popular Electronics dergisinde tanıtılan MITS Altair'in başlattığı kabul edilir.\n\nComputer History Museum'a göre TRS-80 ise tam monte, monitörlü, klavyeli ve BASIC yazılımı yüklü geliyordu. Apple II de elektroniği, klavyesi ve güç kaynağı tek gövdede olan, ekran olarak televizyon kullanan bir cihazdı; BASIC kalıcı bellekteydi. PET'in de klavyesi, ekranı ve kaset sürücüsü gövdesinin içindeydi. Üçünün ortak fikri buydu: kutudan çıkarılıp prize takılan, programlanmaya hazır bilgisayar."
+        },
+        {
+          "baslik": "Ocak'ta Gösterilen PET",
+          "metin": "Üçlünün ilk görünen üyesi Commodore PET 2001'di. Commodore onu 13-15 Ocak 1977'de Chicago'daki Kış Tüketici Elektroniği Fuarı'nda (CES) gösterdi. Tasarımcısı Chuck Peddle, 1976'da Commodore'un satın aldığı MOS Technology'den gelmişti; Smithsonian'a göre yöneticileri bilgisayar yapmaya ikna etti. PET'in 6502 işlemcisi, 4 KB belleği, yerleşik 9 inçlik tek renkli ekranı ve kaset sürücüsü vardı. Tuşları küçüktü ve düzgün yazmayı zorlaştırıyordu.\n\nThe History of Computing Project'e (THOCP) göre Ocak'taki ilk model düzgün çalışmıyordu. Fiyatta kaynaklar ayrışıyor: Smithsonian ilk fiyatı 495 dolar olarak verir; THOCP, siparişler artınca 4 KB'lık model için 595, 8 KB'lık model için 795 dolara çıkıldığını yazar; başka kaynaklar 595 veya 795 dolar der. Smithsonian'a göre Commodore başlangıçta günde yalnızca yaklaşık 30 PET üretebiliyordu. Computer History Museum, PET'in okullarda popüler olduğunu belirtir."
+        },
+        {
+          "baslik": "Apple II: Renk, Yuva, Fiyat",
+          "metin": "Apple II'yi Steve Wozniak tasarladı; Britannica, onun mühendisliğiyle Steve Jobs'un görünüm anlayışının birleştiğini yazar. Britannica'ya göre makine Nisan 1977'de çıktı. Fiyatı 4 KB belleklisi için 1.298 dolar, 48 KB belleklisi için 2.638 dolardı; monitör ve kasetçalar bu fiyata dahil değildi. BASIC kalıcı bellekteydi, sekiz genişleme yuvası vardı ve renkli grafik gösterebiliyordu: ilk yüksek çözünürlük kipi dört renk veriyordu; siyah, beyaz, mor ve yeşil.\n\nSatış tarihleri tanıtımdan sonra geldi: yalnızca ana kartlar 10 Mayıs 1977'de, tam sistemler 10 Haziran 1977'de sevk edildi. Disket sürücüsü 1978'de geldi. Britannica, Apple II'nin sonraki on yılda yaklaşık beş ila altı milyon adet sattığını ve hobici çevrelerinin ötesine seslenen ilk kişisel bilgisayar olduğunu yazar."
+        },
+        {
+          "baslik": "TRS-80: Mağaza Rafında Bilgisayar",
+          "metin": "Radio Shack zincirinin alıcısı Don French, şirketin monte edilmiş bir kişisel bilgisayar satması gerektiğini savundu ve tasarım için mühendis Steve Leininger'i tuttu. TRS-80, 3 Ağustos 1977'de Tandy ve Radio Shack tarafından duyuruldu. Z80 işlemcisi yaklaşık 1,77 MHz'de çalışıyordu; 4 KB RAM ve BASIC yorumlayıcısı vardı. Yalnızca bilgisayar yaklaşık 400 dolar, 12 inçlik monitör ve kasetçalarla birlikte paket 599 dolardı; Smithsonian Magazine bunu Radio Shack müşterileri için yüksek bir fiyat olarak anar.\n\nAynı kaynağa göre Tandy yöneticileri ilk ayda 1.000 adetten fazla satış beklemiyordu; satışlar daha ilk ayda en temkinli tahminlerin on katını aştı. Bilgisayar Radio Shack'ın binlerce mağazasında satıldı; mağaza sayısı kaynaklara göre 3.000 ile 5.000 arasında değişir. İlk yıl satışı da kaynaklarda 55.000 ile 100.000'in üzeri arasında gösterilir. Smithsonian'ın TRS-80 kaydı, Model 1'in ilk yıl 100.000'den fazla satıldığını ve bunun 1978'deki toplam kişisel bilgisayar satışının yaklaşık yarısı olduğunu söyler. Rakamlar kaynaktan kaynağa değişse de cihaz, sıradan alıcıya doğrudan ulaşan ilk bilgisayarlardan biri olarak anılır."
+        },
+        {
+          "baslik": "Üçlü ve VisiCalc",
+          "metin": "Üç makine birlikte \"Trinity\" (üçlü) diye anılır; kimi kaynaklar bu adlandırmayı Byte dergisine bağlar. Birbirinden farklıydılar: PET okullarda popülerdi, TRS-80 mağaza rafından alınıyordu, Apple II ise renkli grafiği ve genişleme yuvalarıyla öne çıkıyordu. Ortak yanları, kit alıp kendisi monte eden hobicilerin dışına çıkıp hazır bilgisayar fikrini yaymalarıydı.\n\nApple II'nin işyerine girişi biraz geç oldu: Britannica'ya göre 1979'da okullarda popülerdi ama kurumsal pazarda \"oyun makinesi\" damgası taşıyordu. VisiCalc bu tabloyu değiştiren etkenlerden biri oldu. Software Arts'ı kuran Bob Frankston ile Dan Bricklin'in geliştirdiği, Dan Fylstra'nın Personal Software şirketinin 1979'da yayımladığı bu program, kişisel bilgisayarlar için ilk elektronik tabloydu; ilk olarak Apple II için çıktı ve 32 KB'lık modeli gerektiriyordu. Computer History Museum ona Apple II'nin \"killer app\"i (bir makineyi satın aldıran program) der: birçok müşteri yalnızca onu çalıştırmak için Apple II aldı.\n\nSonuçta 1977'nin önemi tek bir \"ilk\" ile değil, hazır bilgisayarın aynı yıl içinde üç ayrı satış yoluyla piyasaya çıkmasıyla ölçülür: Apple II ağırlıklı olarak yetkili bilgisayar bayileri aracılığıyla, TRS-80 bir perakende zincirinin rafları aracılığıyla, PET ise okullarda ve ilk alıcılar arasında yer buldu."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "13-15 Ocak 1977",
+          "olay": "Commodore, PET 2001'i Chicago'daki Kış Tüketici Elektroniği Fuarı'nda (CES) gösterir."
+        },
+        {
+          "tarih": "15-17 Nisan 1977",
+          "olay": "San Francisco'daki ilk West Coast Computer Faire'de Apple II tanıtılır; tanıtım günü kaynaklara göre 16 veya 17 Nisan'dır."
+        },
+        {
+          "tarih": "10 Mayıs 1977",
+          "olay": "Apple II'nin yalnızca ana kartları sevk edilmeye başlar."
+        },
+        {
+          "tarih": "10 Haziran 1977",
+          "olay": "Tam Apple II sistemlerinin sevkiyatı başlar."
+        },
+        {
+          "tarih": "3 Ağustos 1977",
+          "olay": "Tandy ve Radio Shack, TRS-80'i duyurur."
+        },
+        {
+          "tarih": "1978",
+          "olay": "Apple II için disket sürücüsü çıkar."
+        },
+        {
+          "tarih": "1979",
+          "olay": "VisiCalc elektronik tablo programı Apple II için yayımlanır."
+        }
+      ],
+      "biliyorMuydun": [
+        "TRS-80'in standart paketine, Blackjack ve Backgammon oyunlarının bulunduğu bir kaset de konuyordu.",
+        "Smithsonian'a göre Commodore, PET üretiminin başında günde yalnızca yaklaşık 30 cihaz çıkarabiliyordu.",
+        "Apple II'nin ilk yüksek çözünürlük kipi dört renk gösteriyordu: siyah, beyaz, mor ve yeşil; sonraki kart revizyonuyla turuncu (kimi kaynaklarda kırmızı) ve mavi eklendi."
+      ],
+      "kaynaklar": [
+        "Computer History Museum: Computers for Everybody ve 1977 zaman çizelgesi",
+        "Smithsonian Ulusal Amerikan Tarihi Müzesi: TRS-80 Model 1 ve Commodore PET 2001 koleksiyon kayıtları",
+        "Smithsonian Magazine: August 3, 1977: The TRS-80 Personal Computer Goes On Sale",
+        "Britannica: Apple II; The History of Computing Project (THOCP): Commodore PET 2001"
+      ]
+    },
+    {
+      "id": "kasparov-deep-blue-1997",
+      "baslik": "On Dokuz Hamle: Kasparov, Deep Blue ve Bir Saatlik Son Oyun",
+      "altBaslik": "New York'ta altı oyunluk bir maçın son oyunu bir saat sürdü; ama o maçın ikinci oyunundaki bir hamle yıllarca konuşuldu.",
+      "yil": 1997,
+      "yilEtiketi": "11 Mayıs 1997",
+      "donem": "Çağdaş Dönem",
+      "yer": "Equitable Center, New York, ABD",
+      "ozet": "11 Mayıs 1997'de Garry Kasparov, altıncı ve son oyunda 19 hamle sonra teslim oldu; IBM'in Deep Blue'su maçı 3,5-2,5 kazandı. Bir bilgisayar, görevdeki dünya şampiyonunu turnuva koşullarında ilk kez bir maçta yenmişti; Kasparov'un hile şüphesi ise bugün de anılıyor.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Pazar Günü, Altıncı Oyun",
+          "metin": "11 Mayıs 1997, pazar. New York'ta, Manhattan'daki Equitable Center'da altı oyunluk bir satranç maçının son oyunu oynanıyor. Skor 2,5-2,5: Kasparov bir, Deep Blue bir oyun kazanmış, üç oyun berabere bitmiş. Kazanan bu oyunda belirlenecek.\n\nMasanın bir yanında 34 yaşındaki Garry Kasparov oturuyor; 1985'ten beri dünya şampiyonu. Karşısında bir insan değil, IBM'in araştırmacılarının yıllardır geliştirdiği bir satranç bilgisayarı var: Deep Blue. Oyun yaklaşık bir saat sürecek. Kasparov 19. hamleden sonra oyunu bırakacak ve masadan belirgin biçimde üzgün kalkacak. Bu hikâyede kesin bilinenlerle hâlâ tartışılanları ayırmaya çalışacağız; özellikle de maçın ikinci oyununu."
+        },
+        {
+          "baslik": "Philadelphia, 1996",
+          "metin": "Hikâyenin kökü 1985'e uzanır. O yıl Carnegie Mellon Üniversitesi'nde doktora öğrencisi Feng-hsiung Hsu, ChipTest adlı bir satranç makinesi projesine başladı; ona araştırmacı Murray Campbell ve öğrenci Thomas Anantharaman eşlik etti. 1989'da Hsu ve Campbell, New York'un Yorktown Heights kentindeki IBM Research'e geçti ve çalışma orada Deep Blue adıyla sürdü. IBM'in ekip üyeleri arasında andığı diğer isimler Joe Hoane, Jerry Brody ve C. J. Tan'dı. Projenin önceki makinesi Deep Thought ise 1989'da Kasparov'a yenilmişti.\n\nŞubat 1996'da Philadelphia'da altı oyunluk bir maç oynandı. 10 Şubat'taki birinci oyunu Deep Blue kazandı; IBM bunu, bir bilgisayarın normal turnuva süre sınırlarıyla oynanan bir oyunda dünya şampiyonunu ilk kez yenmesi olarak anıyor. Ama Kasparov toparlandı: sonraki beş oyunun üçünü kazandı, ikisi berabere bitti ve maçı 4-2 aldı."
+        },
+        {
+          "baslik": "Bir Yılda İkiye Katlanan Hız",
+          "metin": "1996'dan sonra ekip makineyi güçlendirdi. Yeni bir satranç yongası hızı iki katına çıkardı; IBM'in açıklamasına göre 1997 sürümü saniyede yaklaşık 200 milyon satranç konumunu değerlendirebiliyordu. Konum değerlendirmek, bir hamle dizisinin sonunda tahtanın kimin lehine olduğunu puanlamak demektir. Yazılım olası hamleleri üretiyor, özel yapılmış yongalar bunları değerlendirip en iyisini seçiyordu.\n\nHız tek değişiklik değildi. IBM, oyun sonları için geliştirilmiş veri tabanlarını, daha güçlü bir değerlendirme işlevini ve ek büyükusta danışmanları sayıyor. Bu danışmanlardan Joel Benjamin, Ağustos 1996'dan itibaren makinenin satranç bilgisi üzerinde tam zamanlı çalıştı. Rövanş 3-11 Mayıs 1997'de oynandı; ödül fonu 1.100.000 dolardı, kazanan 700 bin dolar alacaktı. Campbell, ekibin yeni sürümün çok daha güçlü olduğuna güvendiğini ama kazanmayı beklemediğini söylemiştir."
+        },
+        {
+          "baslik": "İlk İki Oyun ve Hile Şüphesi",
+          "metin": "Maç 3 Mayıs'ta Kasparov'un zaferiyle başladı. Bu oyunun bir ayrıntısı sonradan konuşuldu: Murray Campbell'in, Nate Silver'ın 2012 tarihli kitabında aktarılan anlatımına göre Deep Blue 44. hamlede çıkış yolu bulamayınca yazılımdaki bir hata yüzünden rastgele bir hamle seçti. Kasparov bu hamleyi anlayamadı ve makinenin kendisinden derin hesapladığını düşünmüş olabilir. Campbell bundan emin olamadığını belirtiyor; Kasparov'un yardımcısı Mig Greengard ise bunun sonraki oyunlara etkisinin ihmal edilebilir düzeyde olduğunu söylüyor.\n\n4 Mayıs'taki ikinci oyunu Deep Blue 45 hamlede kazandı ve maçın en tartışmalı anı burada yaşandı. Kasparov, 37. hamlede makinenin oynadığı fil hamlesini bir bilgisayar için fazla incelikli buldu ve bir büyükustanın makineye yardım etmiş olabileceğini ileri sürdü. Oyunun sonunda ise sürekli şahla berabere getirilebileceği sonradan anlaşılan bir konumu terk etti; bu olanağı oyun sırasında görmemişti, ekibi ona ertesi gün gösterdi.\n\nKasparov, makinenin düşünce dökümlerinin kendisine verilmesini istedi; IBM o sırada vermedi. IBM hile suçlamasını reddetti ve insan müdahalesinin yalnızca oyunlar arasında, kuralların izin verdiği ölçüde programda yapılan değişikliklerle sınırlı olduğunu açıkladı. Ekip lideri C. J. Tan kayıtların yayımlanacağını söyledi; IBM kayıtları sonradan internette yayımladı. Kasparov ise yıllar sonra, 2016'daki bir söyleşide, iki tarafın oyununu inceleyince ikinci oyun hakkındaki sonuçlarını geri aldığını söyledi. Hile iddiası kanıtlanmış değildir."
+        },
+        {
+          "baslik": "On Dokuz Hamle",
+          "metin": "11 Mayıs'ta Kasparov siyahla Caro-Kann Savunması'nı seçti; bu açılışı insanlara karşı nadiren oynuyordu. Yedinci hamlede h6 oynadı. Deep Blue sekizinci hamlede atını bir piyon karşılığında feda etti. 18. hamlede Kasparov vezirini bir kale ve bir fil karşılığında verdi, 19. hamleden sonra da oyunu bıraktı. Oyun yaklaşık bir saat sürdü, maç 3,5-2,5 bitti. Büyükusta John Fedorowicz, herkesin bu teslimiyete şaştığını söyledi; çünkü konum kaybedilmiş görünmüyordu.\n\nKasparov sonradan o anı \"Mücadele gücümü kaybettim\" diye özetledi. Maç sonu basın toplantısında ise sınırsız kaynağı olan büyük bir şirketin sonuca ulaşmak için birçok yol bulabileceğini söyledi ve makinenin kendisini yenmek için hazırlandığını ileri sürdü. Yenilen taraf olarak 400 bin dolar aldı."
+        },
+        {
+          "baslik": "Sonrası ve Anlamı",
+          "metin": "Kasparov bir rövanş istedi. IBM kabul etmedi ve Deep Blue bir daha rekabetçi satrançta oynamadı. Makinenin akıbeti anlatımlara göre değişir: kimi kaynaklar IBM'in onu söktüğünü yazar; IBM'in kendi tarih sayfası ise Smithsonian'a gönderildiğini söyler. Gerçekten de Smithsonian Amerikan Tarihi Ulusal Müzesi'nin koleksiyonunda Deep Blue'nun merkezî işlemcisini oluşturan iki kuleden biri bulunuyor; şu an sergilenmiyor. Öteki kulenin bir görüntüsü de Computer History Museum'un koleksiyon kayıtlarında yer alıyor.\n\nBritannica'ya göre bu, görevdeki bir dünya şampiyonunun turnuva koşullarında bir maçı bilgisayara kaybetmesinin ilk örneğiydi. Greengard'ın değerlendirmesine göre Deep Blue'nun insan düşüncesini taklit etmesi gerekmiyordu; maç çoğunlukla insanların kusursuz olmadığını gösterdi. IBM'e göre proje, finansal risk analizi, veri madenciliği ve moleküler dinamik araştırmaları için kullanılan süper bilgisayarlara da ilham verdi."
+        }
+      ],
+      "alinti": {
+        "metin": "Mücadele gücümü kaybettim.",
+        "kaynak": "Garry Kasparov, 11 Mayıs 1997 maç sonrası açıklaması (Türkçe çeviri; İngilizce aktarım: \"I lost my fighting spirit.\")"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1985",
+          "olay": "Feng-hsiung Hsu, Carnegie Mellon Üniversitesi'nde ChipTest adlı satranç makinesi projesine başlar."
+        },
+        {
+          "tarih": "1989",
+          "olay": "Hsu ve Campbell IBM Research'e geçer; çalışma Deep Blue adıyla sürer. Deep Thought aynı yıl Kasparov'a yenilir."
+        },
+        {
+          "tarih": "10 Şubat 1996",
+          "olay": "Philadelphia maçının ilk oyununu Deep Blue kazanır; bir bilgisayar normal süre sınırlarıyla ilk kez bir dünya şampiyonunu yener."
+        },
+        {
+          "tarih": "17 Şubat 1996",
+          "olay": "Philadelphia maçı biter; Kasparov maçı 4-2 kazanır."
+        },
+        {
+          "tarih": "3 Mayıs 1997",
+          "olay": "New York'taki rövanşın ilk oyununu Kasparov kazanır."
+        },
+        {
+          "tarih": "4 Mayıs 1997",
+          "olay": "İkinci oyunu Deep Blue kazanır; Kasparov'un hile şüphesi ve döküm talebi bu oyundan sonra gündeme gelir."
+        },
+        {
+          "tarih": "11 Mayıs 1997",
+          "olay": "Altıncı oyun 19 hamlede biter; Deep Blue maçı 3,5-2,5 kazanır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Deep Blue'nun öncülü Deep Thought, Smithsonian'ın kaydına göre 1989'da dünya şampiyonu Kasparov'a yenilmişti.",
+        "1997 maçının ödül fonu 1.100.000 dolardı: kazanan 700 bin dolar alacaktı, Kasparov kaybeden olarak 400 bin dolar aldı.",
+        "Deep Blue'nun iki kulesinden biri bugün Smithsonian Amerikan Tarihi Ulusal Müzesi'nin koleksiyonunda; ancak sergilenmiyor."
+      ],
+      "kaynaklar": [
+        "IBM History: Deep Blue (ibm.com/history/deep-blue)",
+        "Britannica: Deep Blue",
+        "Computer History Museum: Deep Blue II ve Kasparov-Deep Blue 1996 koleksiyon kayıtları",
+        "Associated Press, Deep Blue–Kasparov altıncı oyun haberi, 12 Mayıs 1997 (Spokesman-Review'da yeniden yayımlandı)"
+      ]
+    },
+    {
+      "id": "ilk-web-sitesi-cern-1991",
+      "baslik": "Bu Makine Bir Sunucudur: Web'in İlk Sitesi ve Herkese Açılışı",
+      "altBaslik": "CERN'de kaybolan bilgiler için yazılmış \"belirsiz ama heyecan verici\" bir öneri, bir NeXT bilgisayarı ve 1993'te herkesin kullanımına bırakılan bir yazılım.",
+      "yil": 1991,
+      "yilEtiketi": "6 Ağustos 1991",
+      "donem": "Çağdaş Dönem",
+      "yer": "CERN, Cenevre (Meyrin), İsviçre",
+      "ozet": "Tim Berners-Lee'nin Mart 1989'da CERN'de sunduğu öneri, 1990 sonunda ilk tarayıcı ve sunucuya, 6 Ağustos 1991'de internet haber gruplarındaki duyuruya dönüştü. CERN, 30 Nisan 1993'te yazılımın haklarından vazgeçerek Web'i herkesin kullanımına açtı.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Kırmızı Mürekkepli Etiket",
+          "metin": "Kasım 1990, Cenevre yakınlarındaki CERN. Tim Berners-Lee'nin ofisinde bir NeXT bilgisayarı duruyor; NeXT, Steve Jobs'ın Apple'dan ayrıldıktan sonra kurduğu şirketin ürünüydü. CERN'in aktardığına göre makinenin üstünde kırmızı mürekkeple elle yazılmış bir etiket var: \"Bu makine bir sunucudur. KAPATMAYIN!!\" Sunucu, CERN'in ifadesiyle 1990'ın sonunda çalışan ilk Web sunucusudur. Aynı makinede ilk tarayıcı da geliştirilmişti.\n\nBir bilgisayarın üstüne \"kapatmayın\" diye not yazmak sıradan bir iş gibi görünür. Oysa o not, bugün milyarlarca insanın kullandığı Web'in ilk sunucusunun yanlışlıkla kapanmasını önlemeye çalışıyordu."
+        },
+        {
+          "baslik": "Kaybolan Bilgi",
+          "metin": "Berners-Lee, Oxford'da fizik okuduktan sonra bilgisayara yönelmiş bir İngiliz'di. Hikâye, Mart 1989'da onun CERN'de dolaştırdığı \"Information Management: A Proposal\" (Bilgi Yönetimi: Bir Öneri) adlı bir belgeyle başlar. CERN, dünyanın dört yanından gelen bilim insanlarının çalıştığı dev bir laboratuvardı ve sorun, bilginin bu kalabalıkta kaybolmasıydı. Belgeye göre nedenlerden biri personel devrinin yüksekliğiydi: tipik kalış süresi iki yıl olunca bilgi sürekli kayboluyordu.\n\nBelgenin hedefi, süslü grafiklerden çok genelliği ve taşınabilirliği öne çıkaran \"evrensel bir bağlantılı bilgi sistemi\" kurmaktı. Berners-Lee, daire ve oklarla çizilen diyagramlar gibi her şeyi birbirine bağlayabilen bir sistem öneriyordu. Fikrin atası, 1980'de yazdığı \"Enquire\" adlı bir programdı. Böyle sistemlere hiper metin denir: belgelerin birbirine bağlantılarla bağlandığı, bir yerden öbürüne tıklayarak geçilen metin."
+        },
+        {
+          "baslik": "Belirsiz Ama Heyecan Verici",
+          "metin": "Berners-Lee'nin amiri Mike Sendall, öneriye bir not düştü. CERN arşivinin aktardığı haliyle genel yorumu şuydu: \"Vague, but exciting…\", yani \"belirsiz ama heyecan verici\". Notun tam tarihi kaynaklarda belirtilmiyor.\n\nSonrasında olanlar konusunda kaynaklar ayrışıyor. Eski bir CERN sayfası, amirin öneriyi bu notla onayladığını söyler. Bilgisayar Tarihi Müzesi ise iki önerinin de onaylanmadığını, Berners-Lee'nin amirinin ve meslektaşlarının resmî olmayan desteğiyle ilerlediğini yazar. W3C'nin kronolojisi somut bir tarih verir: Eylül 1990'da Sendall bir NeXT bilgisayarının alınmasını onayladı ve Berners-Lee'nin küresel bir hiper metin sistemi yazmasına izin verdi. Üçünü yan yana koyunca görünen şu: Web için resmî bir proje onayı belki yoktu, ama bir makine ve çalışma izni vardı."
+        },
+        {
+          "baslik": "HTML, HTTP ve URL",
+          "metin": "Ekim 1990'da Berners-Lee projeye \"World Wide Web\" adını seçti; elenen adaylar arasında \"Information Mesh\" ve \"Information Mine\" vardı. Kasım 1990'da öneri yeniden yazıldı; bu kez Belçikalı sistem mühendisi Robert Cailliau da ortak yazardı. Cailliau kendi ağ üstü hiper metin fikirlerini bir kenara bırakıp Berners-Lee'nin iş ortağı ve savunucusu oldu.\n\nNoel 1990'a gelindiğinde üç temel parça tanımlanmıştı: URL (her belgenin adresi), HTTP (belgeleri getiren iletişim kuralı) ve HTML (sayfaları biçimleyen dil). Üçü birlikte şöyle çalışır: tarayıcı bir URL'ye HTTP ile istek gönderir, sunucu HTML ile yazılmış sayfayı yollar, tarayıcı sayfadaki bağlantıları tıklanabilir gösterir. Berners-Lee ilk tarayıcı ile sunucuyu da yazdı. WorldWideWeb adlı tarayıcı aynı zamanda bir editördü ve yalnızca NeXT bilgisayarlarında çalışıyordu. Nicola Pellow, çoğu sistemde çalışabilecek basit bir satır kipi tarayıcı üzerinde çalıştı. Bu tarayıcı Mart 1991'de sınırlı bir kitleye verildi; 17 Mayıs 1991'de merkezî CERN makinelerinde genel kullanıma açıldı."
+        },
+        {
+          "baslik": "6 Ağustos 1991: Dışarıya Duyuru",
+          "metin": "Ağustos 1991'de Berners-Lee dosyaları internetten ulaşılabilir kıldı; 6 Ağustos'ta projeyi, hiper metin meraklılarının grubu olan alt.hypertext haber grubunda duyurup geniş bir işbirliğine çağırdı. Web'in ilk sitesi, Web'in ne olduğunu, başkalarının belgelerine nasıl ulaşılacağını ve kendi sunucunun nasıl kurulacağını anlatan bir proje sayfasıydı. Adresi http://info.cern.ch/hypertext/WWW/TheProject.html idi. CERN'in 2013'te yeniden yayımladığı kopya 1992 tarihlidir; yani 1991'deki ilk sürüm bugün elimizde değil. 1993'te WWW ekibi, Almanya'daki bir ağ toplantısı için hazırladığı ilanda okurlara info.cern.ch'ye telnet ile bağlanıp sade bir satır kipi arayüze ulaşabileceklerini belirtmiş, bu sadelikle hayal kırıklığına uğramamalarını ve kendi bilgisayarlarına grafik tarayıcı kurmalarını önermişti.\n\nEkim 1991'de www-talk ve www-interest posta listeleri açıldı. İlk ABD sunucusu Aralık 1991'de Stanford'daki SLAC laboratuvarında kuruldu. W3C'nin 3 Kasım 1992 tarihli proje sayfası 26 güvenilir sunucu sayıyordu; Ocak 1993'te bilinen sunucu sayısı yaklaşık 50'ydi."
+        },
+        {
+          "baslik": "30 Nisan 1993: Herkesin Olan Yazılım",
+          "metin": "1993'ün başında, Şubat'ta, Illinois'deki NCSA, Marc Andreessen ile Eric Bina'nın geliştirdiği Mosaic tarayıcısının ilk alfa sürümünü yayımladı. Mosaic, CERN'in kod kütüphanesinden yararlanıyor, resimleri sayfanın içinde gösteriyordu; Bilgisayar Tarihi Müzesi onu Web'in araştırma projesinden kitlesel başarıya geçişiyle anar.\n\n30 Nisan 1993'te CERN, \"ilgili makama\" hitaben bir belge yayımladı. İmzacıları, dönemin Araştırma Direktörü Walter Hoogland ile İdari İşler Direktörü Helmut Weber'di. Belgeye göre CERN, kodun hem kaynak hem ikili biçimindeki tüm fikrî mülkiyet haklarından vazgeçiyor; herkesin kullanmasına, çoğaltmasına, değiştirmesine ve yeniden dağıtmasına izin veriliyordu. Hoogland yıllar sonra çoğu kişinin bu kararın yapılabilecek en iyi şey olduğunu kabul edeceğini söyledi.\n\nEylül 1993'te NCSA, Mosaic'in X Window, PC ve Macintosh sürümlerini çıkardı. 1994'te CERN, yazılımın sonraki sürümünü kamu malı yerine açık kaynak lisansıyla yayımladı. Cailliau'nun Aralık 1993'te CERN yönetiminden onay alarak düzenlediği ilk uluslararası WWW konferansı Mayıs 1994'te CERN'de toplandı; 380 kullanıcı ve geliştirici katıldı, toplantı \"Web'in Woodstock'u\" diye anıldı."
+        }
+      ],
+      "alinti": {
+        "metin": "Tipik kalış süresi iki yıl olduğunda, bilgi sürekli kaybolur.",
+        "kaynak": "Tim Berners-Lee, \"Information Management: A Proposal\", Mart 1989 (Türkçe çeviri; İngilizce aslı: \"When two years is a typical length of stay, information is constantly being lost.\")"
+      },
+      "kronoloji": [
+        {
+          "tarih": "Mart 1989",
+          "olay": "Berners-Lee, CERN'de \"Information Management: A Proposal\" belgesini dolaştırır; amiri Sendall belgeye sonradan \"belirsiz ama heyecan verici\" notunu düşer."
+        },
+        {
+          "tarih": "Eylül 1990",
+          "olay": "Sendall, bir NeXT bilgisayarının alınmasını onaylar."
+        },
+        {
+          "tarih": "Ekim 1990",
+          "olay": "Proje \"World Wide Web\" adını alır."
+        },
+        {
+          "tarih": "Kasım 1990",
+          "olay": "Öneri Cailliau'yla birlikte yeniden yazılır."
+        },
+        {
+          "tarih": "Noel 1990",
+          "olay": "URL, HTTP ve HTML tanımlıdır; ilk tarayıcı ile sunucu gösterilebilir durumdadır."
+        },
+        {
+          "tarih": "17 Mayıs 1991",
+          "olay": "Web yazılımı CERN'in merkezî makinelerinde genel kullanıma açılır."
+        },
+        {
+          "tarih": "6 Ağustos 1991",
+          "olay": "Berners-Lee projeyi alt.hypertext haber grubunda duyurur."
+        },
+        {
+          "tarih": "30 Nisan 1993",
+          "olay": "CERN, Web yazılımının haklarından vazgeçer ve herkesin kullanımına açar."
+        }
+      ],
+      "biliyorMuydun": [
+        "W3C'nin kronolojisine göre ilk Web sunucusunun adı nxoc01.cern.ch idi; sonradan info.cern.ch adını aldı.",
+        "Berners-Lee'nin NeXT makinesi, CERN Bilgi İşlem Merkezi'nin bildirdiğine göre hâlâ CERN'de duruyor.",
+        "CERN'e göre 1993'ün sonunda 500'den fazla bilinen Web sunucusu vardı ve Web, internet trafiğinin yaklaşık yüzde 1'ini oluşturuyordu."
+      ],
+      "kaynaklar": [
+        "CERN: \"A short history of the Web\"; \"30 years free and open web\"; \"NeXT server\" (Computing Centre)",
+        "W3C: \"A Little History of the World Wide Web\"; \"Information Management: A Proposal\" (1989)",
+        "Computer History Museum: \"Inventing the Web\"; \"Mosaic\"",
+        "Britannica: World Wide Web"
+      ]
+    },
+    {
+      "id": "nokia-snake-1998",
+      "baslik": "Cebin İçindeki Yılan: Nokia ve Snake",
+      "altBaslik": "84 × 48 piksellik gri bir ekran, birkaç tuş ve 1976'dan miras bir fikir: yüz milyonlarca telefona giren oyun.",
+      "yil": 1998,
+      "yilEtiketi": "1998 (Nokia 6110)",
+      "donem": "Çağdaş Dönem",
+      "yer": "Nokia, Finlandiya",
+      "ozet": "Taneli Armanto'nun Nokia 6110 için hazırladığı Snake, 1998'de telefonlara girdi. Kökü 1976'daki Blockade'e uzanan bu basit oyun, mobil oyunların en tanınmış başlangıç noktalarından biri oldu.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Teneffüste Bir Yılan",
+          "metin": "Bir okul teneffüsünü gözümüzün önüne getirelim. Bahçede birkaç çocuk bir telefonun etrafına toplanmış; gri-yeşilimsi ekranda kalın bir çizgi, yani yılan, kare kare uzuyor. Tuşlara basış sıklaşıyor, yılan hızlanıyor, izleyenler nefesini tutuyor. Bu sahne bir canlandırma, belgelenmiş bir an değil. Ama oyunu yazan Taneli Armanto, çocukların okulda onu \"çok, belki fazla\" oynadığını duyduğunu anlatmış.\n\nEkranda renk yok, internet yok, dokunmatik yüzey yok. Yalnızca 84 × 48 piksellik tek renkli bir ekran, birkaç tuş ve bir yılan var. Bu hikâye, o yılanın nereden geldiğini, Nokia'da hangi sınırlar içinde yazıldığını ve yüz milyonlarca cebe nasıl girdiğini anlatıyor. Küçük bir not: Oyun sık sık \"1997\" diye anılır. Nokia 6110'u 18 Aralık 1997'de duyurdu, telefon 1998'de satışa çıktı ve oyun kullanıcıya 1998'de ulaştı; kaynaklarda iki yıl da geçiyor."
+        },
+        {
+          "baslik": "Yılanın Atası: 1976'nın Oyun Salonları",
+          "metin": "Snake, Nokia'da doğmadı. Türün kökü, 1976'da Gremlin Industries'in yayımladığı Blockade adlı arcade oyununa uzanır; oyunu Lane Hauck ile Ago Kiss yazmıştı. İki oyuncu, yukarıdan görünen ekranda birer çizgiyi yönetir. Çizgi durmaz, yalnızca sağa, sola, yukarı ya da aşağı döner ve arkasında uzar. Duvara veya herhangi bir çizginin gövdesine çarpan kaybeder; en uzun süre ayakta kalan kazanır. O günlerde ortada \"yılan\" sözcüğü bile yoktu, yalnızca soyut bir kovalamaca vardı.\n\nSonraki yıllarda fikir ev bilgisayarlarına geçti. Bilinen ilk ev bilgisayarı sürümü, Peter Trefonas'ın TRS-80 için yazdığı 1978 tarihli Worm'dur; 1982'de labirentli, tek kişilik arcade oyunu Nibbler geldi. Yem yedikçe uzayan tek kişilik yılan biçimi bu kuşaklarda yerleşti. Fikrin tek bir sahibi olmadığı için Apple II'den Commodore 64'e, BBC Micro'ya kadar pek çok makinede benzerleri dolaştı."
+        },
+        {
+          "baslik": "Üç Tuş, Küçük Ekran, Armanto",
+          "metin": "Taneli Armanto, Nokia'nın Finlandiya'daki kullanıcı arayüzü ekibinde çalışan bir yazılımcıydı. Önce zil seslerine baktı, sonra hesap makinesi ve takvime; anlattığına göre ekip arkadaşları, kendisi oyunları üstlenirse rehber, takvim ve hesap makinesini yapmayı önermişti. Nokia'nın yeni telefonu 6110 için küçük ve hoş oyunlar yazması bekleniyordu.\n\nİlk denediği oyun Tetris'ti. Armanto'nun MEL dergisine anlattığına göre Tetris'i yazıp denedi, ama Nokia vazgeçti: oyunun hak sahipleri her telefondan pay istiyordu ve şirket ödemeleri kesin satış rakamlarına bağlamak istemiyordu. Snake ise basitti, az yer tutuyordu ve sıfırdan, hak sorunu olmadan yazılabilirdi.\n\nSınırlar ortadaydı. Armanto bunları şöyle özetliyor: \"very little screen, just a few keys to control the game, not too much programming memory space available\" (çok küçük bir ekran, oyunu yönetmek için yalnızca birkaç tuş, programlamaya ayrılmış az bellek). Kendi anlatımına göre kodu C dilinde, satır satır elle yazdı (kimi kaynaklar makine kodu der). Küçük bir ayrıntıyı da düşündü: oyuncular kenara yakın bir yerde 90 derece dönerken sık sık çarpıyordu. Bu yüzden çarpmadan hemen önce çok kısa bir bekleme ekledi; oyuncuya tepki vermek için bir an kalıyordu."
+        },
+        {
+          "baslik": "Kızılötesi, Snake II ve Sonrası",
+          "metin": "Nokia 6110, kızılötesi (infrared) bağlantı noktası olan ilk Nokia telefonlarındandı. Armanto'nun anlattığına göre ürün pazarlama ekibi, bu bağlantıyı kullanacak bir oyun istiyordu. Armanto daha önce Apple Macintosh'ta, iki oyuncunun klavyeyle kendi yılanını yönettiği bir oyun oynamıştı; iki telefonu birbirine bağlayıp iki kişilik oyun mümkün mü diye denemeyi önerdi. Yine de çoğu oyuncunun tek kişilik modu tercih ettiğini veya iki kişilik seçeneği hiç bilmediğini söylüyor. Kaynaklar, iki kişilik modun hangi sürümde ve hangi telefonda yer aldığı konusunda ayrışıyor; Nokia'nın kendi blogu bu modu 7110'la ilişkilendiriyor.\n\nSnake II, 1999'da satışa çıkan Nokia 7110'la geldi (Nokia'nın blogu 1998 yazar, ama telefon Şubat 1999'da duyurulmuştu); yeni sürümde yılan ekranın bir kenarından çıkıp karşı kenardan girebiliyor, beş farklı labirent bulunuyordu. 2000'de oyun Nokia 3310'a taşındı; Nokia'nın blogu bu telefonun 126 milyon adet sattığını bildiriyor. Aynı yıl duyurulan Nokia 9210 Communicator için Snake EX hazırlandı, 2002'de de renkli bir Java sürümü geldi. Bilinen anlatımlara göre devam sürümlerini daha kalabalık ekipler, Armanto'nun katılımı olmadan yaptı."
+        },
+        {
+          "baslik": "Yüz Milyonlarca Telefon ve Bir Müze Listesi",
+          "metin": "Snake kaç telefona girdi? Nokia kaynaklı rakamlar değişiyor: şirketin 2009 tarihli blogu \"yaklaşık 350 milyon\" telefondan söz ediyor, 2012 tarihli blog ise 400 milyonu aşan bir sayı veriyor. Armanto gerçek sayının daha yüksek olabileceğini düşünüyor. Bu yüzden \"yüz milyonlarca\" demek en dürüst ifade. 2005'te Mobile Entertainment Forum, Armanto'ya mobil eğlence sektöründeki katkısı nedeniyle özel bir ödül verdi.\n\nMoMA konusunda da bir ayrım gerekiyor. New York'taki Museum of Modern Art 29 Kasım 2012'de koleksiyonuna 14 video oyunu aldığını duyurdu; listede Pac-Man ve Tetris vardı, Snake yoktu. Müzenin gelecek yıllarda edinmeyi umduğu yaklaşık 40 oyunluk listede ise \"Snake (ilk olarak 1970'lerde tasarlandı; Nokia telefon sürümü 1997 tarihli)\" yer alıyordu. Bazı kaynaklar bunu \"MoMA koleksiyonuna alıyor\" diye özetliyor, ama MoMA'nın kendi duyurusuna göre Snake o gün koleksiyona girmiş oyunlar arasında değildi."
+        },
+        {
+          "baslik": "Mirası: Cebin İçindeki Oyun Salonu",
+          "metin": "Snake, cep telefonuna giren ilk oyun olup olmadığı tartışmasına girmeden de önemli: Pocket Gamer onu \"kitle pazarına yayılan ilk gerçek mobil oyun\" diye niteliyor. Oyun telefonla birlikte geldiği için pek çok kişiye ayrıca bir şey indirmeden ulaştı. Aynı yazı, geliştiricilerin oyunlarını telefonlara yerleştirdikleri için küçük komisyonlar aldığı erken bir iş modeline de dikkat çekiyor.\n\nOyunun fikri ise 1976'dan bu yana hiç değişmedi: büyü, ama kendine çarpma. It's Nice That'in aktardığına göre bugün iOS'ta 420'den fazla Snake benzeri oyun var. Küçük ekranın, sınırlı belleğin ve birkaç tuşun zorladığı sade tasarım, oyun tarihinde sık görülen bir şeyi bir kez daha gösterdi: kısıtlar bazen en akılda kalan fikirleri doğurur."
+        }
+      ],
+      "alinti": {
+        "metin": "Çok küçük bir ekran, oyunu yönetmek için yalnızca birkaç tuş, programlamaya ayrılmış az bellek...",
+        "kaynak": "Taneli Armanto, MEL Magazine, \"An Oral History of 'Snake' on Nokia\" (Türkçe çeviri; İngilizce aslı: \"very little screen, just a few keys to control the game, not too much programming memory space available…\")"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1976",
+          "olay": "Gremlin Industries, iki kişilik arcade oyunu Blockade'i yayımlar; Snake türünün atası kabul edilir."
+        },
+        {
+          "tarih": "1978",
+          "olay": "Peter Trefonas'ın TRS-80 için yazdığı Worm, bilinen ilk ev bilgisayarı sürümü olarak yayımlanır."
+        },
+        {
+          "tarih": "18 Aralık 1997",
+          "olay": "Nokia, kızılötesi bağlantı noktalı 6110'u duyurur."
+        },
+        {
+          "tarih": "1998",
+          "olay": "6110 satışa çıkar; üç oyundan biri olan Snake telefonla birlikte kullanıcıya ulaşır."
+        },
+        {
+          "tarih": "1999",
+          "olay": "Snake II, Nokia 7110'la gelir."
+        },
+        {
+          "tarih": "2000",
+          "olay": "Snake II, Nokia 3310'a taşınır; aynı yıl duyurulan Nokia 9210 Communicator için Snake EX hazırlanır."
+        },
+        {
+          "tarih": "2005",
+          "olay": "Mobile Entertainment Forum, Armanto'ya özel bir ödül verir."
+        },
+        {
+          "tarih": "29 Kasım 2012",
+          "olay": "MoMA 14 oyunu koleksiyonuna aldığını duyurur; Snake, edinmeyi umduğu oyunlar listesinde yer alır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Nokia 6110'da Snake'in yanında Memory ve Logic adlı iki oyun daha vardı.",
+        "Nokia'nın blogundaki bilgiye göre en yüksek puan birinci seviyede 312, dokuzuncu seviyede 2.008'dir; formül seviye sayısı çarpı 212 artı 100 bonus puandır.",
+        "Blockade'in ilk günlerinde oyunun hiçbir yerinde \"yılan\" sözcüğü geçmiyordu."
+      ],
+      "kaynaklar": [
+        "Nokia Conversations (Nokia blogu): \"History of Nokia part 2: Snake\" (2009), \"The evolution of Snake\" (2010) ve \"Snake charmed: 10 fascinating facts about the world's most popular game\" (2012)",
+        "It's Nice That: \"Taneli Armanto: the history of Snake\" (Design Legacies, 2023) ve MEL Magazine: \"An Oral History of 'Snake' on Nokia\"",
+        "MoMA, \"Video Games: 14 in the Collection, for Starters\" (29 Kasım 2012) ve Game Developer'ın 40 oyunluk listeyi aktaran haberi",
+        "Pocket Gamer: \"Finnish mobile game industry, part 1\" ve Wikipedia: \"Snake (video game genre)\", \"Nokia 6110\", \"Snake II\" maddeleri (kaynakçalarıyla)"
+      ]
+    },
+    {
+      "id": "tetris-1984",
+      "baslik": "Düşen Bloklar: Moskova'dan Dünyaya Tetris",
+      "altBaslik": "Bir bilgisayar merkezinin metin ekranında doğan bulmaca, sınırları aştı; yaratıcısı ise telif almak için yıllarca bekledi.",
+      "yil": 1984,
+      "yilEtiketi": "Haziran 1984",
+      "donem": "Çağdaş Dönem",
+      "yer": "Moskova, Sovyetler Birliği (Bilimler Akademisi, Dorodnitsyn Bilgisayar Merkezi)",
+      "ozet": "Haziran 1984'te Moskova'da Alexey Pajitnov, Elektronika 60 bilgisayarında bir pentomino bulmacasını düşen parçalı bir oyuna çevirdi. Oyun Doğu Avrupa'dan Batı'ya geçti; arkasında bir lisans karmaşası ve Game Boy anlaşması vardı.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Metin Ekranında Düşen Parantezler",
+          "metin": "Haziran 1984, Moskova. Sovyetler Birliği Bilimler Akademisi'ne bağlı Dorodnitsyn Bilgisayar Merkezi'nde bir mühendis, bir bilgisayarın başında yeni bir bulmaca deniyor. Ekranda resim yok; yalnızca klavye karakterleri var. Köşeli parantezlerle çizilmiş küçük bir şekil, ekranın üstünden yavaşça aşağı iniyor.\n\nMühendisin adı Alexey Pajitnov. Çalıştığı makine Elektronika 60: kaynaklar onu Amerikan DEC PDP-11 bilgisayarlarına benzeyen bir Sovyet yapımı olarak anlatıyor ve ekranı metin göstermekten başka bir şey yapmıyordu. Pajitnov, yeni bilgisayarı denemek için bulmaca oyunları yazıyordu. Tarih konusunda bir not gerekiyor: birçok anlatım ilk sürümü 1984 yazına koyuyor, ama Britannica gibi bazı kaynaklar 1985 diyor; MoMA'nın kataloğu da hem 1984'ü hem 1985'i anıyor. Bu hikâyede, yaygın anlatıma uyarak 1984'ü esas alıyoruz."
+        },
+        {
+          "baslik": "Pentomino'dan Tetris'e",
+          "metin": "Pajitnov'un esin kaynağı çocukluğundan tanıdığı bir bulmacaydı: pentomino. Bu bulmacada beşer kareden oluşan 12 şekil bir dikdörtgenin içine yerleştirilir. Pajitnov bunu bilgisayara taşımak istedi ve bir de yerçekimi ekledi: parçalar yukarıdan düşecek, oyuncu onları çevirip kaydırarak aşağıdaki boşluğa oturtacaktı.\n\nDüşen parçalarla bulmaca fazla zorlaştı. Pajitnov her parçayı beş kareden dört kareye indirdi; böylece 12 şekil yerine 7 şekil kaldı. Bu tür şekillere \"polyomino\" adını veren ve matematiğini ondan çok önce, 1953'te ortaya koyan, matematikçi Solomon Golomb'du; Pajitnov'un katkısı onları düşen, dönen ve sıraları temizleyen bir oyuna dönüştürmekti. Oyunun adı Yunanca dört anlamına gelen \"tetra\" ile tenisten geldi; Pajitnov bunu kendisi söylemiş, tenisin en sevdiği spor olduğu da aktarılmış. İlk sürümde puan da seviye de yoktu. Kaynaklarda ilk sürümün birkaç haftada yazıldığı geçiyor; kesin süre anlatımlara göre değişiyor."
+        },
+        {
+          "baslik": "Disketlerle Yayılan Oyun, Budapeşte'deki Satıcı",
+          "metin": "Oyunun renkli ve sesli bir sürümünü, IBM PC uyumlu bilgisayarlar için Vadim Gerasimov adlı genç bir programcı hazırladı; kaynaklar o sırada 16 yaşında olduğunu yazıyor. Oyun disketlerle elden ele dolaştı; önce Moskova'da, sonra Sovyetler Birliği'nin başka yerlerinde ve Doğu Avrupa'da oynandı. Budapeşte'deki bir bilgisayar enstitüsü de Commodore 64 için kendi sürümünü yaptı.\n\nBurada hikâyeye Robert Stein giriyor. Macar asıllı bir İngiliz olan Stein, Andromeda adlı yazılım şirketini yönetiyordu ve 1986 dolaylarında oyunu Macaristan'da gördü. Macarlar oyunu satmayı reddetti, kendisine Moskova'yla görüşmesini söyledi. Stein, Pajitnov'a bir teleks gönderdi. Pajitnov'un yanıtı ilgilendiklerini bildiriyordu; Stein bunu kesin onay saydı. O dönemde Sovyet sisteminde yabancı ülkelerle yazılım ticaretini Elorg adlı devlet kuruluşu yürütüyordu ve kaynaklara göre kurum çalışanlarının geliştirdiği yazılım devlete ait sayılıyordu. Elorg ise sonradan bu satışların yasal olmadığını söyledi."
+        },
+        {
+          "baslik": "Lisans Karmaşası",
+          "metin": "Stein, elinde yeterli hak olmadığı hâlde, 1987 sonu ile 1988 başında oyunun bilgisayar haklarını İngiltere'de Mirrorsoft'a, Amerika Birleşik Devletleri'nde onun kardeş şirketi Spectrum HoloByte'a sattı. Mirrorsoft da Spectrum HoloByte da gazete patronu Robert Maxwell'in denetimindeydi. Oyun 27 Ocak 1988'de İngiltere'de, 29 Ocak 1988'de Amerika'da piyasaya çıktı; kaynaklara göre Spectrum HoloByte'ın sürümü bir yıl içinde 100.000 kopya sattı.\n\nElorg yöneticileri Stein'in sattığı hakların kendisine verilmediğini fark edince onu Moskova'ya çağırdı. Sonunda Stein, sahip olduğunu sandığı lisansı aldı; ama kaynaklara göre Elorg yöneticisi Nikolai Belikov sözleşmeyi yalnızca bilgisayarları kapsayacak biçimde düzenlemişti. Konsol ve el cihazı hakları ise bu sözleşmenin dışında kalıyordu.\n\nOcak 1988'de Las Vegas'ta bir elektronik fuarında oyunu gören Hollanda doğumlu iş insanı Henk Rogers, Japonya'da yazılım yayımlayan Bullet-Proof Software'in başındaydı. Rogers, konsol ve el cihazı haklarının kime ait olduğunu araştırmaya başladı. Araya Mirrorsoft'tan hak alan Atari Games gibi şirketler de girince tablo iyice karıştı."
+        },
+        {
+          "baslik": "Moskova'da Henk Rogers ve Game Boy",
+          "metin": "Rogers, Şubat 1989'da Moskova'ya gitti. Anlatımlara göre Elorg yetkilileriyle zor bir süreç yaşadı; Pajitnov'la da görüştü. Sonunda Elorg, Nintendo'ya el konsolu haklarını, ardından konsol haklarını verdi. Pajitnov'un da Sovyet yetkililere Nintendo'yu seçmelerini önerdiği aktarılıyor.\n\nGame Boy 21 Nisan 1989'da Japonya'da satışa çıktı; Tetris'in Game Boy sürümü orada 14 Haziran'da ayrı bir oyun olarak geldi. 31 Temmuz 1989'da Amerika'da ise Tetris, el konsolunun kutusundan çıkan oyundu. CNN ve Wikipedia'ya göre Game Boy sürümü 35 milyon adetle oyunun en çok satan sürümü oldu. Aynı yıl Nintendo, Atari Games'in yayımladığı NES sürümüne karşı açtığı davada konsol haklarını mahkemede de kabul ettirdi (13 Kasım 1989).\n\nBu hikâyede Soğuk Savaş'ın etkisi var, ama anlatı ideolojiden çok sözleşmeler, yetki karışıklığı ve ticari çıkarlarla ilgili. Doğu Avrupa'da disketle yayılan bir oyun, perestroyka yıllarında Batı'nın en çok satan oyunlarından biri oldu."
+        },
+        {
+          "baslik": "Telifsiz Yıllar ve Miras",
+          "metin": "Bütün bu hak devirleri sürerken Pajitnov kaynaklara göre telif ücreti almadı; Akademi çalışanı olarak yazdığı oyunun hakları Elorg'un elindeydi. 1991'de Amerika Birleşik Devletleri'ne taşındı. Hakların kendisine geri dönüşü, kaynaklarda 1995'in sonu ile 1996 arasında değişiyor. 1996'da Pajitnov ile Rogers, oyunun dünyadaki haklarını yönetmek için The Tetris Company'yi kurdu. Britannica da oyunun yıllarca süren lisans davalarından geçtiğini not ediyor.\n\nTetris bugün gerçekten dünya çapında bir oyun. The Tetris Company'ye göre bütün sürümler birlikte 520 milyonu aşkın kopyaya ulaştı. Üstelik oyun müzelere de girdi: MoMA, Kasım 2012'de koleksiyonuna aldığı 14 oyun arasında Tetris'e de yer verdi. Katalogda bağış olarak The Tetris Company'nin adı geçer. The Strong Museum of Play ise çeşitli platformlardaki onlarca Tetris kopyası saklıyor. Her şey, bir mühendisin metin ekranında düşürdüğü köşeli parantezlerle başlamıştı."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "Haziran 1984",
+          "olay": "Pajitnov, Dorodnitsyn Bilgisayar Merkezi'nde Elektronika 60 üzerinde Tetris'in ilk sürümünü yazar (bazı kaynaklar 1985 der)."
+        },
+        {
+          "tarih": "1986",
+          "olay": "Robert Stein, oyunu Macaristan'da görür ve Pajitnov'a teleks gönderir."
+        },
+        {
+          "tarih": "27-29 Ocak 1988",
+          "olay": "Mirrorsoft oyunu İngiltere'de (27 Ocak), Spectrum HoloByte Amerika'da (29 Ocak) yayımlar."
+        },
+        {
+          "tarih": "Şubat 1989",
+          "olay": "Henk Rogers, Moskova'ya giderek Nintendo için Elorg'la haklar üzerine görüşür."
+        },
+        {
+          "tarih": "21 Nisan 1989",
+          "olay": "Game Boy Japonya'da satışa çıkar; Tetris'in Game Boy sürümü orada 14 Haziran'da yayımlanır."
+        },
+        {
+          "tarih": "31 Temmuz 1989",
+          "olay": "Game Boy, kutusunda Tetris'le Amerika'da satışa çıkar."
+        },
+        {
+          "tarih": "1996",
+          "olay": "Pajitnov ile Rogers, The Tetris Company'yi kurar."
+        },
+        {
+          "tarih": "29 Kasım 2012",
+          "olay": "MoMA, koleksiyonuna aldığı 14 oyun arasında Tetris'i de duyurur."
+        }
+      ],
+      "biliyorMuydun": [
+        "Bu tür kare dizilimli şekillere \"polyomino\" adını veren ve matematiğini 1953'te ortaya koyan, matematikçi Solomon Golomb'du.",
+        "Strong Museum of Play'in koleksiyonunda arcade, anahtarlık ve el konsolu sürümleri dahil onlarca Tetris kopyası ile oyunun esin kaynağı pentomino bulmacası da bulunuyor.",
+        "Aralık 1988'de çıkan Famicom sürümü, Wikipedia'ya göre Japonya'da 2 milyon kopya sattı."
+      ],
+      "kaynaklar": [
+        "MoMA koleksiyon kaydı: \"Alexey Pajitnov. Tetris\" ve \"Video Games: 14 in the Collection, for Starters\" (29 Kasım 2012)",
+        "The Strong National Museum of Play: Marc Check, \"Russian-born Tetris illustrates good design\" (2010)",
+        "Britannica: Tetris ve Alexey Pajitnov maddeleri",
+        "Jimmy Maher, \"A Tale of the Mirror World, Part 3: A Game of Falling Shapes\", The Digital Antiquarian (2017); CNN Style, \"Tetris video game history\"; Wikipedia: Tetris ve Alexey Pajitnov maddeleri (kaynakçalarıyla)"
+      ]
+    },
+    {
+      "id": "attention-is-all-you-need-2017",
+      "baslik": "Dikkat, İhtiyacınız Olan Tek Şey: Transformer'ın Doğuşu",
+      "altBaslik": "Yıldız işaretli sekiz isim, bir Beatles şarkısından ödünç alınmış başlık ve kelimeleri sırayla okumayı bırakan yeni bir fikir.",
+      "yil": 2017,
+      "yilEtiketi": "12 Haziran 2017",
+      "donem": "Çağdaş Dönem",
+      "yer": "Google Brain ve Google Research, ABD; sunum yeri Long Beach, Kaliforniya",
+      "ozet": "12 Haziran 2017'de Google'daki sekiz araştırmacı, makine çevirisi için yalnızca \"dikkat\" mekanizmasına dayanan Transformer mimarisini anlatan makaleyi yayımladı. Başlığı bir Beatles şarkısına gönderme yapan bu on beş sayfalık metin, bugünkü büyük dil modellerinin çoğunun temeli oldu.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "bolumler": [
+        {
+          "baslik": "Yıldızlı Sekiz İsim",
+          "metin": "12 Haziran 2017. Makale arşivi arXiv'e on beş sayfalık bir dosya yüklenir. Başlığı iddialıdır: \"Attention Is All You Need\", yani \"İhtiyacınız Olan Tek Şey Dikkat\". Başlığın altında sekiz isim sıralanmıştır: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser ve Illia Polosukhin. Her ismin yanında küçük bir yıldız vardır; sayfanın altındaki dipnot yıldızı açıklar: eşit katkı, sıralama rastgele.\n\nYazarların altısı Google'ın iki araştırma biriminden geliyordu: Vaswani, Shazeer ve Kaiser Google Brain'de, Parmar, Uszkoreit ve Jones Google Research'te çalışıyordu. Gomez'in kurumu makalede Toronto Üniversitesi olarak görünür, ama çalışmayı Google Brain'deyken yaptığı belirtilir; Polosukhin'in çalışması da Google Research'teyken yapılmıştır. Wired'ın aktardığına göre ekibin en kıdemlisi Shazeer, erken bir taslakta adını en başta görünce şaşırmıştı: \"Bunu düşünmüyordum\" diyor. Sonunda her isme yıldız konup sıralamanın rastgele olduğu yazıldı."
+        },
+        {
+          "baslik": "Sorun: Sırayla Okuyan Makineler",
+          "metin": "Makalenin sınav alanı makine çevirisiydi: bir dilde yazılmış cümleyi başka bir dilde yeniden kurmak. O günlerde bunun için en yaygın araç yinelemeli sinir ağlarıydı (RNN). Bir RNN cümleyi baştan sona, kelime kelime okur ve her adımda bir tür \"hafıza\" taşır. Uzun cümlelerde bu hafızanın zayıflamasını hafifletmek için Sepp Hochreiter ile Jürgen Schmidhuber 1997'de LSTM adlı bir ağ türünü tanıtmıştı. 2014'te Ilya Sutskever, Oriol Vinyals ve Quoc Le, çok katmanlı bir LSTM'le çeviri yapmayı gösterdi: bir ağ kaynak cümleyi sabit uzunlukta tek bir sayı dizisine sıkıştırıyor, ikinci ağ çeviriyi bu diziden yazıyordu.\n\nAynı yıl Dzmitry Bahdanau, Kyunghyun Cho ve Yoshua Bengio bu tek diziyi bir darboğaz olarak niteledi ve modelin her kelimeyi yazarken kaynak cümlede en ilgili yerlere bakmasını önerdi. Makalenin dayandığı \"dikkat\" mekanizması buradan gelir. 27 Eylül 2016'da Google, Çince-İngilizce çevirilerinin tamamını sinir ağı sistemine yönlendirdiğini duyurdu; günde yaklaşık on sekiz milyon çeviri. Sistem RNN ve dikkat kullanıyordu. Yine de RNN'nin temel bir sınırı vardı: her adım öncekinin bitmesini bekler. Google'ın blog yazısına göre bu sıralı yapı GPU ve TPU gibi paralel donanımı kullanmayı zorlaştırıyordu."
+        },
+        {
+          "baslik": "Dikkat Fikri: Herkes Herkese Bakar",
+          "metin": "Transformer'ın çekirdeğindeki fikre \"öz-dikkat\" (self-attention) denir. Sade bir benzetmeyle anlatalım (benzetme bize ait, makalede yok): cümlenin kelimelerini bir toplantıdaki insanlar gibi düşünün. RNN'de mesaj kulaktan kulağa, sırayla geçer. Öz-dikkatte ise herkes aynı anda herkese bakar ve \"bu cümlede bana en çok kim lazım?\" diye puan verir.\n\nJakob Uszkoreit'in Google blogunda verdiği örnek bunu somutlaştırır: \"The animal didn't cross the street because it was too tired\" (Hayvan sokağı geçmedi, çünkü çok yorgundu). Buradaki \"it\" hayvana işaret eder. \"Tired\" yerine \"wide\" (geniş) yazarsanız \"it\" sokağa işaret eder. Transformer her kelimeyi cümledeki diğerleriyle karşılaştırıp puanlar çıkarır ve bu puanlarla her kelimenin yeni bir temsilini kurar. Blog yazısına göre model bu cümleyi Fransızcaya doğru çevirdi; o günkü Google Translate modeli çevirememişti. Kelimeler arasındaki bağ, aralarındaki uzaklığa bakılmadan kurulur. Adımlar sırayla beklemek zorunda olmadığı için eğitim de hızlanır: blog, hızlanmanın \"bir büyüklük mertebesine kadar\", yani 10 kata kadar çıktığını söylüyor."
+        },
+        {
+          "baslik": "Eski Alışkanlığı Bırakmak",
+          "metin": "Makalenin sonundaki katkı notları işin nasıl bölündüğünü gösterir. Uszkoreit, RNN'lerin yerine öz-dikkati koyma fikrini ortaya atan ve bunu denemeye başlayan kişidir. Vaswani ile Polosukhin ilk Transformer modellerini birlikte tasarlayıp uyguladı. Shazeer, ölçeklenmiş nokta çarpımı dikkatini, çok başlı dikkati ve parametresiz konum temsilini önerdi. Parmar birçok model varyantını denedi ve ölçtü. Jones ilk kod tabanını yazdı; verimli çıkarım ve görselleştirmeler üzerinde çalıştı. Kaiser ile Gomez, sonuçları iyileştiren tensor2tensor adlı kod kütüphanesini kurmak için uzun saatler harcadı.\n\nSonuç çarpıcıydı. Model, WMT 2014 İngilizce-Almanca çeviri testinde 28,4 BLEU puanı aldı. BLEU, makine çevirisini insan çevirileriyle karşılaştıran bir ölçüttür; bu puan, birden çok modelin birleştirildiği sistemler dahil önceki en iyi sonucun 2 puandan fazla üstündeydi. Büyük model sekiz GPU'da (NVIDIA P100) yaklaşık 3,5 günde eğitildi; küçük sürüm 100.000 adımda yaklaşık 12 saatte. Makale, modelin cümle ayrıştırma görevinde de iyi çalıştığını gösterdi."
+        },
+        {
+          "baslik": "Bir Şarkıdan Ödünç Alınan Başlık",
+          "metin": "Başlığın hikâyesi makalenin kendisi kadar sık anlatılır. Wired'a göre son teslim tarihinden birkaç gece önce Uszkoreit, ekibin hâlâ bir başlık bulmadığını fark etti. Jones, ekibin en güvenilen yöntemlerden, özellikle LSTM'lerden vazgeçip tek bir tekniğe, dikkate yaslandığını hatırlattı. Beatles'ın bir şarkısının adı \"All You Need Is Love\" (İhtiyacın Olan Tek Şey Aşk) idi; makale de \"Attention Is All You Need\" adını aldı. Jones, Forbes'a da başlığın bu şarkıya gönderme olduğunu söylemiş.\n\nMimarinin adı ayrı bir hikâye. Vikipedi'nin The New Yorker'a dayandırdığı aktarıma göre Uszkoreit \"Transformer\" sözcüğünün sesini sevdiği için bu adı seçti. Wired'a dayandırılan aktarıma göre erken bir tasarım belgesinin başlığı \"Transformers: Iterative Self-Attention and Processing for Various Tasks\" idi, belgede Transformers çizgi dizisinden altı karakterin resmi vardı ve ekip kendine \"Team Transformer\" diyordu. Bu ayrıntılar yazarların sonradan yaptığı anlatımlara dayanıyor; belgelenmiş bir tutanak yok."
+        },
+        {
+          "baslik": "Yollar Ayrıldı, Mimari Yayıldı",
+          "metin": "Makale NIPS 2017 konferansına, 4-9 Aralık'ta Long Beach'te yapılan toplantıya gönderilmişti. Ardından mimari hızla başka modellerin temeli oldu. 11 Haziran 2018'de OpenAI, Transformer'ın yalnızca metin üreten (decoder) yarısına dayanan GPT serisinin ilk modelini duyurdu. 11 Ekim 2018'de Google'dan araştırmacılar, mimarinin okuyan (encoder) yarısını kullanan BERT'i yayımladı. GPT'deki \"T\" de BERT'deki \"T\" de Transformer'ın kısaltmasıdır. Bugünkü büyük dil modellerinin çoğu bu mimariye dayanır.\n\nYazarlar ise yollarını ayırdı. Wired'ın Mart 2024 haberine göre sekizinin hiçbiri artık Google'da değildi. O ay NVIDIA'nın GTC konferansında, ilk kez birlikte sahneye çıkan yedi yazar (Parmar hariç) kendi kurdukları ya da çalıştıkları yerleri anlattı: Shazeer Character.AI'ı, Gomez Cohere'i, Vaswani Essential AI'ı, Jones Sakana AI'ı, Polosukhin NEAR Protocol'ü, Uszkoreit Inceptive'i yönetiyor ya da kurmuştu; Kaiser OpenAI'deydi. Parmar da Essential AI'ın kurucu ortağıydı. Paneldeki dikkat çekici sözlerden biri Gomez'e aitti: dünyanın Transformer'dan daha iyi bir şeye ihtiyacı vardı. Jones'un esprisi ise bu hikâyenin insani tarafını gösterir: \"Bir makalede adım var diye insanlar benden selfie istiyor!\" Shazeer, Ağustos 2024'te Google'a geri döndü."
+        }
+      ],
+      "alinti": {
+        "metin": "Eşit katkı. Sıralama rastgeledir.",
+        "kaynak": "Vaswani ve diğerleri, \"Attention Is All You Need\", arXiv:1706.03762, ilk sayfadaki dipnot (özgün metin: \"Equal contribution. Listing order is random.\")"
+      },
+      "kronoloji": [
+        {
+          "tarih": "1 Eylül 2014",
+          "olay": "Bahdanau, Cho ve Bengio, çeviride \"dikkat\" yaklaşımını arXiv'de yayımlar."
+        },
+        {
+          "tarih": "27 Eylül 2016",
+          "olay": "Google, Çince-İngilizce çevirilerini sinir ağı sistemine yönlendirdiğini duyurur."
+        },
+        {
+          "tarih": "12 Haziran 2017",
+          "olay": "\"Attention Is All You Need\" arXiv'e yüklenir."
+        },
+        {
+          "tarih": "4-9 Aralık 2017",
+          "olay": "NIPS 2017 konferansı Long Beach'te yapılır; makale burada sunulur."
+        },
+        {
+          "tarih": "11 Haziran 2018",
+          "olay": "OpenAI, Transformer'ın metin üreten yarısına dayanan GPT'yi duyurur."
+        },
+        {
+          "tarih": "11 Ekim 2018",
+          "olay": "BERT, Transformer'ın okuyan yarısını kullanan bir model olarak yayımlanır."
+        },
+        {
+          "tarih": "20 Mart 2024",
+          "olay": "Yedi yazar, NVIDIA GTC'de bir panelde ilk kez birlikte sahneye çıkar."
+        }
+      ],
+      "biliyorMuydun": [
+        "Makalenin ilk sayfasındaki sekiz isim rastgele sıralanmıştır; dipnot hepsinin eşit katkı verdiğini belirtir.",
+        "Büyük model sekiz GPU'da yaklaşık 3,5 günde eğitildi; küçük sürümün eğitimi yaklaşık 12 saat sürdü.",
+        "GPT ve BERT adlarındaki \"T\", Transformer'ın baş harfidir."
+      ],
+      "kaynaklar": [
+        "Vaswani ve diğerleri, \"Attention Is All You Need\", arXiv:1706.03762 (NIPS 2017)",
+        "Jakob Uszkoreit, \"Transformer: A Novel Neural Network Architecture for Language Understanding\", Google Research Blog, 31 Ağustos 2017",
+        "Steven Levy, \"8 Google Employees Invented Modern AI. Here's the Inside Story\", Wired, Mart 2024",
+        "Financial Times, \"Generative AI exists because of the transformer\", 2023"
+      ]
     }
   ]
 }

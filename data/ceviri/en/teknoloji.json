@@ -104,5 +104,781 @@
         "aciklama": "On 14 July 2008 Apple announced 10 million downloads in the first three days; the store had opened on 10 July."
       }
     ]
+  },
+  "arpanet-ilk-mesaj-lo-1969": {
+    "baslik": "Lo: Why the Internet's First Message Broke Off Halfway",
+    "altBaslik": "On the evening of 29 October 1969, in a room at UCLA, the system crashed while someone was typing \"LOGIN\"; the first two letters sent across the network were \"lo\".",
+    "ozet": "On 29 October 1969, UCLA student programmer Charley Kline tried to type \"LOGIN\" over the ARPANET into a computer at the Stanford Research Institute; the system crashed, so only \"LO\" arrived. About an hour later the connection was made in full.",
+    "yer": "UCLA, Los Angeles, and SRI, Menlo Park, California, USA",
+    "yilEtiketi": "29 October 1969",
+    "bolumler": [
+      {
+        "baslik": "22:30 (10:30 p.m.), Room 3420",
+        "metin": "29 October 1969, evening. In Los Angeles, on the third floor of Boelter Hall at the University of California, Los Angeles (UCLA), a few people are waiting beside a machine in Room 3420. The machine is a metal cabinet the size of a refrigerator: an IMP, or Interface Message Processor. Its job is to connect the computer in the room to the network. The other end of that network is hundreds of kilometres away, in Menlo Park near San Francisco, at the Stanford Research Institute (SRI).\n\nAt the desk are Charley Kline, a programmer then 21 years old and a student of Professor Leonard Kleinrock, and, at SRI, Bill Duvall. The goal is modest: as Kleinrock later described it, to send a simple \"login\", an instruction to open a session, from the computer at UCLA to the computer at SRI. The documents do not describe the mood in the room, but we can imagine it: two young men talking over telephone headsets, never taking their eyes off the screen as the letters are typed one by one."
+      },
+      {
+        "baslik": "Two Letters: \"LO\"",
+        "metin": "According to Kline's account to NPR, the two were testing while talking on the phone; the first letter he typed was an L, and Duvall reported that it had arrived. Then the O went through, and that arrived too. When the third letter, the G, was typed, the system crashed: in Kline's words, there was a bug on the SRI side. The technical details of the crash are not given in the sources available to us. So the first two letters to travel over the network from one computer to another spelled \"lo\". The entry for that evening in the handwritten IMP log kept at UCLA is dated 22:30 (10:30 p.m.); Kleinrock's Internet Heritage page publishes a scan of that entry. However, sources differ on what 22:30 is the time of: Kleinrock's page and the IEEE milestone give it as the time of the first message; NPR's 2009 report can be read as placing the full LOGIN at 22:30 and the first attempt about an hour earlier; and the log entry itself speaks not of \"LO\" but of host-to-host talk with SRI.\n\nAbout an hour later the problem was fixed and the whole word LOGIN went through. The same page links \"lo\" to the expression \"lo and behold\"; but that was an accident, not a plan. There is also a question of scale: this was the first host-to-host message on the ARPANET. The structure we call the internet today, which links networks to one another, emerged later, with TCP/IP."
+      },
+      {
+        "baslik": "The Idea of Packets",
+        "metin": "The idea that made the journey of those two letters possible was packet switching. The telephone network worked by circuit switching: for the length of a call, a line was reserved for you. Computers, by contrast, talk in short, sudden bursts of data, so an always-open line would sit idle most of the time. In packet switching, a message is cut into small pieces, the pieces find their own way across the network, and they are reassembled at the destination.\n\nAccording to the Internet Society, Kleinrock published the first theoretical paper on the subject at MIT in July 1961; some historians dispute this claim of priority. His book on it, the first of its kind, appeared in 1964. At the same time Paul Baran at RAND in the United States and Donald Davies at the National Physical Laboratory (NPL) in Britain were developing similar ideas, and according to the sources they did not know of one another's work. At a conference in 1967, Larry Roberts of ARPA learned of the NPL's work; the word \"packet\" was taken from Davies, and the proposed line speed was raised from 2.4 kilobits per second to 50 kilobits. According to Baran, Davies chose the name on purpose to set it apart from \"message switching\". Large networking companies had at first judged packet switching unworkable and unimportant."
+      },
+      {
+        "baslik": "A Cabinet and a Company: The IMP and BBN",
+        "metin": "The plan for the ARPANET was published in 1967 by Larry Roberts, who worked at ARPA, the Defense Department's research agency. In December 1968 a team led by Frank Heart at the firm Bolt Beranek and Newman (BBN) won the contract to build the IMPs; Bob Kahn played an important part in the architecture. The IMP was based on a Honeywell 516 minicomputer; an early example in the Computer History Museum has 12,000 words of memory and cost $82,200.\n\nIn September 1969 BBN installed the first IMP at UCLA and the first host computer was connected. UCLA had been chosen as the first node because of Kleinrock's work on packet switching and his Network Measurement Center; his team had been preparing its network measurement system for that first node since 1968. SRI became the second node a month later, followed by the University of California, Santa Barbara, and the University of Utah. By the end of 1969 there were four computers on the network."
+      },
+      {
+        "baslik": "The Nuclear War Myth?",
+        "metin": "A familiar story says the ARPANET was built so that it could survive a nuclear attack. Here the sources part ways. The Internet Society writes that this was never true of the ARPANET, and that the only study to consider nuclear war was the unrelated RAND work on secure voice communication; it adds that the main initial motivation for the ARPANET and the internet was resource sharing, such as access to remote systems. The researcher Larry Press has likewise written that the goal stated in most ARPANET papers was resource sharing.\n\nOn the other hand, Britannica writes that Baran was tasked with designing a computer network that could survive a nuclear attack, and Baran himself said that the origin of packet switching was \"very much Cold War\", while tracing the origin of the ARPANET to the idea of reaching many computers from one terminal. Put together, the picture looks like this: one of the intellectual roots of packet switching was defence concern; the people who built the ARPANET wanted, first of all, to let researchers share their resources. According to the Internet Society, the goal of robustness came to the fore later, in work on linking networks together."
+      },
+      {
+        "baslik": "From Four Nodes to TCP/IP",
+        "metin": "In December 1970 the Network Working Group finished the first host-to-host protocol, NCP; once sites implemented it in 1971-1972, users began developing applications. In the early 1970s Ray Tomlinson of BBN developed the software that would make email one of the network's major applications; in October 1972 a large demonstration organized by Bob Kahn was the ARPANET's first public showing. The first written version of TCP was distributed in 1973, and a refined version was published in 1974.\n\nOn 1 January 1983 the ARPANET switched from NCP to TCP/IP. It was a \"flag day\" switch, one in which all computers had to convert at the same moment; the community had planned it for years, and it went smoothly. According to Britannica, the network was split that same year into the military MILNET and a civilian part. The ARPANET was shut down in 1990. On 29 October 2009 the IEEE held a ceremony honouring Room 3420 with a milestone as the \"birthplace of the internet\"."
+      }
+    ],
+    "alinti": {
+      "metin": "We should have prepared a wonderful message.",
+      "kaynak": "Leonard Kleinrock, NPR interview, 29 October 2009"
+    },
+    "kronoloji": [
+      {
+        "tarih": "July 1961",
+        "olay": "Kleinrock publishes the first paper on packet switching theory, at MIT (according to the Internet Society)."
+      },
+      {
+        "tarih": "December 1968",
+        "olay": "BBN wins the contract to build the IMPs."
+      },
+      {
+        "tarih": "September 1969",
+        "olay": "The first IMP is installed at UCLA and the first host computer is connected."
+      },
+      {
+        "tarih": "29 October 1969",
+        "olay": "First attempt from UCLA to SRI: \"LO\" arrives, the system crashes; about an hour later \"LOGIN\" is completed. The entry in UCLA's log is dated 22:30 (10:30 p.m.)."
+      },
+      {
+        "tarih": "October 1972",
+        "olay": "The ARPANET's first large public demonstration is held."
+      },
+      {
+        "tarih": "1 January 1983",
+        "olay": "The ARPANET switches from NCP to TCP/IP."
+      },
+      {
+        "tarih": "1990",
+        "olay": "The ARPANET is shut down."
+      }
+    ],
+    "biliyorMuydun": [
+      "On 29 October 2009 the IEEE honoured Room 3420 at UCLA with a ceremony recognizing it as a milestone, \"Birthplace of the Internet, 1969\".",
+      "According to Kleinrock, pioneers such as Morse and Bell had prepared famous lines in advance; the UCLA team had no such line, and the first message was two letters born by accident."
+    ],
+    "kaynaklar": [
+      "Leonard Kleinrock, UCLA Internet Heritage: \"The Birth of the Internet\" (IMP Log)",
+      "IEEE Milestone: \"Birthplace of the Internet, 1969\" (ETHW)",
+      "Internet Society: \"A Brief History of the Internet\"",
+      "Computer History Museum: Internet History of the 1960s; \"Networking Takes Off\"",
+      "Britannica: ARPANET"
+    ],
+    "test": [
+      {
+        "soru": "Why did the first attempt on 29 October 1969 end with only \"LO\"?",
+        "secenekler": [
+          "Kline had deliberately limited the message to two letters",
+          "The IMP at UCLA had been physically damaged",
+          "The phone line dropped and the network link went down",
+          "The system crashed on the SRI side as the G was typed"
+        ],
+        "aciklama": "According to the text, Kline sent the letters L and O and both arrived; when the G was typed, a bug appeared on the SRI side and the system crashed."
+      },
+      {
+        "soru": "When did the whole word \"LOGIN\" go through after the crash?",
+        "secenekler": [
+          "The next morning, after the system was restarted",
+          "About an hour later, once the bug was fixed",
+          "A week later, once a new IMP was installed",
+          "Within minutes, on a second attempt"
+        ],
+        "aciklama": "The text says that after the bug was fixed, about an hour later, the whole word LOGIN went through."
+      },
+      {
+        "soru": "What does the text say about the claim that \"the ARPANET was built to survive nuclear war\"?",
+        "secenekler": [
+          "It is beyond dispute because it was written in the founding documents",
+          "It arose only after the switch to TCP/IP in 1983",
+          "The sources part ways; the Internet Society does not find it true",
+          "Britannica and the Internet Society both fully confirm it"
+        ],
+        "aciklama": "The Internet Society writes that it was never true of the ARPANET and that the study that considered nuclear war was an unrelated RAND project; Britannica, however, describes Baran's task as a network that could survive a nuclear attack."
+      }
+    ]
+  },
+  "kisisel-bilgisayar-ucluusu-1977": {
+    "baslik": "Plug In and Use: The Three Computers of 1977",
+    "altBaslik": "Within a few months of one year, the Apple II, the Commodore PET and the TRS-80 presented the idea of a ready-made computer in three different ways.",
+    "ozet": "In 1977 the Commodore PET (shown at CES in January), the Apple II (introduced at the West Coast Computer Faire in April) and the TRS-80 (announced on 3 August) brought the idea of a ready-made computer, not a kit, to the market. According to some sources, BYTE magazine later called this trio the \"Trinity\"; it is remembered among the machines that took computing beyond hobbyists.",
+    "yer": "San Francisco, Chicago and Fort Worth, USA",
+    "yilEtiketi": "January–August 1977",
+    "bolumler": [
+      {
+        "baslik": "April 1977, San Francisco",
+        "metin": "April 1977, San Francisco. The first West Coast Computer Faire is being held at the Civic Auditorium. Jim Warren and Bob Reiling founded the event; the crowd is almost twice what Warren expected, more than 12,000 people. Thousands are waiting to get in. There are about 180 exhibitors. At one booth, 22-year-old Steve Jobs and 26-year-old Steve Wozniak are showing the Apple II; the Commodore PET is being exhibited by Chuck Peddle.\n\nSources give different days for the Apple II's introduction: some say 16 April, others 17 April; the Faire itself ran from 15 to 17 April. We will say only \"April 1977\". This is the story of two machines shown in that hall and a third that joined them in August."
+      },
+      {
+        "baslik": "From Soldering Iron to Wall Socket",
+        "metin": "Before 1977 most computers used at home were kits: you bought the parts, soldered them together and assembled them, and that took technical knowledge. The MITS Altair, introduced in Popular Electronics magazine in 1975, is generally regarded as having started this field.\n\nAccording to the Computer History Museum, the TRS-80 came fully assembled, with a monitor, a keyboard and BASIC software preinstalled. The Apple II was likewise a device with its electronics, keyboard and power supply in a single case, using a television as its display; BASIC was in permanent memory. The PET, too, had its keyboard, screen and cassette drive inside its casing. This was the idea the three shared: a computer you took out of the box, plugged in and found ready to program."
+      },
+      {
+        "baslik": "The PET Shown in January",
+        "metin": "The first of the trio to appear was the Commodore PET 2001. Commodore showed it at the Winter Consumer Electronics Show (CES) in Chicago on 13-15 January 1977. Its designer, Chuck Peddle, had come from MOS Technology, which Commodore bought in 1976; according to the Smithsonian, he persuaded the executives to build a computer. The PET had a 6502 processor, 4 KB of memory, a built-in 9-inch monochrome screen and a cassette drive. Its keys were small and made proper typing difficult.\n\nAccording to The History of Computing Project (THOCP), the first model shown in January did not work properly. Sources differ on the price: the Smithsonian gives the first price as $495; THOCP writes that as orders grew the price rose to $595 for the 4 KB model and $795 for the 8 KB model; other sources say $595 or $795. According to the Smithsonian, Commodore could at first produce only about 30 PETs a day. The Computer History Museum notes that the PET was popular in schools."
+      },
+      {
+        "baslik": "Apple II: Color, Slots, Price",
+        "metin": "Steve Wozniak designed the Apple II; Britannica writes that his engineering was combined with Steve Jobs's sense of appearance. According to Britannica, the machine came out in April 1977. Its price was $1,298 for the 4 KB model and $2,638 for the 48 KB model; the monitor and cassette recorder were not included. BASIC was in permanent memory, there were eight expansion slots, and it could display color graphics: the first high-resolution mode gave four colors; black, white, violet and green.\n\nSales dates came after the introduction: motherboard-only units shipped on 10 May 1977 and complete systems on 10 June 1977. The floppy disk drive arrived in 1978. Britannica writes that the Apple II sold roughly 5 to 6 million units over the following decade and was the first personal computer to appeal beyond hobbyist circles."
+      },
+      {
+        "baslik": "TRS-80: A Computer on the Store Shelf",
+        "metin": "Don French, a buyer for the Radio Shack chain, argued that the company should sell an assembled personal computer, and he hired the engineer Steve Leininger to design it. The TRS-80 was announced by Tandy and Radio Shack on 3 August 1977. Its Z80 processor ran at about 1.77 MHz; it had 4 KB of RAM and a BASIC interpreter. The computer alone cost about $400, and the package with a 12-inch monitor and cassette recorder cost $599; Smithsonian Magazine describes this as a high price for Radio Shack customers.\n\nAccording to the same source, Tandy executives did not expect to sell more than 1,000 units in the first month; sales exceeded the most cautious estimates tenfold within the first month alone. The computer was sold in Radio Shack's thousands of stores; the number of stores varies by source between 3,000 and 5,000. First-year sales are also given in the sources as anywhere from 55,000 to over 100,000. The Smithsonian's TRS-80 record says the Model 1 sold more than 100,000 units in its first year, about half of all personal computer sales in 1978. Although the figures change from source to source, the machine is remembered as one of the first computers to reach ordinary buyers directly."
+      },
+      {
+        "baslik": "The Trio and VisiCalc",
+        "metin": "Together the three machines are called the \"Trinity\"; some sources attribute the name to BYTE magazine. They were different from one another: the PET was popular in schools, the TRS-80 was bought off a store shelf, and the Apple II stood out for its color graphics and expansion slots. What they had in common was that they spread the idea of a ready-made computer beyond hobbyists who bought kits and assembled them themselves.\n\nThe Apple II's entry into the workplace came somewhat late: according to Britannica, in 1979 it was popular in schools but carried the label of a \"game machine\" in the corporate market. VisiCalc was one of the factors that changed this picture. Developed by Bob Frankston and Dan Bricklin, who founded Software Arts, and published in 1979 by Dan Fylstra's company Personal Software, this program was the first spreadsheet for personal computers; it first came out for the Apple II and required its 32 KB model. The Computer History Museum calls it the Apple II's \"killer app\" (a program that makes people buy a machine): many customers bought an Apple II only to run it.\n\nIn the end, the importance of 1977 is measured not by a single \"first\" but by the ready-made computer reaching the market in the same year through three different sales routes: the Apple II mainly through authorized computer dealers, the TRS-80 through the shelves of a retail chain, and the PET in schools and among early buyers."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "13-15 January 1977",
+        "olay": "Commodore shows the PET 2001 at the Winter Consumer Electronics Show (CES) in Chicago."
+      },
+      {
+        "tarih": "15-17 April 1977",
+        "olay": "The Apple II is introduced at the first West Coast Computer Faire in San Francisco; according to sources, the introduction day is 16 or 17 April."
+      },
+      {
+        "tarih": "10 May 1977",
+        "olay": "Shipments of Apple II motherboards alone begin."
+      },
+      {
+        "tarih": "10 June 1977",
+        "olay": "Shipments of complete Apple II systems begin."
+      },
+      {
+        "tarih": "3 August 1977",
+        "olay": "Tandy and Radio Shack announce the TRS-80."
+      },
+      {
+        "tarih": "1978",
+        "olay": "A floppy disk drive for the Apple II comes out."
+      },
+      {
+        "tarih": "1979",
+        "olay": "The VisiCalc spreadsheet program is published for the Apple II."
+      }
+    ],
+    "biliyorMuydun": [
+      "The TRS-80's standard package also included a cassette with the games Blackjack and Backgammon.",
+      "According to the Smithsonian, at the start of PET production Commodore could turn out only about 30 machines a day.",
+      "The Apple II's first high-resolution mode displayed four colors: black, white, violet and green; orange (red in some sources) and blue were added with a later board revision."
+    ],
+    "kaynaklar": [
+      "Computer History Museum: Computers for Everybody and the 1977 timeline",
+      "Smithsonian National Museum of American History: collection records for the TRS-80 Model 1 and the Commodore PET 2001",
+      "Smithsonian Magazine: August 3, 1977: The TRS-80 Personal Computer Goes On Sale",
+      "Britannica: Apple II; The History of Computing Project (THOCP): Commodore PET 2001"
+    ],
+    "test": [
+      {
+        "soru": "Since most home computers before 1977 were kits, what was expected of the user?",
+        "secenekler": [
+          "To have the computer set up only at the maker's authorized service center",
+          "To have the technical knowledge to solder and assemble the parts",
+          "To be able to load programs only from cassettes sold by the maker",
+          "To get a permit from the maker before using the device"
+        ],
+        "aciklama": "According to the text, people who bought a kit soldered and assembled the parts, and that took technical knowledge. The ready-made computer idea aimed to remove this obstacle."
+      },
+      {
+        "soru": "How much did the Apple II model with 4 KB of memory cost?",
+        "secenekler": [
+          "$399, monitor included",
+          "$2,638, with 48 KB of memory",
+          "$599, monitor included",
+          "$1,298, without monitor"
+        ],
+        "aciklama": "According to the text, the Apple II cost $1,298 with 4 KB of memory and $2,638 with 48 KB; the monitor and cassette recorder were not included."
+      },
+      {
+        "soru": "Why is VisiCalc considered important in the spread of the Apple II?",
+        "secenekler": [
+          "Many customers bought an Apple II only to run it",
+          "It gave the Apple II color graphics support for the first time",
+          "The Apple II's price fell noticeably when it came out",
+          "It was the program that first put the Apple II to use in schools"
+        ],
+        "aciklama": "According to the text, VisiCalc was the first spreadsheet for personal computers and first came out for the Apple II; the Computer History Museum calls it the Apple II's \"killer app\" because many customers bought an Apple II to run it."
+      }
+    ]
+  },
+  "kasparov-deep-blue-1997": {
+    "baslik": "Nineteen Moves: Kasparov, Deep Blue and the One-Hour Final Game",
+    "altBaslik": "The last game of a six-game match in New York lasted about an hour; but one move in the second game of that match was discussed for years.",
+    "ozet": "On 11 May 1997 Garry Kasparov resigned the sixth and final game after 19 moves, and IBM's Deep Blue won the match 3.5-2.5. For the first time, a computer had beaten a reigning world champion in a match under tournament conditions; Kasparov's suspicion of cheating is still remembered today.",
+    "yer": "Equitable Center, New York, USA",
+    "yilEtiketi": "11 May 1997",
+    "bolumler": [
+      {
+        "baslik": "A Sunday, Game Six",
+        "metin": "11 May 1997, a Sunday. At the Equitable Center in Manhattan, New York, the last game of a six-game chess match is being played. The score is 2.5-2.5: Kasparov has won one game, Deep Blue has won one, and three have ended in draws. The winner will be decided in this game.\n\nOn one side of the board sits 34-year-old Garry Kasparov, world champion since 1985. Across from him is not a person but a chess computer that IBM's researchers have been developing for years: Deep Blue. The game will last about an hour. After the 19th move Kasparov will give up, and he will leave the table visibly upset. In this story we will try to separate what is firmly known from what is still debated, above all the second game of the match."
+      },
+      {
+        "baslik": "Philadelphia, 1996",
+        "metin": "The story's roots go back to 1985. That year Feng-hsiung Hsu, a doctoral student at Carnegie Mellon University, began a chess-machine project called ChipTest; researcher Murray Campbell and student Thomas Anantharaman worked alongside him. In 1989 Hsu and Campbell moved to IBM Research in Yorktown Heights, New York, and the work continued there under the name Deep Blue. Other names IBM lists among the team were Joe Hoane, Jerry Brody and C. J. Tan. The project's earlier machine, Deep Thought, had lost to Kasparov in 1989.\n\nIn February 1996 a six-game match was played in Philadelphia. Deep Blue won the first game, on 10 February; IBM describes this as the first time a computer had beaten a world champion in a game played under regular tournament time controls. But Kasparov recovered: he won three of the next five games, two ended in draws, and he took the match 4-2."
+      },
+      {
+        "baslik": "Speed Doubled in a Year",
+        "metin": "After 1996 the team strengthened the machine. A new chess chip doubled its speed; according to IBM, the 1997 version could evaluate about 200 million chess positions per second. To evaluate a position means to score who is better off on the board at the end of a sequence of moves. Software generated the candidate moves, and specially built chips evaluated them and picked the best.\n\nSpeed was not the only change. IBM lists improved endgame databases, a stronger evaluation function and additional grandmaster advisers. One of these advisers, Joel Benjamin, worked full-time on the machine's chess knowledge from August 1996. The rematch was played from 3 to 11 May 1997 at the Equitable Center; the prize fund was $1,100,000, and the winner would receive $700,000. Campbell has said that the team was confident the new version was much stronger but did not expect to win."
+      },
+      {
+        "baslik": "The First Two Games and the Suspicion of Cheating",
+        "metin": "The match began on 3 May with a win for Kasparov. One detail of that game was discussed later: according to Murray Campbell's account, as reported in Nate Silver's 2012 book, on move 44 Deep Blue could not find a way out and, because of a bug in the software, chose a random move. Kasparov could not understand the move and may have concluded that the machine was calculating more deeply than he was. Campbell says he cannot be sure of this; Kasparov's aide Mig Greengard says the effect on his later games was negligible.\n\nDeep Blue won the second game, on 4 May, in 45 moves, and the match's most disputed moment came here. Kasparov found the bishop move the machine played on move 37 too subtle for a computer, and suggested that a grandmaster might have helped it. At the end of the game he gave up a position that, as later became clear, could have been drawn by perpetual check; he had not seen this possibility during the game, and his team showed it to him the next day.\n\nKasparov asked for the machine's thought printouts to be given to him; IBM did not provide them at the time. IBM rejected the cheating charge and stated that human intervention was limited to changes made to the program between games, to the extent the rules allowed. Team leader C. J. Tan said the logs would be published; IBM later put the logs on the internet. Years later, in a 2016 interview, Kasparov said that after studying both sides' play he took back his conclusions about the second game. The cheating allegation has not been proven."
+      },
+      {
+        "baslik": "Nineteen Moves",
+        "metin": "On 11 May Kasparov, playing Black, chose the Caro-Kann Defence, an opening he rarely played against humans. On move seven he played h6. On move eight Deep Blue sacrificed a knight for a pawn. On move 18 Kasparov gave up his queen for a rook and a bishop, and after the 19th move he resigned. The game lasted about an hour, and the match ended 3.5-2.5. Grandmaster John Fedorowicz said everyone was surprised by the resignation, because the position did not look lost.\n\nKasparov later summed up that moment with the words \"I lost my fighting spirit.\" At the press conference after the match he said that a big corporation with unlimited resources can find many ways to reach a result, and he claimed that the machine had been prepared to beat him in particular. As the losing side he received $400,000."
+      },
+      {
+        "baslik": "Aftermath and Meaning",
+        "metin": "Kasparov asked for a rematch. IBM did not agree, and Deep Blue never again played competitive chess. Accounts of the machine's fate differ: some sources say IBM dismantled it, while IBM's own history page says it went to the Smithsonian. Indeed, the collection of the Smithsonian's National Museum of American History holds one of the two towers that made up Deep Blue's central processor; it is not currently on display. An image of the other tower also appears in the Computer History Museum's collection records.\n\nAccording to Britannica, this was the first time a reigning world champion had lost a match to a computer under tournament conditions. In Greengard's assessment, Deep Blue did not need to imitate human thought; the match mostly showed that humans are not perfect. According to IBM, the project also inspired supercomputers used for financial risk analysis, data mining and molecular dynamics research."
+      }
+    ],
+    "alinti": {
+      "metin": "I lost my fighting spirit.",
+      "kaynak": "Garry Kasparov, statement after the match, 11 May 1997"
+    },
+    "kronoloji": [
+      {
+        "tarih": "1985",
+        "olay": "Feng-hsiung Hsu begins the ChipTest chess-machine project at Carnegie Mellon University."
+      },
+      {
+        "tarih": "1989",
+        "olay": "Hsu and Campbell move to IBM Research; the work continues under the name Deep Blue. Deep Thought loses to Kasparov the same year."
+      },
+      {
+        "tarih": "10 February 1996",
+        "olay": "Deep Blue wins the first game of the Philadelphia match; for the first time a computer beats a world champion at regular time controls."
+      },
+      {
+        "tarih": "17 February 1996",
+        "olay": "The Philadelphia match ends; Kasparov wins it 4-2."
+      },
+      {
+        "tarih": "3 May 1997",
+        "olay": "Kasparov wins the first game of the rematch in New York."
+      },
+      {
+        "tarih": "4 May 1997",
+        "olay": "Deep Blue wins the second game; Kasparov's suspicion of cheating and his demand for the printouts arise after this game."
+      },
+      {
+        "tarih": "11 May 1997",
+        "olay": "The sixth game ends after 19 moves; Deep Blue wins the match 3.5-2.5."
+      }
+    ],
+    "biliyorMuydun": [
+      "According to the Smithsonian's record, Deep Blue's predecessor Deep Thought lost to world champion Kasparov in 1989.",
+      "The 1997 match had a prize fund of $1,100,000: the winner would receive $700,000, and Kasparov received $400,000 as the loser.",
+      "One of Deep Blue's two towers is today in the collection of the Smithsonian's National Museum of American History; it is not on display."
+    ],
+    "kaynaklar": [
+      "IBM History: Deep Blue (ibm.com/history/deep-blue)",
+      "Britannica: Deep Blue",
+      "Computer History Museum: Deep Blue II and Kasparov-Deep Blue 1996 collection records",
+      "Associated Press report, 12 May 1997 (republished in the Spokesman-Review)"
+    ],
+    "test": [
+      {
+        "soru": "Why did Kasparov become suspicious of the Deep Blue team after the second game?",
+        "secenekler": [
+          "Because the machine played its moves close to the end of its time limit every time",
+          "Because IBM had changed the rules without telling him before the match began",
+          "Because he found move 37 too subtle for a computer",
+          "Because the machine's screen was accidentally shown to him during the game"
+        ],
+        "aciklama": "According to the text, Kasparov found the bishop move on move 37 too subtle for a computer and suggested that a grandmaster might have helped the machine. IBM rejected the charge."
+      },
+      {
+        "soru": "How did the February 1996 match in Philadelphia end?",
+        "secenekler": [
+          "Kasparov won the match 4-2",
+          "Deep Blue won the match 4-2",
+          "The match ended in a 3-3 draw",
+          "Deep Blue won the match 3.5-2.5"
+        ],
+        "aciklama": "Deep Blue won the first game, but Kasparov took three of the next five and two were drawn, so he won the match 4-2."
+      },
+      {
+        "soru": "What did Deep Blue do on its eighth move in the sixth game of 1997?",
+        "secenekler": [
+          "It gave up its queen for a rook",
+          "It offered Kasparov a draw",
+          "It stopped the game because of a move limit",
+          "It sacrificed a knight for a pawn"
+        ],
+        "aciklama": "According to the text, Deep Blue sacrificed a knight for a pawn on move eight; Kasparov resigned after the 19th move."
+      }
+    ]
+  },
+  "ilk-web-sitesi-cern-1991": {
+    "baslik": "This Machine Is a Server: The First Website and the Web's Opening to Everyone",
+    "altBaslik": "A \"vague but exciting\" proposal about information getting lost at CERN, a NeXT computer, and software that in 1993 was released for everyone to use.",
+    "ozet": "Tim Berners-Lee's March 1989 proposal at CERN became the first browser and server by the end of 1990 and, on 6 August 1991, an announcement on internet newsgroups. On 30 April 1993 CERN gave up its rights to the software and opened the Web to everyone.",
+    "yer": "CERN, Geneva (Meyrin), Switzerland",
+    "yilEtiketi": "6 August 1991",
+    "bolumler": [
+      {
+        "baslik": "The Label in Red Ink",
+        "metin": "November 1990, CERN, near Geneva. A NeXT computer sits in Tim Berners-Lee's office; NeXT was the company Steve Jobs founded after leaving Apple. According to CERN, the machine carries a handwritten label in red ink: \"This machine is a server. DO NOT POWER IT DOWN!!\" The server is, in CERN's words, the first Web server, running by the end of 1990. The first browser had also been developed on the same machine.\n\nWriting a \"do not switch off\" note on a computer seems an ordinary thing to do. Yet that note was trying to keep the first server of the Web, which billions of people use today, from being switched off by accident."
+      },
+      {
+        "baslik": "Information That Got Lost",
+        "metin": "Berners-Lee was an Englishman who had studied physics at Oxford before turning to computing. The story begins with a document he circulated at CERN in March 1989, titled \"Information Management: A Proposal\". CERN was a vast laboratory where scientists from around the world worked, and the problem was that information got lost in the crowd. According to the document, one cause was the high turnover of staff: when a typical stay lasted two years, information was constantly being lost. The document's aim was to build a \"universal linked information system\" in which generality and portability mattered more than fancy graphics.\n\nBerners-Lee proposed a system that could link anything to anything, like the diagrams drawn with circles and arrows. The ancestor of the idea was a program he had written in 1980 called \"Enquire\". Systems like this are called hypertext: text in which documents are tied to one another by links and you move from one place to another by clicking."
+      },
+      {
+        "baslik": "Vague but Exciting",
+        "metin": "Berners-Lee's boss, Mike Sendall, wrote a note on the proposal. As CERN's archive relays it, his general comment was: \"Vague, but exciting…\". The exact date of the note is not given in the sources.\n\nWhat happened next is a point on which the sources differ. An older CERN page says the boss approved the proposal with that note. The Computer History Museum says neither of the two proposals was approved and that Berners-Lee went ahead with the unofficial support of his boss and colleagues. The W3C's timeline gives a concrete date: in September 1990 Sendall approved the purchase of a NeXT computer and let Berners-Lee write a global hypertext system. Setting the three side by side, what emerges is this: there may have been no formal project approval for the Web, but there was a machine and permission to work."
+      },
+      {
+        "baslik": "HTML, HTTP and URL",
+        "metin": "In October 1990 Berners-Lee chose the name \"World Wide Web\" for the project; among the names rejected were \"Information Mesh\" and \"Information Mine\". In November 1990 the proposal was rewritten; this time the Belgian systems engineer Robert Cailliau was a co-author. Cailliau set aside his own ideas about networked hypertext and became Berners-Lee's partner and advocate.\n\nBy Christmas 1990 three basic pieces had been defined: the URL (the address of each document), HTTP (the protocol that fetches documents) and HTML (the language that formats pages). The three work together like this: a browser sends an HTTP request to a URL, the server returns a page written in HTML, and the browser shows the links on the page as clickable. Berners-Lee also wrote the first browser and server. The browser, called WorldWideWeb, was also an editor and ran only on NeXT computers. Nicola Pellow worked on a simple line-mode browser that could run on most systems. It was given to a limited audience in March 1991 and opened for general use on CERN's central machines on 17 May 1991."
+      },
+      {
+        "baslik": "6 August 1991: The Announcement to the Outside World",
+        "metin": "In August 1991 Berners-Lee made the files available over the internet; on 6 August he announced the project in the alt.hypertext newsgroup, a group for hypertext enthusiasts, and invited broad collaboration. The Web's first site was a project page explaining what the Web was, how to reach other people's documents and how to set up your own server. Its address was http://info.cern.ch/hypertext/WWW/TheProject.html. The copy CERN republished in 2013 is dated 1992; that is, the original 1991 version is not available to us today. In 1993 the WWW team, in an advertisement prepared for a networking conference in Germany, had told readers they could connect by telnet to info.cern.ch to reach a plain line-mode interface, had asked them not to be disappointed by that plainness, and had suggested installing a graphical browser on their own computers.\n\nThe www-talk and www-interest mailing lists were started in October 1991. The first US server was set up in December 1991 at the SLAC laboratory at Stanford. The W3C's project page of 3 November 1992 counted 26 reliable servers; in January 1993 the number of known servers was about 50."
+      },
+      {
+        "baslik": "30 April 1993: Software for Everyone",
+        "metin": "Early in 1993, in February, NCSA in Illinois released the first alpha version of the Mosaic browser developed by Marc Andreessen and Eric Bina. Mosaic drew on CERN's code library and displayed images within the page; the Computer History Museum remembers it for the Web's passage from research project to mass success.\n\nOn 30 April 1993 CERN issued a document addressed \"to whom it may concern\". It was signed by Walter Hoogland, then Director of Research, and Helmut Weber, Director of Administration. According to the document, CERN relinquished all intellectual property rights to the code, in both source and binary form, and permission was granted for anyone to use, duplicate, modify and redistribute it. Years later Hoogland said most people would agree that the decision was the best thing that could have been done.\n\nIn September 1993 NCSA released versions of Mosaic for X Window, PC and Macintosh. In 1994 CERN released the next version of the software under an open-source licence rather than into the public domain. The first international WWW conference, which Cailliau had organized after receiving CERN management's approval in December 1993, met at CERN in May 1994; 380 users and developers attended, and the gathering was remembered as the \"Woodstock of the Web\"."
+      }
+    ],
+    "alinti": {
+      "metin": "When two years is a typical length of stay, information is constantly being lost.",
+      "kaynak": "Tim Berners-Lee, \"Information Management: A Proposal\", March 1989"
+    },
+    "kronoloji": [
+      {
+        "tarih": "March 1989",
+        "olay": "Berners-Lee circulates \"Information Management: A Proposal\" at CERN; his boss Sendall later adds the note \"vague but exciting\" to it."
+      },
+      {
+        "tarih": "September 1990",
+        "olay": "Sendall approves the purchase of a NeXT computer."
+      },
+      {
+        "tarih": "October 1990",
+        "olay": "The project takes the name \"World Wide Web\"."
+      },
+      {
+        "tarih": "November 1990",
+        "olay": "The proposal is rewritten with Cailliau."
+      },
+      {
+        "tarih": "Christmas 1990",
+        "olay": "The URL, HTTP and HTML are defined; the first browser and server can be demonstrated."
+      },
+      {
+        "tarih": "17 May 1991",
+        "olay": "The Web software is opened for general use on CERN's central machines."
+      },
+      {
+        "tarih": "6 August 1991",
+        "olay": "Berners-Lee announces the project in the alt.hypertext newsgroup."
+      },
+      {
+        "tarih": "30 April 1993",
+        "olay": "CERN gives up its rights to the Web software and opens it to everyone."
+      }
+    ],
+    "biliyorMuydun": [
+      "According to the W3C's timeline, the first Web server was named nxoc01.cern.ch; it was later renamed info.cern.ch.",
+      "Berners-Lee's NeXT machine, according to CERN's Computing Centre, is still at CERN.",
+      "According to CERN, by the end of 1993 there were more than 500 known Web servers, and the Web made up about 1 percent of internet traffic."
+    ],
+    "kaynaklar": [
+      "CERN: \"A short history of the Web\"; \"30 years free and open web\"; \"NeXT server\" (Computing Centre)",
+      "W3C: \"A Little History of the World Wide Web\"; \"Information Management: A Proposal\" (1989)",
+      "Computer History Museum: \"Inventing the Web\"; \"Mosaic\"",
+      "Britannica: World Wide Web"
+    ],
+    "test": [
+      {
+        "soru": "According to Berners-Lee's 1989 proposal, why was information at CERN constantly being lost?",
+        "secenekler": [
+          "Computers kept deleting documents and reinstalling themselves",
+          "The laboratory could not house enough scientists",
+          "Staff turnover was high, with a typical stay of two years",
+          "Managers had forbidden the sharing of documents"
+        ],
+        "aciklama": "According to the document, one cause was the high turnover of staff: when a typical stay lasted two years, information was constantly being lost."
+      },
+      {
+        "soru": "What note did Mike Sendall write on Berners-Lee's proposal?",
+        "secenekler": [
+          "\"Vague but exciting\"",
+          "\"Clear, workable, should be approved\"",
+          "\"Far too expensive and premature\"",
+          "\"Pointless for physicists, an idea for others\""
+        ],
+        "aciklama": "As CERN's archive relays it, Sendall's general comment was \"Vague, but exciting…\"."
+      },
+      {
+        "soru": "What did CERN do with its document of 30 April 1993?",
+        "secenekler": [
+          "It opened the Web only to universities in member states",
+          "It licensed the software to a company in order to sell it",
+          "It banned Mosaic and promoted its own browser",
+          "It gave up its rights to the code and opened it to everyone"
+        ],
+        "aciklama": "According to the document, CERN relinquished all intellectual property rights to the code and allowed anyone to use, modify and redistribute it."
+      }
+    ]
+  },
+  "nokia-snake-1998": {
+    "baslik": "The Snake in Your Pocket: Nokia and Snake",
+    "altBaslik": "A grey 84 × 48 pixel screen, a few keys and an idea inherited from 1976: the game that reached hundreds of millions of phones.",
+    "ozet": "Snake, which Taneli Armanto created for the Nokia 6110, reached phones in 1998. Rooted in the 1976 arcade game Blockade, this simple game became one of the best-known starting points of mobile gaming.",
+    "yer": "Nokia, Finland",
+    "yilEtiketi": "1998 (Nokia 6110)",
+    "bolumler": [
+      {
+        "baslik": "A Snake at Break Time",
+        "metin": "Picture a school break. A few children have gathered around a phone in the schoolyard; on its grey-green screen a thick line, the snake, grows square by square. The key presses come faster, the snake speeds up, the onlookers hold their breath. This scene is a reconstruction, not a documented moment. But Taneli Armanto, who wrote the game, has said he heard that children were playing it at school \"a lot, maybe too much\".\n\nThere is no colour on the screen, no internet, no touch surface. There is only a monochrome 84 × 48 pixel display, a few keys and a snake. This story tells where that snake came from, within what limits it was written at Nokia, and how it ended up in hundreds of millions of pockets. A small note: the game is often dated \"1997\". Nokia announced the 6110 on 18 December 1997, the phone went on sale in 1998 and the game reached users in 1998; sources give both years."
+      },
+      {
+        "baslik": "The Snake's Ancestor: The Arcades of 1976",
+        "metin": "Snake was not born at Nokia. The genre goes back to an arcade game called Blockade, published by Gremlin Industries in 1976 and written by Lane Hauck and Ago Kiss. Two players steer a line each on a screen seen from above. The line never stops; it can only turn right, left, up or down, and it grows longer behind itself. Whoever hits a wall or the body of either line loses; whoever survives longest wins. At the time the word \"snake\" did not even appear; it was an abstract chase.\n\nIn later years the idea moved to home computers. The first known home-computer version is Worm, written by Peter Trefonas for the TRS-80 in 1978; in 1982 came Nibbler, a single-player arcade game set in a maze. The single-player form, in which the snake grows as it eats, settled in over these generations. Because no one owned the idea, versions circulated on many machines, from the Apple II and Commodore 64 to the BBC Micro."
+      },
+      {
+        "baslik": "Three Keys, a Tiny Screen, Armanto",
+        "metin": "Taneli Armanto was a software engineer on Nokia's user interface team in Finland. He first worked on ringtones, then on the calculator and calendar; by his account his teammates offered to build the phone book, calendar and calculator if he took on the games. He was expected to write small, nice games for Nokia's new phone, the 6110.\n\nThe first game he tried was Tetris. According to what Armanto told MEL magazine, he wrote and tested Tetris, but Nokia gave it up: the game's rights holders wanted a share from every phone, and the company did not want payments tied to exact sales figures. Snake, by contrast, was simple, took up little space and could be written from scratch without rights problems.\n\nThe limits were obvious. Armanto sums them up like this: \"very little screen, just a few keys to control the game, not too much programming memory space available\". By his own account he wrote the code by hand in C, line by line (some sources say machine code). He also thought about a small detail: players often crashed when turning 90 degrees near an edge. So he added a very short pause just before the crash, giving the player a moment to react."
+      },
+      {
+        "baslik": "Infrared, Snake II and After",
+        "metin": "The Nokia 6110 was among the first Nokia phones with an infrared port. According to Armanto, the product marketing team wanted a game that would use that link. He had once played a game on an Apple Macintosh in which two players steered their own snakes with the keyboard; he proposed testing whether two phones could be linked for a two-player game. Even so, he says most players preferred the single-player mode or never knew the two-player option existed. Sources differ on which version and which phone offered the two-player mode; Nokia's own blog associates this mode with the 7110.\n\nSnake II arrived with the Nokia 7110, which went on sale in 1999 (Nokia's blog says 1998, but the phone had been announced in February 1999); in the new version the snake could leave one edge of the screen and come back in from the opposite one, and there were five different mazes. In 2000 the game moved to the Nokia 3310; Nokia's blog reports that this phone sold 126 million units. Snake EX was made for the Nokia 9210 Communicator, announced the same year, and in 2002 a colour Java version followed. According to commonly told accounts, larger teams made the sequels without Armanto's involvement."
+      },
+      {
+        "baslik": "Hundreds of Millions of Phones and a Museum List",
+        "metin": "How many phones did Snake reach? The figures, all from Nokia sources, vary: the company's 2009 blog speaks of \"some 350 million\" phones, while a 2012 blog gives a number above 400 million. Armanto thinks the real number may be higher. So \"hundreds of millions\" is the most honest phrase. In 2005 the Mobile Entertainment Forum gave Armanto a special award for his contribution to the mobile entertainment industry.\n\nThere is a distinction to make about MoMA too. On 29 November 2012 the Museum of Modern Art in New York announced that it had acquired 14 video games for its collection; the list included Pac-Man and Tetris, but not Snake. Snake did appear on the museum's list of about 40 games it hoped to acquire in coming years, as \"Snake (originally designed in the 1970s; Nokia phone version dates from 1997)\". Some sources sum this up as \"MoMA is adding it to its collection\", but according to MoMA's own announcement Snake was not among the games that entered the collection that day."
+      },
+      {
+        "baslik": "Legacy: The Arcade in Your Pocket",
+        "metin": "Without getting into the debate about whether Snake was the first game on a mobile phone, it matters: Pocket Gamer calls it \"the first definitively mobile game to permeate the mass market\". Because the game came with the phone, it reached many people without anything extra to download. The same piece also points to an early business model in which developers received small commissions for getting their games onto handsets.\n\nThe idea of the game, meanwhile, has not changed since 1976: grow, but do not hit yourself. According to It's Nice That, there are now more than 420 Snake-like games on iOS. A plain design forced by a small screen, limited memory and a few keys showed once again something common in game history: constraints sometimes give birth to the most memorable ideas."
+      }
+    ],
+    "alinti": {
+      "metin": "very little screen, just a few keys to control the game, not too much programming memory space available…",
+      "kaynak": "Taneli Armanto, MEL Magazine, \"An Oral History of 'Snake' on Nokia\""
+    },
+    "kronoloji": [
+      {
+        "tarih": "1976",
+        "olay": "Gremlin Industries publishes the two-player arcade game Blockade, regarded as the ancestor of the Snake genre."
+      },
+      {
+        "tarih": "1978",
+        "olay": "Worm, written by Peter Trefonas for the TRS-80, is published as the first known home-computer version."
+      },
+      {
+        "tarih": "18 December 1997",
+        "olay": "Nokia announces the 6110, with an infrared port."
+      },
+      {
+        "tarih": "1998",
+        "olay": "The 6110 goes on sale; Snake, one of its three games, reaches users with the phone."
+      },
+      {
+        "tarih": "1999",
+        "olay": "Snake II arrives with the Nokia 7110."
+      },
+      {
+        "tarih": "2000",
+        "olay": "Snake II moves to the Nokia 3310; Snake EX is made for the Nokia 9210 Communicator, announced the same year."
+      },
+      {
+        "tarih": "2005",
+        "olay": "The Mobile Entertainment Forum gives Armanto a special award."
+      },
+      {
+        "tarih": "29 November 2012",
+        "olay": "MoMA announces the 14 games it has acquired; Snake is on its list of games it hopes to acquire."
+      }
+    ],
+    "biliyorMuydun": [
+      "Besides Snake, the Nokia 6110 had two other games: Memory and Logic.",
+      "According to Nokia's blog, the maximum score is 312 on level one and 2,008 on level nine; the formula is the level number times 212 plus 100 bonus points.",
+      "In the first days of Blockade, the word \"snake\" appeared nowhere in the game."
+    ],
+    "kaynaklar": [
+      "Nokia Conversations (Nokia blog): \"History of Nokia part 2: Snake\" (2009), \"The evolution of Snake\" (2010) and \"Snake charmed: 10 fascinating facts about the world's most popular game\" (2012)",
+      "It's Nice That: \"Taneli Armanto: the history of Snake\" (Design Legacies, 2023) and MEL Magazine: \"An Oral History of 'Snake' on Nokia\"",
+      "MoMA, \"Video Games: 14 in the Collection, for Starters\" (29 November 2012) and Game Developer's report quoting the 40-game list",
+      "Pocket Gamer: \"Finnish mobile game industry, part 1\" and Wikipedia: the \"Snake (video game genre)\", \"Nokia 6110\" and \"Snake II\" articles (with their references)"
+    ],
+    "test": [
+      {
+        "soru": "Why did Nokia choose Snake instead of Tetris for the 6110?",
+        "secenekler": [
+          "It became clear Tetris would not fit the small screen",
+          "The rights holders wanted a share of every phone",
+          "The marketing team wanted a game in colour",
+          "Armanto had never tried Tetris"
+        ],
+        "aciklama": "According to the text, Armanto wrote and tested Tetris but the rights holders wanted a share of every phone; Snake was simple and could be written from scratch without rights problems."
+      },
+      {
+        "soru": "On which phone did Snake II first appear?",
+        "secenekler": [
+          "Nokia 6110",
+          "Nokia 9210 Communicator",
+          "Nokia 3310",
+          "Nokia 7110"
+        ],
+        "aciklama": "According to the text, Snake II arrived with the Nokia 7110 (1999) and moved to the Nokia 3310 in 2000."
+      },
+      {
+        "soru": "What was Snake's status in MoMA's announcement of 29 November 2012?",
+        "secenekler": [
+          "It was on the list of games the museum hoped to acquire",
+          "It was one of the 14 games that entered the collection that day",
+          "MoMA bought only Tetris and Snake",
+          "It did not appear on the museum's list at all"
+        ],
+        "aciklama": "According to the text, MoMA acquired 14 games (including Pac-Man and Tetris, but not Snake); Snake was on the museum's list of about 40 games it hoped to acquire in future."
+      }
+    ]
+  },
+  "tetris-1984": {
+    "baslik": "Falling Blocks: Tetris from Moscow to the World",
+    "altBaslik": "A puzzle born on a computing centre's text screen crossed borders; its creator waited years for royalties.",
+    "ozet": "In June 1984 in Moscow, Alexey Pajitnov turned a pentomino puzzle into a game of falling pieces on an Elektronika 60 computer. The game passed from Eastern Europe to the West, with a licensing tangle and a Game Boy deal behind it.",
+    "yer": "Moscow, Soviet Union (Academy of Sciences, Dorodnitsyn Computing Centre)",
+    "yilEtiketi": "June 1984",
+    "bolumler": [
+      {
+        "baslik": "Falling Brackets on a Text Screen",
+        "metin": "June 1984, Moscow. At the Dorodnitsyn Computing Centre, part of the Soviet Academy of Sciences, an engineer sits at a computer trying out a new puzzle. There are no pictures on the screen, only keyboard characters. A small shape drawn with square brackets slowly descends from the top of the screen.\n\nThe engineer's name is Alexey Pajitnov. The machine he works on is the Elektronika 60: sources describe it as a Soviet-made computer resembling the American DEC PDP-11, and its screen did nothing but display text. Pajitnov was writing puzzle games to try out the new computer. A note on the date is needed: many accounts place the first version in the summer of 1984, but some sources such as Britannica say 1985, and MoMA's catalogue mentions both 1984 and 1985. In this story we follow the common account and take 1984 as the basis."
+      },
+      {
+        "baslik": "From Pentominoes to Tetris",
+        "metin": "Pajitnov's inspiration was a puzzle he knew from childhood: pentominoes. In this puzzle, 12 shapes made of five squares each are fitted into a rectangle. Pajitnov wanted to bring it to the computer, and he added gravity: the pieces would fall from above, and the player would turn and slide them into the gap below.\n\nWith falling pieces the puzzle became too hard. Pajitnov cut each piece from five squares to four; so instead of 12 shapes, 7 remained. It was the mathematician Solomon Golomb who gave such shapes the name \"polyomino\" and set out their mathematics long before him, in 1953; Pajitnov's contribution was to turn them into a game that falls, rotates and clears rows. The name came from the Greek \"tetra\", meaning four, and tennis; Pajitnov said so himself, and it has also been reported that tennis was his favourite sport. The first version had neither score nor levels. Sources say it was written in a few weeks; the exact time varies by account."
+      },
+      {
+        "baslik": "A Game on Floppy Disks, a Salesman in Budapest",
+        "metin": "A colour version with sound, for IBM PC-compatible computers, was prepared by a young programmer named Vadim Gerasimov; sources say he was 16 at the time. The game passed from hand to hand on floppy disks; it was played first in Moscow, then elsewhere in the Soviet Union and in Eastern Europe. A computer institute in Budapest also made its own version for the Commodore 64.\n\nHere Robert Stein enters the story. A Hungarian-born Briton, Stein ran a software company called Andromeda, and around 1986 he saw the game in Hungary. The Hungarians refused to sell it and told him to talk to Moscow. Stein sent Pajitnov a telex. Pajitnov's reply said they were interested; Stein took it as a firm yes. At that time in the Soviet system, trade in software with foreign countries was handled by a state body called Elorg, and according to sources software developed by an institution's employees was considered state property. Elorg later said these sales were not legal."
+      },
+      {
+        "baslik": "The Licensing Tangle",
+        "metin": "Without having sufficient rights, Stein sold the game's computer rights in late 1987 and early 1988 to Mirrorsoft in Britain and to its sister company Spectrum HoloByte in the United States. Both Mirrorsoft and Spectrum HoloByte were under the control of the newspaper magnate Robert Maxwell. The game came out in Britain on 27 January 1988 and in America on 29 January 1988; according to sources the Spectrum HoloByte version sold 100,000 copies within a year.\n\nWhen Elorg officials realised that the rights Stein had sold had not been granted to him, they summoned him to Moscow. In the end Stein received the licence he thought he already had; but according to sources Elorg manager Nikolai Belikov drew up the contract to cover only computers. Console and handheld rights remained outside this contract.\n\nIn January 1988 at an electronics show in Las Vegas, the Dutch-born businessman Henk Rogers saw the game; he headed Bullet-Proof Software, which published software in Japan. Rogers began investigating who owned the console and handheld rights. When companies such as Atari Games, which had obtained rights from Mirrorsoft, joined in, the picture became even more tangled."
+      },
+      {
+        "baslik": "Henk Rogers in Moscow and the Game Boy",
+        "metin": "Rogers went to Moscow in February 1989. According to accounts, he had a difficult time with Elorg officials; he also met Pajitnov. In the end Elorg gave Nintendo the handheld console rights and then the console rights. It is also reported that Pajitnov suggested to the Soviet officials that they choose Nintendo.\n\nThe Game Boy went on sale in Japan on 21 April 1989; the Game Boy version of Tetris arrived there on 14 June as a separate game. On 31 July 1989 in America, however, Tetris was the game that came in the handheld's box. According to CNN and Wikipedia, the Game Boy version became the best-selling version of the game, with 35 million copies. In the same year Nintendo also had its console rights confirmed in court, in the case it brought against the NES version published by Atari Games (13 November 1989).\n\nThe Cold War has an influence on this story, but the narrative is less about ideology than about contracts, confusion of authority and commercial interests. A game that spread on floppy disks in Eastern Europe became one of the West's best-selling games in the years of perestroika."
+      },
+      {
+        "baslik": "The Years Without Royalties, and the Legacy",
+        "metin": "While all these transfers of rights went on, Pajitnov, according to sources, received no royalties; the rights to a game he wrote as an employee of the Academy were in Elorg's hands. In 1991 he moved to the United States. The date the rights returned to him varies in the sources between the end of 1995 and 1996. In 1996 Pajitnov and Rogers founded The Tetris Company to manage the game's worldwide rights. Britannica also notes that the game went through years of licensing litigation.\n\nTetris today is truly a worldwide game. According to The Tetris Company, all versions together have passed 520 million copies. The game has also entered museums: MoMA included Tetris among the 14 games it acquired for its collection in November 2012. The catalogue names The Tetris Company as the donor. The Strong Museum of Play holds dozens of copies of Tetris on various platforms. It all began with the square brackets an engineer dropped down a text screen."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "June 1984",
+        "olay": "Pajitnov writes the first version of Tetris on the Elektronika 60 at the Dorodnitsyn Computing Centre (some sources say 1985)."
+      },
+      {
+        "tarih": "1986",
+        "olay": "Robert Stein sees the game in Hungary and sends Pajitnov a telex."
+      },
+      {
+        "tarih": "27-29 January 1988",
+        "olay": "Mirrorsoft publishes the game in Britain (27 January) and Spectrum HoloByte in America (29 January)."
+      },
+      {
+        "tarih": "February 1989",
+        "olay": "Henk Rogers goes to Moscow and negotiates rights with Elorg for Nintendo."
+      },
+      {
+        "tarih": "21 April 1989",
+        "olay": "The Game Boy goes on sale in Japan; the Game Boy version of Tetris is released there on 14 June."
+      },
+      {
+        "tarih": "31 July 1989",
+        "olay": "The Game Boy goes on sale in America with Tetris in the box."
+      },
+      {
+        "tarih": "1996",
+        "olay": "Pajitnov and Rogers found The Tetris Company."
+      },
+      {
+        "tarih": "29 November 2012",
+        "olay": "MoMA announces Tetris among the 14 games it has acquired for its collection."
+      }
+    ],
+    "biliyorMuydun": [
+      "It was the mathematician Solomon Golomb who gave such square-based shapes the name \"polyomino\" and set out their mathematics in 1953.",
+      "The Strong Museum of Play's collection includes dozens of Tetris copies, among them arcade, key-chain and handheld versions, and the pentomino puzzle that inspired the game.",
+      "The Famicom version, released in December 1988, sold 2 million copies in Japan, according to Wikipedia."
+    ],
+    "kaynaklar": [
+      "MoMA collection record: \"Alexey Pajitnov. Tetris\" and \"Video Games: 14 in the Collection, for Starters\" (29 November 2012)",
+      "The Strong National Museum of Play: Marc Check, \"Russian-born Tetris illustrates good design\" (2010)",
+      "Britannica: the Tetris and Alexey Pajitnov articles",
+      "Jimmy Maher, \"A Tale of the Mirror World, Part 3: A Game of Falling Shapes\", The Digital Antiquarian (2017); CNN Style, \"Tetris video game history\"; Wikipedia: the Tetris and Alexey Pajitnov articles (with their references)"
+    ],
+    "test": [
+      {
+        "soru": "Why did Pajitnov reduce the pieces from five squares to four?",
+        "secenekler": [
+          "The pentomino rules required four squares",
+          "Elorg had limited the piece size",
+          "With falling pieces the puzzle became too hard",
+          "A five-square shape did not fit on the screen"
+        ],
+        "aciklama": "According to the text, once gravity was added, that is, once the pieces fell, the puzzle became too hard; so instead of 12 shapes, 7 remained."
+      },
+      {
+        "soru": "In which country did Robert Stein first see the game?",
+        "secenekler": [
+          "In Hungary",
+          "In Japan",
+          "In the United States",
+          "In Britain"
+        ],
+        "aciklama": "According to the text, Stein saw the game in Hungary around 1986; the Hungarians directed him to talk to Moscow."
+      },
+      {
+        "soru": "What was the result of Henk Rogers's Moscow visit in February 1989?",
+        "secenekler": [
+          "Stein transferred all the rights to Nintendo",
+          "Atari Games bought the Game Boy rights from Nintendo",
+          "Pajitnov sold the rights to Mirrorsoft",
+          "Elorg gave Nintendo the handheld console rights"
+        ],
+        "aciklama": "According to the text, Elorg gave Nintendo first the handheld console rights and then the console rights; the Game Boy came out in 1989, and in America Tetris was the game in the box."
+      }
+    ]
+  },
+  "attention-is-all-you-need-2017": {
+    "baslik": "Attention Is All You Need: The Birth of the Transformer",
+    "altBaslik": "Eight names marked with an asterisk, a title borrowed from a Beatles song, and a new idea that stopped reading words one at a time.",
+    "ozet": "On 12 June 2017, eight researchers at Google published a paper describing the Transformer, an architecture for machine translation built on a single mechanism, \"attention\". Its title nods to a Beatles song, and the fifteen-page paper became the foundation of most of today's large language models.",
+    "yer": "Google Brain and Google Research, USA; presented in Long Beach, California",
+    "yilEtiketi": "12 June 2017",
+    "bolumler": [
+      {
+        "baslik": "Eight Names with an Asterisk",
+        "metin": "12 June 2017. A fifteen-page file is uploaded to the preprint archive arXiv. Its title is bold: \"Attention Is All You Need\". Below the title stand eight names: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser and Illia Polosukhin. Each name carries a small asterisk, and a footnote at the bottom of the page explains it: equal contribution, listing order random.\n\nSix of the authors came from two research units at Google: Vaswani, Shazeer and Kaiser were at Google Brain; Parmar, Uszkoreit and Jones were at Google Research. Gomez's affiliation appears in the paper as the University of Toronto, but the paper states that he did the work while at Google Brain; Polosukhin's work, too, was done while at Google Research. According to Wired, Shazeer, the most senior member of the team, was surprised to see his name first in an early draft: \"I wasn't thinking about it,\" he says. In the end a star was put next to every name and the order was marked as random."
+      },
+      {
+        "baslik": "The Problem: Machines That Read in Sequence",
+        "metin": "The paper's proving ground was machine translation: rebuilding a sentence written in one language in another. At the time, the most common tool for this was the recurrent neural network (RNN). An RNN reads a sentence from beginning to end, word by word, carrying a kind of \"memory\" at each step. To ease the fading of that memory in long sentences, Sepp Hochreiter and Jürgen Schmidhuber had introduced a type of network called the LSTM in 1997. In 2014, Ilya Sutskever, Oriol Vinyals and Quoc Le showed translation with a multilayer LSTM: one network compressed the source sentence into a single fixed-length string of numbers, and a second network wrote the translation from it.\n\nThe same year, Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio called that single string a bottleneck and proposed that the model look at the most relevant parts of the source sentence as it wrote each word. The \"attention\" mechanism that the paper builds on comes from there. On 27 September 2016, Google announced that it was routing all of its Chinese-to-English translations through a neural network system, about eighteen million translations a day. The system used RNNs and attention. Still, RNNs had a basic limit: each step waits for the previous one to finish. According to Google's blog post, this sequential design made it hard to use parallel hardware such as GPUs and TPUs."
+      },
+      {
+        "baslik": "The Idea of Attention: Everyone Looks at Everyone",
+        "metin": "The idea at the heart of the Transformer is called \"self-attention\". Let us explain it with a simple comparison (the comparison is ours; it is not in the paper): think of the words of a sentence as people in a meeting. In an RNN, the message is passed along from ear to ear, in order. In self-attention, everyone looks at everyone else at the same time and scores them: \"who in this sentence do I need most?\"\n\nThe example Jakob Uszkoreit gave on the Google blog makes this concrete: \"The animal didn't cross the street because it was too tired.\" Here \"it\" points to the animal. Write \"wide\" instead of \"tired\" and \"it\" points to the street. The Transformer compares each word with the others in the sentence, produces scores, and uses them to build a new representation of each word. According to the blog post, the model translated this sentence into French correctly, while the Google Translate model of the day did not. The link between words is made regardless of the distance between them. And because the steps do not have to wait in line, training also speeds up: the blog says the speed-up can reach \"an order of magnitude\", that is, up to 10 times."
+      },
+      {
+        "baslik": "Breaking an Old Habit",
+        "metin": "The contribution notes at the end of the paper show how the work was divided. Uszkoreit proposed replacing RNNs with self-attention and started the effort to test the idea. Vaswani and Polosukhin designed and implemented the first Transformer models together. Shazeer proposed scaled dot-product attention, multi-head attention and the parameter-free position representation. Parmar designed, tuned and evaluated many model variants. Jones wrote the initial codebase and worked on efficient inference and visualizations. Kaiser and Gomez spent long hours building tensor2tensor, a code library that improved the results.\n\nThe result was striking. On the WMT 2014 English-to-German translation test, the model scored 28.4 BLEU. BLEU is a measure that compares machine translation with human translations; this score was more than 2 points above the previous best, including systems that combine several models. The big model was trained in about 3.5 days on eight GPUs (NVIDIA P100); the small version took about 12 hours for 100,000 steps. The paper also showed that the model worked well on sentence parsing."
+      },
+      {
+        "baslik": "A Title Borrowed from a Song",
+        "metin": "The story of the title is told as often as the paper itself. According to Wired, a couple of nights before the deadline, Uszkoreit realized that the team still had no title. Jones pointed out that the team had abandoned the most trusted methods, LSTMs in particular, and leaned on a single technique, attention. One of the Beatles' songs was called \"All You Need Is Love\", and the paper became \"Attention Is All You Need\". Jones has also told Forbes that the title is a nod to that song.\n\nThe name of the architecture is another story. According to an account that Wikipedia attributes to The New Yorker, Uszkoreit chose the name \"Transformer\" because he liked the sound of the word. According to an account attributed to Wired, an early design document was titled \"Transformers: Iterative Self-Attention and Processing for Various Tasks\", included a picture of six characters from the Transformers cartoon, and the team called itself \"Team Transformer\". These details rest on the authors' later recollections; there is no documented record."
+      },
+      {
+        "baslik": "Paths Diverged, the Architecture Spread",
+        "metin": "The paper had been sent to NIPS 2017, the conference held in Long Beach on 4-9 December. The architecture then quickly became the basis of other models. On 11 June 2018, OpenAI announced the first model in the GPT series, based on the Transformer's text-generating (decoder) half. On 11 October 2018, researchers at Google published BERT, which uses the reading (encoder) half of the architecture. The \"T\" in GPT and the \"T\" in BERT both stand for Transformer. Most of today's large language models rest on this architecture.\n\nThe authors, for their part, went separate ways. According to Wired's March 2024 report, none of the eight was still at Google. That month, at NVIDIA's GTC conference, seven of the authors (all but Parmar) appeared together on stage for the first time and described the companies they had founded or work for: Shazeer ran Character.AI, Gomez Cohere, Vaswani Essential AI, Jones Sakana AI, Polosukhin NEAR Protocol and Uszkoreit Inceptive, each as a founder or co-founder; Kaiser was at OpenAI. Parmar was also a co-founder of Essential AI. One of the panel's remarkable remarks was Gomez's: the world needed something better than the Transformer. Jones's joke shows the human side of the story: \"I have people asking me for selfies, because I'm on a paper!\" Shazeer returned to Google in August 2024."
+      }
+    ],
+    "alinti": {
+      "metin": "Equal contribution. Listing order is random.",
+      "kaynak": "Vaswani et al., \"Attention Is All You Need\", arXiv:1706.03762, footnote on the first page"
+    },
+    "kronoloji": [
+      {
+        "tarih": "1 September 2014",
+        "olay": "Bahdanau, Cho and Bengio publish the \"attention\" approach to translation on arXiv."
+      },
+      {
+        "tarih": "27 September 2016",
+        "olay": "Google announces it is routing Chinese-to-English translations through a neural network system."
+      },
+      {
+        "tarih": "12 June 2017",
+        "olay": "\"Attention Is All You Need\" is uploaded to arXiv."
+      },
+      {
+        "tarih": "4-9 December 2017",
+        "olay": "The NIPS 2017 conference is held in Long Beach; the paper is presented there."
+      },
+      {
+        "tarih": "11 June 2018",
+        "olay": "OpenAI announces GPT, based on the Transformer's text-generating half."
+      },
+      {
+        "tarih": "11 October 2018",
+        "olay": "BERT is published as a model using the Transformer's reading half."
+      },
+      {
+        "tarih": "20 March 2024",
+        "olay": "Seven of the authors appear together on a panel at NVIDIA GTC for the first time."
+      }
+    ],
+    "biliyorMuydun": [
+      "The eight names on the first page are in random order; the footnote states that all contributed equally.",
+      "The big model was trained in about 3.5 days on eight GPUs; the small version took about 12 hours.",
+      "The \"T\" in GPT and BERT stands for Transformer."
+    ],
+    "kaynaklar": [
+      "Vaswani ve diğerleri, \"Attention Is All You Need\", arXiv:1706.03762 (NIPS 2017)",
+      "Jakob Uszkoreit, \"Transformer: A Novel Neural Network Architecture for Language Understanding\", Google Research Blog, 31 Ağustos 2017",
+      "Steven Levy, \"8 Google Employees Invented Modern AI. Here's the Inside Story\", Wired, Mart 2024",
+      "Financial Times, \"Generative AI exists because of the transformer\", 2023"
+    ],
+    "test": [
+      {
+        "soru": "According to Google's blog post, what was the basic hardware problem of RNNs compared with the Transformer?",
+        "secenekler": [
+          "They could only process sentences in a single language pair",
+          "Their sequential steps made parallel hardware hard to use",
+          "They needed no translation data at all for training",
+          "They could only output their results as audio files"
+        ],
+        "aciklama": "According to the text, an RNN waits for each step to finish before the next. This sequential design made it hard to use parallel hardware such as GPUs and TPUs."
+      },
+      {
+        "soru": "How does self-attention process the words in a sentence?",
+        "secenekler": [
+          "It only reads the words one by one from start to finish",
+          "It compresses the sentence into one fixed-length string",
+          "It gives weight only to the longest words",
+          "It compares each word with the others and scores them"
+        ],
+        "aciklama": "According to the text, the Transformer compares each word with the other words in the sentence and uses the resulting scores to build a new representation of each word."
+      },
+      {
+        "soru": "According to the story told about the paper's title, what does \"Attention Is All You Need\" allude to?",
+        "secenekler": [
+          "The Beatles' song \"All You Need Is Love\"",
+          "The slogan of Google's first ad campaign",
+          "The title of Bahdanau's 2014 paper",
+          "The official theme of the NIPS conference that year"
+        ],
+        "aciklama": "According to the text, Jones pointed out that the team had abandoned LSTMs for attention, and the title became a nod to the Beatles song; Jones has also told Forbes so."
+      }
+    ]
   }
 }
