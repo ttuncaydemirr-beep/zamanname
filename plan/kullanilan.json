@@ -37,12 +37,6 @@
     "tur": "dyk"
    }
   ],
-  "hititler-kades-antlasmasi-mo-1259": [
-   {
-    "tarih": "2026-12-07",
-    "tur": "soru"
-   }
-  ],
   "gutenberg-matbaa-1455": [
    {
     "tarih": "2026-12-08",
@@ -121,12 +115,6 @@
     "tur": "dyk"
    }
   ],
-  "buyuk-taarruz-1922": [
-   {
-    "tarih": "2026-12-23",
-    "tur": "soru"
-   }
-  ],
   "naim-suleymanoglu-seul-1988": [
    {
     "tarih": "2026-12-24",
@@ -190,6 +178,18 @@
   "marconi-atlantik-sinyali-1901": [
    {
     "tarih": "2026-12-12",
+    "tur": "bugun"
+   }
+  ],
+  "pearl-harbor-baskini-1941": [
+   {
+    "tarih": "2026-12-07",
+    "tur": "bugun"
+   }
+  ],
+  "kanun-i-esasi-1876": [
+   {
+    "tarih": "2026-12-23",
     "tur": "bugun"
    }
   ]
