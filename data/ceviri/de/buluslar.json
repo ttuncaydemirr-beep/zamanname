@@ -1273,5 +1273,225 @@
         "aciklama": "Laut Text schickten 42 schwedische Schriftsteller und Künstler, darunter August Strindberg und Selma Lagerlöf, Tolstoi eine Huldigungsadresse, nachdem der Preis nicht an ihn gegangen war."
       }
     ]
+  },
+  "baird-ilk-televizyon-gosterimi-1926": {
+    "baslik": "Von der Teekiste nach Soho: Baird und die erste Fernsehvorführung",
+    "altBaslik": "Eine aus dem Karton einer Hutschachtel geschnittene Scheibe, der Kopf einer Bauchrednerpuppe und vierzig Gäste: So wurde das Fernsehen der Welt zum ersten Mal gezeigt.",
+    "ozet": "Am 26. Januar 1926 zeigte John Logie Baird Mitgliedern der Royal Institution in seiner Werkstatt in der Frith Street in London ein bewegtes Gesicht, das über eine kurze Strecke übertragen wurde. Sein mechanisches System unterlag am Ende dem elektronischen Fernsehen, doch auf die Frage \"Wer hat das Fernsehen erfunden?\" gibt es keine einzige Antwort.",
+    "yer": "22 Frith Street, Soho, London, England (zuvor Hastings)",
+    "yilEtiketi": "26. Januar 1926",
+    "bolumler": [
+      {
+        "baslik": "Ein Dienstagabend in Soho",
+        "metin": "26. Januar 1926, ein Dienstagabend. In Londons Stadtteil Soho steigen Gäste in kleinen Gruppen zu einer engen Werkstatt in den oberen Stockwerken der Frith Street 22 hinauf. Es sind etwa vierzig Mitglieder der Royal Institution, der traditionsreichen britischen Wissenschaftsgesellschaft. Ihr Gastgeber ist der 37-jährige schottische Erfinder John Logie Baird. Im Raum stehen eine große rotierende Scheibe, starke Lampen und ein Gewirr aus Kabeln; Baird nennt die Apparatur \"Televisor\". Einem Bericht zufolge treten die Gäste nacheinander vor die Kamera, während die anderen auf einem kleinen Bildschirm ihr Gesicht betrachten. Wie es im Raum zuging, wissen wir aus den Dokumenten nicht; wir können uns aber vorstellen, dass die surrende Scheibe und die heißen Lampen eine unvergessliche Atmosphäre schufen.\n\nDieser Abend gehört zu den meistzitierten Momenten der Fernsehgeschichte; doch keine Geschichte zeigt besser, dass die Frage \"Wer hat das Fernsehen erfunden?\" nicht nur einen Namen hat. Sehen wir uns zuerst an, wie Baird hierher kam, und dann, was darauf folgte."
+      },
+      {
+        "baslik": "Teekiste und Hutschachtel in Hastings",
+        "metin": "Bairds Anfänge waren nicht so glanzvoll. Er wurde 1888 im schottischen Helensburgh geboren und studierte in Glasgow Elektrotechnik; wegen seiner seit der Kindheit schwachen Gesundheit wurde er im Ersten Weltkrieg nicht eingezogen. Die Erfindungen, die er versuchte, um Geld zu verdienen, etwa eine Rasierklinge aus Glas, die nie rosten sollte, führten zu nichts. Ende 1922 ließ er sich zur Erholung in Hastings an der englischen Südküste nieder und begann nach einem Weg zu suchen, bewegte Bilder per Funk zu senden. Er hatte kein Forschungsteam, kein Labor und kein Geld.\n\nLaut der Science Museum Group baute er seinen ersten Apparat aus einer Hutschachtel, einer Teekiste, Fahrradlampenlinsen, einer Schere und Nadeln; andere Quellen nennen zusätzlich Siegellack und einen kleinen Motor. Einer lokalgeschichtlichen Quelle zufolge waren die Nadeln von der Art, wie man sie zum Stopfen von Socken benutzt, und der Schuljunge Norman Loxdale half ihm beim Zusammentragen der Teile. Die Bilder, die er in Hastings erzeugte, waren zunächst nur grobe, schattenhafte Umrisse. Im Juli 1924 verursachte ein Kurzschluss in seiner Werkstatt einen Stromschlag von etwa 1000 Volt (die Quellen schwanken zwischen 1000 und 1200); seine Hand wurde verbrannt. Sein Vermieter forderte ihn auf, die Werkstatt zu räumen, und Baird kehrte im August 1924 nach London zurück. Laut English Heritage nutzte er ab November 1924 zwei Dachzimmer in der Frith Street als Labor."
+      },
+      {
+        "baslik": "Eine alte Idee: Nipkows Scheibe und Selfridges",
+        "metin": "Das Grundprinzip, das Baird nutzte, reichte eine Generation vor ihn zurück. Der Deutsche Paul Nipkow hatte ein Patent auf ein \"Elektrisches Teleskop\" erhalten, rückwirkend zum 6. Januar 1884 und erteilt am 15. Januar 1885. Die Idee war eine rotierende Scheibe mit spiralförmig angeordneten Löchern, die ein Bild Zeile für Zeile abtastete: Eine Selenzelle sollte Helligkeit in ein elektrisches Signal umwandeln, und eine zweite, im Gleichlauf rotierende Scheibe beim Empfänger das Bild wieder aufbauen. Das Deutsche Patent- und Markenamt nimmt an, dass Nipkow es nie ausprobiert hat, und weist darauf hin, dass die Anordnung 1884 höchstwahrscheinlich nicht funktioniert hätte: Die Selenzelle war träge, und der Gleichlauf der Scheiben war ungelöst. Baird versuchte seinerseits, die alte Idee zum Laufen zu bringen, mit einem britischen Patent vom 29. Dezember 1923, das Linsen in die Löcher der Scheibe setzte.\n\nIm März 1925 lud das Kaufhaus Selfridges in der Oxford Street Baird zu dreiwöchigen Vorführungen ein. Der erste öffentliche Tag wird mit dem 16. März angegeben; einige Quellen nennen den 25. März oder den April. Gezeigt wurde noch kein echtes Fernsehen: grobe Formen und eine Papiermaske, die zu zwinkern schien, wenn man ihre Augen abdeckte. Hunderte schauten zu, doch Baird zählte es noch nicht als \"echtes Fernsehen\"."
+      },
+      {
+        "baslik": "Stooky Bill und der Bürojunge",
+        "metin": "Der eigentliche Durchbruch kam am 2. Oktober 1925. Die Lampen des Versuchs waren so heiß, dass man keine Versuchsperson einsetzen konnte; Baird benutzte deshalb den Kopf einer Bauchrednerpuppe. Dieser Kopf, bekannt als \"Stooky Bill\" (in manchen Quellen \"Stookie Bill\"), erschien zum ersten Mal mit Abstufungen von Hell und Dunkel auf dem Bildschirm, also als Bild mit Tonwerten.\n\nDer gängigen Darstellung zufolge rief Baird danach William Taynton, einen 20-jährigen Bürojungen aus dem Stockwerk darunter. Bei Tayntons erstem Versuch wurde das Bild von Hitze und Licht unscharf; Baird gab ihm eine halbe Krone und bat ihn stillzuhalten, und diesmal erschien das Gesicht auf dem Bildschirm. Die Einzelheiten dieser Geschichte sind umstritten: Einigen Quellen zufolge beanspruchten auch andere wie John Hart und der Türsteher eines Londoner Clubs, das erste Gesicht gewesen zu sein, und in einem von Baird unterschriebenen Brief soll der Name J. E. Hamelford stehen. Der Satz \"Das erste menschliche Gesicht war Taynton\" ist also eine gängige Erzählung, kein endgültiges Urteil. Taynton war 1951 bei der Enthüllung der Gedenktafel in der Frith Street anwesend."
+      },
+      {
+        "baslik": "Die Times, der Atlantik und die Farbe",
+        "metin": "Baird gab die Vorführung vom 26. Januar etwa vier Monate nach dem ersten Bild mit Tonwerten. Zwei Tage später, am 28. Januar 1926, brachte The Times unten auf Seite 9 eine kleine Meldung aus drei Absätzen mit der Überschrift \"successful test of new apparatus\" (etwa: erfolgreicher Test eines neuen Geräts). Die Zeitung nannte das Bild \"faint and often blurred\" (schwach und oft verschwommen), unterstützte aber die Behauptung, dass Mimik und Bewegung sofort übertragen werden könnten; wie weit das System zur praktischen Nutzung führen werde, müsse sich zeigen. Das Bild hatte etwa 30 Zeilen und maß nur rund 9 mal 5 Zentimeter. Die IEEE-Tafel nennt es \"die weltweit erste öffentliche Vorführung von Live-Fernsehen\"; die Science Museum Group nennt es die erste Vorführung, wenn auch eine sehr rudimentäre. Was als \"erste\" gilt, hängt davon ab, was man darunter versteht.\n\n1927 gründete Baird die Baird Television Development Company; seine erste Firma, Television Ltd., war bereits 1925 gegründet worden. Am Abend des 8. Februar 1928 sandte er ein Fernsehbild per Kurzwelle von London nach Hartsdale im Bundesstaat New York; The New York Times beschrieb die Bilder als grob, mangelhaft und abgehackt, aber dennoch als Bilder. Am 3. Juli 1928 zeigte er die Farbübertragung: Die Scheiben an beiden Enden hatten drei spiralförmige Lochreihen, jeweils mit einem Filter in einer anderen Grundfarbe bedeckt. Am 30. September 1929 begann die BBC mit Versuchssendungen in seinem 30-Zeilen-System; am 22. August 1932 begann die BBC, die Programme selbst zu produzieren."
+      },
+      {
+        "baslik": "Der elektronische Rivale und \"Wer hat es erfunden?\"",
+        "metin": "Die Grenzen des mechanischen Fernsehens waren von Anfang an klar: Die großen Löcher der rotierenden Scheiben senkten die Auflösung, und die spärliche Abtastung ließ das Bild flimmern. Ein anderer Weg öffnete sich. Der Schotte Alan Campbell Swinton hatte 1908 ein vollelektronisches System vorgeschlagen, das Kathodenstrahlröhren sowohl als Kamera als auch als Empfänger nutzte, es aber nie gebaut. Vladimir Zworykin reichte 1923 eine Patentanmeldung für ein elektronisches System ein; Philo Farnsworth zeigte 1927 in San Francisco ein primitives elektronisches System. Mit Unterstützung von RCA entwickelte Zworykin 1931 die Kameraröhre Ikonoskop; bei EMI, das im selben Jahr gegründet wurde, entwickelte Isaac Shoenbergs Team das 405-Zeilen-System.\n\nAm 2. November 1936 begann die BBC vom Alexandra Palace aus mit hochauflösenden Sendungen; Bairds 240-Zeilen-System und das elektronische 405-Zeilen-System von Marconi-EMI wurden abwechselnd eingesetzt. Bairds Studios im Crystal Palace wurden Ende November 1936 bei einem Brand zerstört. Im Februar 1937 übernahm die BBC allein Marconi-EMI; die letzte Sendung mit dem Baird-System war am 30. Januar 1937. Eine Quelle nennt als einen der Gründe, dass sich die Baird-Kameras nicht bewegen ließen: Tanks, Schläuche, Kabel.\n\nWer hat also das Fernsehen erfunden? Der von der Science Museum Group vorgeschlagene Rahmen ist ausgewogen: Fernsehen ist eine zusammengesetzte Erfindung, entstanden aus dem Zusammenfließen vieler früherer Erfindungen, und die Antwort hängt davon ab, wie man \"Erfindung\" und \"Fernsehen\" definiert. Nipkows Prinzip, Bairds erstes wirklich bewegtes Bild mit Tonwerten und die elektronischen Systeme von Farnsworth, Zworykin und EMI sind alle Glieder dieser Kette. Baird arbeitete weiter: Im Februar 1938 zeigte er im Dominion Theatre farbige Großbilder, und er starb am 14. Juni 1946 in Bexhill. Der Bildschirm in unseren Wohnzimmern ist heute nicht Bairds System, aber die Möglichkeit, die er zeigte, war real."
+      }
+    ],
+    "alinti": {
+      "metin": "Das Bild des Puppenkopfes formte sich auf dem Schirm mit einer Klarheit, die nahezu unglaublich schien.",
+      "kaynak": "John Logie Baird über das Experiment vom 2. Oktober 1925 (seine autobiografischen Notizen, Sermons, Soap and Television, Royal Television Society, 1988)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "15. Januar 1885",
+        "olay": "Paul Nipkow erhält ein Patent auf ein \"Elektrisches Teleskop\" (rückwirkend zum 6. Januar 1884)."
+      },
+      {
+        "tarih": "16. März 1925",
+        "olay": "Erster öffentlicher Tag von Bairds Vorführungen bei Selfridges (einige Quellen nennen den 25. März oder den April)."
+      },
+      {
+        "tarih": "2. Oktober 1925",
+        "olay": "Der Kopf von Stooky Bill erzeugt auf dem Schirm ein Bild mit Tonwerten; danach wird das Gesicht von William Taynton gezeigt."
+      },
+      {
+        "tarih": "26. Januar 1926",
+        "olay": "Baird zeigt Mitgliedern der Royal Institution in der Frith Street 22 das Fernsehen."
+      },
+      {
+        "tarih": "8. Februar 1928",
+        "olay": "Ein Fernsehbild wird von London nach Hartsdale im Bundesstaat New York gesendet."
+      },
+      {
+        "tarih": "3. Juli 1928",
+        "olay": "Baird führt Farbfernsehen vor."
+      },
+      {
+        "tarih": "2. November 1936 - 30. Januar 1937",
+        "olay": "Die BBC setzt die beiden Systeme abwechselnd ein; die letzte Sendung mit dem Baird-System ist am 30. Januar 1937."
+      }
+    ],
+    "biliyorMuydun": [
+      "Nipkow konnte die Patentgebühr nicht bezahlen, daher zahlte seine Freundin Sophia Colonius sie.",
+      "Die Science Museum Group hat eine Haarprobe vom Puppenkopf, der Teil von Bairds Sender von 1925-1926 war, als eigenes Objekt katalogisiert.",
+      "Farnsworth arbeitete 1934-1936 mit Bairds Firma Baird Television Limited zusammen."
+    ],
+    "kaynaklar": [
+      "IEEE Milestone: First Public Demonstration of Television, 1926 (Engineering and Technology History Wiki)",
+      "Science Museum Group Collection ve National Science and Media Museum blogu: Baird'in deney aygıtı, Stookie Bill, İngiliz televizyonunun zaman çizelgesi",
+      "English Heritage: John Logie Baird mavi plaket sayfası (22 Frith Street)",
+      "Encyclopaedia Britannica: John Logie Baird; Television technology (Electronic systems)"
+    ],
+    "test": [
+      {
+        "soru": "Warum benutzte Baird 1925 bei seinen Versuchen den Kopf einer Bauchrednerpuppe?",
+        "secenekler": [
+          "Das Gesetz verbot damals Experimente an Menschen",
+          "Die Royal Institution hatte den Einsatz einer Puppe verlangt",
+          "Die Lampen waren zu heiß für jede menschliche Versuchsperson",
+          "Das Puppengesicht wirkte auf dem Schirm größer als ein Menschengesicht"
+        ],
+        "aciklama": "Laut Text waren die Lampen des Versuchs so heiß, dass man keine Versuchsperson einsetzen konnte; deshalb benutzte Baird den Kopf namens \"Stooky Bill\"."
+      },
+      {
+        "soru": "Was schrieb The Times am 28. Januar 1926 über Bairds Vorführung?",
+        "secenekler": [
+          "Schwach und verschwommen, stützte aber die Behauptung zur Mimik",
+          "Das Bild war makellos; die Zeitung empfahl den sofortigen Verkauf des Systems",
+          "Es kam kein Bild an, daher galt die Vorführung als völliger Fehlschlag",
+          "Das Bild war farbig, doch der Schirm funktionierte nur wenige Sekunden"
+        ],
+        "aciklama": "Laut Text fand die Zeitung das Bild \"schwach und oft verschwommen\", stützte aber die Behauptung, dass Mimik und Bewegung sofort übertragen werden könnten. Es war eine kleine Meldung auf Seite 9."
+      },
+      {
+        "soru": "Welches der beiden Systeme, die die BBC 1936 im Alexandra Palace abwechselnd einsetzte, hatte laut Text mehr Zeilen?",
+        "secenekler": [
+          "Bairds altes 30-Zeilen-Versuchssystem, das die BBC seit 1929 nutzte",
+          "Bairds mechanisches 240-Zeilen-Abtastsystem",
+          "Beide hatten dieselbe Zeilenzahl, sie unterschieden sich nur in der Farbe",
+          "Das 405-Zeilen-System von Marconi-EMI"
+        ],
+        "aciklama": "Laut Text setzte die BBC am 2. November 1936 Bairds 240-Zeilen-System und das elektronische 405-Zeilen-System von Marconi-EMI abwechselnd ein; mehr Zeilen hatte Marconi-EMI. Im Februar 1937 übernahm die BBC nur noch Marconi-EMI. Die Gründe der BBC für diese Wahl nennt der Text nicht ausdrücklich."
+      }
+    ]
+  },
+  "concorde-ilk-yolcu-ucusu-1976": {
+    "baslik": "Zwei Concorde, ein Countdown: Der Überschallflug beginnt",
+    "altBaslik": "Von London nach Bahrain, von Paris nach Rio: Am 21. Januar 1976 rollten zwei Flugzeuge nach einem 30-Sekunden-Countdown gleichzeitig los; die Geschichte dahinter ist aus einem Vertrag, einem Buchstaben „e“ und einer großen kommerziellen Enttäuschung gewoben.",
+    "ozet": "Am 21. Januar 1976 starteten Concorde-Maschinen von British Airways (London–Bahrain) und Air France (Paris–Dakar–Rio de Janeiro) gleichzeitig und flogen die ersten planmäßigen Überschall-Passagierflüge. Wegen Überschallknall, Lärm und Kosten wurden jedoch nur 20 Flugzeuge gebaut.",
+    "yer": "London (Heathrow) und Paris, Vereinigtes Königreich und Frankreich",
+    "yilEtiketi": "21. Januar 1976",
+    "bolumler": [
+      {
+        "baslik": "Ein gemeinsamer Countdown",
+        "metin": "21. Januar 1976. In London-Heathrow wartet eine Concorde am Beginn der Startbahn, in Paris eine zweite. Sie können einander nicht sehen, doch die Piloten sind per Funk verbunden: Laut Aviation Week zählen die beiden Piloten gemeinsam einen 30-Sekunden-Countdown herunter; das Magazin Flight nennt ihn „einen Countdown wie in Houston“. Um 11.40 Uhr Londoner Zeit setzen sich beide Maschinen in Bewegung, die britische hebt rund 35 Sekunden später ab.\n\nDie G-BOAA von British Airways fliegt nach Bahrain; der Flug dauert 3 Stunden und 38 Minuten, die Landung erfolgt planmäßig. Die F-BVFA von Air France fliegt über Dakar nach Rio de Janeiro und trifft mit 42 Minuten Verspätung ein. Laut Flight sind auf dem Bahrain-Flug rund hundert Menschen an Bord: 30 zahlende Passagiere, etwa 60 Journalisten, Luftfahrtmanager und Gäste. Für den Rückflug gibt es keine Concorde-Plätze mehr, deshalb fliegen die Journalisten mit einer Boeing 747 nach London zurück. Es ist der erste planmäßige Passagierdienst der Welt mit Überschall; die Geschichte hatte jedoch viel früher begonnen, an einem Verhandlungstisch."
+      },
+      {
+        "baslik": "Ein Vertrag und ein „e“",
+        "metin": "Der Anfang liegt am 29. November 1962: Großbritannien und Frankreich unterzeichneten einen Vertrag, um gemeinsam ein Überschall-Passagierflugzeug zu entwickeln und zu bauen. Der Vertrag teilte Arbeit, Kosten und Verkaufserlöse zu gleichen Teilen zwischen den beiden Regierungen auf. Nach späteren Zeitzeugenaussagen in Großbritannien enthielt er keine „Ausstiegsklausel“, die einen Rückzug aus dem Projekt erleichtert hätte. 1964 wollte die neu ins Amt gekommene Labour-Regierung aus dem Projekt aussteigen; laut dem Geschichtsblog der britischen Regierung brach Frankreich daraufhin die diplomatische Kommunikation mit London ab, und man musste auch damit rechnen, dass die Franzosen die Kosten eines Vertragsbruchs vor Gericht einfordern könnten. Großbritannien führte das Projekt fort.\n\nDie Kosten stiegen rasch. Die Quellen weichen im Detail voneinander ab: Ein Beitrag der britischen Regierung nennt einen Anstieg von der ursprünglichen Schätzung von 70 Millionen Pfund auf über 1,3 Milliarden Pfund; ein vom King's College London veröffentlichter Zeitzeugentext spricht von einem Anstieg von 150-170 Millionen Pfund auf 1,7 Milliarden Pfund. In beiden Fällen ist die Richtung gleich: Die Ausgaben erreichten etwa das Zehnfache der ersten Schätzung oder mehr.\n\nAuch über den Namen wurde gestritten. In Großbritannien hieß das Flugzeug „Concord“, in Frankreich „Concorde“; der Streit um die Schreibweise reichte bis ins Jahr 1962 zurück. Am 11. Dezember 1967 verkündete Technologieminister Tony Benn in Toulouse, dass der Name des britischen Flugzeugs fortan ebenfalls mit „e“ geschrieben werde. Dem Geschichtsblog der britischen Regierung zufolge sagte Benn in derselben Rede, das „e“ stehe für vieles: „E“ stehe für Excellence (Spitzenleistung), für England, für Europa und für Entente, also für die Annäherung der beiden Länder."
+      },
+      {
+        "baslik": "Eine Runde um die Piste",
+        "metin": "2. März 1969, Toulouse. Der erste Flug einer großen Erfindung verlief bescheiden: Der Prototyp mit der Nummer 001 hob unter Chefpilot André Turcat um 15.38 Uhr ab. Laut Airbus dauerte der Flug 29 Minuten, die Geschwindigkeit überschritt 480 Kilometer pro Stunde nicht, und etwa 600 Journalisten sahen zu. Turcat beschrieb den Flug als „eine Runde um die Piste“. Die britisch gebaute 002 startete am 9. April 1969 in Filton; ihr Pilot war Brian Trubshaw. Die Schallgeschwindigkeit wurde am 1. Oktober 1969 überschritten, die doppelte Schallgeschwindigkeit (Mach 2) erstmals am 4. November 1970.\n\nIm Reiseflug erreichte die Concorde Mach 2,04, also rund 2.179 Kilometer pro Stunde, und stieg bis auf 60.000 Fuß (etwa 18 Kilometer). Diese Geschwindigkeit erforderte, mehrere schwierige Probleme gemeinsam zu lösen. Ein dünner, nach hinten gepfeilter dreieckiger (Delta-)Flügel verringerte den Luftwiderstand und lieferte bei Start und Landung genug Auftrieb; ein Deltaflügel verlangt bei der Landung jedoch eine hohe Nasenlage. Damit die Piloten die Piste nicht aus den Augen verlieren, konnte sich die Nase um bis zu etwa 13 Grad nach unten neigen. Die Hitze war ein eigenes Thema: Bei Mach 2 erreichte die Haut der Nase etwa 127 °C, der Rumpf erwärmte sich und dehnte sich; die Quellen beziffern diese Längung auf grob 12 bis 30 Zentimeter. Ein spezieller weißer Lack half, die Wärme abzugeben."
+      },
+      {
+        "baslik": "Schnell über dem Meer, langsam über dem Land",
+        "metin": "Das eigentliche Problem der Concorde war nicht ihre Geschwindigkeit, sondern der Lärm, den sie hinterließ. Der Überschallknall, also der scharfe Knall, der den Boden erreicht, wenn ein Flugzeug die Schallgeschwindigkeit überschreitet, war in den USA schon lange umstritten: In Städten, über die Militärjets flogen, beklagten sich die Menschen über die Knalle und klirrende Fenster. Am 27. April 1973 wurde in den USA Zivilflugzeugen der Überschallflug über Land verboten. Die Concorde konnte die Schallgeschwindigkeit deshalb nur über dem Meer überschreiten.\n\nNew York öffnete eine andere Front. Die Hafenbehörde von New York und New Jersey, die die Flughäfen betreibt, untersagte der Concorde am 11. März 1976 die Landung. Laut dem Magazin Airways ging es im Kern um Fluglärm: Gegner nannten sie „das lauteste Flugzeug der Welt“. Das Verbot wurde am 17. Oktober 1977 aufgehoben; der planmäßige Verkehr nach New York begann am 22. November 1977. Flüge nach Washington hatten schon 1976 begonnen.\n\nDieser Widerstand traf auch den Verkauf. Nach einem britischen Zeitzeugentext hatten bis Mai 1967 16 Fluggesellschaften Optionen auf insgesamt 74 Flugzeuge genommen; 1973 sprangen jedoch Pan Am und TWA ab. Am Ende kauften nur zwei staatliche Gesellschaften, British Airways und Air France, die Flugzeuge. 1974 beschlossen die beiden Regierungen, die damals vorhandenen 16 Serienflugzeuge fertigzustellen und dann aufzuhören. Insgesamt entstanden 20 Concorde; 14 davon gingen in den Passagierdienst, je sieben zur britischen und zur französischen Gesellschaft."
+      },
+      {
+        "baslik": "Ein teures Privileg",
+        "metin": "Die Concorde war nicht für jedermann. Sie beförderte in einer einzigen Klasse etwa 100 Passagiere; eine Boeing 747 bis zu 452. Der Preis passte dazu: Laut Britannica kostete 1996 ein Hin- und Rückflugticket von British Airways zwischen New York und London 7.574 Dollar; das zur Smithsonian gehörende Magazin Air & Space nennt als durchschnittlichen Hin- und Rückflugpreis rund 12.000 Dollar. Diese Zahlen beruhen auf unterschiedlichen Messungen und sind nicht genau vergleichbar. Laut Britannica waren die meisten Flüge etwa halb voll; ein Teil der Passagiere waren Gäste der Fluggesellschaft oder nutzten ein Klassen-Upgrade. Bei einer Atlantiküberquerung verbrannte das Flugzeug pro Sitzplatz etwa eine Tonne Treibstoff. Der Smithsonian-Kurator Bob van der Linden nannte das Projekt ein „wirtschaftliches schwarzes Loch“."
+      },
+      {
+        "baslik": "Gonesse und der Abschied",
+        "metin": "Am 25. Juli 2000 startete die Concorde von Air France mit der Flugnummer 4590 in Paris-Charles de Gaulle zu einem Charterflug nach New York. An Bord waren 100 Passagiere und 9 Besatzungsmitglieder; die meisten Passagiere waren deutsche Touristen, die in New York eine Karibik-Kreuzfahrt antreten wollten. Kurz nach dem Start stürzte das Flugzeug in Gonesse auf ein Hotel. Alle 109 Menschen an Bord und 4 Menschen am Boden, insgesamt 113 Menschen, kamen ums Leben.\n\nNach dem im Januar 2002 veröffentlichten Bericht der französischen Untersuchungsbehörde BEA begann die Ereigniskette auf der Piste: Die Concorde überrollte einen Metallstreifen, den ein anderes Flugzeug verloren hatte, ihr Reifen platzte, Reifenteile trafen einen Treibstofftank, der auslaufende Treibstoff entzündete sich, und das Feuer verringerte die Leistung der Triebwerke. Die Concorde-Flotte blieb am Boden; mit Kevlar-ausgekleideten Treibstofftanks, einem verstärkten Fahrwerk und neuen Reifen flog sie im November 2001 wieder.\n\nDoch Vertrauen und Einnahmen erholten sich nicht ausreichend. Nach dem 11. September waren auch die Einnahmen der Fluggesellschaften gesunken; British Airways erklärte, das Flugzeug sei immer schwerer und teurer zu warten. Air France absolvierte ihren letzten Linienflug im Mai 2003, British Airways am 24. Oktober 2003; der letzte Flug der Concorde fand am 26. November 2003 von Heathrow nach Bristol statt.\n\nDie sowjetische Tu-144 hatte im Dezember 1975 den Frachtverkehr aufgenommen, Passagierflüge folgten 1977; ihr Programm endete nach 102 Flügen, 55 davon mit Passagieren. Die Concorde wird weniger als kommerzieller Erfolg erinnert denn als ingenieurtechnische Bewährungsprobe. Am 7. Februar 1996 wurde ein Flug New York–London in 2 Stunden 52 Minuten 59 Sekunden absolviert."
+      }
+    ],
+    "alinti": {
+      "metin": "Von jetzt an wird auch die britische Concorde mit einem „e“ geschrieben.",
+      "kaynak": "Tony Benn, Toulouse, 11. Dezember 1967 (zitiert im Geschichtsblog der britischen Regierung; deutsche Übersetzung)"
+    },
+    "kronoloji": [
+      {
+        "tarih": "29. November 1962",
+        "olay": "Großbritannien und Frankreich unterzeichnen einen Vertrag über ein Überschall-Passagierflugzeug."
+      },
+      {
+        "tarih": "11. Dezember 1967",
+        "olay": "Tony Benn kündigt in Toulouse an, dass auch das britische Flugzeug „Concorde“ mit „e“ geschrieben wird."
+      },
+      {
+        "tarih": "2. März 1969",
+        "olay": "André Turcat absolviert in Toulouse mit dem Prototyp 001 den Erstflug (29 Minuten)."
+      },
+      {
+        "tarih": "21. Januar 1976",
+        "olay": "Concorde-Maschinen von British Airways (London–Bahrain) und Air France (Paris–Dakar–Rio) starten gleichzeitig."
+      },
+      {
+        "tarih": "22. November 1977",
+        "olay": "Der planmäßige Concorde-Verkehr nach New York beginnt."
+      },
+      {
+        "tarih": "25. Juli 2000",
+        "olay": "Air France 4590 stürzt in Gonesse ab; 113 Menschen kommen ums Leben."
+      },
+      {
+        "tarih": "24. Oktober 2003",
+        "olay": "British Airways fliegt den letzten planmäßigen Concorde-Flug."
+      }
+    ],
+    "biliyorMuydun": [
+      "Gordon Davidson, der Concorde-Direktor von BA, hatte die Chance auf einen problemlosen gleichzeitigen Start der beiden Flugzeuge zunächst mit 100 zu 1 dagegen veranschlagt (Flight).",
+      "Die Journalisten des Erstflugs flogen von Bahrain mit einer Boeing 747 nach London zurück, weil in der Concorde keine Plätze zu finden waren.",
+      "Am 7. Februar 1996 flog eine Concorde in 2 Stunden 52 Minuten 59 Sekunden von New York nach London."
+    ],
+    "kaynaklar": [
+      "Encyclopaedia Britannica: die Einträge „Concorde“ und „Air France flight 4590“",
+      "BAE Systems Heritage: BAC Concorde",
+      "Smithsonian, Magazin Air & Space: Au Revoir, Concorde",
+      "BEA (Französische Untersuchungsbehörde für Flugunfälle): Final Report, Concorde F-BTSC, 25 July 2000"
+    ],
+    "test": [
+      {
+        "soru": "Warum konnte die Concorde die Schallgeschwindigkeit nur über dem Meer überschreiten?",
+        "secenekler": [
+          "Ihre Triebwerke lieferten über Land zu wenig Schub",
+          "Die Start- und Landebahnen an Land waren zu kurz",
+          "Der Überschallknall störte die Menschen am Boden",
+          "Treibstoff konnte nur an Hafenstationen getankt werden"
+        ],
+        "aciklama": "Laut Text störte der Überschallknall die Menschen am Boden, und am 27. April 1973 verboten die USA Zivilflugzeugen den Überschallflug über Land. Deshalb konnte die Concorde die Schallgeschwindigkeit nur über dem Meer überschreiten."
+      },
+      {
+        "soru": "Was kündigte Tony Benn am 11. Dezember 1967 in Toulouse an?",
+        "secenekler": [
+          "Das Flugzeug werde in „Super Caravelle“ umbenannt",
+          "Das Projekt werde der Kosten wegen gestoppt",
+          "Das Flugzeug werde nur in Frankreich gebaut",
+          "Der Name werde auch englisch mit „e“ geschrieben"
+        ],
+        "aciklama": "Laut Text verkündete Technologieminister Tony Benn, dass das in Großbritannien „Concord“ genannte Flugzeug fortan wie in Frankreich „Concorde“ mit „e“ geschrieben werde."
+      },
+      {
+        "soru": "Wie viele der 20 gebauten Concorde gingen in den Passagierdienst?",
+        "secenekler": [
+          "7",
+          "14",
+          "16",
+          "20"
+        ],
+        "aciklama": "Laut Text entstanden insgesamt 20 Concorde; 14 davon gingen in den Passagierdienst, je sieben zu British Airways und zu Air France."
+      }
+    ]
   }
 }

@@ -1273,5 +1273,225 @@
     "aciklama": "According to the text, after the prize was not given to Tolstoy, 42 Swedish writers and artists, among them August Strindberg and Selma Lagerlöf, sent him an address of tribute."
    }
   ]
+ },
+ "baird-ilk-televizyon-gosterimi-1926": {
+  "baslik": "From a Tea Chest to Soho: Baird and the First Television Demonstration",
+  "altBaslik": "A disc cut from a hatbox, a ventriloquist's dummy head and forty guests: this is how television was first shown to the world.",
+  "ozet": "On 26 January 1926, John Logie Baird showed members of the Royal Institution a moving face transmitted across a room in his workshop at Frith Street in London. His mechanical system was eventually beaten by electronic television, but the question \"who invented television?\" has no single answer.",
+  "yer": "22 Frith Street, Soho, London, England (earlier, Hastings)",
+  "yilEtiketi": "26 January 1926",
+  "bolumler": [
+   {
+    "baslik": "A Tuesday Evening in Soho",
+    "metin": "26 January 1926, a Tuesday evening. In London's Soho, guests are climbing in small groups to a cramped workshop in the upper floors of 22 Frith Street. They are about forty members of the Royal Institution, Britain's long-established scientific society. Their host is John Logie Baird, a 37-year-old Scottish inventor. The room is full of a large spinning disc, powerful lamps and tangled wires; Baird calls the contraption a \"televisor\". According to one account, the guests take turns in front of the camera while the others watch their faces on a small screen. We do not know from the documents what the room felt like; but we can imagine that the whirring disc and the hot lamps made for an unforgettable atmosphere.\n\nThis evening is one of the most-cited moments in the history of television; yet no story shows better that the question \"who invented television?\" has no single name as its answer. Let us look first at how Baird got here, and then at what followed."
+   },
+   {
+    "baslik": "A Tea Chest and a Hatbox in Hastings",
+    "metin": "Baird's beginnings were not so grand. He was born in 1888 in Helensburgh, Scotland, and studied electrical engineering in Glasgow; because of poor health since childhood, he was not called up in the First World War. The inventions he tried in order to earn money, such as a glass razor blade that would never rust, came to nothing. In late 1922 he settled in Hastings on England's south coast to recover his health, and began looking for a way to send moving pictures by radio. He had no research team, no laboratory and no money.\n\nAccording to the Science Museum Group, he built his first apparatus from a hatbox, a tea chest, bicycle-lamp lenses, scissors and needles; other sources add sealing wax and a small motor. According to a local-history source, the needles were of the kind used for darning socks, and a schoolboy, Norman Loxdale, helped him collect the parts. The pictures he produced in Hastings were at first only crude, shadow-like shapes. In July 1924 a short circuit in his workshop gave him an electric shock of about 1000 volts (sources vary between 1000 and 1200); his hand was burnt. His landlord asked him to vacate the workshop, and Baird returned to London in August 1924. According to English Heritage, from November 1924 he used two attic rooms in Frith Street as his laboratory."
+   },
+   {
+    "baslik": "An Old Idea: Nipkow's Disc and Selfridges",
+    "metin": "The basic principle Baird used reached back a generation before him. The German Paul Nipkow had been granted a patent for an \"Elektrisches Teleskop\" (electric telescope), effective from 6 January 1884 and issued on 15 January 1885. The idea was a spinning disc with holes arranged in a spiral that scanned a picture line by line: a selenium cell would turn brightness into an electrical signal, and a second disc spinning in step at the receiver would rebuild the picture. The German Patent and Trade Mark Office assumes that Nipkow never tried it and notes that the device would most probably not have worked in 1884: the selenium cell was slow and keeping the discs in synchrony was unsolved. Baird, for his part, tried to make the old idea work, with a British patent dated 29 December 1923 that put lenses in the holes of the disc.\n\nIn March 1925 the Selfridges store on Oxford Street invited Baird for three weeks of demonstrations. The first public day is given as 16 March; some sources say 25 March or April. What was shown was not yet true television: crude shapes and a paper mask that seemed to wink when its eyes were covered. Hundreds of people watched, but Baird did not yet count it as \"true television\"."
+   },
+   {
+    "baslik": "Stooky Bill and the Office Boy",
+    "metin": "The real breakthrough came on 2 October 1925. The experiment's lamps were so hot that a human subject could not be used, so Baird used the head of a ventriloquist's dummy. Known as \"Stooky Bill\" (\"Stookie Bill\" in some sources), the head appeared on the screen, for the first time, with gradations of light and shade, that is, as a tonal image.\n\nAccording to the common account, Baird then called in William Taynton, a 20-year-old office boy from the floor below. On Taynton's first try the picture came out blurred by the heat and the light; Baird gave him half a crown and asked him to keep still, and this time the face appeared on the screen. The details of this story are disputed: according to some sources, others such as John Hart and the doorman of a London club also claimed to have been the first face, and a letter signed by Baird is said to name J. E. Hamelford. So the sentence \"the first human face was Taynton's\" is a common account, not a settled verdict. Taynton was present at the ceremony in 1951 when the plaque at Frith Street was unveiled."
+   },
+   {
+    "baslik": "The Times, the Atlantic and Colour",
+    "metin": "Baird gave the 26 January demonstration about four months after the first tonal image. Two days later, on 28 January 1926, The Times ran a small three-paragraph item low on page 9, headed \"successful test of new apparatus\". The paper called the image \"faint and often blurred\", but supported the claim that facial expression and movement could be transmitted instantly; how far the system would come to practical use, it wrote, remained to be seen. The picture had about 30 lines and measured only about 9 by 5 centimetres. The IEEE plaque calls it \"the world's first public demonstration of live television\"; the Science Museum Group calls it the first demonstration, though a very rudimentary one. The word \"first\" changes with what you mean by first.\n\nIn 1927 Baird founded the Baird Television Development Company; his first firm, Television Ltd, had been set up in 1925. On the evening of 8 February 1928 he sent a television picture by short wave from London to Hartsdale, New York; The New York Times described the pictures as crude, imperfect and broken, but pictures nonetheless. On 3 July 1928 he showed colour transmission: the discs at both ends had three spiral rows of holes, each covered with a filter of a different primary colour. On 30 September 1929 the BBC began experimental broadcasts using his 30-line system; on 22 August 1932 the BBC began making the programmes itself."
+   },
+   {
+    "baslik": "The Electronic Rival and \"Who Invented It?\"",
+    "metin": "The limits of mechanical television were clear from the start: the large holes of the spinning discs lowered the resolution, and sparse scanning made the picture flicker. Another path was opening. The Scot Alan Campbell Swinton had proposed in 1908 a fully electronic system using cathode-ray tubes as both camera and receiver, but never built it. Vladimir Zworykin filed a patent application for an electronic system in 1923; Philo Farnsworth showed a primitive electronic system in San Francisco in 1927. With RCA's backing, Zworykin developed the Iconoscope camera tube in 1931; at EMI, founded the same year, Isaac Shoenberg's team produced the 405-line system.\n\nOn 2 November 1936 the BBC began high-definition broadcasts from Alexandra Palace; Baird's 240-line system and the Marconi-EMI 405-line electronic system were used alternately. Baird's studios at the Crystal Palace were destroyed in a fire at the end of November 1936. In February 1937 the BBC adopted only Marconi-EMI; the last broadcast with the Baird system was on 30 January 1937. One source gives the immobility of the Baird cameras as one of the reasons: tanks, hoses, cables.\n\nSo who invented television? The framework suggested by the Science Museum Group is balanced: television is a composite invention, born from the merging of many earlier inventions, and the answer depends on how you define \"invention\" and \"television\". Nipkow's principle, Baird's first truly moving, tonal picture, and the electronic systems of Farnsworth, Zworykin and EMI are all links in this chain. Baird kept working: in February 1938 he showed large-screen colour pictures at the Dominion Theatre, and he died in Bexhill on 14 June 1946. The screen in our homes today is not Baird's system, but the possibility he showed was real."
+   }
+  ],
+  "alinti": {
+   "metin": "The image of the dummy's head formed itself on the screen with what appeared to be almost unbelievable clarity.",
+   "kaynak": "John Logie Baird, describing the experiment of 2 October 1925 (his autobiographical notes, Sermons, Soap and Television, Royal Television Society, 1988)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "15 January 1885",
+    "olay": "Paul Nipkow is granted a patent for an \"Elektrisches Teleskop\" (effective from 6 January 1884)."
+   },
+   {
+    "tarih": "16 March 1925",
+    "olay": "First public day of Baird's demonstrations at Selfridges (some sources say 25 March or April)."
+   },
+   {
+    "tarih": "2 October 1925",
+    "olay": "Stooky Bill's head produces a tonal picture on the screen; William Taynton's face is shown afterwards."
+   },
+   {
+    "tarih": "26 January 1926",
+    "olay": "Baird shows television to members of the Royal Institution at 22 Frith Street."
+   },
+   {
+    "tarih": "8 February 1928",
+    "olay": "A television picture is sent from London to Hartsdale, New York."
+   },
+   {
+    "tarih": "3 July 1928",
+    "olay": "Baird demonstrates colour television."
+   },
+   {
+    "tarih": "2 November 1936 - 30 January 1937",
+    "olay": "The BBC alternates the two systems; the last broadcast with the Baird system is on 30 January 1937."
+   }
+  ],
+  "biliyorMuydun": [
+   "Nipkow could not afford the patent fee, so his girlfriend, Sophia Colonius, paid it.",
+   "The Science Museum Group has catalogued a sample of hair from the dummy head that was part of Baird's 1925-1926 transmitter as a separate object.",
+   "From 1934 to 1936 Farnsworth worked together with Baird's company, Baird Television Limited."
+  ],
+  "kaynaklar": [
+   "IEEE Milestone: First Public Demonstration of Television, 1926 (Engineering and Technology History Wiki)",
+   "Science Museum Group Collection ve National Science and Media Museum blogu: Baird'in deney aygıtı, Stookie Bill, İngiliz televizyonunun zaman çizelgesi",
+   "English Heritage: John Logie Baird mavi plaket sayfası (22 Frith Street)",
+   "Encyclopaedia Britannica: John Logie Baird; Television technology (Electronic systems)"
+  ],
+  "test": [
+   {
+    "soru": "Why did Baird use the head of a ventriloquist's dummy in his experiments in 1925?",
+    "secenekler": [
+     "The law of the time forbade experiments on people",
+     "The Royal Institution had required a dummy to be used",
+     "The lamps were too hot for any human subject",
+     "The dummy's face looked larger on screen than a human face"
+    ],
+    "aciklama": "According to the text, the experiment's lamps were so hot that a human subject could not be used, so Baird used the head known as \"Stooky Bill\"."
+   },
+   {
+    "soru": "What did The Times report of 28 January 1926 say about Baird's demonstration?",
+    "secenekler": [
+     "Faint and blurred, yet it backed the claim about facial expression",
+     "The picture was flawless; the paper urged that the system go on sale at once",
+     "No picture was received, so the demonstration was judged a total failure",
+     "The picture was in colour, but the screen worked for only a few seconds"
+    ],
+    "aciklama": "According to the text, the paper found the image \"faint and often blurred\", but supported the claim that facial expression and movement could be transmitted instantly. It was a small item on page 9."
+   },
+   {
+    "soru": "According to the text, which of the two systems the BBC alternated at Alexandra Palace in 1936 had more lines?",
+    "secenekler": [
+     "Baird's old 30-line experimental system, used by the BBC since 1929",
+     "Baird's 240-line mechanical scanning system",
+     "Both had the same number of lines; they differed only in colour",
+     "Marconi-EMI's 405-line system"
+    ],
+    "aciklama": "According to the text, on 2 November 1936 the BBC alternated Baird's 240-line system with Marconi-EMI's 405-line electronic system; the one with more lines was Marconi-EMI. In February 1937 the BBC adopted only Marconi-EMI. The text does not state the BBC's reasons for this choice."
+   }
+  ]
+ },
+ "concorde-ilk-yolcu-ucusu-1976": {
+  "baslik": "Two Concordes, One Countdown: Supersonic Travel Begins",
+  "altBaslik": "From London to Bahrain, from Paris to Rio: on 21 January 1976 two aircraft set off together after a 30-second countdown; the story behind them was woven from a treaty, a letter “e” and a great commercial disappointment.",
+  "ozet": "On 21 January 1976, British Airways (London–Bahrain) and Air France (Paris–Dakar–Rio de Janeiro) Concordes took off at the same moment, flying the first scheduled supersonic passenger services. Yet because of the sonic boom, noise and cost, only 20 aircraft were built.",
+  "yer": "London (Heathrow) and Paris, United Kingdom and France",
+  "yilEtiketi": "21 January 1976",
+  "bolumler": [
+   {
+    "baslik": "A Synchronised Countdown",
+    "metin": "21 January 1976. At Heathrow in London one Concorde, and in Paris another, wait at the start of the runway. They cannot see each other, but the pilots are linked by radio: according to Aviation Week, the two pilots make a 30-second countdown together; Flight magazine calls it “a Houston-style countdown”. At 11:40 London time both aircraft begin to roll, and the British aircraft lifts off about 35 seconds later.\n\nBritish Airways' G-BOAA is heading for Bahrain; the flight takes 3 hours 38 minutes and the aircraft lands on schedule. Air France's F-BVFA flies to Rio de Janeiro by way of Dakar and arrives 42 minutes late. According to Flight, there are about a hundred people aboard the Bahrain flight: 30 are ticketed passengers, and some 60 are journalists, aviation executives and guests. For the return there are no Concorde seats left, so the journalists fly back to London on a Boeing 747. This is the world's first scheduled supersonic passenger service; but the story had begun much earlier, around a negotiating table."
+   },
+   {
+    "baslik": "A Treaty and an “e”",
+    "metin": "It began on 29 November 1962: Britain and France signed a treaty to develop and build a supersonic passenger aircraft together. The treaty divided the work, the expense and the sales revenue equally between the two governments. According to later testimony in Britain, the treaty had no “break clause” that would have made withdrawing from the project easier. In 1964 the newly elected Labour government wanted to pull out of the project; according to the UK government's history blog, France then cut off diplomatic communication with London, and it was also taken into account that the French might claim the cost of breaking the treaty in court. Britain carried on with the project.\n\nCosts grew rapidly. The sources differ on the details: one British government article says the cost rose from an original estimate of £70 million to more than £1.3 billion; a witness-seminar text published by King's College London says it rose from £150-170 million to £1.7 billion. The direction is the same in both: spending reached roughly ten times the original estimate, or more.\n\nThe name was disputed too. In Britain the aircraft was called “Concord”, in France “Concorde”; the dispute over the spelling went back as far as 1962. On 11 December 1967 in Toulouse, the Minister of Technology, Tony Benn, announced that from then on the British aircraft's name would also be spelt with an “e”. According to the UK government's history blog, Benn said in the same speech that the “e” stood for many things: “E” stood for excellence, for England, for Europe and for Entente, that is, the closeness between the two countries."
+   },
+   {
+    "baslik": "A Trip Around the Runway",
+    "metin": "2 March 1969, Toulouse. The first flight of a great invention was modest: prototype number 001, under Chief Pilot André Turcat, took off at 15:38. According to Airbus, the flight lasted 29 minutes, the speed did not exceed 480 kilometres per hour, and about 600 journalists watched. Turcat described the flight as “a trip around the runway”. The British-built 002 took off from Filton on 9 April 1969; its pilot was Brian Trubshaw. The speed of sound was passed on 1 October 1969, and twice the speed of sound (Mach 2) for the first time on 4 November 1970.\n\nIn cruise Concorde reached Mach 2.04, that is about 2,179 kilometres per hour, and climbed as high as 60,000 feet (about 18 kilometres). Reaching this speed required several hard problems to be solved together. A thin, swept-back triangular (delta) wing cut drag and gave enough lift at take-off and landing; but a delta wing demands a high nose angle on landing. So that the pilots would not lose sight of the runway, the nose could be tilted down by up to about 13 degrees. Heat was a separate matter: at Mach 2 the skin of the nose reached about 127 °C, and the fuselage warmed and lengthened; sources put this lengthening at roughly 12 to 30 centimetres. A special white paint helped shed the heat."
+   },
+   {
+    "baslik": "Fast Over the Sea, Slow Over the Land",
+    "metin": "Concorde's real problem was not its speed but the noise it left behind. The sonic boom, the sharp noise that reaches the ground when an aircraft passes the speed of sound, had long been a matter of dispute in the United States: in towns overflown by military jets, residents complained of the booms and of rattling windows. On 27 April 1973, civil aircraft were banned in the US from flying faster than sound over land. For that reason Concorde could pass the speed of sound only over the sea.\n\nNew York opened another door. The Port Authority of New York and New Jersey, which runs the airports, banned Concorde landings on 11 March 1976. According to Airways magazine the heart of the argument was airport noise: opponents called it “the world's noisiest plane”. The ban was lifted on 17 October 1977, and scheduled services to New York began on 22 November 1977. Services to Washington had begun in 1976.\n\nThis resistance hit sales too. According to a British witness-seminar text, by May 1967, 16 airlines had taken options on 74 aircraft in total; but in 1973 Pan Am and TWA pulled out. In the end only two state-owned airlines, British Airways and Air France, bought the aircraft. In 1974 the two governments decided to finish the 16 production aircraft then in hand and stop there. In all 20 Concordes were built; 14 of them entered passenger service, seven with the British and seven with the French airline."
+   },
+   {
+    "baslik": "An Expensive Privilege",
+    "metin": "Concorde was not for everybody. It carried about 100 passengers in a single class; a Boeing 747 could carry up to 452. The ticket matched: according to Britannica, in 1996 a British Airways round-trip ticket between New York and London cost $7,574; Air & Space magazine, a Smithsonian publication, gives the average round-trip fare as about $12,000. These figures rest on different measurements and cannot be compared exactly. According to Britannica, most flights were about half full; some of the passengers were guests of the airline or used a class upgrade. On an Atlantic crossing the aircraft burned about a ton of fuel per seat. The Smithsonian curator Bob van der Linden called the project “an economic black hole”."
+   },
+   {
+    "baslik": "Gonesse and Farewell",
+    "metin": "On 25 July 2000, Air France's Concorde flight 4590 took off from Paris-Charles de Gaulle on a charter flight to New York. There were 100 passengers and 9 crew aboard; most of the passengers were German tourists on their way to join a Caribbean cruise from New York. Shortly after take-off the aircraft crashed onto a hotel in Gonesse. All 109 people aboard and 4 people on the ground, 113 people in all, lost their lives.\n\nAccording to the report published in January 2002 by BEA, the French accident-investigation bureau, the chain of events began on the runway: Concorde ran over a metal strip dropped by another aircraft, its tyre burst, pieces of tyre struck a fuel tank, the leaking fuel ignited, and the fire cut the power of the engines. The Concordes were grounded; with Kevlar-lined fuel tanks, a strengthened undercarriage and new tyres, they flew again in November 2001.\n\nBut confidence and revenue did not recover enough. After 11 September airline revenues had also fallen; British Airways said the aircraft was becoming ever harder and more expensive to maintain. Air France made its last scheduled flight in May 2003 and British Airways on 24 October 2003; Concorde's final flight took place on 26 November 2003, from Heathrow to Bristol.\n\nThe Soviet Tu-144 had begun carrying cargo in December 1975, and its passenger flights began in 1977; its programme ended after 102 flights, 55 of them with passengers. Concorde is remembered less as a commercial success than as an engineering test. On 7 February 1996 a New York–London flight was completed in 2 hours 52 minutes 59 seconds."
+   }
+  ],
+  "alinti": {
+   "metin": "From now on the British Concorde will also be spelt with an ‘e’.",
+   "kaynak": "Tony Benn, Toulouse, 11 December 1967 (quoted on the UK government's History blog)"
+  },
+  "kronoloji": [
+   {
+    "tarih": "29 November 1962",
+    "olay": "Britain and France sign a treaty for a supersonic passenger aircraft."
+   },
+   {
+    "tarih": "11 December 1967",
+    "olay": "In Toulouse, Tony Benn announces that the British aircraft's name will also be spelt “Concorde”, with an “e”."
+   },
+   {
+    "tarih": "2 March 1969",
+    "olay": "André Turcat makes the first flight in prototype 001 at Toulouse (29 minutes)."
+   },
+   {
+    "tarih": "21 January 1976",
+    "olay": "British Airways (London–Bahrain) and Air France (Paris–Dakar–Rio) Concordes take off at the same moment."
+   },
+   {
+    "tarih": "22 November 1977",
+    "olay": "Scheduled Concorde services to New York begin."
+   },
+   {
+    "tarih": "25 July 2000",
+    "olay": "Air France 4590 crashes at Gonesse; 113 people lose their lives."
+   },
+   {
+    "tarih": "24 October 2003",
+    "olay": "British Airways flies Concorde's last scheduled service."
+   }
+  ],
+  "biliyorMuydun": [
+   "BA's Concorde director Gordon Davidson had originally put the odds against a trouble-free simultaneous take-off of the two aircraft at 100 to 1 (Flight).",
+   "The journalists of the first flight rode a Boeing 747 back from Bahrain to London because no Concorde seats could be found.",
+   "On 7 February 1996 a Concorde flew from New York to London in 2 hours 52 minutes 59 seconds."
+  ],
+  "kaynaklar": [
+   "Encyclopaedia Britannica: the entries “Concorde” and “Air France flight 4590”",
+   "BAE Systems Heritage: BAC Concorde",
+   "Smithsonian, Air & Space magazine: Au Revoir, Concorde",
+   "BEA (French Accident Investigation Bureau): Final Report, Concorde F-BTSC, 25 July 2000"
+  ],
+  "test": [
+   {
+    "soru": "Why could Concorde pass the speed of sound only over the sea?",
+    "secenekler": [
+     "Its engines could not give enough thrust over land",
+     "Runways on land were too short for take-off",
+     "The sonic boom disturbed people on the ground",
+     "Fuel could be loaded only at harbour stations"
+    ],
+    "aciklama": "According to the text, the sonic boom disturbed people on the ground, and on 27 April 1973 the US banned civil aircraft from flying faster than sound over land. That is why Concorde could pass the speed of sound only over the sea."
+   },
+   {
+    "soru": "What did Tony Benn announce in Toulouse on 11 December 1967?",
+    "secenekler": [
+     "That the aircraft would be renamed “Super Caravelle”",
+     "That the project would be halted because of cost",
+     "That the aircraft would be built only in France",
+     "That the name would be spelt with an “e” in English too"
+    ],
+    "aciklama": "According to the text, the Minister of Technology, Tony Benn, announced that the aircraft known in Britain as “Concord” would from then on be spelt “Concorde”, with an “e”, as the French spelt it."
+   },
+   {
+    "soru": "How many of the 20 Concordes built entered passenger service?",
+    "secenekler": [
+     "7",
+     "14",
+     "16",
+     "20"
+    ],
+    "aciklama": "According to the text, 20 Concordes were built in all; 14 of them entered passenger service, seven with British Airways and seven with Air France."
+   }
+  ]
  }
 }
