@@ -1,5 +1,6 @@
 """Zamanname Instagram Story kartları (1080x1920). Üst ~250 px ve alt ~260 px Instagram arayüzüne bırakılır."""
-import asyncio, json, sys, html
+import asyncio, json, sys, html, base64, pathlib
+AMBLEM = "data:image/png;base64," + base64.b64encode((pathlib.Path(__file__).parent / "amblem.png").read_bytes()).decode()
 from playwright.async_api import async_playwright
 SITE = "file:///home/claude/tarih/index.html"
 W, H = 1080, 1920
@@ -22,7 +23,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F7F3EA}
 #k .hik b{color:#745510;font-weight:600}
 #k .cta{font-size:40px;line-height:1.3;color:#4A4034;margin-top:34px}
 #k .alt{flex:none;margin:0 72px;padding:28px 0 290px;display:flex;justify-content:space-between;align-items:center;border-top:2px solid #D8CFBB}
-#k .marka{font-size:42px;font-weight:600}
+#k .marka img{width:92px;height:92px;border-radius:50%;box-shadow:0 2px 10px rgba(43,34,24,.25)}
+#k .marka{display:flex;align-items:center;gap:20px;font-size:42px;font-weight:600}
 #k .adres{font-size:32px;color:#745510;font-weight:600}
 """
 async def kart(pg, k):
@@ -43,11 +45,20 @@ async def kart(pg, k):
         else:
             g = f'<span class="etiket">Akışta yeni gönderi</span><h1>{e(k["baslik"])}</h1><div class="cta">Bu akşamki hikâye profilde seni bekliyor.</div><div class="hik"><b>Profile dokun, gönderiyi gör</b></div>'
     yil = f'<span class="yil">{e(k["yil"])}</span>' if k.get("yil") else ""
-    doc = f'<div id="k" lang="tr" style="--cc:{cc.strip() or "#745510"}"><div class="sahne">{svg}{yil}</div><div class="govde">{g}</div><div class="alt"><span class="marka">Zamanname</span><span class="adres">zamanname.com</span></div></div>'
+    doc = f'<div id="k" lang="tr" style="--cc:{cc.strip() or "#745510"}"><div class="sahne">{svg}{yil}</div><div class="govde">{g}</div><div class="alt"><span class="marka"><img src="{AMBLEM}" alt="">Zamanname</span><span class="adres">zamanname.com</span></div></div>'
     await pg.evaluate("""([css,doc])=>{document.body.innerHTML=doc;const s=document.createElement('style');s.textContent=css;document.head.appendChild(s);document.documentElement.removeAttribute('data-theme');window.scrollTo(0,0)}""", [CSS, doc])
     await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(250)
     # taşma denetimi: gövde içeriği alt çizgiye taşmamalı
     tas = await pg.evaluate("(()=>{const g=document.querySelector('#k .govde');return g.scrollHeight>g.clientHeight+2})()")
+    cak = await pg.evaluate("""()=>{const root=document.querySelector('#kart,#k');const K=root.getBoundingClientRect();
+      const sel='h1,p,li,.soru,.cta,.etiket,.marka,.adres,.yil,.soz,.bilgi,.kaynak,.hik,.marka img';
+      const E=[...root.querySelectorAll(sel)].filter(e=>e.offsetWidth&&!e.closest('svg'));const out=[];
+      const R=E.map(e=>e.getBoundingClientRect());
+      for(let i=0;i<E.length;i++){const a=R[i];if(a.left<K.left-1||a.right>K.right+1||a.bottom>K.bottom+1)out.push('kenar:'+E[i].className+E[i].tagName);
+        for(let j=i+1;j<E.length;j++){if(E[i].contains(E[j])||E[j].contains(E[i]))continue;const c=R[j];
+          if(a.left<c.right-1&&c.left<a.right-1&&a.top<c.bottom-1&&c.top<a.bottom-1)out.push((E[i].className||E[i].tagName)+'~'+(E[j].className||E[j].tagName))}}
+      const g=root.querySelector('.govde');if(g&&g.scrollHeight>g.clientHeight+2)out.push('govde-tasma');return out}""")
+    if cak: print("ÇAKIŞMA", k.get("cikti"), cak)
     await pg.screenshot(path=k["cikti"], clip={"x":0,"y":0,"width":W,"height":H})
     return tas
 async def main(spec):

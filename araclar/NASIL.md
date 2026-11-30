@@ -11,3 +11,7 @@
 - Kullanılan hikâyeler `plan/kullanilan.json` içinde; tekrar etme.
 - Felaket ve ölüm içeren yıl dönümlerinde "…" gibi hafif ifadeler kullanma, saygılı bir anma cümlesi ekle.
 - Sarı ile lacivert asla yan yana kullanılmaz.
+
+## Amblem (30 Kasım 2026)
+- Tüm kartların altında, "Zamanname" yazısının yanında profil fotoğrafıyla aynı amblem (`araclar/amblem.png`) bulunur. Kart üreticileri bu dosyayı kendi klasörlerinden okur; silme.
+- Üreticiler her kartta yazı/amblem çakışmasını ölçer; çıktıda "ÇAKIŞMA" satırı görürsen metni kısaltıp o kartı yeniden üret. Çakışmalı kart asla zamanlanmaz.
