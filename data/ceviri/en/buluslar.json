@@ -1056,5 +1056,222 @@
     "aciklama": "According to the text, if the two tips of the wings were twisted in opposite directions, one side produced more lift and the other less, and the machine could be banked in the desired direction; this was the solution to the control problem."
    }
   ]
+ },
+ "marconi-atlantik-sinyali-1901": {
+  "baslik": "Three Dots: Marconi and the Signal That Crossed the Ocean",
+  "altBaslik": "On a windswept hill in Newfoundland, a wire carried aloft by a kite and three faint clicks from across the ocean: a moment still debated today.",
+  "ozet": "On 12 December 1901, Marconi reported hearing the Morse letter \"S\", sent from Cornwall, in Newfoundland. His only witness was his assistant and no printed record exists; but two months later a documented reception aboard a ship showed that the Atlantic could be crossed.",
+  "yer": "St. John's (Signal Hill), Newfoundland, and Poldhu, Cornwall",
+  "yilEtiketi": "12 December 1901",
+  "bolumler": [
+   {
+    "baslik": "A Kite in the Wind",
+    "metin": "December 1901. On Newfoundland's rocky coast the air is cold and the wind is wet and fierce. On Signal Hill, overlooking the Atlantic, a young man sits inside a building with a telephone earpiece pressed to his ear, almost perfectly still, waiting. Outside, a kite in the sky holds a thin wire at a height of well over a hundred metres. That wire is his antenna.\n\nHis name is Guglielmo Marconi, an Italian inventor born in Bologna in 1874, now 27 years old. What he is waiting for is a very faint click from the far side of the ocean, about 3,500 kilometres away: three short dots in Morse code. If he hears it, he will have shown that wireless telegraphy can span oceans. This is one of those rare inventions whose story mixes what is firmly known with a debate that still goes on, so we will try to keep the two apart from the start."
+   },
+   {
+    "baslik": "From Cornwall to Newfoundland",
+    "metin": "Wireless telegraphy meant sending Morse code by radio waves, without wires. Marconi had made it work over short distances; now his target was the Atlantic. Many people thought it could not be done: radio waves were believed to travel in straight lines, so the curve of the Earth would swallow them somewhere out over the sea.\n\nThe transmitter was built at Poldhu in Cornwall, England. John Ambrose Fleming designed its heavy machinery, while Marconi arranged the aerial circuits. The first aerial had about 400 wires hung in a cone from a circle of masts; a storm destroyed it on 17 September 1901. On the American side, the aerial of the receiving station at Cape Cod, Massachusetts, was also blown down on 26 November. The temporary aerial at Poldhu was not efficient enough to reach Cape Cod, so Marconi chose a much closer site: St. John's, Newfoundland. He arrived there on 6 December with his assistants George Kemp and Percy Paget."
+   },
+   {
+    "baslik": "12 December: Three Dots",
+    "metin": "The setup on Signal Hill was simple but laborious. Instead of masts, balloons and kites would carry the aerial; one balloon was lost at sea. On the morning of 12 December a fierce gust snapped the rope of the first kite. The second kite stayed up, and it held long enough for reception.\n\nMarconi had connected a telephone earpiece to the receiver instead of a recorder that writes on paper tape, because he feared the incoming signal would be too weak to drive the recorder. Poldhu, meanwhile, was repeating the same signal at pre-arranged hours: the letter S in Morse, three dots. According to Marconi's diary, signals were heard at about 12:30, 1:10 and 2:20. He also handed the earpiece to Kemp, who said he heard the signal as well. Marconi reported hearing signals the next day too. It is not hard to imagine how those hours went: trying to pick out three short clicks from the crackle in the earpiece, allowing for the antenna each time the kite lurched, perhaps waiting again and again to be sure of what he had heard. A few days later, on 15-16 December, he announced the news to the press, and it made headlines in newspapers around the world."
+   },
+   {
+    "baslik": "Doubts and a Legal Obstacle",
+    "metin": "The announcement brought doubt along with applause, because there was no solid proof: the only person to hear the signal was Marconi's own assistant, the signal was weak, and there was no printed record. Some experts said that atmospheric noise, that is, lightning and electrical crackle in the air, could have resembled three dots. Another objection concerned timing: the medium waves Marconi used usually travel long distances at night, yet the signal was received in daytime. The Canadian researcher John Belrose argued in an analysis from 1995 that crossing this distance in daylight was highly unlikely. Some historians think Marconi's untuned receiver may have picked up a high-frequency harmonic. These are hypotheses; none of them has been conclusively proven.\n\nThere was also a legal problem. In Newfoundland, the telegraph monopoly belonged to the Anglo-American Telegraph Company under a 50-year contract, and it lasted until 1904. On 16 December the company's lawyer handed Marconi a letter stating that his work violated the contract and that the company would go to court if he continued. On 24 December Marconi left St. John's for Nova Scotia."
+   },
+   {
+    "baslik": "Proof from the SS Philadelphia",
+    "metin": "Marconi supplied the real proof two months later. In February 1902 he sailed west from Cherbourg aboard the SS Philadelphia, and this time he had the signals from Poldhu printed on paper tape by a Morse inker. Captain A. R. Mills and other officers were aboard; Mills and the chief officer signed and certified the messages and signals that were printed. Receptions at 2,099 miles (about 3,400 kilometres) from Poldhu were also recorded.\n\nThe experiment held another surprise: in daylight, reception reached only about 700 miles, while the greatest distances were covered at night. Marconi had not expected this. The finding made the daytime reception of December 1901 all the more questionable. Marconi's own account was published in McClure's Magazine in April 1902. Even so, the experiment showed, in documented form, that the Atlantic really could be crossed. So there is an important difference between the doubtful moment of December 1901 and the signed records of February 1902."
+   },
+   {
+    "baslik": "Legacy: Beyond the Horizon",
+    "metin": "These trials showed that radio waves were not confined by the horizon. In 1902, Arthur Kennelly and Oliver Heaviside proposed that there might be an electrically charged layer high in the atmosphere that reflects waves back to Earth; today we call it the ionosphere. No such layer was known in Marconi's time. At the end of 1902, the first wireless message from North America to Europe was sent from the station at Glace Bay in Canada.\n\nIn 1909 Marconi shared the Nobel Prize in Physics with the German physicist Karl Ferdinand Braun; the prize was awarded for their contributions to the development of wireless telegraphy. What exactly happened on Signal Hill on 12 December 1901 is still debated today. But that wireless communication could cross oceans was settled by the documented trials that followed. 12 December 2026 is the 125th anniversary of that moment."
+   }
+  ],
+  "alinti": null,
+  "kronoloji": [
+   {
+    "tarih": "17 September 1901",
+    "olay": "The giant aerial at Poldhu is destroyed in a storm."
+   },
+   {
+    "tarih": "6 December 1901",
+    "olay": "Marconi reaches St. John's with Kemp and Paget."
+   },
+   {
+    "tarih": "12 December 1901",
+    "olay": "Marconi reports hearing the Morse letter \"S\" (three dots) sent from Poldhu."
+   },
+   {
+    "tarih": "16 December 1901",
+    "olay": "The lawyer of the Anglo-American Telegraph Company hands Marconi a letter warning of legal action."
+   },
+   {
+    "tarih": "22 February 1902",
+    "olay": "The SS Philadelphia leaves Cherbourg; in the following days documented reception from Poldhu is made at up to 2,099 miles."
+   },
+   {
+    "tarih": "1902",
+    "olay": "Kennelly and Heaviside propose a layer in the atmosphere that reflects waves."
+   },
+   {
+    "tarih": "1909",
+    "olay": "Marconi and Braun share the Nobel Prize in Physics."
+   }
+  ],
+  "biliyorMuydun": [
+   "Marconi considered using Cabot Tower on Signal Hill, but chose another building nearby because tourist traffic could have given away his purpose.",
+   "Because the signal was listened to with a telephone earpiece, there is no printed record at all of 12 December 1901.",
+   "The IEEE Milestone plaque commemorating the reception on Signal Hill was unveiled on 4 October 1985."
+  ],
+  "kaynaklar": [
+   "IEEE Milestone: Reception of Transatlantic Radio Signals, 1901 (Engineering and Technology History Wiki)",
+   "The Canadian Encyclopedia: Guglielmo Marconi",
+   "Nobel Prize in Physics 1909 (nobelprize.org)",
+   "Museum of the History of Science, Oxford: Marconi exhibition, Atlantic crossing"
+  ],
+  "test": [
+   {
+    "soru": "Why did Marconi use a telephone earpiece in 1901 instead of a tape recorder?",
+    "secenekler": [
+     "The recorder had been damaged at sea on the voyage over",
+     "He feared the signal would be too weak for the recorder",
+     "The Poldhu transmitter was built to send only voice broadcasts",
+     "The telegraph company had banned records by court order"
+    ],
+    "aciklama": "According to the text, Marconi feared the incoming signal would be too weak to drive the recorder. That is also why no printed record remains."
+   },
+   {
+    "soru": "Why is the December 1901 reception considered disputed?",
+    "secenekler": [
+     "Marconi later formally denied having heard the signal",
+     "The Newfoundland government officially banned the test that day",
+     "The signal from Poldhu was audible only around midnight",
+     "Only Marconi and his assistant heard it; nothing was printed"
+    ],
+    "aciklama": "According to the text, the only person to hear the signal was Marconi's own assistant, the signal was weak and there was no printed record; reception in daytime also drew objections."
+   },
+   {
+    "soru": "What was the most surprising finding of the SS Philadelphia trials?",
+    "secenekler": [
+     "Long distances were crossed far better at night",
+     "Signals from Poldhu could not be received at sea at all",
+     "Daytime reception range was clearly longer than at night",
+     "Signals could only be heard a few miles out of port"
+    ],
+    "aciklama": "According to the text, daytime reception reached only about 700 miles, while the greatest distances were covered at night; Marconi had not expected this."
+   }
+  ]
+ },
+ "ilk-nobel-toreni-1901": {
+  "baslik": "From a Secret Will to the First Prizes: The 1901 Nobel Ceremony",
+  "altBaslik": "A decision the inventor of dynamite shared with no one became reality five years after his death, in Stockholm and Kristiania.",
+  "ozet": "Alfred Nobel's will surprised his family, drew legal objections, and took years to put into effect. On 10 December 1901, in Stockholm and Kristiania, the first Nobel Prizes finally found their recipients.",
+  "yer": "Stockholm, Sweden, and Kristiania (present-day Oslo), Norway",
+  "yilEtiketi": "10 December 1901",
+  "bolumler": [
+   {
+    "baslik": "A Hall at Nybroviken",
+    "metin": "This opening scene is a reconstruction based on a few details documented in the sources. 10 December 1901, Stockholm. The great hall of the Royal Swedish Academy of Music, overlooking the Nybroviken inlet, is slowly filling with people in festive dress: prizewinners, speakers, scholars, officials, army officers. Most of those present do not know who will receive the prizes, because the names have been kept secret until the day of the ceremony.\n\nSomeone else sits where the king should be. King Oscar II has gone to Kristiania (present-day Oslo) because the union between Norway and Sweden is threatening to break apart; Crown Prince Gustaf will hand out the diplomas and medals in his place. The day carries a heavier meaning too: exactly five years earlier, on 10 December 1896, Alfred Nobel had died in San Remo, Italy. This ceremony was the result of a decision he had confided to no one in the months before his death."
+   },
+   {
+    "baslik": "The Will Signed in Paris",
+    "metin": "Nobel was the inventor of dynamite, and through his patents and factories he had amassed one of the largest private fortunes in the world. He signed his third and final will on 27 November 1895 at the Swedish-Norwegian Club in Paris. The document was deposited in a bank in Stockholm. When it was opened, it astonished his family, his friends and the public: his fortune, worth more than 31 million Swedish kronor, was to be invested in safe securities, and its yearly return was to be awarded as prizes to those who had conferred \"the greatest benefit on mankind\" in the preceding year.\n\nThe return was to be divided into five equal prizes: physics, chemistry, physiology or medicine, literature, and peace. The Royal Swedish Academy of Sciences would award the physics and chemistry prizes, the Karolinska Institute the medicine prize, and the Swedish Academy the literature prize. The peace prize would be decided by a committee of five chosen by the Norwegian Parliament (the Storting). One sentence of the will was especially striking, for it concerned nationality: the prize should go to the most worthy person, whether Scandinavian or not."
+   },
+   {
+    "baslik": "The \"Merchant of Death\" Story",
+    "metin": "Why did Nobel make such a decision? Since he explained it to no one, we can only speculate. A frequently told story goes like this: in 1888 Nobel's brother Ludvig died in France; a French newspaper mistook the dead man for Alfred and published an obituary under the headline \"Le marchand de la mort est mort\" (\"The merchant of death is dead\"). Alfred, the story says, began to wonder how he would be remembered after his death.\n\nThis account is disputed. Historians have not found the original of the obituary; some dismiss the tale as a myth, while others see it as one of several factors that may have influenced Nobel's decision. What is certain is the will itself, and Nobel's decision to devote his fortune to peace and science."
+   },
+   {
+    "baslik": "Four Years Against the Will",
+    "metin": "The will disappointed some of his relatives. Some relatives wanted it declared invalid; according to the Nobel Peace Center, King Oscar II initially sided with them. Many Swedish conservatives accused the will of being \"unpatriotic,\" since the prizes might not go to Swedes. The institutions that were to award the prizes were also reluctant at first to accept the task. On 26 April 1897 the Norwegian Parliament agreed to take it on, but Norway's peace committee could not hold its first meeting until the validity of the will was confirmed three years later.\n\nThe work fell to the executors, Ragnar Sohlman and Rudolf Lilljequist. Sohlman was a young chemical engineer who had worked in Nobel's laboratory in San Remo. Nobel's assets were scattered across several countries. Fearing that the French authorities would claim the money and block its transfer, the two executors collected shares, bonds and documents from banks in Paris, packed them in crates, and sent them to Sweden from the Gare du Nord as registered luggage. After long negotiations, the executors needed about four years to bring the parties round to the will's wishes. On 29 June 1900, King Oscar II approved the statutes of the newly founded Nobel Foundation."
+   },
+   {
+    "baslik": "Four Prizes in Stockholm, One in Kristiania",
+    "metin": "The Stockholm ceremony opened with the Royal Orchestra playing a festival overture by Ludwig Norman. E. G. Boström, chairman of the Nobel Foundation and a former prime minister, gave a long speech on Nobel's life and work; C. D. af Wirsén, permanent secretary of the Swedish Academy, read a poem. Then the prizes were presented. The Physics Prize went to the German physicist Wilhelm Conrad Röntgen, born in Lennep in Prussia; he was then at the University of Munich and had discovered X-rays on 8 November 1895 in Würzburg. The Chemistry Prize was awarded to the Dutch chemist Jacobus H. van 't Hoff, born in Rotterdam, for his work on the laws of chemical dynamics and on osmotic pressure in solutions. The Medicine Prize went to the German Emil von Behring of Marburg University: his serum therapy against diphtheria had become a weapon against a disease that had previously killed more than 50,000 children in Germany every year.\n\nThe Literature Prize went to the French poet Sully Prudhomme; since he was ill, a French minister received the prize on his behalf. The decision did not please everyone. After the prize was not given to Leo Tolstoy, 42 Swedish writers and artists, among them August Strindberg and Selma Lagerlöf, sent Tolstoy an address of tribute. Some historians note that the Academy interpreted the will's phrase \"an ideal direction\" in a conservative way.\n\nThat same morning at 10 o'clock, the Norwegian Parliament had convened in Kristiania. In place of the committee chairman Getz, who had died a month earlier, the committee member Jørgen Løvland announced the Peace Prize; the ceremony lasted about fifteen minutes. The prize was shared equally by two people: Henry Dunant, founder of the Red Cross, and Frédéric Passy, the eldest and foremost representative of the international peace movement. The sources record no presence of either man at the ceremony; both asked to be released from giving a Nobel lecture, and the committee agreed. Dunant had turned to the idea of the Red Cross after seeing more than 30,000 soldiers die at the Battle of Solferino in 1859; at that time he was living in a nursing home in Heiden, Switzerland. So that creditors could not reach it, his prize money stayed untouched in a Norwegian bank until his death in 1910."
+   },
+   {
+    "baslik": "The Legacy",
+    "metin": "The first prizes were worth 150,000 Swedish kronor each. The boldest feature of a will once criticized as \"unpatriotic\" showed itself on the very first day: among the first six prizewinners there was not a single Scandinavian; German, Dutch, French and Swiss scientists, writers and peace advocates had been honored.\n\nNobel's undisclosed intention, the executors' patience and hard legal bargaining became institutions. The Nobel Prizes are no longer the name of a will but of a ceremony repeated every December. Its date still stands in the right place: 10 December, the day Nobel died."
+   }
+  ],
+  "alinti": {
+   "metin": "…the most worthy shall receive the prize, whether he be Scandinavian or not.",
+   "kaynak": "Alfred Nobel's will, Paris, 27 November 1895"
+  },
+  "kronoloji": [
+   {
+    "tarih": "8 November 1895",
+    "olay": "Röntgen discovers X-rays in Würzburg."
+   },
+   {
+    "tarih": "27 November 1895",
+    "olay": "Nobel signs his last will in Paris."
+   },
+   {
+    "tarih": "10 December 1896",
+    "olay": "Nobel dies in San Remo."
+   },
+   {
+    "tarih": "26 April 1897",
+    "olay": "The Norwegian Parliament agrees to take on the task assigned to it by the will."
+   },
+   {
+    "tarih": "29 June 1900",
+    "olay": "King Oscar II approves the statutes of the Nobel Foundation."
+   },
+   {
+    "tarih": "10 December 1901, morning",
+    "olay": "The first Peace Prize is announced in the Norwegian Parliament in Kristiania."
+   },
+   {
+    "tarih": "10 December 1901",
+    "olay": "The physics, chemistry, medicine and literature prizes are presented at the Academy of Music in Stockholm."
+   }
+  ],
+  "biliyorMuydun": [
+   "More than six years passed between the signing of the will and the presentation of the first prizes.",
+   "At the banquet at the Grand Hotel after the Stockholm ceremony, two marshals carried van 't Hoff around the hall in a golden chair in the small hours.",
+   "Röntgen deliberately did not patent X-rays."
+  ],
+  "kaynaklar": [
+   "Nobel Prize Outreach, \"The very first Nobel Prizes\" and \"From the first Nobel Prize award ceremony, 1901\", nobelprize.org",
+   "Nobel Prize Outreach, \"The will of Alfred Nobel\" and \"Ragnar Sohlman – executor of the Will\", nobelprize.org",
+   "Encyclopaedia Britannica, \"Alfred Nobel\"",
+   "Stortinget (Norwegian Parliament), \"Alfred Nobels testamente 1896\", stortinget.no"
+  ],
+  "test": [
+   {
+    "soru": "Why did the executors Sohlman and Lilljequist collect Nobel's assets from banks in Paris, pack them in crates, and send them to Sweden?",
+    "secenekler": [
+     "They wanted to sell the shares on the Stockholm exchange to raise cash for the prizes",
+     "Nobel's relatives were trying to divide the assets in France",
+     "They feared the French authorities would claim the money and block the transfer",
+     "The Norwegian Parliament had made moving the assets to Norway a condition"
+    ],
+    "aciklama": "According to the text, Nobel's assets were scattered across several countries and the executors feared the French authorities would claim the money and block its transfer; so they gathered the documents and sent them to Sweden as registered luggage."
+   },
+   {
+    "soru": "Where and to whom was the first Nobel Peace Prize awarded?",
+    "secenekler": [
+     "In Kristiania, in the Norwegian Parliament; to Dunant and Passy",
+     "In Stockholm, in the great hall of the Academy of Music; to Dunant alone",
+     "In Stockholm, in the great hall of the Academy of Music; to Passy and Tolstoy",
+     "In Kristiania, in the Norwegian Parliament; to Prudhomme and Dunant"
+    ],
+    "aciklama": "According to the text, the Peace Prize was announced at a meeting of the Norwegian Parliament in Kristiania and was shared equally between Henry Dunant, founder of the Red Cross, and Frédéric Passy."
+   },
+   {
+    "soru": "What happened after the Literature Prize was awarded to Sully Prudhomme?",
+    "secenekler": [
+     "The Swedish Academy reversed its decision after the backlash and gave the prize to Tolstoy",
+     "42 Swedish writers and artists sent Tolstoy an address of tribute",
+     "Prudhomme refused to accept the prize and donated the money to the Red Cross",
+     "The Norwegian Parliament voted to approve the award of the literature prize"
+    ],
+    "aciklama": "According to the text, after the prize was not given to Tolstoy, 42 Swedish writers and artists, among them August Strindberg and Selma Lagerlöf, sent him an address of tribute."
+   }
+  ]
  }
 }

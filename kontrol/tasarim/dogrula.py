@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tasarım değişikliği doğrulaması (Playwright). Sunucu: python3 kontrol/adim3/sunucu.py <port>
 Kullanım: python3 kontrol/tasarim/dogrula.py [port]   → sonuç: kontrol/tasarim/dogrulama-sonuc.txt"""
-import json, re, sys, pathlib, urllib.request, datetime
+import re, json, re, sys, pathlib, urllib.request, datetime
 from playwright.sync_api import sync_playwright
 
 PORT = sys.argv[1] if len(sys.argv) > 1 else "8731"
@@ -270,7 +270,7 @@ for yol, metin in [(f"/h/{NORMAL}/", HIK[NORMAL]["bolumler"][0]["metin"][:60]), 
     import html as H
     kontrol(f"JS'siz HTML'de tam metin {yol}", H.escape(metin, quote=True) in html or metin in html, metin[:30] + "…")
 html = urllib.request.urlopen(B + "/").read().decode("utf-8")
-kontrol("ana sayfa HTML'inde raflar ve kısa alt yazı önceden üretilmiş", 'class="rails"' in html and "Kaynaklara dayanan 106" in html and 'id="go-ata"' not in html)
+kontrol("ana sayfa HTML'inde raflar ve kısa alt yazı önceden üretilmiş", 'class="rails"' in html and re.search(r"Kaynaklara dayanan \d+", html) is not None and 'id="go-ata"' not in html)
 
 (OUT / "dogrulama-sonuc.txt").write_text("\n".join(satirlar) + f"\n\nToplam {len(satirlar)} kontrol, {hatali} kaldı.\n", encoding="utf-8")
 print(f"\nToplam {len(satirlar)} kontrol, {hatali} kaldı.")
