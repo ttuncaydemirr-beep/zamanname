@@ -19,12 +19,6 @@
     "tur": "dyk"
    }
   ],
-  "evliya-celebi-seyahatname-1640": [
-   {
-    "tarih": "2026-12-03",
-    "tur": "soru"
-   }
-  ],
   "kanuni-sultan-suleyman-adalet-1520": [
    {
     "tarih": "2026-12-04",
@@ -61,22 +55,10 @@
     "tur": "soru"
    }
   ],
-  "ibn-sina-kanun-1025": [
-   {
-    "tarih": "2026-12-10",
-    "tur": "dyk"
-   }
-  ],
   "macellan-elcano-dunya-turu-1519": [
    {
     "tarih": "2026-12-11",
     "tur": "soru"
-   }
-  ],
-  "iskender-gordion-dugumu-mo333": [
-   {
-    "tarih": "2026-12-12",
-    "tur": "dyk"
    }
   ],
   "lale-devri-istanbulu-1718": [
@@ -191,6 +173,24 @@
    {
     "tarih": "2026-12-31",
     "tur": "soru"
+   }
+  ],
+  "agatha-christie-kayboluyor-1926": [
+   {
+    "tarih": "2026-12-03",
+    "tur": "bugun"
+   }
+  ],
+  "ilk-nobel-toreni-1901": [
+   {
+    "tarih": "2026-12-10",
+    "tur": "bugun"
+   }
+  ],
+  "marconi-atlantik-sinyali-1901": [
+   {
+    "tarih": "2026-12-12",
+    "tur": "bugun"
    }
   ]
  }
