@@ -1,4 +1,170 @@
 {
   "kategori": "uzay",
-  "hikayeler": []
+  "hikayeler": [
+    {
+      "id": "apollo-1-yangini-1967",
+      "baslik": "Bir Prova Akşamı: Apollo 1 ve Öğrenilen Ders",
+      "altBaslik": "27 Ocak 1967'de Fırlatma Rampası 34'te yaşanan kayıp, Apollo programını baştan sona değiştirdi ve üç astronotun adı programın hafızasına kazındı.",
+      "yil": 1967,
+      "yilEtiketi": "27 Ocak 1967",
+      "donem": "Çağdaş Dönem",
+      "yer": "Cape Kennedy (Florida, ABD), Fırlatma Rampası 34",
+      "ozet": "27 Ocak 1967'deki rampa provasında Gus Grissom, Ed White ve Roger Chaffee hayatını kaybetti. NASA soruşturma kurulu kesin ateşleme kaynağını saptayamadı ama koşulları 'son derece tehlikeli' buldu; kapak, malzemeler ve kabin atmosferi yeniden tasarlandı, insanlı uçuşlar yaklaşık 20 ay sonra Apollo 7 ile yeniden başladı.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Cuma Akşamı, Rampa 34",
+          "metin": "27 Ocak 1967, Cuma. Florida'da, o yıllarda Cape Kennedy adıyla anılan burnun ucunda, 34 numaralı Fırlatma Rampası'nda (LC-34) bir Saturn IB roketi duruyor; tepesinde ilk insanlı Apollo uçuşu için hazırlanan uzay aracı var. Roketin depoları boş. Ortada gerçek bir fırlatma yok, yalnızca bir prova var. Öğleden sonra üç astronot aracın içine yerleşiyor: komutan Gus Grissom, kıdemli pilot Ed White ve pilot Roger Chaffee. Gerçek fırlatma için planlanan tarih 21 Şubat 1967.\n\nÜçü de tanınan isimlerdi. Grissom 40 yaşındaydı; 1959'da seçilen ilk Amerikalı astronot grubundandı, 1961'de Liberty Bell 7 ile Mercury programında, 1965'te Gemini 3'ün komutan pilotu olarak uçmuştu. White 36 yaşındaydı ve 1965'teki Gemini 4 uçuşunda uzayda yürüyen ilk Amerikalı olmuştu. Chaffee 31 yaşındaydı; Apollo 1, onun ilk uzay uçuşu olacaktı. Bu hikâyeyi, o akşamı ve ardından gelenleri, kaybedilen üç insana saygıyla ve olabildiğince sakin anlatmaya çalışacağız."
+        },
+        {
+          "baslik": "Plugs-Out Testi ve Kapalı Kabin",
+          "metin": "O günkü çalışma 'plugs-out' (fişler çekik) testiydi. Amaç, roketi ve aracı fırlatışa mümkün olduğunca yakın bir düzende denemekti: rampadaki bağlantı kabloları ve yer destek donanımı çıkarılacak, sistemler kendi güçleriyle çalışacaktı. Testin sonunda astronotların yardımsız acil çıkışı da doğrulanacaktı. Gün boyunca geri sayım, bir koku ve haberleşme sorunları yüzünden birkaç kez durduruldu; 17.40'taki bekleme de haberleşme arızası içindi.\n\nKabin saf oksijenle doldurulmuştu. NASA'nın saf oksijenli ortamda uzun süredir test yapma ve uçma deneyimi vardı. Ancak bu testte kabin basıncı 16,7 psia idi: dış hava basıncının yaklaşık 2 psi üzerinde, uzaydaki 5 psi'den çok yüksek bir değer. Kurul sonradan test koşullarını 'son derece tehlikeli' diye niteleyecekti. Oysa roket yakıtsız olduğu için test tehlikeli sayılmamış, ilgili güvenlik birimlerince incelenmemişti; rampada yangına karşı bir acil durum planı, itfaiye ya da tıbbi ekip de bulunmuyordu.\n\nKapak üç parçalıydı. Kabinin içindeki parça içeriye doğru açılıyordu ve ideal koşullarda bile açılması yaklaşık 90 saniye sürüyordu; mürettebat bu süreyi uygulamada hiç tutturamamıştı. Kabin basınçlıyken bu kapağı açmak ise mümkün değildi."
+        },
+        {
+          "baslik": "18.31",
+          "metin": "Doğu saatiyle 18.31'de kabinde yangın çıktı. Kurulun saptadığı gibi yangın çok hızlı yayıldı: birkaç saniye içinde sıcaklık ve basınç yükseldi, kabinin basınçlı gövdesi çatladı ve içerideki hava zehirli gazlarla doldu. Dışarıdaki ekip kapakları açtı, ancak üç katmanın hepsinin açılması yaklaşık beş dakika sürdü.\n\nKurul, mürettebatın bu koşullarda kendi başına dışarı çıkmasının hiçbir zaman mümkün olmadığı sonucuna vardı: iç basınç kapağı açtırmıyordu ve bilinç çok kısa sürede kayboldu. Tıbbi bulgulara göre ölüm, yanma gazlarının solunmasından kaynaklandı; yanıklar katkıda bulundu. Grissom, White ve Chaffee hayatını kaybetti. Bundan fazla ayrıntıya girmiyoruz; ailelerine ve onları tanıyanlara saygıyla, asıl önemli olana, nedenlere ve alınan derslere odaklanıyoruz."
+        },
+        {
+          "baslik": "Kurulun Raporu",
+          "metin": "NASA Başkan Yardımcısı Robert Seamans, ertesi gün, 28 Ocak'ta Apollo 204 İnceleme Kurulu'nu oluşturdu. Başkanlığı Langley Araştırma Merkezi müdürü Floyd Thompson yaptı; üyeler arasında astronot Frank Borman da vardı. Kurul 21 panelle çalıştı; araçtan 1.000'den fazla parça çıkarıldı, yaklaşık 5.000 fotoğraf çekildi. Yaklaşık 3.000 sayfalık rapor Nisan 1967'de yayımlandı.\n\nKurulun ateşleme kaynağı konusundaki sonucu açıktı ama sınırlıydı. Birçok ark izi bulunmuştu; en olası başlatıcı, kabinin sol ekipman bölmesinin alt-ön kısmında, çevre kontrol sisteminin kablolarının geçtiği yerde oluşan bir elektrik arkıydı. Yine de tek bir ateşleme kaynağı kesin olarak saptanamadı. Sabotaj kanıtı bulunmadı.\n\nAsıl vurgu, yangını bu kadar ölümcül yapan koşullardaydı: saf oksijenle basınçlandırılmış kapalı kabin, çok sayıda yanıcı malzeme, hasara açık ve özensiz kablolama, yanıcı ve aşındırıcı soğutucu sıvı taşıyan borular, yetersiz kaçış imkânı ve yetersiz kurtarma ile tıbbi yardım. Kurul ayrıca yeterli güvenlik önlemlerinin ne oluşturulduğunu ne de uygulandığını belirtti ve program yönetiminde de eksikler gördü."
+        },
+        {
+          "baslik": "Değişenler ve Dönüş",
+          "metin": "Rapor, programı baştan sona gözden geçirmeye yol açtı. Üç parçalı eski düzenin yerine tek parça, 'birleşik' bir kapak geldi: dışarıya doğru açılıyor, içeriden ve dışarıdan elle açılabiliyor, iç basınç ne olursa olsun açılabiliyordu. NASA kaynakları açılma süresi için birkaç saniye verir; sayfalara göre bu üç ile beş saniye arasında değişir.\n\nMalzemeler de elden geçti: 500'den fazla malzeme üzerinde 3.000'den fazla laboratuvar testi yapıldı, naylon parçalar Beta elyafı, Teflon veya cam elyafıyla değiştirildi, lehim eklemli alüminyum oksijen hatlarının yerine sert lehimli paslanmaz çelik borular geldi. Rampada kabin, oksijen ile azot karışımıyla doldurulmaya başlandı; fırlatmadan sonra azot yerini saf oksijene bıraktı, uzayda 5 psi'lik saf oksijen atmosferi sürdü. Saf oksijende yapılan testler 'tehlikeli' sınıfına alındı, bağımsız uçuş güvenliği birimleri kuruldu, rampaya yangın söndürme ve kurtarma donanımı konuldu.\n\nİnsanlı uçuşlar duraklamıştı. Apollo 7, 11 Ekim 1968'de, yani yangından yaklaşık 20 ay sonra, yine LC-34 rampasından fırlatıldı. Wally Schirra, Donn Eisele ve Walt Cunningham yaklaşık 11 gün süren bir Dünya yörüngesi uçuşu yaptılar. NASA uçuşu \"tam bir teknik başarı\" olarak değerlendirir; uçuş Apollo 8'in önünü açtı. Uçuş sırasında Amerikan bir uzay aracının içinden ilk canlı televizyon yayını da yapıldı. 20 Temmuz 1969'daki Ay'a iniş, bu zincirin bir halkasıydı."
+        },
+        {
+          "baslik": "Adlarının Yaşatılması",
+          "metin": "Mürettebatın görevi resmen AS-204 olarak anılıyordu. Astronotların eşleri, uçuşun 'Apollo 1' adıyla anılmasını istedi; NASA yönetimi kabul etti ve 1967 baharında George Mueller bu uçuşun Apollo 1 olarak anılacağını duyurdu. Apollo 2 ve Apollo 3 diye bir görev hiç olmadı; ilk Saturn V uçuşu Apollo 4 adını aldı.\n\nGrissom ve Chaffee Arlington Ulusal Mezarlığı'na, White ise West Point'e defnedildi. 27 Ocak 2017'de, olayın 50. yılında, Kennedy Uzay Merkezi'ndeki Apollo/Saturn V Center'da, ailelerin onayıyla, 'Ad Astra Per Aspera' (Latince, 'zorlu yollardan yıldızlara') adlı bir anma sergisi açıldı. Sergide üç parçalı Apollo 1 kapağı ilk kez halka gösterildi; yanında sonraki uçuşlarda kullanılan, acil durumda saniyeler içinde açılan yeniden tasarlanmış kapak duruyordu. Ziyaretçiler ayrıca Grissom'un av ceketini, kayak botlarını ve sürgülü hesap cetvelini, White'ın ilk Amerikan uzay yürüyüşünde kullandığı el manevra tabancasını (yanında bir elektrikli matkapla) ve Chaffee'nin ailesiyle oynadığı masa oyunlarını gördü.\n\nBu nesneler, o üç adın bir kazanın değil, üç hayatın adı olduğunu hatırlatıyor. Apollo 1'in mirası da bu: bir programın en ağır dersi, onlardan sonra uçan herkesin güvenliğine dönüştü. 27 Ocak 2027'de olayın üzerinden 60 yıl geçmiş olacak."
+        }
+      ],
+      "alinti": {
+        "metin": "Yangın nehrin karşı yakasında, 34 numaralı Fırlatma Rampası'nda çıktı; ama hikâyeleri orada bitmedi ve mirasları bugün de yaşıyor.",
+        "kaynak": "Sheryl Chaffee (Roger Chaffee'nin kızı), NASA'nın 'Ad Astra Per Aspera' sergisi duyurusu, 27 Ocak 2017 (Türkçe çeviri)"
+      },
+      "kronoloji": [
+        {
+          "tarih": "27 Ocak 1967",
+          "olay": "Rampa 34'te plugs-out testi sırasında 18.31'de kabinde yangın çıkar; Grissom, White ve Chaffee hayatını kaybeder."
+        },
+        {
+          "tarih": "28 Ocak 1967",
+          "olay": "NASA, başkanlığını Floyd Thompson'ın yaptığı Apollo 204 İnceleme Kurulu'nu oluşturur."
+        },
+        {
+          "tarih": "29-31 Ocak 1967",
+          "olay": "29-30 Ocak'ta Houston'da anma törenleri yapılır; 31 Ocak'ta cenaze törenleri düzenlenir (Grissom ve Chaffee Arlington'da, White West Point'te toprağa verilir)."
+        },
+        {
+          "tarih": "Nisan 1967",
+          "olay": "Kurulun yaklaşık 3.000 sayfalık raporu yayımlanır; en olası başlatıcı elektrik arkıdır, kesin kaynak saptanamamıştır."
+        },
+        {
+          "tarih": "9 Mayıs 1967",
+          "olay": "NASA, ilk insanlı Apollo uçuşunu yedek mürettebatın (Schirra, Eisele, Cunningham) yapacağını duyurur."
+        },
+        {
+          "tarih": "11 Ekim 1968",
+          "olay": "Apollo 7, LC-34'ten fırlatılır; yaklaşık 11 günlük uçuşla insanlı Apollo uçuşları başlar."
+        },
+        {
+          "tarih": "27 Ocak 2017",
+          "olay": "Kennedy Uzay Merkezi'nde 'Ad Astra Per Aspera' sergisi açılır."
+        }
+      ],
+      "biliyorMuydun": [
+        "Apollo 2 ve Apollo 3 adında bir görev hiç yapılmadı; Apollo 1 adı, Grissom, White ve Chaffee'nin uçuşuna ayrıldı.",
+        "Apollo 7, yangının yaşandığı rampadan, LC-34'ten, 11 Ekim 1968'de havalandı.",
+        "Yangından sonra Senato komitesi, NASA'nın saf oksijenli ortamdaki geçmiş başarısının aşırı güvene ve gevşekliğe yol açtığını belirtti; kurul ise yanıcı malzemelerin ciddi biçimde kısıtlanmasını önerdi."
+      ],
+      "kaynaklar": [
+        "NASA History Office: Apollo 204 Review Board, Findings, Determinations and Recommendations ve Summary Report",
+        "NASA: Chariots for Apollo ve Apollo 204 'NASA Response to Findings' belgeleri (NASA History Office)",
+        "NASA Kennedy Space Center: 'Apollo 1 Crew Honored in New Tribute Exhibit' ve '55 Years Ago: The Apollo 1 Fire and Its Aftermath'",
+        "Smithsonian National Air and Space Museum: Apollo 1"
+      ]
+    },
+    {
+      "id": "mavi-mermer-fotografi-1972",
+      "baslik": "Mavi Mermer: Ay Yolunda Çekilen Bir Dünya Portresi",
+      "altBaslik": "Apollo 17 Ay'a doğru yola çıktıktan yaklaşık beş saat sonra bir pencereden çekilen kare, tarihin en çok bilinen fotoğraflarından biri oldu; ama deklanşöre kimin bastığı hâlâ kesin değil.",
+      "yil": 1972,
+      "yilEtiketi": "7 Aralık 1972",
+      "donem": "Çağdaş Dönem",
+      "yer": "Ay yolunda, Dünya'dan yaklaşık 29.000 km uzakta (Apollo 17 uzay aracı)",
+      "ozet": "7 Aralık 1972'de Apollo 17 mürettebatı, Ay yolunda Dünya'yı bütünüyle aydınlık hâliyle fotoğrafladı. 'Mavi Mermer' adıyla bilinen karenin kimin elinden çıktığı bugün de kesin değil.",
+      "kategori": "uzay",
+      "sahne": "roket",
+      "bolumler": [
+        {
+          "baslik": "Gece Yarısından Sonra Fırlayan Roket",
+          "metin": "7 Aralık 1972, Florida. Kennedy Uzay Merkezi'nde 39A rampasındaki Saturn V roketi hâlâ yerinde; oysa saat gece yarısını geçti. Geri sayımda bir bilgisayar durmuş, fırlatma planlanan saatten yaklaşık 2 saat 40 dakika geç, Doğu Saat Dilimi'yle gece 00.33'te gerçekleşiyor. NASA bunu Amerikan insanlı uzay uçuşlarının ilk gece fırlatması olarak anıyor; Saturn V gecenin karanlığında gökyüzünü aydınlatarak yükseliyor.\n\nKapsülde üç kişi var: komutan Eugene Cernan, komuta modülü pilotu Ronald Evans ve ay modülü pilotu Harrison \"Jack\" Schmitt. Schmitt, Ay'a giden ilk eğitimli jeolog. Apollo 17, Apollo programının son insanlı Ay görevi olacak; Cernan ve Schmitt 11 Aralık'ta Taurus-Littrow bölgesine inecek, kapsül 19 Aralık'ta Pasifik'e düşecek. Ama bu hikâye Ay'a varışla değil, yolculuğun ilk saatlerinde çekilmiş tek bir kareyle ilgili."
+        },
+        {
+          "baslik": "Beşinci Saatte, Pencerenin Önünde",
+          "metin": "Fırlatmadan yaklaşık beş saat sonra Apollo 17 Ay yolundaydı ve Dünya'dan yaklaşık 29.000 kilometre uzaktaydı. Bu rakam, NASA'nın Bilimsel Görselleştirme Stüdyosu'nun verdiği yaklaşık 18.000 mile denk gelir; bazı yayınlar daha büyük mesafeler (25.000 mil, 45.000 kilometre gibi) yazıyor, yani rakam kaynaktan kaynağa değişiyor. Kareye zaman damgası da düşmemiş; derlemeler çekimi fırlatmadan yaklaşık 5 saat 6 dakika sonrasına yerleştiriyor, araştırmacı Eric Hartwell ise 5 saat 3 dakika diyor.\n\nNASA'nın açıklamasına göre fırlatmadan saatler sonra komuta modülü Dünya ve Güneş'le hizalanmıştı; Güneş, Dünya'yı bütünüyle aydınlatıyordu. Dünya o an, dolunaydaki Ay gibi, yuvarlağının tamamı ışıklı görünüyordu. Ellerinde 70 mm film kullanan bir Hasselblad vardı; kaynaklara göre objektif 80 mm'lik bir Zeiss Planar, film de Kodak Ektachrome'du. Kare NASA arşivinde AS17-148-22727 numarasıyla kayıtlı.\n\nO dakikaları belgeler ayrıntılarıyla anlatmıyor; ama tahmin edebiliriz: Küçük bir pencereden bakan biri için bu, ardında bıraktığı evin bütününün bir anda görünmesi gibi bir şey olmalıydı."
+        },
+        {
+          "baslik": "Karede Ne Var?",
+          "metin": "Fotoğraf, NASA'nın tanımıyla Akdeniz çevresinden Antarktika'nın güney kutup buzuluna uzanıyor. Afrika'nın neredeyse bütün kıyı çizgisi net görünüyor; Arap Yarımadası Afrika'nın kuzeydoğu kenarında, Asya anakarası ise kuzeydoğudaki ufukta. Afrika kıyısı açıklarındaki büyük ada Madagaskar; 1972 tarihli NASA açıklaması ona o günkü resmî adıyla \"Malagasy Cumhuriyeti\" diyor. Güney Yarımküre'nin üzerinde yoğun bir bulut örtüsü var.\n\nNASA'ya göre bu kare, Apollo yörüngesinin güney kutup buzulunu fotoğraflamaya ilk kez izin verdiği andı. Bir ayrıntı daha var: Karenin bugün bildiğimiz hâlinde Afrika ortada, Antarktika altta duruyor. Derleme kaynaklara (Wikipedia, Fstoppers) göre ham karede ise Güney Kutbu yukarıdaydı ve yayımlanan sürüm yaklaşık 180 derece çevrilerek hazırlandı. Bu ayrıntıyı derlemeler aktarıyor; NASA'nın tanıtım sayfalarında yer almıyor, o yüzden kaynağını anarak veriyoruz."
+        },
+        {
+          "baslik": "Deklanşöre Kim Bastı?",
+          "metin": "Fotoğrafın belki de en şaşırtıcı yanı en basit sorusudur: Kim çekti? NASA resmî olarak kareyi Apollo 17 mürettebatına atfediyor. Çünkü karelerde zaman damgası yok; görev transkriptlerine göre üç astronot da o sırada Hasselblad'ı birbirine veriyor ve transkriptlerde bu kareyi açıkça anan bir cümle bulunmuyor.\n\nSchmitt, çekenin kendisi olduğunu hatırladığını söylüyor (Smithsonian Magazine). Outside dergisinin aktardığına göre eski NASA fotoğraf arşivcisi Mike Gentry üçüne de yüz yüze sormuş ve her biri \"Ben\" demiş; NASA'nın fotoğraf uzmanları iç incelemeden sonra hiçbir iddiayı doğrulayamamış ya da çürütememiş. NASA'nın kendi sayfaları da birbirini tutmuyor: Görüntü sayfasının alt metni Schmitt diyor, Apollo 17'nin 50. yıl dönümü için hazırlanan bir NASA yazısı ise Evans'ın Dünya'nın tam diskini gösteren dört kare çektiğini söylüyor. Araştırmacı Hartwell kayıtları inceleyip Schmitt'in çektiğine inandığını yazdı; Gentry de aynı kanıda, ama bunu kendi kişisel teorisi olarak niteliyor. Yani en yaygın tahmin Schmitt; ancak kesin bir belge yok."
+        },
+        {
+          "baslik": "Kırılgan Bir Gezegenin Portresi",
+          "metin": "Dünya'nın uzaydan fotoğrafı ilk kez değildi. 24 Aralık 1968'de Apollo 8'den William Anders, Ay'ın ufkundan yükselen Dünya'yı gösteren \"Earthrise\" karesini çekmişti; o kare sık sık çevre hareketinin doğuşuna katkıyla anılır. Mavi Mermer başka bir şey gösterdi: ufuk yok, Ay yok; karanlığın içinde yalnız başına, bütünüyle aydınlık bir gezegen.\n\nSmithsonian Magazine'e göre ekoloji hareketi bu fotoğrafa sahip çıktı ve Dünya'yı uzayda \"son şansımız olan bir yaşam alanı\" olarak göstermek için kullandı. İlk Dünya Günü 1970'te yapılmıştı; yani fotoğraf hareketi başlatmadı, ona güçlü bir görüntü verdi. Kare NASA'nın en çok istenen fotoğrafı oldu; NASA arşivcisi Mike Gentry, onun belki de tarihin en yaygın dağıtılan görüntüsü olabileceğini söylemiş. \"En çok çoğaltılan fotoğraflardan biri\" tanımı kesin bir sıralamadan çok bu tür değerlendirmelere dayanıyor."
+        },
+        {
+          "baslik": "Ardılları: 2012 ve 2015",
+          "metin": "\"Blue Marble\" adı sonradan başka görüntülere de verildi. Ocak 2012'de NASA, Suomi NPP uydusundaki VIIRS aletiyle 4 Ocak 2012'de alınan şeritleri birleştirerek Batı Yarımküre'yi gösteren bir kompozit yayımladı (25 Ocak); Doğu Yarımküre görüntüsü 2 Şubat'ta geldi. Bunlar tek kare değil, birçok görüntünün birleşimi; 1972 karesi ise elde tutulan bir kameranın tek pozlamasıydı.\n\n6 Temmuz 2015'te DSCOVR uydusundaki EPIC kamerası, Dünya'dan yaklaşık 1,6 milyon kilometre ötedeki bir noktadan Dünya'nın Güneş'e bakan yüzünün tamamını görüntüledi; NASA görüntüyü 20 Temmuz'da yayımladı; Beyaz Saray da aynı gün onu \"yeni bir Mavi Mermer\" diye paylaştı. NASA Earth Observatory yazısının ilk hâlinde 1972'den beri Dünya'nın güneşli yüzünün tamamının görüntülenemediği yazıyordu; sonradan bir düzeltme notu eklendi: Galileo, Lunar Reconnaissance Orbiter ve GOES hava uyduları gibi araçlar bu arada tam disk görüntüleri almıştı. Yani 1972 karesini özel kılan \"ilk tam aydınlık Dünya\" olması değil; Ay yolundaki insanların onu bir pencereden, elleriyle çekmiş olması."
+        }
+      ],
+      "alinti": null,
+      "kronoloji": [
+        {
+          "tarih": "24 Aralık 1968",
+          "olay": "Apollo 8'den William Anders, Ay'ın ufkundan yükselen Dünya'yı gösteren \"Earthrise\" fotoğrafını çeker."
+        },
+        {
+          "tarih": "7 Aralık 1972",
+          "olay": "Apollo 17, Kennedy Uzay Merkezi'nden Doğu Saat Dilimi'yle gece 00.33'te fırlatılır."
+        },
+        {
+          "tarih": "7 Aralık 1972",
+          "olay": "Fırlatmadan yaklaşık beş saat sonra, Ay yolunda AS17-148-22727 numaralı kare çekilir."
+        },
+        {
+          "tarih": "11 Aralık 1972",
+          "olay": "Cernan ve Schmitt, Taurus-Littrow bölgesine iner."
+        },
+        {
+          "tarih": "25 Ocak 2012",
+          "olay": "NASA, Suomi NPP verilerinden birleştirilmiş Batı Yarımküre \"Blue Marble\" kompozitini yayımlar."
+        },
+        {
+          "tarih": "6 Temmuz 2015",
+          "olay": "DSCOVR uydusunun EPIC kamerası, Dünya'nın Güneş'e bakan yüzünün tamamını görüntüler."
+        },
+        {
+          "tarih": "20 Temmuz 2015",
+          "olay": "NASA, EPIC görüntüsünü yayımlar; Beyaz Saray onu \"yeni bir Mavi Mermer\" diye paylaşır."
+        }
+      ],
+      "biliyorMuydun": [
+        "NASA, Apollo 17'nin fırlatılışını Amerikan insanlı uzay uçuşlarının ilk gece fırlatması olarak anıyor.",
+        "1972 tarihli NASA açıklaması Madagaskar'a o günkü resmî adıyla \"Malagasy Cumhuriyeti\" diyor.",
+        "NASA'nın kendi sayfaları bile karenin fotoğrafçısı konusunda birbirini tutmuyor: Biri Schmitt'i, biri Evans'ı anıyor."
+      ],
+      "kaynaklar": [
+        "NASA: The Blue Marble (science.nasa.gov)",
+        "NASA Scientific Visualization Studio: The Blue Marble From Apollo 17",
+        "Smithsonian Magazine: No Place Like Home",
+        "NASA Earth Observatory: An EPIC New View of Earth (2015)",
+        "Outside: The Mystery Behind Who Took the Blue Marble Photo (Erin Berger, 6 Aralık 2017)",
+        "NASA: 50 Years Ago: Apollo 17 Lights Up the Night Sky on its Way to the Moon"
+      ]
+    }
+  ]
 }

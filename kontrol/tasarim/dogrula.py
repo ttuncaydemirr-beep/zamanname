@@ -223,7 +223,7 @@ with sync_playwright() as p:
         r = pg.evaluate("""()=>{const gs=[...document.querySelectorAll('.rails .grid')];const g=gs[0];const st=getComputedStyle(g);
           const s0=g.scrollLeft;g.scrollBy({left:(document.dir==='rtl'?-1:1)*300,behavior:'instant'});return {raf:gs.length,kayar:g.scrollWidth>g.clientWidth,snap:st.scrollSnapType,ox:st.overflowX,s0,s1:g.scrollLeft,
           heads:[...document.querySelectorAll('.rails .shelf-all')].length,sira:[...document.querySelectorAll('.rails > section')].map(x=>x.id||x.querySelector('h2').textContent).slice(0,3)}}""")
-        ok = r["raf"] == 11 and r["kayar"] and "x" in r["snap"] and r["ox"] == "auto" and r["s1"] != r["s0"] and r["heads"] == 11
+        ok = r["raf"] >= 11 and r["raf"] == r["heads"] and r["kayar"] and "x" in r["snap"] and r["ox"] == "auto" and r["s1"] != r["s0"]
         kontrol(f"raflar kayıyor {yol}", ok, str(r))
         # klavye
         pg.evaluate("document.querySelectorAll('.rails .grid')[0].scrollLeft=0")

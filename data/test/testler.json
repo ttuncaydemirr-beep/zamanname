@@ -4058,5 +4058,110 @@
       "dogru": 3,
       "aciklama": "Metne göre Hicrî takvim yasaklanmadı; eskiden olduğu gibi özel durumlarda kullanılabilecek, Hicrî ayların başlangıcını ise rasathane resmen belirleyecekti."
     }
+  ],
+  "apollo-1-yangini-1967": [
+    {
+      "soru": "İçteki kapağı açmak neden mümkün olmadı?",
+      "secenekler": [
+        "Kapak testten önce dışarıdan kilitlenmişti",
+        "Mürettebat kapağın açma yöntemini bilmiyordu",
+        "Yüksek kabin basıncı kapağı açtırmıyordu",
+        "Kapağın menteşeleri daha baştan arızalıydı"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre kapak içeriye doğru açılıyordu ve kabin basınçlıyken açılması mümkün değildi; kurul da mürettebatın kendi başına çıkmasının mümkün olmadığı sonucuna vardı."
+    },
+    {
+      "soru": "Apollo 204 İnceleme Kurulu ateşleme kaynağı konusunda hangi sonuca vardı?",
+      "secenekler": [
+        "Elektrik arkı en olası nedendi; kesin kaynak bilinmedi",
+        "Yakıt deposundaki sızıntı kesin neden olarak saptandı",
+        "Kabindeki bir ısıtıcının aşırı ısındığı açıkça kanıtlandı",
+        "Sabotaj kanıtı bulundu ve sorumlular belirlendi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre birçok ark izi bulundu, en olası başlatıcı bir elektrik arkıydı ama tek bir kaynak kesin olarak saptanamadı; sabotaj kanıtı da bulunmadı."
+    },
+    {
+      "soru": "Apollo 7, Apollo 1 yangınından yaklaşık ne kadar sonra fırlatıldı?",
+      "secenekler": [
+        "Yaklaşık altı ay sonra",
+        "Yaklaşık 3 yıl sonra",
+        "Yaklaşık 5 yıl sonra",
+        "Yaklaşık 20 ay sonra"
+      ],
+      "dogru": 3,
+      "aciklama": "Yangın 27 Ocak 1967'de oldu, Apollo 7 ise 11 Ekim 1968'de fırlatıldı; aradaki süre yaklaşık 20 aydır."
+    }
+  ],
+  "iphone-tanitimi-2007": [
+    {
+      "soru": "Mühendisler sahnedeki gösteri için neden \"altın yol\" denen işlem dizisini kullandı?",
+      "secenekler": [
+        "Jobs yalnızca telefonun kamerasını göstermek istediği için",
+        "Gösteriyi kısaltıp seyircinin sıkılmasını önlemek için",
+        "Prototipler hatalıydı; belirli sıra sorunsuz çalışıyordu",
+        "Cingular önceden yazılmış bir senaryo şart koştuğu için"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre yazılım hatalıydı; belirli işlemler belirli sırayla yapılınca telefon sorunsuz görünüyordu, mühendisler bu diziye \"altın yol\" diyordu."
+    },
+    {
+      "soru": "Jobs sahnede fiziksel klavyeleri neden eleştirdi?",
+      "secenekler": [
+        "İhtiyaç olsun olmasın hep orada durdukları için",
+        "Pil ömrünü ciddi biçimde kısalttıkları için",
+        "Ekranı gereğinden fazla büyüttükleri için",
+        "Telefonun fiyatını belirgin biçimde artırdıkları için"
+      ],
+      "dogru": 0,
+      "aciklama": "Jobs'un sözüne göre klavyeler \"ihtiyaç olsun olmasın\" orada duruyordu; Apple bunun yerine gerektiğinde ekranda beliren bir klavye kullandı."
+    },
+    {
+      "soru": "Apple'a göre App Store'un ilk üç gününde kaç indirme yapıldı?",
+      "secenekler": [
+        "500 bin",
+        "3 milyon",
+        "100 milyon",
+        "10 milyon"
+      ],
+      "dogru": 3,
+      "aciklama": "Apple 14 Temmuz 2008'de ilk üç günde 10 milyon indirme yapıldığını açıkladı; mağaza 10 Temmuz'da açılmıştı."
+    }
+  ],
+  "mavi-mermer-fotografi-1972": [
+    {
+      "soru": "Fotoğrafta Dünya'nın yuvarlağının tamamı neden ışıklı görünüyordu?",
+      "secenekler": [
+        "Kameraya takılan özel bir flaş, Dünya'nın karanlık yarısını da aydınlatmıştı",
+        "Komuta modülü Dünya ve Güneş'le hizalıydı; Güneş yüzü bütünüyle aydınlatıyordu",
+        "Fotoğraf Ay'ın ufkundan Dünya doğarken, Ay'dan yansıyan ışıkla çekilmişti",
+        "Dünya'nın yoğun bulutları, karanlıkta kalan yarıyı da parlak biçimde aydınlatıyordu"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre NASA, fırlatmadan saatler sonra komuta modülünün Dünya ve Güneş'le hizalandığını, Güneş'in de Dünya'yı bütünüyle aydınlattığını belirtiyor."
+    },
+    {
+      "soru": "Mavi Mermer'i kimin çektiği konusunda metin ne söylüyor?",
+      "secenekler": [
+        "NASA resmen yalnızca Cernan'ın çektiğini bildiriyor, diğer iddialar söylenti",
+        "Zaman damgası kareyi Evans'a bağlıyor, tartışma yalnızca Schmitt'in iddiasında",
+        "Film kaybolduğu için hiçbir tahmin yapılamıyor ve araştırmalar durduruldu",
+        "Üç astronot da kamerayı kullandı; kesin belge yok, en yaygın tahmin Schmitt"
+      ],
+      "dogru": 3,
+      "aciklama": "Karelerde zaman damgası yok, transkriptlerde bu kareyi açıkça anan bir cümle yok; NASA uzmanları iddiaları doğrulayamadı. En yaygın tahmin Schmitt."
+    },
+    {
+      "soru": "2012'deki \"Blue Marble\" görüntüleri 1972 fotoğrafından nasıl ayrılır?",
+      "secenekler": [
+        "Birçok görüntünün birleşimiydi; 1972 karesi tek bir pozlamaydı",
+        "Aynı filmden yeniden basılmış, rötuşlanmış kopyalardan oluşuyordu",
+        "Ay yüzeyinden, astronotlar tarafından iniş sırasında elde çekilmişti",
+        "Yalnızca siyah beyaz film kullanılarak, çok düşük çözünürlükte çekilmişti"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre 2012 görüntüleri Suomi NPP verilerinden birleştirilmiş kompozitlerdi; 1972 karesi ise elde tutulan bir kameranın tek pozlamasıydı."
+    }
   ]
 }
