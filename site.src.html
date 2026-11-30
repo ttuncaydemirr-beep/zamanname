@@ -574,6 +574,8 @@ let TESTS = {};
 let ATA_EXTRA = new Set();
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let SEEN=new Set(store.get("zi-okunan",[]));
+// Ziyaretçi ölçümü (Umami, çerezsiz): yalnızca olay adı gönderilir; araç yüklenmemişse hiçbir şey yapmaz
+const iz=e=>{try{window.umami&&window.umami.track(e)}catch(_){}};
 const markSeen=id=>{if(!SEEN.has(id)){SEEN.add(id);store.set("zi-okunan",[...SEEN])}};
 const mins=h=>h.dk!=null?h.dk:Math.max(2,Math.round((h.bolumler||[]).reduce((n,b)=>n+String(b.metin).split(/\s+/).length,0)/190));
 let Q="",ARA=null,ARA_P=null;
@@ -992,7 +994,7 @@ function ttsSpeak(){const g=TTS.gen,p=TTS.parts[TTS.i];if(!p){ttsStop();return}
 // Duraklat = sesi kes, kaldığı parçayı hatırla (Android'de pause/resume güvenilmez)
 function ttsToggle(){if(TTS.state==="playing"){TTS.gen++;TTS.state="paused";speechSynthesis.cancel();ttsUi();return}
   if(!ttsVoice(TTS_LANG[TTS.h._lang]||"tr-TR")&&speechSynthesis.getVoices().length){toast(tt("noVoice"));return}
-  TTS.gen++;TTS.state="playing";speechSynthesis.cancel();ttsSpeak()}
+  if(TTS.state==="idle")iz("dinle");TTS.gen++;TTS.state="playing";speechSynthesis.cancel();ttsSpeak()}
 function ttsStop(){if(!TTS_OK)return;TTS.gen++;if(TTS.state!=="idle"){speechSynthesis.cancel()}TTS.state="idle";TTS.i=0;ttsUi()}
 function ttsBind(h){const b=$("#listen");if(!b)return;if(!TTS_OK){b.hidden=true;return}TTS={h,parts:ttsParts(h),i:0,state:"idle",gen:TTS.gen+1};
   b.hidden=false;b.removeAttribute("data-bekle");b.removeAttribute("aria-hidden");b.removeAttribute("tabindex");b.onclick=ttsToggle;$("#ttsStop").onclick=ttsStop;ttsUi();
@@ -1005,7 +1007,7 @@ function bindQuiz(h){const qs=testsFor(h);if(!qs)return;let right=0,done=0;
   document.querySelectorAll("#quiz .q").forEach(box=>{const q=qs[+box.dataset.k];box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const j=+b.dataset.j;
     box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.dogru)x.classList.add("ok")});if(j!==q.dogru)b.classList.add("no");else right++;done++;
     const w=box.querySelector(".why");w.hidden=false;w.innerHTML=`<strong>${j===q.dogru?t("correct"):t("correctIs",{x:"ABCD"[q.dogru]})}</strong> ${esc(q.aciklama||"")}`;
-    if(done===qs.length){$("#score").textContent=`${t("score",{n:qs.length,r:right})} ${right===qs.length?t("bravo"):t("retry")}`;markSeen(h.id);showNext(h)}})})}
+    if(done===qs.length){$("#score").textContent=`${t("score",{n:qs.length,r:right})} ${right===qs.length?t("bravo"):t("retry")}`;markSeen(h.id);iz("test-bitti");showNext(h)}})})}
 // Sıradaki hikâye: related() önerilerinden seçili dilde olan okunmamış ilki, yoksa ilk öneri. Test bitince (test yoksa hemen) görünür.
 function showNext(h){const box=$("#nextup");if(!box||CUR!==h)return;const r=related(h,6);if(!r.length)return;
   const tr=x=>hasTr(x.o,LANG),un=x=>!SEEN.has(x.o.id);   // önce seçili dilde ve okunmamış olan
@@ -1029,9 +1031,9 @@ function canSpa(u){if(u.origin!==location.origin)return false;const r=parsePath(
   if(r.lang==="tr"&&r.id){const h=ALL.find(x=>x.id===r.id);return !hasTr(h,LANG)}return false}
 function go(url){if(!PATHS){location.hash=url.replace(/^#/,"");return}const u=new URL(url,location.href);
   if(!canSpa(u)){location.href=u.href;return}if(u.pathname!==location.pathname)history.pushState(null,"",u.pathname);route()}
-let _sv=0;
+let _sv=0,_okIz=null;
 window.addEventListener("scroll",()=>{const d=document.documentElement;$("#toTop").hidden=d.scrollTop<900;if($("#reader").hidden||!CUR)return;const p=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight);$("#progress").style.width=(p*100).toFixed(1)+"%";
-  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.92)markSeen(CUR.id);
+  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.92){markSeen(CUR.id);if(_okIz!==CUR.id){_okIz=CUR.id;iz("okundu")}}
   const t=Date.now();if(t-_sv>800){_sv=t;store.set("zi-son",{id:CUR.id,p:+pr.toFixed(2)})}}},{passive:true});
 $("#toTop").onclick=()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 /* ---------- Bölümler menüsü ve arama (üst çubuk) ---------- */

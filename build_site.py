@@ -19,6 +19,7 @@ from zn_ortak import ROOT, veriyi_yukle, veri_json
 
 KOK = "https://zamanname.com"
 ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı kimliği
+UMAMI_ID = "b15865dc-9d25-410f-8d03-90b09e52efb8"   # Umami Cloud "Website ID" (çerezsiz ziyaretçi ölçümü); boşsa ölçüm kodu eklenmez
 DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
 YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}
@@ -558,6 +559,18 @@ def main():
             p.write_text(s.replace("</head>", etiket + "</head>", 1), encoding="utf-8"); eklenen += 1
         yaz("ads.txt", f"google.com, {ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n")
         print(f"AdSense kodu: {eklenen} sayfaya eklendi, {atlanan} Atatürk sayfası atlandı; ads.txt yazıldı")
+
+    # 8c) Ziyaretçi ölçümü (Umami Cloud, çerezsiz): her sayfaya, Atatürk hikâyeleri dahil (reklam değildir).
+    #     data-domains: yalnızca canlı sitede sayar (yerel testler sayılmaz); data-do-not-track: "Beni izleme" ayarına uyar.
+    if UMAMI_ID:
+        etiket = (f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{UMAMI_ID}" '
+                  'data-domains="zamanname.com" data-do-not-track="true"></script>')
+        n = 0
+        for p in DIST.rglob("*.html"):
+            s = p.read_text(encoding="utf-8")
+            if "cloud.umami.is" in s or "</head>" not in s: continue
+            p.write_text(s.replace("</head>", etiket + "</head>", 1), encoding="utf-8"); n += 1
+        print(f"Ölçüm kodu (Umami): {n} sayfaya eklendi")
 
     # 9) Paylaşım görselleri
     if og_yok:
