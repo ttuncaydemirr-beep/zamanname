@@ -181,12 +181,12 @@ with sync_playwright() as p:
     ctx, pg = sayfa(b, 390, ls={})
     git(pg, "/")
     s = pg.evaluate("({n:document.querySelectorAll('#bands .band').length,txt:document.querySelector('#bands').textContent})")
-    kontrol("yeni ziyaretçide okuma yolculuğu kartı yok", s["n"] == 0 and "hikâye okundu" not in s["txt"], str(s["n"]))
+    kontrol("yeni ziyaretçide okuma yolculuğu kartı yok", "hikâye okundu" not in s["txt"], str(s["n"]))
     ctx.close()
     ctx, pg = sayfa(b, 390, ls={"zi-son": {"id": "apollo-11-aya-inis-1969", "p": 0.4}, "zi-okunan": ["gutenberg-matbaa-1455"]})
     git(pg, "/")
-    s = pg.evaluate("""()=>{const c=[...document.querySelector('#bands').children];return {sira:c.map(e=>e.className),ilk:c[0]&&c[0].textContent.slice(0,60),top:Math.round(c[0].getBoundingClientRect().top)}}""")
-    ok = s["sira"][:2] == ["band resume", "pick-wrap"] and "Kaldığın yerden" in s["ilk"] and s["sira"][-1] == "band" and s["top"] < 820
+    s = pg.evaluate("""()=>{const c=[...document.querySelector('#bands').children];return {sira:c.map(e=>e.className),ilk:c[0]&&c[0].textContent.slice(0,60),yol:c.some(e=>/hikâye okundu/.test(e.textContent)),top:Math.round(c[0].getBoundingClientRect().top)}}""")
+    ok = s["sira"][:2] == ["band resume", "pick-wrap"] and "Kaldığın yerden" in s["ilk"] and s["sira"][-1].startswith("band newest") and s["yol"] and s["top"] < 820
     kontrol("yarım hikâye: 'Kaldığın yerden devam et' en üstte, 'Önce bunu oku' hemen altında; okunan varsa yolculuk kartı", ok, str(s))
     pg.screenshot(path=str(OUT / "sonra-devam-karti-tr-390.png"))
     ctx.close()

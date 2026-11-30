@@ -353,6 +353,7 @@ def main():
         o = {k: h[k] for k in ["id", "kategori", "altBolum", "yil", "donem", "sahne"] if k in h}
         o.update({k: h.get(k) for k in LISTE})
         o["dk"] = on["dk"]["tr"][h["id"]]
+        o["t"] = yayin.get(h["id"])
         o["diller"] = [l for l in DILLER[1:] if h["id"] in cev.get(l, {})]
         dizin["hikayeler"].append(o)
     metin = jdump(dizin); idx_ad = f"/assets/data/index.{ozet_hash(metin)}.json"; yaz(idx_ad[1:], metin)
@@ -362,6 +363,20 @@ def main():
         for hid, c in cev.get(l, {}).items():
             o = {k: c[k] for k in LISTE if k in c}; o["dk"] = on["dk"][l][hid]; ov[hid] = o
         metin = jdump(ov); ov_ad[l] = f"/assets/data/index-{l}.{ozet_hash(metin)}.json"; yaz(ov_ad[l][1:], metin)
+    # Günün sorusu: her hikâyeden bir test sorusu, sabit karışık sırada (istemci güne göre birini seçer)
+    soru_ad = {}
+    for l in DILLER:
+        liste = []
+        for h in sorted(veri["hikayeler"], key=lambda x: ozet_hash(x["id"], 8)):
+            base = tests.get(h["id"])
+            if not base: continue
+            if l != "tr" and h["id"] not in cev.get(l, {}): continue
+            k = int(ozet_hash(h["id"] + "/s", 8), 16) % len(base)
+            q = dict(base[k])
+            ct = cev.get(l, {}).get(h["id"], {}).get("test") if l != "tr" else None
+            if ct and len(ct) == len(base): q.update({kk: vv for kk, vv in ct[k].items() if kk != "dogru"})
+            liste.append({"i": h["id"], "s": q["soru"], "o": q["secenekler"], "d": q["dogru"], "a": q.get("aciklama", "")})
+        metin = jdump(liste); soru_ad[l] = f"/assets/data/soru-{l}.{ozet_hash(metin)}.json"; yaz(soru_ad[l][1:], metin)
     for l in DILLER:
         metin = jdump(on["words"][l]); ara_ad[l] = f"/assets/data/ara-{l}.{ozet_hash(metin)}.json"; yaz(ara_ad[l][1:], metin)
 
@@ -418,7 +433,7 @@ def main():
 """
 
     def ayar(l):
-        return jdump({"dil": l, "idx": idx_ad, "ov": ov_ad, "ara": ara_ad})
+        return jdump({"dil": l, "idx": idx_ad, "ov": ov_ad, "ara": ara_ad, "soru": soru_ad})
 
     def son(l, govde):
         return f"{govde}\n<script>window.__ZN={ayar(l)};</script>\n<script defer src=\"/{js_ad}\"></script>\n</body>\n</html>\n"
