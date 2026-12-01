@@ -517,7 +517,8 @@ async function openStory(id){
   try{nushaKoy(h)}catch(e){}
   $("#home").hidden=true;$("#reader").hidden=false;$("#progress").hidden=false;
   $("#back").onclick=e=>{e.preventDefault();goHome()};
-  if(PATHS)document.title=h.baslik+" | Zamanname";
+  // Google başlığı (seoBaslik) yalnızca o dilde tanımlıysa; yoksa hikâye başlığı (sunucudaki <title> ile aynı kural)
+  if(PATHS){const sb=LANG==="tr"?h.seoBaslik:((CEV[LANG]||{})[h.id]||{}).seoBaslik;document.title=(sb||h.baslik)+" | Zamanname"}
   CUR=h;applyFs();
   $("#fsDown").onclick=()=>{FS=Math.max(.85,+(FS-.1).toFixed(2));store.set("zi-fs",FS);applyFs()};
   $("#fsUp").onclick=()=>{FS=Math.min(1.4,+(FS+.1).toFixed(2));store.set("zi-fs",FS);applyFs()};
