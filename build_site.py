@@ -79,7 +79,7 @@ def fontlari_cikar(css):
     """base64 yazı tiplerini gerçek woff2 dosyalarına çevirir; CSS'teki adresleri değiştirir."""
     fontlar = []
     def ad_bul(blok):
-        aile = "literata" if "Literata" in blok else "noto-naskh-arabic"
+        aile = "literata" if "Literata" in blok else "barlow-condensed" if "Barlow" in blok else "noto-naskh-arabic"
         stil = "-italic" if "font-style:italic" in blok else ""
         agirlik = re.search(r"font-weight:([0-9 ]+);", blok).group(1).strip()
         ur = re.search(r"unicode-range:U\+([0-9A-F]+)", blok).group(1)
@@ -460,7 +460,7 @@ def main():
             {"@type": "Organization", "@id": KOK + "/#zamanname", "name": "Zamanname", "url": KOK + "/", "logo": LOGO,
              "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}]}
         def doldur(s, hp=hp):
-            for k in ["stats", "ribbon", "chips"]:
+            for k in ["stats", "chips"]:
                 kal = {"stats": '<div class="stats" id="stats"></div>', "ribbon": '<div class="ribbon" id="ribbon"></div>',
                        "chips": '<div class="chips" id="chips" role="group"'}[k]
                 if k == "chips":
@@ -469,7 +469,7 @@ def main():
                 else:
                     s = tek(s, kal, kal.replace("></div>", f' data-ssr="{hp[k]["h"]}">{hp[k]["html"]}</div>'))
             s = tek(s, '<div id="shelves"></div>', f'<div id="shelves">{hp["shelves"]["html"]}</div>')
-            s = tek(s, '<p class="hero-short" id="heroShort"></p>', f'<p class="hero-short" id="heroShort">{esc(hp["heroShort"])}</p>')
+            s = tek(s, '<span class="hero-short" id="heroShort"></span>', f'<span class="hero-short" id="heroShort">{esc(hp["heroShort"])}</span>')
             if hp["trnote"]:
                 s = tek(s, '<p class="trnote" id="trnote" hidden></p>', f'<p class="trnote" id="trnote">{esc(hp["trnote"])}</p>')
             return s
