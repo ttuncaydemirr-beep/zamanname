@@ -24,11 +24,11 @@ DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
 YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}
 LOGO = {"@type": "ImageObject", "url": "https://zamanname.com/icon-512.png", "width": 512, "height": 512}
-YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim]
-    "tr": ["/gizlilik/", "/hakkimizda/", "/iletisim/"],
-    "en": ["/en/privacy/", "/en/about/", "/en/contact/"],
-    "de": ["/de/datenschutz/", "/de/ueber-uns/", "/de/kontakt/"],
-    "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/"],
+YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
+    "tr": ["/gizlilik/", "/hakkimizda/", "/iletisim/", "/nasil-hazirliyoruz/"],
+    "en": ["/en/privacy/", "/en/about/", "/en/contact/", "/en/how-we-work/"],
+    "de": ["/de/datenschutz/", "/de/ueber-uns/", "/de/kontakt/", "/de/so-arbeiten-wir/"],
+    "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/", "/ar/how-we-work/"],
 }
 GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar"]
 LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji"]
@@ -538,7 +538,7 @@ def main():
     else:
         print("statik/ klasörü yok; yasal sayfalar atlandı")
     for c in cakisma: print("  ⚠ statik/ şu üretilmiş dosyanın üstüne yazdı:", c)
-    for i in range(3):
+    for i in range(len(YASAL["tr"])):
         var = [(l, KOK + YASAL[l][i]) for l in DILLER if (DIST / YASAL[l][i].strip("/") / "index.html").is_file()]
         if not var: continue
         alt = var + ([("x-default", KOK + YASAL["tr"][i])] if any(l == "tr" for l, _ in var) else [])
