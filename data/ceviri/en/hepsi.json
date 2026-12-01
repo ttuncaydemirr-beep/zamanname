@@ -1,6 +1,7 @@
 {
   "gobeklitepe-mo-9600": {
     "baslik": "The Stone Ring Beneath the Hill: Göbeklitepe",
+    "seoBaslik": "Göbekli Tepe 9600 BC: The Stone Ring Beneath the Hill",
     "altBaslik": "Long before farming existed, how and why did hunter-gatherers raise giant stone pillars on top of a hill?",
     "ozet": "On a hill near Şanlıurfa, some 11,500 years ago, hunter-gatherers raised giant T-shaped stones decorated with animal reliefs. Göbeklitepe shook the idea of “first farming, then monuments.”",
     "yer": "Örencik, Şanlıurfa, Turkey",
@@ -1488,6 +1489,7 @@
   },
   "iskender-gordion-dugumu-mo333": {
     "baslik": "A Knot at Gordion",
+    "seoBaslik": "Alexander and the Gordian Knot 333 BC",
     "altBaslik": "Faced with a knot no one has ever untied, a young king puts a prophecy about the future of Asia to the test.",
     "ozet": "At Gordion, the old capital of Phrygia, Alexander the Great came face to face with a knot tied to a legendary wagon. How he “untied” it is still debated today; but that moment became the symbol of his Asian campaign.",
     "yer": "Gordion (near present-day Polatlı), Ankara, Turkey",
@@ -1590,6 +1592,7 @@
   },
   "cengiz-han-kurultay-1206": {
     "baslik": "A Kurultai on the Banks of the Onon",
+    "seoBaslik": "Genghis Khan's Kurultai 1206: On the Banks of the Onon",
     "altBaslik": "The scattered tribes of the steppe pledge themselves to a single ruler beneath a white banner.",
     "ozet": "In 1206 a great kurultai gathered on the banks of the Onon River proclaimed Temüjin “Genghis Khan.” This assembly became the turning point that bound the scattered steppe tribes into a single state order.",
     "yer": "Headwaters of the Onon River, Mongolia",
@@ -1692,6 +1695,7 @@
   },
   "kanuni-sultan-suleyman-adalet-1520": {
     "baslik": "The Young Sultan's Test of Justice",
+    "seoBaslik": "Suleiman the Magnificent 1520: A Test of Justice",
     "altBaslik": "With his very first decisions, the newly enthroned Suleiman signals a reign that will earn him the name “Kanuni,” the Lawgiver.",
     "ozet": "Suleiman, who took the throne after the death of Selim I, drew attention with first decisions that emphasised justice. The codification of law codes (kanunname) during his long reign led to his being remembered as “Kanuni,” the Lawgiver.",
     "yer": "Istanbul, Ottoman Empire (present-day Turkey)",
@@ -1801,6 +1805,7 @@
   },
   "mustafa-kemal-samsuna-cikis-1919": {
     "baslik": "One Morning on the Samsun Pier",
+    "seoBaslik": "Mustafa Kemal Lands at Samsun 1919: One Morning on the Pier",
     "altBaslik": "Crossing the Black Sea on a small steamer, Mustafa Kemal takes the first step in a struggle about to begin in Anatolia.",
     "ozet": "On 19 May 1919, Mustafa Kemal Pasha reached Samsun aboard the steamer Bandırma. This voyage is regarded as the beginning of the Turkish War of Independence and of the process that founded a new state.",
     "yer": "Samsun, Turkey",
@@ -3185,6 +3190,7 @@
   },
   "termopylae-gecidi-mo-480": {
     "baslik": "The Narrow Gate Between Mountain and Sea",
+    "seoBaslik": "Battle of Thermopylae 480 BC: The Narrow Gate",
     "altBaslik": "A small Greek army held a mountain pass for three days against the greatest empire in the world.",
     "ozet": "As the Persian King Xerxes marched on Greece, a few thousand soldiers under the Spartan Leonidas tried to stop him in a narrow coastal pass. This lost battle became the symbol of Greek resistance.",
     "yer": "Thermopylae pass, Central Greece",
@@ -3289,6 +3295,7 @@
   },
   "malazgirt-meydan-muharebesi-1071": {
     "baslik": "A Friday at the Gates of Anatolia",
+    "seoBaslik": "Battle of Manzikert 1071: A Friday at the Gates of Anatolia",
     "altBaslik": "The clash between Sultan Alp Arslan and Emperor Romanos Diogenes changed the course of Anatolian history.",
     "ozet": "The Great Seljuk Sultan Alp Arslan defeated and captured the Byzantine Emperor Romanos IV Diogenes at Manzikert. This victory opened the way for the Turks to settle in Anatolia.",
     "yer": "Manzikert (Malazgirt), Muş, Turkey",
@@ -3395,6 +3402,7 @@
   },
   "istanbulun-fethi-1453": {
     "baslik": "Ships That Marched Overland",
+    "seoBaslik": "Fall of Constantinople 1453: Ships That Marched Overland",
     "altBaslik": "A twenty-one-year-old sultan overcame thousand-year-old walls with new technology and bold ideas.",
     "ozet": "After a siege of 53 days, the Ottoman Sultan Mehmed II took Constantinople, the capital of Byzantium. Many historians regard this event as the end of the Middle Ages and the beginning of the early modern era.",
     "yer": "Istanbul, Turkey",
@@ -3501,6 +3509,7 @@
   },
   "canakkale-cephesi-1915": {
     "baslik": "Silent Mines in the Strait",
+    "seoBaslik": "Gallipoli Campaign 1915: Silent Mines in the Strait",
     "altBaslik": "The most powerful navies in the world could not force their way through; the land battles that followed were etched into the memory of two nations.",
     "ozet": "The British and French fleets tried to force the Dardanelles Strait and failed. The landings on Gallipoli that followed ended, after months of fighting on land, in withdrawal.",
     "yer": "Dardanelles Strait and Gallipoli Peninsula, Turkey",

@@ -4,6 +4,7 @@
     {
       "id": "iskender-gordion-dugumu-mo333",
       "baslik": "Gordion'da Bir Düğüm",
+      "seoBaslik": "İskender'in Gordion Düğümü MÖ 333",
       "altBaslik": "Genç bir kral, kimsenin çözemediği bir düğümün karşısında Asya'nın geleceğine dair bir kehaneti sınar.",
       "yil": -333,
       "yilEtiketi": "MÖ 333 baharı",
@@ -79,6 +80,7 @@
     {
       "id": "cengiz-han-kurultay-1206",
       "baslik": "Onon Kıyısında Bir Kurultay",
+      "seoBaslik": "Cengiz Han'ın Kurultayı 1206: Onon Kıyısında",
       "altBaslik": "Bozkırın dağınık boyları, beyaz bir sancağın altında tek bir hükümdara bağlanır.",
       "yil": 1206,
       "yilEtiketi": "1206 (Kaplan Yılı)",
@@ -154,6 +156,7 @@
     {
       "id": "kanuni-sultan-suleyman-adalet-1520",
       "baslik": "Genç Sultanın Adalet Sınavı",
+      "seoBaslik": "Kanuni Sultan Süleyman 1520: Adalet Sınavı",
       "altBaslik": "Tahta çıkan Süleyman, ilk kararlarıyla kendisine “Kanuni” dedirtecek bir yönetimin işaretlerini verir.",
       "yil": 1520,
       "yilEtiketi": "30 Eylül 1520",
@@ -236,6 +239,7 @@
     {
       "id": "mustafa-kemal-samsuna-cikis-1919",
       "baslik": "Bir Sabah, Samsun İskelesi",
+      "seoBaslik": "Mustafa Kemal'in Samsun'a Çıkışı 1919: Samsun İskelesi",
       "altBaslik": "Küçük bir vapurla Karadeniz'i aşan Mustafa Kemal, Anadolu'da başlayacak bir mücadelenin ilk adımını atar.",
       "yil": 1919,
       "yilEtiketi": "19 Mayıs 1919",

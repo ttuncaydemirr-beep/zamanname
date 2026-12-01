@@ -4,6 +4,7 @@
     {
       "id": "truva-hisarlik-gizemi-mo-1180",
       "baslik": "Hisarlık Tepesindeki Dokuz Şehir",
+      "seoBaslik": "Truva Antik Kenti MÖ 1180: Hisarlık'taki Dokuz Şehir",
       "altBaslik": "Homeros'un destanındaki Truva gerçek bir yer miydi, yoksa yalnızca bir şiir mi?",
       "yil": -1180,
       "yilEtiketi": "MÖ 1300-1180 dolayları (kazılar: 1870-1873)",
@@ -84,6 +85,7 @@
     {
       "id": "piri-reis-haritasi-1513",
       "baslik": "Ceylan Derisindeki Okyanus",
+      "seoBaslik": "Piri Reis Haritası 1513: Ceylan Derisindeki Okyanus",
       "altBaslik": "Bir Osmanlı denizcisinin 1513'te çizdiği harita, beş yüzyıl sonra bile insanları kendi teorilerine çekiyor.",
       "yil": 1513,
       "yilEtiketi": "Muharrem 919 (Mart-Nisan 1513)",
@@ -402,6 +404,7 @@
     {
       "id": "antikythera-mekanizmasi-mo-100",
       "baslik": "Deniz Dibinden Çıkan Dişliler",
+      "seoBaslik": "Antikythera Mekanizması MÖ 100: Deniz Dibinden Dişliler",
       "altBaslik": "Antikythera batığındaki paslı bronz parça, gökyüzünü hesaplayan iki bin yıllık bir makine çıktı.",
       "yil": -100,
       "yilEtiketi": "MÖ 2. yüzyıl - MÖ 1. yüzyıl başı (çıkarılış: 1901; fark ediliş: 1902)",
@@ -875,6 +878,7 @@
     {
       "id": "dyatlov-gecidi-1959",
       "baslik": "Dyatlov Geçidi: Çadırı İçeriden Kesen Dokuz Yürüyüşçü",
+      "seoBaslik": "Dyatlov Geçidi Olayı 1959: Dokuz Yürüyüşçü",
       "altBaslik": "Kuzey Ural'da bir kış gecesi, dokuz genç çadırlarını içeriden kesip karanlığa çıktı; açıklaması 60 yıl sonra bile tartışılıyor.",
       "yil": 1959,
       "yilEtiketi": "1-2 Şubat 1959 gecesi",
