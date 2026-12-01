@@ -31,7 +31,7 @@ YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
     "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/", "/ar/how-we-work/"],
 }
 GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar"]
-LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji"]
+LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji", "seoBaslik"]   # seoBaslik: isteğe bağlı Google başlığı
 OG_SURUM = "og-v4"   # v4: oxipng ile kayıpsız ek sıkıştırma
 DIST = ROOT / "dist"
 ONBELLEK = ROOT / ".onbellek" / "og"
@@ -351,7 +351,7 @@ def main():
     dizin = {"kategoriler": veri["kategoriler"], "ataturkIlgili": veri["ataturkIlgili"], "files": files, "hikayeler": []}
     for h in veri["hikayeler"]:
         o = {k: h[k] for k in ["id", "kategori", "altBolum", "yil", "donem", "sahne"] if k in h}
-        o.update({k: h.get(k) for k in LISTE})
+        o.update({k: h.get(k) for k in LISTE if k != "seoBaslik" or h.get(k)})
         o["dk"] = on["dk"]["tr"][h["id"]]
         o["t"] = yayin.get(h["id"])
         o["diller"] = [l for l in DILLER[1:] if h["id"] in cev.get(l, {})]
@@ -488,12 +488,15 @@ def main():
             diller = ["tr"] + [x for x in DILLER[1:] if hid in cev.get(x, {})]
             alt = [(x, url(x, hid)) for x in diller] + [("x-default", url("tr", hid))]
             kanonik = url(l, hid)
-            baslik = f"{st['baslik']} | Zamanname"
+            # Google başlığı: hikâyede/çeviride "seoBaslik" varsa o (konu adı + yıl + şiirsel başlık), yoksa hikâye başlığı.
+            # Sayfadaki görünen başlık (H1) her durumda hikâye başlığıdır.
+            seo = (h.get("seoBaslik") if l == "tr" else cev.get(l, {}).get(hid, {}).get("seoBaslik")) or ""
+            baslik = f"{seo or st['baslik']} | Zamanname"
             aciklama = kisalt(st["ozet"])
             og = f"{KOK}/og/{'' if l == 'tr' else l + '/'}{hid}.png"
             tarih_d = degisim.get((l, hid), bugun)
             ld = {"@context": "https://schema.org", "@graph": [
-                {"@type": "Article", "@id": kanonik + "#makale", "headline": st["baslik"][:110], "description": st["ozet"],
+                {"@type": "Article", "@id": kanonik + "#makale", "headline": st["baslik"][:110], **({"alternativeHeadline": seo[:110]} if seo else {}), "description": st["ozet"],
                  "image": [og], "inLanguage": l, "url": kanonik, "mainEntityOfPage": kanonik,
                  "articleSection": st["cat"], "datePublished": yayin.get(hid, bugun), "dateModified": tarih_d,
                  "author": {"@type": "Organization", "@id": KOK + "/#zamanname", "name": "Zamanname", "url": url(l), "logo": LOGO},

@@ -52,3 +52,10 @@ Dosyayı `/home/claude/tarih/data/<KATEGORİ_ANAHTARI>.json` yoluna, aşağıdak
 ## Konu sınırları (kullanıcı kararı, 30 Kasım 2026)
 - **Dinî konulu hikâye yazılmaz.** Konusu doğrudan din, dinî kişi, ibadet, tarikat veya dinî bayram olan hikâyeler seçilmez (ör. bir din büyüğünün hayatı, bir dinî gecenin anlamı). Dinin yalnızca tarihî olayın arka planında geçtiği hikâyeler (fetih, meclis açılışı, matbaa gibi) yazılabilir; bunlarda dinî unsurlar olgusal ve tarafsız anlatılır.
 - **Recep Tayyip Erdoğan dönemine (2003 ve sonrası) ait Türkiye siyasi/güncel konuları yazılmaz** ve metinlerde bu döneme dair siyasi değerlendirme yer almaz.
+
+## Google başlığı (seoBaslik) — isteğe bağlı alan
+- Hikâye başlığı şiirsel kalır; Google'da görünen sayfa başlığı için `"seoBaslik"` alanı eklenebilir.
+- Biçim: `<Aranan konu adı> <yıl>: <hikâye başlığı>` — örnek: "İstanbul'un Fethi 1453: Karadan Yürüyen Gemiler". En fazla ~60 karakter hedeflenir (sonuna " | Zamanname" eklenir).
+- Konu adı, insanların gerçekten aradığı yerleşik addır (Malazgirt Savaşı, Titanic, Naim Süleymanoğlu); tık tuzağı yok, uydurma yıl yok.
+- Çevirilerde (data/ceviri/<dil>/) her dil kendi `"seoBaslik"`ını o dilde aranan adla taşır; yoksa o dilde hikâye başlığı kullanılır.
+- Sayfadaki görünen başlık (H1) her zaman `baslik`tır.
