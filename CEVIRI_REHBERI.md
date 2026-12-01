@@ -51,3 +51,6 @@ Uyulacak kurallar:
   `python3 /home/claude/tarih/ceviri_denetle.py <dil> <bölüm>`
   Denetçi yapıyı ve sayıları kontrol eder: kaynaktaki her yıl ve sayı çeviride de bulunmalı.
 - Sonunda kısa bir rapor ver: kaç hikâye çevirdin, çeviride zorlandığın terimler ve emin olmadığın yerler.
+
+## seoBaslik (isteğe bağlı)
+Türkçe hikâyede `seoBaslik` varsa çeviride de o dilde aranan yerleşik konu adıyla yazılır (ör. EN "Fall of Constantinople 1453: Ships That Marched Overland"); kelime kelime çeviri değil.
