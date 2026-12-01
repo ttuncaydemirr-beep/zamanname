@@ -145,7 +145,7 @@ with sync_playwright() as p:
     for yol, dil in [("/", "tr"), ("/ar/", "ar"), ("/en/", "en")]:
         ctx, pg = sayfa(b, 390, ls={})
         git(pg, yol)
-        k = pg.evaluate("(()=>{const a=document.querySelector('#bands .pick');return a?{href:a.getAttribute('href'),lab:a.querySelector('.label').textContent,top:Math.round(a.getBoundingClientRect().top),btn:a.querySelector('.pbtn').textContent}:null})()")
+        k = pg.evaluate("(()=>{const a=document.querySelector('#gun a.bin');return a?{href:a.getAttribute('href'),lab:document.querySelector('#gun .durum').textContent.toLocaleLowerCase(document.documentElement.lang),top:Math.round(document.querySelector('#gun').getBoundingClientRect().top),btn:a.textContent}:null})()")
         hid = re.search(r"/h/([a-z0-9-]+)/", k["href"]).group(1) if k else None
         bugun = datetime.date.today()
         ileri = {((bugun + datetime.timedelta(days=i)).day, (bugun + datetime.timedelta(days=i)).month - 1): i for i in range(0, 11)}
@@ -159,7 +159,7 @@ with sync_playwright() as p:
         ilk_ekran = k and k["top"] < 820
         ok = bool(k) and tarih_ok and dil_ok and ilk_ekran
         kontrol(f"'Önce bunu oku' doğru hikâye ({dil})", ok, f"{k} | en yakın yıl dönümü {en_yakin} gün sonra")
-        pg.click("#bands .pick"); pg.wait_for_timeout(500)
+        pg.click("#gun a.bin"); pg.wait_for_timeout(500)
         kontrol(f"'Önce bunu oku' tıklayınca hikâye açılıyor ({dil})", hid and hid in pg.evaluate("location.pathname") and not pg.evaluate("document.querySelector('#reader').hidden"))
         ctx.close()
     # Yıl dönümü yokken editör seçimi: her günün 10 gün içinde bir yıl dönümü olduğu için bu yol doğal olarak çalışmıyor;
@@ -170,24 +170,25 @@ with sync_playwright() as p:
             r = route.fetch(); route.fulfill(response=r, body=r.text().replace("const PICK_DAYS=10;", "const PICK_DAYS=-1;"))
         pg.route("**/assets/app.*.js", degistir)
         git(pg, yol)
-        k = pg.evaluate("(()=>{const a=document.querySelector('#bands .pick');return {href:a.getAttribute('href'),lab:a.querySelector('.label').textContent}})()")
+        k = pg.evaluate("(()=>{const a=document.querySelector('#gun a.bin');return {href:a.getAttribute('href'),lab:document.querySelector('#gun .durum').textContent.toLocaleLowerCase(document.documentElement.lang)}})()")
         hid = re.search(r"/h/([a-z0-9-]+)/", k["href"]).group(1)
         editor = re.search(r"const EDITOR=(\[[^\]]*\])", (ROOT / "site.src.html").read_text(encoding="utf-8")).group(1)
-        ok = bek in k["lab"] and hid in json.loads(editor) and (dil == "tr" or k["href"].startswith(f"/{dil}/"))
+        ok = bek.lower() in k["lab"] and hid in json.loads(editor) and (dil == "tr" or k["href"].startswith(f"/{dil}/"))
         kontrol(f"yıl dönümü yokken editör seçimi ({dil})", ok, str(k))
         ctx.close()
 
     # 5) Okuma durumu: yeni ziyaretçide okuma kartı yok; yarım hikâyede "Kaldığın yerden" en üstte
     ctx, pg = sayfa(b, 390, ls={})
     git(pg, "/")
-    s = pg.evaluate("({n:document.querySelectorAll('#bands .band').length,txt:document.querySelector('#bands').textContent})")
+    s = pg.evaluate("({n:document.querySelectorAll('#bands .band').length,txt:document.querySelector('#bands').textContent+document.querySelector('#kart').textContent})")
     kontrol("yeni ziyaretçide okuma yolculuğu kartı yok", "hikâye okundu" not in s["txt"], str(s["n"]))
     ctx.close()
     ctx, pg = sayfa(b, 390, ls={"zi-son": {"id": "apollo-11-aya-inis-1969", "p": 0.4}, "zi-okunan": ["gutenberg-matbaa-1455"]})
     git(pg, "/")
-    s = pg.evaluate("""()=>{const c=[...document.querySelector('#bands').children];return {sira:c.map(e=>e.className),ilk:c[0]&&c[0].textContent.slice(0,60),yol:c.some(e=>/hikâye okundu/.test(e.textContent)),top:Math.round(c[0].getBoundingClientRect().top)}}""")
-    ok = s["sira"][:2] == ["band resume", "pick-wrap"] and "Kaldığın yerden" in s["ilk"] and s["sira"][-1].startswith("band newest") and s["yol"] and s["top"] < 820
-    kontrol("yarım hikâye: 'Kaldığın yerden devam et' en üstte, 'Önce bunu oku' hemen altında; okunan varsa yolculuk kartı", ok, str(s))
+    s = pg.evaluate("""()=>{const c=[...document.querySelector('#bands').children];const g=document.querySelector('#gun');return {sira:c.map(e=>e.className),ilk:c[0]&&c[0].textContent.slice(0,60),sonra:document.querySelector('#bands').nextElementSibling.className,gun:!!g.querySelector('a.bin'),yeni:document.querySelectorAll('#yeni .yk').length,yol:/hikâye okundu/.test(document.querySelector('#kart').textContent),top:Math.round(c[0].getBoundingClientRect().top)}}""")
+    # Gar düzeni: yarım hikâye kartı kalkış panosunun (günün seferi) hemen üstünde; okunan varsa sefer kartında yolculuk satırı; yeni hatlar dolu
+    ok = s["sira"] == ["band resume"] and "Kaldığın yerden" in s["ilk"] and s["sonra"] == "pano" and s["gun"] and s["yeni"] > 0 and s["yol"] and s["top"] < 820
+    kontrol("yarım hikâye: 'Kaldığın yerden devam et' panonun üstünde, günün seferi hemen altında; okunan varsa sefer kartında yolculuk satırı", ok, str(s))
     pg.screenshot(path=str(OUT / "sonra-devam-karti-tr-390.png"))
     ctx.close()
 
@@ -246,7 +247,7 @@ with sync_playwright() as p:
             ctx, pg = sayfa(b, w, ls={})
             git(pg, yol)
             n = pg.evaluate("[...document.querySelectorAll('.ad-slot')].filter(x=>x.offsetParent).length")
-            nq = pg.evaluate("document.querySelectorAll('#quiz .ad-slot, #bands .ad-slot, #nextup .ad-slot').length")
+            nq = pg.evaluate("document.querySelectorAll('#quiz .ad-slot, #home .ad-slot, #nextup .ad-slot').length")
             ok = (n == 0) if bek == 0 else (n >= 1 and nq == 0)
             kontrol(f"reklam {ad} {w}", ok, f"görünen reklam alanı: {n}")
             ctx.close()
@@ -259,7 +260,8 @@ with sync_playwright() as p:
     for w in [360, 390, 412]:
         ctx, pg = sayfa(b, w, ls={}); git(pg, "/")
         r = pg.evaluate("({h:document.documentElement.scrollHeight,c:Math.round(document.querySelector('.controls').getBoundingClientRect().height)})")
-        kontrol(f"telefon sayfa yüksekliği < 8000 px ({w})", r["h"] < 8000 and 50 <= r["c"] <= 62, f"yükseklik {r['h']} px, yapışkan çubuk {r['c']} px")
+        # Zaman Garı (Aralık 2026): ana sayfa 9 bölümlü gar akışı + arşiv; sınır 8000 → 11800 px (arşiv rafları ~5850 px, gar bölümleri ~5400 px)
+        kontrol(f"telefon sayfa yüksekliği < 11800 px ({w})", r["h"] < 11800 and 50 <= r["c"] <= 62, f"yükseklik {r['h']} px, yapışkan çubuk {r['c']} px")
         ctx.close()
     b.close()
 
