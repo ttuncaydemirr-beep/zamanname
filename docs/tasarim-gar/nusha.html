@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="tr" dir="ltr" data-tema="koyu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agatha Christie Kayboluyor · Günün Nüshası · Zamanname</title>
+<meta name="description" content="Ünlü polisiye yazarı bir gece evinden çıktı ve 11 gün boyunca ülkenin en büyük gizemi oldu.">
+<meta property="og:image" content="paylasim-1080x1350.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Literata:opsz,wght@7..72,400..800&display=swap" rel="stylesheet">
+<style>
+/* ============ Zamanname · Günün Nüshası (günün seferinin hikâye sayfası) ============
+   Kapak: eski gazete ilk sayfası (her temada kâğıt). Altı: sakin okuma düzeni. Mavi/lacivert yok. */
+:root{--zemin:#14110E;--zemin2:#1D1915;--cizgi:#3B332A;--metin:#F3EBDD;--soluk:#BDB2A0;--vurgu:#FFC727;--uyari:#FF6A57;--yesil:#58B878;
+  --sari:#FFC727;--kirmizi:#E63323;--demir:#2B251F;--kapak:#26211C;
+  --kagit:#EDE3CD;--kagit2:#E4D8BD;--murekkep:#17120E;--m-soluk:#4A4036;--baski:#A81C0D;
+  --f-b:"Barlow Condensed","Arial Narrow",sans-serif;--f-g:"Literata",Georgia,serif}
+[data-tema="acik"]{--zemin:#F4ECDC;--zemin2:#EBE0CA;--cizgi:#C9BA9D;--metin:#1B1612;--soluk:#54493D;--vurgu:#9C1A0C;--uyari:#A81C0D;--yesil:#1F7A43}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--zemin);color:var(--metin);font-family:var(--f-g);font-size:18px;line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}ol,ul{list-style:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--vurgu);outline-offset:3px;border-radius:4px}
+/* üst çubuk */
+.ust{background:#0C0A08;color:#F3EBDD;border-bottom:2px solid var(--demir)}
+.ust-ic{display:flex;justify-content:space-between;align-items:center;gap:6px;max-width:1240px;margin:0 auto;padding:4px 8px}
+.marka{display:flex;align-items:center;gap:8px;min-height:44px}
+.marka svg{width:32px;height:32px;border-radius:8px;flex:none}
+.marka-ad{font-family:var(--f-b);font-weight:700;font-size:23px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.arac{display:flex;align-items:center;gap:2px}
+.ikon{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:none;border:0;border-radius:6px;font-family:var(--f-b);font-weight:600;font-size:17px;letter-spacing:.08em;text-transform:uppercase;padding:0 8px}
+.ikon svg{width:22px;height:22px;flex:none}
+.ikon:hover{background:var(--kapak)}
+/* ---------- gazete kapağı ---------- */
+.kapak-sar{padding:14px 10px 0;max-width:1000px;margin:0 auto}
+.kapak{background-color:var(--kagit);color:var(--murekkep);padding:14px 14px 18px;border-radius:3px;box-shadow:0 16px 36px rgba(0,0,0,.45);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.g-ust{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-b);font-weight:600;font-size:14.5px;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;color:var(--m-soluk)}
+.g-ad{font-family:var(--f-g);font-weight:800;font-size:clamp(34px,11.3vw,96px);line-height:1;text-align:center;letter-spacing:-.01em;text-transform:uppercase;margin:6px 0 8px;border-top:3px double var(--murekkep);padding-top:8px}
+.g-serit{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 14px;border-block:2px solid var(--murekkep);padding:5px 0 4px;font-family:var(--f-b);font-weight:600;font-size:15.5px;letter-spacing:.1em;text-transform:uppercase;line-height:1.25}
+.g-ustbaslik{margin-top:14px;font-family:var(--f-b);font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--baski);line-height:1.2}
+.manset{font-family:var(--f-b);font-weight:700;font-size:clamp(50px,16.4vw,128px);line-height:.96;text-transform:uppercase;letter-spacing:.005em;margin:6px 0 10px;overflow-wrap:break-word}
+.spot{font-weight:600;font-size:clamp(18px,4.9vw,24px);line-height:1.35}
+.g-govde{display:grid;gap:14px;margin-top:14px}
+/* gravür: sitenin mevcut sahne çizimi + tek renk + yatay tarama çizgisi (genel işlem, her hikâyede çalışır) */
+.gravur-cerceve{border:2px solid var(--murekkep);padding:4px;outline:1px solid var(--murekkep);outline-offset:3px;margin:4px}
+.gravur{position:relative;aspect-ratio:16/10;overflow:hidden;filter:grayscale(1) contrast(14);mix-blend-mode:multiply;opacity:.9}
+.gravur svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gravur::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,#000 0,#fff 1.75px,#000 3.5px);opacity:.5}
+.g-alt{font-size:14.5px;line-height:1.4;color:var(--m-soluk);margin-top:10px;text-align:center}
+.damgalar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:6px 4px 2px}
+.damga{justify-self:start;display:grid;gap:3px;border:3px solid var(--baski);outline:1.5px solid var(--baski);outline-offset:3px;color:var(--baski);padding:7px 12px 6px;margin:8px 6px;transform:rotate(-3deg);font-family:var(--f-b);font-weight:700;text-transform:uppercase;line-height:1;opacity:.92}
+.damga b{font-size:27px;letter-spacing:.1em}
+.damga span{font-size:14.5px;letter-spacing:.14em}
+.muhur{width:104px;height:104px;border-radius:50%;background:#F2C230;color:#7A1006;display:grid;place-content:center;justify-items:center;gap:2px;font-family:var(--f-b);font-weight:700;text-transform:uppercase;line-height:.95;box-shadow:0 0 0 3px #F2C230,0 0 0 5px #7A1006;transform:rotate(7deg);margin:8px}
+.muhur b{font-size:38px}
+.muhur span{font-size:15px;letter-spacing:.12em}
+.muhur small{font-size:13.5px;letter-spacing:.08em;border-top:1.5px solid #7A1006;padding-top:3px;margin-top:1px}
+.g-giris{font-size:17px;line-height:1.6;border-top:1px solid var(--murekkep);padding-top:12px}
+.g-giris::first-letter{font-family:var(--f-b);font-weight:700;font-size:62px;line-height:.82;float:left;padding:4px 8px 0 0;color:var(--baski)}
+.g-devam{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin-top:12px;border-top:3px double var(--murekkep);padding-top:8px;font-family:var(--f-b);font-weight:600;font-size:15.5px;letter-spacing:.1em;text-transform:uppercase;line-height:1.25}
+.g-devam a{min-height:44px;display:inline-flex;align-items:center;color:var(--baski);border-bottom:2px solid currentColor;font-weight:700}
+/* ---------- okuma düzeni ---------- */
+.okuma{max-width:712px;margin:0 auto;padding:26px 16px 0}
+.kunye-satir{font-family:var(--f-b);font-weight:600;font-size:16px;letter-spacing:.09em;text-transform:uppercase;color:var(--soluk);line-height:1.35}
+.eylemler{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.dugme{min-height:48px;min-width:48px;justify-content:center;display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:6px;border:2px solid var(--cizgi);background:none;font-family:var(--f-b);font-weight:600;font-size:17.5px;letter-spacing:.07em;text-transform:uppercase;line-height:1.1}
+.dugme:hover{border-color:var(--vurgu)}
+.dugme[aria-pressed="true"]{border-color:var(--vurgu);color:var(--vurgu)}
+.ozet{margin:16px 0 6px;background:var(--zemin2);border-inline-start:6px solid var(--sari);border-radius:0 8px 8px 0;padding:14px 16px}
+[data-tema="acik"] .ozet{border-color:var(--kirmizi)}
+.ozet h2,.kutu h2,.duraklar-kutu h2{font-family:var(--f-b);font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--vurgu);line-height:1.2;margin-bottom:6px}
+.ozet p{font-size:17.5px;line-height:1.6}
+.duraklar-kutu{margin:18px 0 0;border:1px solid var(--cizgi);border-radius:8px;padding:14px 16px 8px}
+.icindekiler li a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center;min-height:44px;font-size:16.5px;line-height:1.3;position:relative}
+.icindekiler li a i{font-style:normal;font-family:var(--f-b);font-weight:700;font-size:16px;width:28px;height:28px;border-radius:50%;border:3px solid var(--vurgu);display:grid;place-content:center;background:var(--zemin);position:relative;z-index:1;line-height:1}
+.icindekiler li{position:relative}
+.icindekiler li:not(:last-child)::before{content:"";position:absolute;inset-inline-start:12px;top:50%;height:100%;width:4px;background:var(--vurgu);opacity:.5}
+.icindekiler a:hover span{text-decoration:underline}
+.bolum-m{padding-top:30px}
+.bolum-m h2{font-weight:700;font-size:26px;line-height:1.25;margin-bottom:10px;letter-spacing:-.005em}
+.bolum-m h2 small{display:block;font-family:var(--f-b);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--vurgu);margin-bottom:3px;line-height:1.2}
+.bolum-m p+p{margin-top:1em}
+.reklam{margin:30px 0 0;display:grid;gap:5px}
+.reklam small{font-family:var(--f-b);font-weight:600;font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--soluk);text-align:center;line-height:1.2}
+.reklam-kutu{min-height:280px;background:repeating-linear-gradient(135deg,#8882 0 12px,#8881 12px 24px);border:1px dashed var(--soluk);border-radius:6px;display:grid;place-content:center;font-family:var(--f-b);font-weight:600;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--soluk)}
+.alinti{margin:30px 0 0;padding:6px 0 6px 18px;border-inline-start:4px solid var(--vurgu)}
+.alinti p{font-weight:600;font-size:24px;line-height:1.35}
+.alinti footer{font-size:15px;line-height:1.5;color:var(--soluk);margin-top:8px}
+.kutu{margin-top:30px;background:var(--zemin2);border:1px solid var(--cizgi);border-radius:8px;padding:16px}
+.kutu li{font-size:17px;line-height:1.6;padding:8px 0 8px 22px;position:relative;border-top:1px solid var(--cizgi)}
+.kutu li:first-child{border-top:0}
+.kutu li::before{content:"";position:absolute;left:2px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--vurgu)}
+.kron li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;position:relative;padding-bottom:16px}
+.kron li::before{content:"";position:absolute;left:9px;top:10px;bottom:-10px;width:6px;background:var(--sari)}
+.kron li:last-child::before{display:none}
+.kron i{width:24px;height:24px;border-radius:50%;background:#F3EBDD;border:5px solid #14110E;box-shadow:0 0 0 2px var(--sari);position:relative;z-index:1;margin-top:3px}
+[data-tema="acik"] .kron li::before{background:#C9972B}
+.kron b{display:block;font-family:var(--f-b);font-weight:700;font-size:20px;letter-spacing:.05em;text-transform:uppercase;line-height:1.3}
+.kron span{font-size:17px;line-height:1.5}
+.baslik-2{font-family:var(--f-b);font-weight:700;font-size:30px;letter-spacing:.05em;text-transform:uppercase;line-height:1.05;margin:38px 0 14px;border-inline-start:6px solid var(--sari);padding-inline-start:12px}
+[data-tema="acik"] .baslik-2{border-color:var(--kirmizi)}
+.kaynak li{font-size:16px;line-height:1.5;padding:8px 0;border-top:1px solid var(--cizgi);overflow-wrap:anywhere}
+/* mini test */
+.test-giris{font-size:16px;color:var(--soluk);margin:-6px 0 12px}
+.ts{background:var(--zemin2);border:1px solid var(--cizgi);border-radius:10px;padding:16px 14px;display:grid;gap:10px;margin-top:12px}
+.ts h3{font-weight:600;font-size:19px;line-height:1.35}
+.ts h3 small{display:block;font-family:var(--f-b);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--vurgu);line-height:1.2;margin-bottom:4px}
+.sik{display:flex;align-items:center;gap:11px;text-align:start;min-height:52px;padding:8px 10px;border-radius:8px;border:2px solid var(--cizgi);background:var(--zemin);font-size:16px;line-height:1.35;width:100%}
+.sik b{font-family:var(--f-b);font-weight:700;font-size:19px;line-height:1;width:32px;height:32px;border-radius:50%;background:var(--sari);color:#14110E;display:grid;place-content:center;flex:none}
+.sik:hover:not(:disabled){border-color:var(--vurgu)}
+.sik:disabled{cursor:default;color:var(--soluk)}
+.sik.ok{border-color:var(--yesil);color:var(--metin)}.sik.ok b{background:var(--yesil);color:#0C0A08}
+[data-tema="acik"] .sik.ok b{color:#fff}
+.sik.no{border-color:var(--uyari);color:var(--metin)}.sik.no b{background:var(--kirmizi);color:#0C0A08}
+.neden{font-size:16px;line-height:1.55}.neden strong{color:var(--vurgu)}
+.puan{margin-top:12px;font-family:var(--f-b);font-weight:700;font-size:21px;letter-spacing:.06em;text-transform:uppercase}
+/* paylaşım + sıradaki sefer */
+.paylas{display:flex;flex-wrap:wrap;gap:8px}
+.sonraki{margin-top:38px;background:#0C0A08;color:#F3EBDD;border:2px solid var(--demir);border-radius:10px;padding:14px 14px 16px;display:grid;gap:8px}
+.sonraki .et{font-family:var(--f-b);font-weight:600;font-size:16px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:9px;line-height:1.2}
+.lamba{width:13px;height:13px;border-radius:50%;background:var(--kirmizi);box-shadow:0 0 0 3px rgba(230,51,35,.28);flex:none}
+.sonraki .rk{display:flex;gap:4px;direction:ltr}
+.k{display:inline-grid;place-content:center;font-family:var(--f-b);font-weight:700;color:#FFC727;border-radius:5px;width:44px;height:60px;font-size:50px;line-height:1;background:linear-gradient(180deg,#26211C 0 48.5%,#050403 48.5% 51.5%,#1B1713 51.5% 100%)}
+.sonraki h3{font-weight:600;font-size:23px;line-height:1.2}
+.sonraki p{font-size:16px;line-height:1.45;color:#BDB2A0}
+.bin{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#FFC727;color:#14110E;min-height:56px;padding:6px 16px;border-radius:6px;font-family:var(--f-b);font-weight:700;font-size:22px;letter-spacing:.06em;text-transform:uppercase;line-height:1.05;margin-top:4px}
+.bin small{font-size:16px;font-weight:600;letter-spacing:.08em;border-inline-start:2px dashed #14110E;padding-inline-start:12px;white-space:nowrap}
+.geri{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;font-family:var(--f-b);font-weight:700;font-size:18px;letter-spacing:.07em;text-transform:uppercase;color:var(--vurgu);border-bottom:2px solid currentColor}
+.alt{margin-top:40px;background:#0C0A08;color:#F3EBDD;border-top:2px solid var(--demir);padding:22px 0 30px}
+.alt-ic{max-width:1240px;margin:0 auto;padding:0 14px;display:grid;gap:12px}
+.alt p{font-size:15px;line-height:1.5;color:#BDB2A0}
+.alt-bag{display:flex;flex-wrap:wrap;gap:0 18px}
+.alt-bag a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;font-family:var(--f-b);font-weight:600;font-size:18px;letter-spacing:.07em;text-transform:uppercase;color:#FFC727}
+@media (min-width:760px){
+  .ust-ic{padding:6px 24px}.marka svg{width:38px;height:38px}.marka-ad{font-size:28px}
+  .kapak-sar{padding-top:26px}
+  .kapak{padding:22px 34px 26px}
+  .g-ust,.g-serit{font-size:17px}
+  .g-govde{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:20px}
+  .g-yan{display:grid;gap:12px}
+  .g-giris{font-size:17.5px}
+  .okuma{padding-top:40px}
+  .bolum-m h2{font-size:30px}
+  .muhur{width:118px;height:118px}.muhur b{font-size:44px}
+}
+@media (max-width:350px){.marka-ad{font-size:19px;letter-spacing:.03em}.muhur{width:92px;height:92px}.muhur b{font-size:32px}.damga b{font-size:22px}.k{width:38px;height:52px;font-size:42px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
+</head>
+<body>
+<a class="sr" href="#okuma">Hikâye metnine geç</a>
+<header class="ust"><div class="ust-ic">
+  <a class="marka" href="index.html" aria-label="Zamanname ana sayfa"><svg class="amblem" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="140 140 800 800"><defs> <linearGradient id="zn-g" gradientUnits="userSpaceOnUse" x1="180" y1="120" x2="900" y2="960"> <stop offset="0" stop-color="#F7E2A8"/><stop offset=".32" stop-color="#D4A25A"/> <stop offset=".58" stop-color="#A9772E"/><stop offset=".8" stop-color="#D4A25A"/><stop offset="1" stop-color="#F7E2A8"/> </linearGradient> <linearGradient id="zn-gv" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="880"> <stop offset="0" stop-color="#F7E2A8"/><stop offset=".55" stop-color="#D4A25A"/><stop offset="1" stop-color="#A9772E"/> </linearGradient> <radialGradient id="zn-bg" cx="50%" cy="44%" r="62%"> <stop offset="0" stop-color="#2E271E"/><stop offset=".6" stop-color="#1D1914"/><stop offset="1" stop-color="#120F0B"/></radialGradient></defs> <rect x="140" y="140" width="800" height="800" rx="150" fill="url(#zn-bg)"/> <circle cx="540" cy="540" r="352" fill="none" stroke="url(#zn-g)" stroke-width="30"/> <path d="M540,566 C480,512 370,512 288,540 L288,686 C370,660 480,660 540,712" fill="#1D1914" fill-opacity=".55" stroke="url(#zn-g)" stroke-width="22.4" stroke-linejoin="round"/><path d="M288,686 L274,700 C360,676 474,678 540,730" fill="none" stroke="url(#zn-g)" stroke-width="11.2" stroke-linecap="round"/><path d="M274,556 L258,566 L258,718 C350,694 470,698 530,748" fill="none" stroke="url(#zn-g)" stroke-width="19.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M540,566 C600,512 710,512 792,540 L792,686 C710,660 600,660 540,712" fill="#1D1914" fill-opacity=".55" stroke="url(#zn-g)" stroke-width="22.4" stroke-linejoin="round"/><path d="M792,686 L806,700 C720,676 606,678 540,730" fill="none" stroke="url(#zn-g)" stroke-width="11.2" stroke-linecap="round"/><path d="M806,556 L822,566 L822,718 C730,694 610,698 550,748" fill="none" stroke="url(#zn-g)" stroke-width="19.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="540" y1="566" x2="540" y2="712" stroke="url(#zn-g)" stroke-width="16" stroke-linecap="round"/><path d="M530,748 L550,748" stroke="url(#zn-g)" stroke-width="19.2" stroke-linecap="round"/><path transform="rotate(-58 540 540)" d="M540,566 L508,500 L540,380 L572,500 Z" fill="url(#zn-gv)" stroke="#1D1914" stroke-width="6"/><path transform="rotate(52 540 540)" d="M540,566 L512,485 L540,290 L568,485 Z" fill="url(#zn-gv)" stroke="#1D1914" stroke-width="6"/><circle cx="540" cy="540" r="30" fill="#1D1914" stroke="url(#zn-g)" stroke-width="16"/><circle cx="540" cy="540" r="9" fill="url(#zn-g)"/><path transform="translate(540,300) scale(2)" opacity="0.95" fill="url(#zn-g)" d="M0,-22 Q3.52,-3.52 22,0 Q3.52,3.52 0,22 Q-3.52,3.52 -22,0 Q-3.52,-3.52 0,-22 Z"/></svg><span class="marka-ad">Zamanname</span></a>
+  <div class="arac"><a class="ikon" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Gara dön</span></a>
+  <button type="button" class="ikon" id="tema-dugme" aria-label="Açık ya da koyu tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg></button></div>
+</div></header>
+<main>
+<div class="kapak-sar">
+<article class="kapak" aria-labelledby="manset">
+  <p class="g-ust"><span>Günün Nüshası</span><span>Sayı 335</span></p>
+  <p class="g-ad" aria-hidden="true">Zamanname</p>
+  <p class="g-serit"><span>Salı, 1 Aralık 2026</span><span>Sefer: 1926 · <span lang="en">Sunningdale</span></span></p>
+  <p class="g-ustbaslik">Tarihin Gizemleri · 3-14 Aralık 1926</p>
+  <h1 class="manset" id="manset"><span lang="en">Agatha</span> Christie Kayboluyor</h1>
+  <p class="spot">Ünlü polisiye yazarı bir gece evinden çıktı ve 11 gün boyunca ülkenin en büyük gizemi oldu.</p>
+  <div class="g-govde">
+    <figure><div class="gravur-cerceve"><div class="gravur" role="img" aria-label="Gravür görünümlü temsilî çizim: Agatha Christie Kayboluyor"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfcfcf"/><stop offset="1" stop-color="#fbfbfb"/></linearGradient>
+<radialGradient id="gbs"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="450" fill="url(#gb)"/>
+<circle cx="154.35" cy="167.16" r="170" fill="url(#gbs)"/><circle cx="154.35" cy="167.16" r="47.08" fill="#ffffff" opacity=".9"/>
+<path d="M0 450 L0 278.0 Q0.0 278.0 57.1 286.7 Q114.3 295.4 171.4 285.6 Q228.6 275.8 285.7 286.0 Q342.9 296.3 400.0 270.8 Q457.1 245.4 514.3 271.2 Q571.4 297.1 628.6 280.9 Q685.7 264.8 742.9 256.3 L800 247.8 L800 450 Z" fill="#9a9a9a"/><path d="M0 450 L0 358.9 Q0.0 358.9 44.4 335.5 Q88.9 312.1 133.3 318.3 Q177.8 324.4 222.2 331.3 Q266.7 338.2 311.1 340.3 Q355.6 342.5 400.0 331.0 Q444.4 319.5 488.9 316.2 Q533.3 312.8 577.8 322.9 Q622.2 333.1 666.7 325.3 Q711.1 317.5 755.6 321.1 L800 324.7 L800 450 Z" fill="#666666"/>
+<g fill="#0d0d0d"><path d="M400 330 Q300 290 180 310 L180 180 Q300 160 400 205z"/><path d="M400 330 Q500 290 620 310 L620 180 Q500 160 400 205z"/></g><path d="M210 205 Q300 190 380 222" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 205 Q500 190 420 222" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M210 222 Q300 207 380 239" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 222 Q500 207 420 239" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M210 239 Q300 224 380 256" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 239 Q500 224 420 256" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M210 256 Q300 241 380 273" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 256 Q500 241 420 273" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M210 273 Q300 258 380 290" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 273 Q500 258 420 290" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M210 290 Q300 275 380 307" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><path d="M590 290 Q500 275 420 307" stroke="#ffffff" stroke-opacity=".5" fill="none" stroke-width="2"/><circle cx="453.65" cy="162.67" r="2.75" fill="#ffffff"/><circle cx="495.57" cy="85.57" r="2.45" fill="#ffffff"/><circle cx="408.67" cy="78.87" r="2.75" fill="#ffffff"/><circle cx="427.15" cy="128.96" r="2.59" fill="#ffffff"/><circle cx="374.93" cy="119.98" r="1.46" fill="#ffffff"/><circle cx="424.52" cy="177.88" r="1.88" fill="#ffffff"/><circle cx="386.94" cy="131.57" r="1.74" fill="#ffffff"/><circle cx="457.91" cy="119.12" r="1.30" fill="#ffffff"/><circle cx="487.74" cy="102.93" r="3.10" fill="#ffffff"/><circle cx="428.53" cy="131.93" r="2.81" fill="#ffffff"/><circle cx="393.35" cy="179.53" r="1.18" fill="#ffffff"/><circle cx="383.82" cy="112.80" r="1.20" fill="#ffffff"/><circle cx="442.47" cy="91.10" r="3.23" fill="#ffffff"/><circle cx="359.99" cy="151.92" r="2.05" fill="#ffffff"/>
+<rect y="384" width="800" height="66" fill="#0d0d0d"/></svg></div></div><figcaption class="g-alt">Temsilî gravür. Sunningdale, Newlands Corner (Surrey) ve Harrogate, İngiltere.</figcaption></figure>
+    <div class="g-yan">
+      <div class="damgalar"><div class="damga"><b>Özel baskı</b><span>Tarihin Gizemleri</span></div><div class="muhur" role="img" aria-label="100. yıl dönümü: 3 Aralık"><b>100</b><span>Yıl</span><small>3 Aralık</small></div></div>
+      <p class="g-giris">3 Aralık 1926&#x27;da Agatha Christie evinden çıktı; arabası bir yamaçta terk edilmiş bulundu, kendisi 11 gün sonra bir spa otelinde başka bir adla ortaya çıktı. Olayın yüz yıl sonra bile tam açıklaması yok: hafıza kaybı mıydı, plan mı?</p>
+    </div>
+  </div>
+  <p class="g-devam"><span>Peron 6 · 4 dk okuma</span><a href="#okuma">Devamı aşağıda ↓</a></p>
+</article>
+</div>
+<div class="okuma" id="okuma">
+  <p class="kunye-satir">Peron 6 · Tarihin Gizemleri · 3-14 Aralık 1926 · <span lang="en">Sunningdale, Newlands Corner (Surrey) ve Harrogate, İngiltere</span> · 4 dk okuma</p>
+  <div class="eylemler"><button type="button" class="dugme" id="sakla" aria-pressed="false">Bileti sakla</button><a class="dugme" href="#paylas">Paylaş</a></div>
+  <section class="ozet" aria-labelledby="ozet-b"><h2 id="ozet-b">Özet</h2><p>3 Aralık 1926&#x27;da Agatha Christie evinden çıktı; arabası bir yamaçta terk edilmiş bulundu, kendisi 11 gün sonra bir spa otelinde başka bir adla ortaya çıktı. Olayın yüz yıl sonra bile tam açıklaması yok: hafıza kaybı mıydı, plan mı?</p></section>
+  <nav class="duraklar-kutu" aria-labelledby="ic-b"><h2 id="ic-b">Bu seferin durakları</h2><ol class="icindekiler"><li><a href="#d1"><i>1</i><span>Bir cuma gecesi, Sunningdale</span></a></li><li><a href="#d2"><i>2</i><span>Bilinen: Yamaçtaki terk edilmiş araba</span></a></li><li><a href="#d3"><i>3</i><span>Bilinen: Büyük arama, büyük abartı</span></a></li><li><a href="#d4"><i>4</i><span>Bilinen: Harrogate&#x27;te “Teresa Neele”</span></a></li><li><a href="#d5"><i>5</i><span>Tartışılan: Hafıza kaybı mı, plan mı?</span></a></li><li><a href="#d6"><i>6</i><span>Neden önemli?</span></a></li></ol></nav>
+<section class="bolum-m" id="d1"><h2><small>Durak 1</small>Bir cuma gecesi, Sunningdale</h2><p>3 Aralık 1926, cuma akşamı. Berkshire&#x27;ın Sunningdale kasabasında, Styles adlı evde ağır bir sessizlik var. Az önce bir tartışma yaşanmış; ev sahibi Archie Christie hafta sonunu arkadaşlarının yanında geçirmek üzere evden ayrılmış. Geride kalan kadın çok bunalmış görünüyor. Üst kata çıkıp uyuyan kızı Rosalind&#x27;i öpüyor, sonra Morris Cowley marka arabasına biniyor ve kış gecesine karışıyor.</p><p>Bu kadın 36 yaşındaki Agatha Christie&#x27;ydi. Altıncı romanı Roger Ackroyd Cinayeti o yıl yayımlanmış, adı duyulmaya başlamıştı. Ama 1926 ona çok şey kaybettirmişti: annesi ölmüştü ve Ağustos&#x27;ta kocası Archie, başka bir kadına, Nancy Neele&#x27;ye bağlandığını söyleyerek boşanmak istemişti. O gece evden çıkarken kimse, bir sonraki romanın değil, yazarın kendisinin ülkenin en büyük bilmecesi olacağını bilmiyordu.</p></section>
+<section class="bolum-m" id="d2"><h2><small>Durak 2</small>Bilinen: Yamaçtaki terk edilmiş araba</h2><p>Ertesi sabah polis, Surrey&#x27;deki Newlands Corner&#x27;da terk edilmiş bir Morris&#x27;in haberini aldı. Araba, bir tebeşir ocağının üstündeki otlu yamacın yarısında duruyordu; kaputu çalılıklara gömülmüş, farları hâlâ yanıyordu. İçinde bir kürk manto, kadın giysileri bulunan küçük bir el çantası ve Sunningdale&#x27;li Bayan Agatha Christie adına düzenlenmiş bir ehliyet vardı. Newlands Corner, North Downs tepelerinde, Agatha&#x27;nın evinden yaklaşık 15 mil uzakta bir tepe noktasıdır.</p><p>Polis raporuna göre, sabah 6.20 sıralarında McAlister adlı bir adam, tarifine uyan bir kadının arabayı çalıştırmasına yardım ettiğini söyledi; kadın ince giyinmişti ve tavırları tuhaftı. Gazeteler hemen kuramlar üretti: intihar, kocasının işlediği bir cinayet ya da bir reklam hilesi. Archie&#x27;nin o hafta sonunu Nancy Neele&#x27;nin de bulunduğu bir arkadaş grubuyla geçirmiş olması, onu şüphe altına soktu.</p></section>
+<aside class="reklam" aria-label="Reklam"><small>Reklam</small><div class="reklam-kutu">Reklam alanı</div></aside>
+<section class="bolum-m" id="d3"><h2><small>Durak 3</small>Bilinen: Büyük arama, büyük abartı</h2><p>Gazeteler günlerce ilk sayfadan haber yaptı ve binlerce gönüllüden, bin kadar polisten, hatta uçaklardan söz edildi. Silent Pool adlı göletin dibi bile arandı. Sir Arthur Conan Doyle ise Agatha&#x27;nın eldivenlerinden birini medyum Horace Leaf&#x27;e verdi; Leaf&#x27;in Agatha&#x27;nın hayatta olduğunu söylediği aktarılır.</p><p>Belgeler daha ölçülü bir tablo çiziyor. Surrey Emniyeti Müdür Yardımcısı, 9 Şubat 1927 tarihli bir mektupta rakamların çok abartıldığını yazdı. Ona göre Downs tepelerinde 4-6 Aralık&#x27;ta ve 9 Aralık&#x27;ta aramalar yapılmış, bunlara başta bir amir ve yedi sekiz polis, sonra ilçenin çeşitli yerlerinden yaklaşık otuz altı polis, ayrıca yedek polisler ve gönüllüler katılmıştı. Londra Emniyeti çağrılmamış, basındaki uçaklar polise ait değildi, masraf ise yaklaşık 25 sterlindi. Mektuba göre Archie, masraflara katılması istendiğinde bunu “tamamen polisin işi” sayarak reddetti.</p></section>
+<blockquote class="alinti"><p>“Bu tamamen polisin işi.”</p><footer>Archie Christie, arama masraflarına katılması istendiğinde söylediği; Surrey Emniyeti Müdür Yardımcısı&#x27;nın 9 Şubat 1927 tarihli mektubunda dolaylı olarak aktarılan sözü (The National Archives, HO 45/25904)</footer></blockquote>
+<section class="bolum-m" id="d4"><h2><small>Durak 4</small>Bilinen: Harrogate&#x27;te “Teresa Neele”</h2><p>14 Aralık 1926&#x27;da, İngiltere&#x27;nin kuzeyindeki Yorkshire&#x27;da, Harrogate kentindeki Swan Hydropathic Hotel&#x27;de, yani bir spa otelinde, Agatha Christie bulundu. Otele “Teresa Neele” adıyla, Cape Town&#x27;dan gelmiş biri olarak kaydolmuştu. Soyadı, Archie&#x27;nin yeni sevgilisi Nancy Neele&#x27;nin soyadıydı.</p><p>Otelin müzisyenlerinden birinin onu tanıyıp haber verdiği anlatılır; bazı anlatımlara göre bunu otelin baş garsonu yaptı. Polis Archie&#x27;ye haber verdi. Archie yemek salonunun bir köşesinden onu izledi; Agatha kendi kayboluşunu haber yapan bir gazete okuyordu. Yaklaşıldığında Archie&#x27;yi pek tanımadığı anlatılır. Archie gazetelere eşinin hafıza kaybı yaşadığını söyledi.</p><p>Arabanın bulunduğu yerden Harrogate&#x27;e nasıl gittiği tam olarak belgelenmiş değildir. Jared Cade&#x27;in anlatımına göre otelde sanki tatildeymiş gibiydi: şal aldı, kitap ödünç aldı, masaj yaptırdı, bir akşam orkestranın eşliğinde dans etti. Laura Thompson ise Cade&#x27;in bu kitabına ciddi itirazlar getirir; bu ayrıntıları kesin saymak doğru olmaz.</p></section>
+<section class="bolum-m" id="d5"><h2><small>Durak 5</small>Tartışılan: Hafıza kaybı mı, plan mı?</h2><p>Kesin yanıt yok. Christie, 1928&#x27;de Daily Mail&#x27;e verdiği uzun bir röportaj dışında olayı kamuoyuna bir daha anlatmadı; otobiyografisinde de bu günlerden hiç söz etmez. Bir görüşe göre Christie, travma ya da depresyonun yarattığı bir füg durumundaydı. Füg, kişinin kimliğini ve yakın geçmişini geçici olarak unuttuğu bir ruhsal durumdur. Biyografi yazarı Andrew Norman bu yönde bir açıklama savunur. Lucy Worsley de olayı ağır bir ruhsal rahatsızlık dönemi sayar ve Christie “acı çektiğini” söylüyorsa ona inanılması gerektiğini savunur. Christie&#x27;nin bu röportajda arabanın bir şeye çarptığını, başını direksiyona vurduğunu ve geçici hafıza kaybı yaşadığını anlattığı aktarılır.</p><p>Başka bir görüş, bunun bilinçli bir hareket olduğunu düşünür: Archie&#x27;yi rezil etmek ya da cezalandırmak. Polisiye yazarı Edgar Wallace o günlerde buna “zihinsel misilleme” demişti. Reklam hilesi iddiası da dolaşır, ama bu da kesin bir kanıta dayanmaz. Laura Thompson ise ikisini birleştirir: ona göre Christie gerçekten çok ağır bir ruhsal çöküş yaşıyordu, ama hafıza kaybı ona göre bir örtü hikâyesidir.</p></section>
+<section class="bolum-m" id="d6"><h2><small>Durak 6</small>Neden önemli?</h2><p>Archie ve Agatha 1928&#x27;de boşandı. Archie, Nancy Neele ile evlendi. Agatha 1930&#x27;da arkeolog Max Mallowan&#x27;la evlendi ve onunla Irak ve Suriye&#x27;deki kazılara gitti. Yazmaya devam etti; kaynaklara göre bundan sonra 60&#x27;tan fazla roman daha yayımladı. Ölümünden sonra yayımlanan otobiyografisinde bu 11 günden söz etmez.</p><p>Bu yüzden kayboluş, yüz yıl sonra hâlâ kitaplara ve filmlere konu oluyor; 1979 yapımı Agatha filmi bunlardan biri. Ama hikâyenin bir insan tarafı da var: özel bir kriz, bir gecede kamusal bir gösteriye dönüştü. Lucy Worsley, Christie&#x27;yi “ünlü yazar” olgusunun erken örneklerinden biri olarak anar: gazeteler onun özel acısını günlerce ulusal bir bilmece gibi sundu. Bir polisiye ustasının en ünlü “vakası”, cevabı hâlâ kesin olmayan tek vaka olarak kaldı.</p></section>
+
+  <section class="kutu" aria-labelledby="bm-b"><h2 id="bm-b">Biliyor muydun?</h2><ul><li>Kaybolduğu yıl yayımlanan Roger Ackroyd Cinayeti, Christie&#x27;nin altıncı romanıydı.</li><li>Harrogate&#x27;teki otel bugün Old Swan Hotel adını taşıyor; Newlands Corner ise Surrey Hills&#x27;te bir ziyaret merkezi ve kafesi olan bir mesire yeri.</li><li>Polis raporuna göre iki büyük aramanın masrafı yaklaşık 25 sterlindi; basındaki dev rakamlar belgelerle uyuşmuyor.</li></ul></section>
+  <h2 class="baslik-2" id="kr-b">Kronoloji</h2>
+  <ol class="kron" aria-labelledby="kr-b"><li><i aria-hidden="true"></i><div><b>Ağustos 1926</b><span>Archie Christie, Agatha&#x27;dan boşanmak istediğini söyler</span></div></li><li><i aria-hidden="true"></i><div><b>3 Aralık 1926</b><span>Tartışmanın ardından Archie evden ayrılır; Agatha geceleyin arabayla Sunningdale&#x27;den çıkar</span></div></li><li><i aria-hidden="true"></i><div><b>4 Aralık 1926</b><span>Arabası Newlands Corner&#x27;da terk edilmiş bulunur; arama başlar</span></div></li><li><i aria-hidden="true"></i><div><b>14 Aralık 1926</b><span>Agatha, Harrogate&#x27;teki Swan Hydropathic Hotel&#x27;de “Teresa Neele” adıyla bulunur</span></div></li><li><i aria-hidden="true"></i><div><b>9 Şubat 1927</b><span>Surrey Emniyeti Müdür Yardımcısı, aramaya ilişkin rakamların abartıldığını Home Office&#x27;e yazar</span></div></li><li><i aria-hidden="true"></i><div><b>1928</b><span>Agatha ve Archie boşanır; Archie, Nancy Neele ile evlenir</span></div></li><li><i aria-hidden="true"></i><div><b>1930</b><span>Agatha Christie, arkeolog Max Mallowan&#x27;la evlenir</span></div></li></ol>
+  <h2 class="baslik-2" id="test-b">Mini test</h2>
+  <p class="test-giris">3 soru. Cevabını seç; açıklama hemen altında çıkar.</p>
+  <div id="test"></div>
+  <h2 class="baslik-2" id="ky-b">Kaynakça</h2>
+  <ul class="kaynak" aria-labelledby="ky-b"><li>The National Archives (Birleşik Krallık), Surrey Emniyeti raporu, HO 45/25904 (9 Şubat 1927)</li><li>Encyclopaedia Britannica, “Agatha Christie” maddesi</li><li>Laura Thompson, Agatha Christie: An English Mystery (2007)</li><li>Lucy Worsley, Agatha Christie: A Very Elusive Woman (2022)</li></ul>
+  <h2 class="baslik-2" id="paylas">Paylaş</h2>
+  <div class="paylas"><button type="button" class="dugme" id="kopyala">Bağlantıyı kopyala</button><a class="dugme" href="https://wa.me/?text=https%3A%2F%2Fzamanname.com%2Fh%2Fagatha-christie-kayboluyor-1926%2F">WhatsApp</a><a class="dugme" href="https://x.com/intent/post?url=https%3A%2F%2Fzamanname.com%2Fh%2Fagatha-christie-kayboluyor-1926%2F">X</a><a class="dugme" href="paylasim-1080x1350.png" download>Kapak görselini indir</a></div>
+  <aside class="sonraki" aria-labelledby="sn-b">
+    <p class="et"><span class="lamba" aria-hidden="true"></span><span id="sn-b">Sıradaki sefer · 4 Aralık · 154. yıl dönümü</span></p>
+    <div class="rk" role="img" aria-label="1872"><span class="k">1</span><span class="k">8</span><span class="k">7</span><span class="k">2</span></div>
+    <h3>Kimsenin Olmadığı Güverte</h3><p>1872&#x27;de Atlantik&#x27;te sürüklenen bir gemi bulundu: Yükü yerindeydi, içindeki on kişi yoktu.</p>
+    <a class="bin" href="https://zamanname.com/h/mary-celeste-1872/"><span>Bu sefere bin</span><small>4 dk yol</small></a>
+  </aside>
+  <a class="geri" href="index.html">← Zaman Garı'na dön</a>
+</div>
+</main>
+<footer class="alt"><div class="alt-ic"><a class="marka" href="index.html"><svg class="amblem" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="140 140 800 800"><defs> <linearGradient id="zn-g2" gradientUnits="userSpaceOnUse" x1="180" y1="120" x2="900" y2="960"> <stop offset="0" stop-color="#F7E2A8"/><stop offset=".32" stop-color="#D4A25A"/> <stop offset=".58" stop-color="#A9772E"/><stop offset=".8" stop-color="#D4A25A"/><stop offset="1" stop-color="#F7E2A8"/> </linearGradient> <linearGradient id="zn-g2v" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="880"> <stop offset="0" stop-color="#F7E2A8"/><stop offset=".55" stop-color="#D4A25A"/><stop offset="1" stop-color="#A9772E"/> </linearGradient> <radialGradient id="zn-bg" cx="50%" cy="44%" r="62%"> <stop offset="0" stop-color="#2E271E"/><stop offset=".6" stop-color="#1D1914"/><stop offset="1" stop-color="#120F0B"/></radialGradient></defs> <rect x="140" y="140" width="800" height="800" rx="150" fill="url(#zn-bg)"/> <circle cx="540" cy="540" r="352" fill="none" stroke="url(#zn-g2)" stroke-width="30"/> <path d="M540,566 C480,512 370,512 288,540 L288,686 C370,660 480,660 540,712" fill="#1D1914" fill-opacity=".55" stroke="url(#zn-g2)" stroke-width="22.4" stroke-linejoin="round"/><path d="M288,686 L274,700 C360,676 474,678 540,730" fill="none" stroke="url(#zn-g2)" stroke-width="11.2" stroke-linecap="round"/><path d="M274,556 L258,566 L258,718 C350,694 470,698 530,748" fill="none" stroke="url(#zn-g2)" stroke-width="19.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M540,566 C600,512 710,512 792,540 L792,686 C710,660 600,660 540,712" fill="#1D1914" fill-opacity=".55" stroke="url(#zn-g2)" stroke-width="22.4" stroke-linejoin="round"/><path d="M792,686 L806,700 C720,676 606,678 540,730" fill="none" stroke="url(#zn-g2)" stroke-width="11.2" stroke-linecap="round"/><path d="M806,556 L822,566 L822,718 C730,694 610,698 550,748" fill="none" stroke="url(#zn-g2)" stroke-width="19.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="540" y1="566" x2="540" y2="712" stroke="url(#zn-g2)" stroke-width="16" stroke-linecap="round"/><path d="M530,748 L550,748" stroke="url(#zn-g2)" stroke-width="19.2" stroke-linecap="round"/><path transform="rotate(-58 540 540)" d="M540,566 L508,500 L540,380 L572,500 Z" fill="url(#zn-g2v)" stroke="#1D1914" stroke-width="6"/><path transform="rotate(52 540 540)" d="M540,566 L512,485 L540,290 L568,485 Z" fill="url(#zn-g2v)" stroke="#1D1914" stroke-width="6"/><circle cx="540" cy="540" r="30" fill="#1D1914" stroke="url(#zn-g2)" stroke-width="16"/><circle cx="540" cy="540" r="9" fill="url(#zn-g2)"/><path transform="translate(540,300) scale(2)" opacity="0.95" fill="url(#zn-g2)" d="M0,-22 Q3.52,-3.52 22,0 Q3.52,3.52 0,22 Q-3.52,3.52 -22,0 Q-3.52,-3.52 0,-22 Z"/></svg><span class="marka-ad">Zamanname</span></a><p>Hikâyeler güvenilir kaynaklara dayanır; anlatım için kurulan sahneler kurgusaldır.</p>
+<nav class="alt-bag" aria-label="Site bilgileri"><a href="https://zamanname.com/hakkimizda/">Hakkımızda</a><a href="https://zamanname.com/iletisim/">İletişim</a><a href="https://zamanname.com/gizlilik/">Gizlilik</a><a href="#kunye">Künye</a></nav></div></footer>
+<script>
+const TEST=[{"soru": "Christie, Harrogate'teki otelde hangi adla kayıtlıydı ve bu ad neden dikkat çekicidir?", "secenekler": ["Mary Clarke; Güney Afrika'da yaşayan bir akrabasının adıydı ve onu saklanmak için seçmişti", "Agatha Christie; adını hiç değiştirmemişti ama kimse onu tanımamıştı diye anlaşılıyor", "Teresa Neele; soyadı, kocasının yeni sevgilisi Nancy Neele'nin soyadıyla aynıydı", "Teresa Smith; sıradan bir ad olduğu için polisin dikkatini hiç çekmemişti"], "dogru": 2, "aciklama": "Metne göre Christie otele “Teresa Neele” adıyla kaydolmuştu. Neele, Archie'nin yeni sevgilisi Nancy Neele'nin soyadıdır; bu da seçimin rastlantı olmayabileceğini düşündürür."}, {"soru": "Surrey Emniyeti Müdür Yardımcısı'nın Şubat 1927 tarihli mektubu, basında anlatılan aramayla ilgili ne söylüyordu?", "secenekler": ["Rakamlar abartılmıştı; Londra Emniyeti çağrılmamış, basındaki uçaklar polise ait değildi", "Londra Emniyeti'nden yüzlerce memur getirilmişti ve arama tam bir hafta boyunca kesintisiz sürmüştü", "Aramanın bütün masrafları Archie Christie tarafından karşılanmış ve resmî olarak belgelenmişti", "Arama yalnızca tek bir günde yapılmış ve sonuçsuz kaldığı için hemen sonlandırılmıştı, başka yer aranmamıştı"], "dogru": 0, "aciklama": "Mektuba göre rakamlar çok abartılmıştı: Londra Emniyeti çağrılmamıştı, uçaklar polise ait değildi ve masraf yaklaşık 25 sterlindi. Arama 4-6 ve 9 Aralık'ta yapılmıştı; Archie ise masrafa katılmayı reddetmişti."}, {"soru": "Metne göre Christie'nin 11 günlük kayboluşunun nedeni konusunda ne söylenebilir?", "secenekler": ["Bir reklam hilesi olduğu belgelerle kanıtlanmış ve Christie bunu sonradan kabul etmiştir", "Hafıza kaybının gerçek olduğu doktor raporlarıyla kesinleşmiş ve tartışma bu yüzden bitmiştir", "Archie Christie'nin onu kaçırdığı ortaya çıkmış ve kocası bu yüzden mahkûm edilmiştir", "Kesin bir yanıt yok; kimi araştırmacılar füg durumu, kimileri bilinçli bir hareket görür"], "dogru": 3, "aciklama": "Metin iki görüşü dengeli aktarır: füg durumu ya da hafıza kaybı ile bilinçli bir hareket. Olay yüz yıl sonra bile kesin olarak açıklanmış değildir ve Christie'nin 1928'deki Daily Mail röportajı da tartışmayı bitirmemiştir."}];const P=new URLSearchParams(location.search);const cev=TEST.map(()=>null);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function test(){const kutu=document.getElementById("test");
+  kutu.innerHTML=TEST.map((q,i)=>{const c=cev[i];return `<section class="ts"><h3><small>Soru ${i+1} / ${TEST.length}</small>${esc(q.soru)}</h3>`+q.secenekler.map((o,j)=>`<button type="button" class="sik${c!=null?(j===q.dogru?" ok":j===c?" no":""):""}" data-i="${i}" data-j="${j}"${c!=null?" disabled":""}><b>${"ABCD"[j]}</b><span>${esc(o)}</span></button>`).join("")+(c!=null?`<p class="neden" role="status"><strong>${c===q.dogru?"Doğru.":"Doğru cevap "+"ABCD"[q.dogru]+"."}</strong> ${esc(q.aciklama)}</p>`:"")+"</section>"}).join("")+
+  (cev.every(c=>c!=null)?`<p class="puan" role="status">Sonuç: ${cev.filter((c,i)=>c===TEST[i].dogru).length} / ${TEST.length} doğru</p>`:"")}
+document.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;
+  if(b.matches(".sik")){cev[+b.dataset.i]=+b.dataset.j;test()}
+  else if(b.id==="tema-dugme"){const R=document.documentElement;R.dataset.tema=R.dataset.tema==="acik"?"koyu":"acik";try{localStorage.setItem("zn-tema",R.dataset.tema)}catch(_){}}
+  else if(b.id==="sakla"){const a=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",a);b.textContent=a?"Bilet cebinde":"Bileti sakla"}
+  else if(b.id==="kopyala"){navigator.clipboard?.writeText("https://zamanname.com/h/agatha-christie-kayboluyor-1926/");b.textContent="Kopyalandı"}});
+(()=>{let tm=P.get("tema");if(!tm)try{tm=localStorage.getItem("zn-tema")}catch(_){}document.documentElement.dataset.tema=tm==="acik"?"acik":"koyu";if(P.has("cevap"))cev[0]=+P.get("cevap");test()})();
+</script>
+</body>
+</html>
