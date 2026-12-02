@@ -429,7 +429,19 @@
     ],
     "aciklama": "According to the text, Pope Clement VI, in two separate bulls, reminded people that the accusations were untrue and that Jews, too, were dying of the plague. The planetary-conjunction explanation belonged to the physicians of the University of Paris."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The causative agent of the disease is the bacterium Yersinia pestis; this has been confirmed by DNA from bones taken from 14th-century plague graves.",
+    "The epidemic reached Messina in Sicily in October 1347 and spread across much of Europe between 1348 and 1351.",
+    "As the labour force shrank, wages rose; in England the Ordinance of Labourers of 1349 tried to freeze wages at their pre-epidemic level."
+   ],
+   "tartismali": [
+    "The number of dead is not certain. Most historians estimate a loss of between one third and one half of Europe's population; Ole Benedictow argues for about 60 per cent. A 2022 study based on pollen data, however, suggested that the loss varied greatly from region to region.",
+    "The origin of the epidemic is debated. A 2022 DNA study pointed to the area around Lake Issyk-Kul in Kyrgyzstan; there are other proposals as well, such as the Caspian region. The story that the dead were thrown over the walls during the siege of Caffa rests on a single Italian account and is not accepted as certain.",
+    "The mode of transmission is debated. The classic account emphasises rats and fleas; some researchers argue that human fleas and lice, or pneumonic plague spreading from person to person, were more important. There is no consensus."
+   ]
+  }
  },
  "manchester-fabrika-iscisinin-gunu-1830": {
   "baslik": "The Factory Bell Rings in Cottonopolis",
@@ -993,7 +1005,7 @@
    },
    {
     "baslik": "The Millet Mektepleri open",
-    "metin": "On 11 November 1928 the Regulation for the Millet Mektepleri was published. According to the regulation, all Turkish citizens were natural members of these schools, and the president of the organisation was Mustafa Kemal. On 24 November 1928 he accepted the title of “Başöğretmen” (Chief Teacher). Years later, from 1981, this date began to be celebrated in Turkey as Teachers' Day.\n\nThe Millet Mektepleri opened their doors on 1 January 1929. Besides the A classes that taught reading and writing, there were B classes that took what had been learned further. The courses lasted between two and four months, depending on the participant's prior knowledge. Lessons were generally held in the evenings, after work; women and men studied in separate classes. Travelling teachers were sent to villages without schools; lessons were also given to soldiers in barracks and to prisoners in jails. Those who took the examination at the end of the course were given a certificate.\n\nOne of the first model classrooms was opened in Dolmabahçe Palace. For those who could already read, the work was not over either: officials, clerks and journalists used to writing in the old letters had to give up their habits and learn to write again in the new letters."
+    "metin": "By a decree dated 11 November 1928, the Regulation for the Millet Mektepleri was adopted. According to the regulation, all Turkish citizens were natural members of these schools, and the president of the organisation was Mustafa Kemal. On 24 November 1928 he accepted the title of “Başöğretmen” (Chief Teacher). Years later, from 1981, this date began to be celebrated in Turkey as Teachers' Day.\n\nThe Millet Mektepleri opened their doors on 1 January 1929. Besides the A classes that taught reading and writing, there were B classes that took what had been learned further. The courses lasted between two and four months, depending on the participant's prior knowledge. Lessons were generally held in the evenings, after work; women and men studied in separate classes. Travelling teachers were sent to villages without schools; lessons were also given to soldiers in barracks and to prisoners in jails. Those who took the examination at the end of the course were given a certificate.\n\nOne of the first model classrooms was opened in Dolmabahçe Palace. For those who could already read, the work was not over either: officials, clerks and journalists used to writing in the old letters had to give up their habits and learn to write again in the new letters."
    },
    {
     "baslik": "The people behind the numbers",
@@ -1006,7 +1018,7 @@
   ],
   "alinti": {
    "metin": "Our harmonious, rich language will show itself with the new Turkish letters.",
-   "kaynak": "Mustafa Kemal, speech at Sarayburnu (Gülhane Park), 9 August 1928"
+   "kaynak": "Atatürk'ün Söylev ve Demeçleri II, speech at Sarayburnu (Gülhane Park), 9 August 1928"
   },
   "kronoloji": [
    {
@@ -1080,7 +1092,18 @@
     ],
     "aciklama": "The text explains that Mustafa Kemal accepted the title “Başöğretmen” on 24 November 1928 and that this date has been celebrated as Teachers' Day since 1981. The schools opened on 1 January 1929, the law was passed on 1 November, and the announcement was made on 9 August."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Grand National Assembly (TBMM) adopted the new Turkish alphabet, based on Latin letters, on 1 November 1928 with Law No. 1353; the law came into force on 3 November.",
+    "Mustafa Kemal announced the new letters at Sarayburnu on 9 August 1928; the Nation Schools (Millet Mektepleri) began teaching adults to read and write on 1 January 1929.",
+    "According to the censuses, the literacy rate rose from about 10.5 per cent in 1927 to about 20 per cent in 1935."
+   ],
+   "tartismali": [
+    "The lasting effect of the Nation Schools is debated. In the first year about 1.07 million people enrolled and 597,010 received certificates; but how many of the certificate holders kept on reading is not known, and this effect is still being studied.",
+    "The balance sheet of the reform is judged differently. Supporters regard the Arabic script as an obstacle that did not suit the sounds of Turkish; critics stress that access to a centuries-old written heritage became harder."
+   ]
+  }
  },
  "takvim-ve-saat-reformu-1926": {
   "baslik": "When the Sun Sets, It Is Twelve: How Turkey's Calendar and Clock Were Unified",

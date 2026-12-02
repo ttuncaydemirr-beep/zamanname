@@ -9,7 +9,7 @@
   "bolumler": [
    {
     "baslik": "The sound of picks on a windy hill",
-    "metin": "Near the entrance of the Dardanelles, at the edge of a flat plain, a low hill rises. The wind from the north kicks up dust, and the blue of the Aegean glimmers in the distance. The villagers call this hill Hisarlık. In the spring of 1870, hundreds of workers begin digging a vast trench here, slicing the hill in half, on the orders of a German businessman.\n\nThe man was Heinrich Schliemann. He had made a great fortune in trade and had read Homer's Iliad since his youth. One question filled his mind: had Troy, the city of Achilles, Hector and King Priam, really existed?\n\nAccording to the Iliad, the Trojan prince Paris abducted Helen of Sparta, and the Achaean (Greek) kings launched a ten-year siege to win her back. The ancient Greeks and Romans regarded this war as a real event. Many scholars of the 19th century, however, thought the story was pure legend. Schliemann wanted to prove them wrong."
+    "metin": "Near the entrance of the Dardanelles, at the edge of a flat plain, a low hill rises. The wind from the north kicks up dust, and the blue of the Aegean glimmers in the distance. The villagers call this hill Hisarlık. In the spring of 1870 a German businessman begins digging here; in the following years, 80 to 160 workers a day will dig, on his orders, a vast trench slicing the hill in half.\n\nThe man was Heinrich Schliemann. He had made a great fortune in trade and had read Homer's Iliad since his youth. One question filled his mind: had Troy, the city of Achilles, Hector and King Priam, really existed?\n\nAccording to the Iliad, the Trojan prince Paris abducted Helen of Sparta, and the Achaean (Greek) kings launched a ten-year siege to win her back. The ancient Greeks and Romans regarded this war as a real event. Many scholars of the 19th century, however, thought the story was pure legend. Schliemann wanted to prove them wrong."
    },
    {
     "baslik": "What we know: the hill really is an ancient city",
@@ -105,7 +105,19 @@
     ],
     "aciklama": "According to the text, Hisarlık was not a single city but the layers of at least nine settlements (Troy I-IX), stretching from about 3000 BC to the Roman period. No inscription confirming the Iliad has been found."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Hisarlık Hill has at least nine settlement layers one on top of the other (Troy I–IX); the oldest goes back to around 3000 BC, the most recent to the Roman period.",
+    "The “Treasure of Priam” that Schliemann found in 1873 came from the Troy II layer; this layer is about a thousand years older than the war described by Homer.",
+    "Hisarlık was inscribed on the UNESCO World Heritage List in 1998."
+   ],
+   "tartismali": [
+    "Did the war in the Iliad really happen? The candidates are the layers Troy VI (around 1300 BC, probably destroyed by an earthquake) and Troy VIIa (around 1180 BC, ended by fire). No inscription or definitive evidence showing a Greek attack has been found.",
+    "That Wilusa in the Hittite texts is Troy is accepted by most specialists but has not been conclusively proven. That the power called Ahhiyawa was Homer's Achaeans, that is, the Mycenaean Greeks, is also an assumption.",
+    "The size and importance of Troy VI is debated. Korfmann's team argued that it had found an extensive lower town and an important trading centre; critics such as Frank Kolb argued in the early 2000s that this interpretation was exaggerated and that the city was a smaller citadel town."
+   ]
+  }
  },
  "piri-reis-haritasi-1513": {
   "baslik": "An Ocean on Gazelle Skin",
@@ -208,7 +220,18 @@
     ],
     "aciklama": "According to the text, in the age of discovery information about new coasts was a secret that states tried to protect. This is why Piri Reis's ability to compile maps in different languages is remarkable. Columbus, for his part, had crossed the Atlantic in 1492."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Piri Reis drew the map in Gallipoli in Muharrem 919 (March–April 1513), on gazelle skin.",
+    "The map was found in the Topkapı Palace in 1929 and is kept today in the Topkapı Palace Museum.",
+    "In the notes on the map, Piri Reis says he made use of about twenty sources; these include Portuguese maps and a map of Columbus."
+   ],
+   "tartismali": [
+    "Piri Reis writes that he obtained Columbus's map through a captured Spanish sailor. Because Columbus's own maps are lost, this claim cannot be verified; whether the map was really based on such a source remains unproven.",
+    "Charles Hapgood claimed that the southern coast was ice-free Antarctica. This view is rejected scientifically; most researchers regard that area as the hypothetical southern continent often drawn on maps of the period (Terra Australis) or as the coast of South America bent in order to fit it on the sheet."
+   ]
+  }
  },
  "kayip-roanoke-kolonisi-1590": {
   "baslik": "A Single Word Carved on a Post",

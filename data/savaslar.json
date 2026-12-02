@@ -35,7 +35,7 @@
         },
         {
           "baslik": "Kaybedilen savaş, kazanılan zaman",
-          "metin": "Termopylae'den sonra Pers ordusu güneye ilerledi ve Atina'yı ele geçirdi. Ancak Atinalılar şehirlerini önceden boşaltmıştı. Birkaç hafta sonra, MÖ 480 sonbaharında Yunan donanması Salamis Boğazı'nda Pers donanmasını yendi. Ertesi yıl Plataea'daki kara savaşıyla Pers seferi sona erdi.\n\nTermopylae askerî açıdan bir yenilgiydi, ama Yunanlara zaman kazandırdı ve ortak bir direnişin mümkün olduğunu gösterdi. Bugün bu savaş, doğru seçilmiş bir arazinin sayı farkını nasıl dengeleyebileceğinin ve bir liderin zor anda verdiği kararın klasik örneği olarak okunur. Aynı zamanda tarih yazımının da bir dersidir: Elimizdeki bilgilerin büyük kısmı tek bir yazara, Herodotos'a dayanır; bu yüzden tarihçiler onun anlattıklarını dikkatle ve başka kanıtlarla karşılaştırarak değerlendirir."
+          "metin": "Termopylae'den sonra Pers ordusu güneye ilerledi ve Atina'yı ele geçirdi. Ancak Atinalılar şehirlerini büyük ölçüde önceden boşaltmıştı. Birkaç hafta sonra, MÖ 480 sonbaharında Yunan donanması Salamis Boğazı'nda Pers donanmasını yendi. Ertesi yıl Plataea'daki kara savaşıyla Pers seferi sona erdi.\n\nTermopylae askerî açıdan bir yenilgiydi, ama Yunanlara zaman kazandırdı ve ortak bir direnişin mümkün olduğunu gösterdi. Bugün bu savaş, doğru seçilmiş bir arazinin sayı farkını nasıl dengeleyebileceğinin ve bir liderin zor anda verdiği kararın klasik örneği olarak okunur. Aynı zamanda tarih yazımının da bir dersidir: Elimizdeki bilgilerin büyük kısmı tek bir yazara, Herodotos'a dayanır; bu yüzden tarihçiler onun anlattıklarını dikkatle ve başka kanıtlarla karşılaştırarak değerlendirir."
         }
       ],
       "alinti": {
@@ -169,7 +169,19 @@
         "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti",
         "TDV İslâm Ansiklopedisi, “Malazgirt Savaşı” maddesi"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "26 Ağustos 1071'de Malazgirt yakınlarında Sultan Alp Arslan'ın Selçuklu ordusu, İmparator IV. Romanos Diogenes'in Bizans ordusunu yendi.",
+          "Romanos savaşta esir düştü ve anlaşmayla serbest bırakıldı; ancak yokluğunda İstanbul'da yerine VII. Mihail imparator ilan edilmişti. Tahtı geri alamayan Romanos 1072'de öldü.",
+          "Savaştan sonra Bizans'ta taht kavgaları sürdü ve Türkmen boyları sonraki yıllarda Anadolu'nun iç bölgelerine yerleşti."
+        ],
+        "tartismali": [
+          "Ordu büyüklükleri belirsizdir. Bizans ordusu için Haldon gibi tarihçiler yaklaşık 40 bin, TDV İslâm Ansiklopedisi yaklaşık 200 bin; Selçuklu ordusu için birkaç on bin kişi tahmin edilir. Ortaçağ kroniklerinin rakamları güvenilmezdir.",
+          "Andronikos Dukas'ın yedek birliği savaşa sokmaması çoğu anlatıda saray rekabetinden doğan bir ihanet sayılır. Dukas ailesine yakın Psellos ise yenilgiyi esas olarak Romanos'un kararlarına bağlar; ihanetin ne kadar kasıtlı olduğu net değildir.",
+          "Malazgirt, Türk tarih yazımında Anadolu'nun kapısını açan an sayılır. Birçok modern tarihçi ise belirleyici olanın savaşın kendisinden çok ardından gelen Bizans iç savaşları olduğunu, yenilginin tek başına dönüm noktası olup olmadığının tartışmalı kaldığını söyler."
+        ]
+      }
     },
     {
       "id": "istanbulun-fethi-1453",
@@ -249,7 +261,19 @@
         "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar",
         "TDV İslâm Ansiklopedisi, “İstanbul” maddesi"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Kuşatma 6 Nisan 1453'te başladı; 29 Mayıs 1453'te yapılan genel saldırıyla şehir alındı ve II. Mehmed aynı gün şehre girdi.",
+          "Osmanlı ordusu surlara karşı çok büyük toplar kullandı; 22 Nisan'da Osmanlı gemileri, zincirle kapatılmış Haliç'in içinde göründü.",
+          "Fetih Bizans İmparatorluğu'nu sona erdirdi ve İstanbul Osmanlı Devleti'nin başkenti oldu."
+        ],
+        "tartismali": [
+          "Ordu büyüklükleri belirsizdir. Yakın dönem çalışmalar Osmanlı ordusu için 50.000–80.000 asker verir; çağdaş Batılı tanıklar 160.000–300.000'den söz eder. Savunucular yabancılarla birlikte genelde 7.000–8.000 kişi sayılır.",
+          "Çoğu tarihçi gemilerin karadan Haliç'e indirildiğini kabul eder; ancak gemi sayısı (çoğu anlatımda yetmiş civarı), izlenen güzergâh ve taşıma yöntemi kaynaktan kaynağa değişir ve tartışılır.",
+          "XI. Konstantinos'un nasıl öldüğü kesin bilinmiyor. Kuşatmayı yaşayan Venedikli Barbaro, cesedinin ölüler arasında görüldüğü ve kendini astığı yönündeki söylentileri aktarır; Osmanlı kaynakları ise çatışmada başının kesildiğini anlatır."
+        ]
+      }
     },
     {
       "id": "canakkale-cephesi-1915",
@@ -289,8 +313,8 @@
         }
       ],
       "alinti": {
-        "metin": "Ben size taarruz emretmiyorum, ölmeyi emrediyorum. Biz ölünceye kadar geçecek zaman zarfında yerimize başka kuvvetler ve kumandanlar kaim olabilir.",
-        "kaynak": "Mustafa Kemal, 25 Nisan 1915'te Arıburnu'nda 57. Alay'a verdiği emir; yazılı bir emir belgesi değil, Mustafa Kemal'in sonradan aktardığı kendi anlatımına dayanır"
+        "metin": "Size ben taarruz emretmiyorum, ölmeyi emrediyorum. Biz ölünceye kadar geçecek zaman zarfında yerimize başka kuvvetler ve kumandanlar kaim olabilir.",
+        "kaynak": "Mustafa Kemal, 25 Nisan 1915'te Arıburnu'nda 57. Alay'a verdiği emir; yazılı bir emir belgesi değil; Mustafa Kemal'in kendi el yazısıyla tuttuğu Anafartalar hatıralarında geçer (Atatürk'ün Anafartalar Hatıraları, yay. Uluğ İğdemir, Belleten, Türk Tarih Kurumu)"
       },
       "kronoloji": [
         {
@@ -328,7 +352,19 @@
         "T.C. Genelkurmay Başkanlığı ATASE, Birinci Dünya Harbinde Türk Harbi, V. Cilt: Çanakkale Cephesi Harekâtı"
       ],
       "altBolum": "dunya-savaslari",
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Müttefik donanmasının 18 Mart 1915'teki Boğaz saldırısı başarısız oldu; Bouvet, Irresistible ve Ocean zırhlıları battı.",
+          "Nusret mayın gemisi 7–8 Mart gecesi Erenköy Koyu'na 26 mayın döşedi; Müttefik gemileri 18 Mart'ta bu bölgede mayınlara çarptı.",
+          "Müttefikler 25 Nisan 1915'te Gelibolu Yarımadası'na çıkarma yaptı; yarımadayı ele geçiremeden çekilmeyi 9 Ocak 1916'da tamamladı."
+        ],
+        "tartismali": [
+          "Kayıplar için tek bir rakam yoktur. Her iki tarafın da 250.000'i aşkın kaybı (ölü, yaralı, hasta) olduğu tahmin edilir; ölü sayısı Osmanlı için 56.900–87.000, Müttefikler için 43.000–61.400 arasında verilir.",
+          "ANZAC birlikleri planlanan yerin yaklaşık 2 kilometre kuzeyine, Arıburnu açıklarına çıktı. Bunun nedeni olarak görülmeyen akıntılar ya da seyir hatası öne sürülür; kesin bir hüküm yoktur.",
+          "Donanma 18 Mart'tan sonra saldırıyı sürdürseydi Boğaz'ı geçip geçemeyeceği tartışılır. Keyes gibi subaylar Osmanlı tabyalarının cephanesinin tükenmek üzere olduğuna inanıyordu; komutan de Robeck ise mayın tehlikesi nedeniyle saldırıyı sürdürmedi."
+        ]
+      }
     },
     {
       "id": "normandiya-cikarmasi-1944",

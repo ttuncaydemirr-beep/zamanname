@@ -745,7 +745,19 @@
         ],
         "aciklama": "Dem Text zufolge bat Kublai die Polos, die Prinzessin Kökečin zu begleiten; die Flotte lief aus den südchinesischen Häfen aus und folgte den Küsten Sumatras und Indiens."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Marco Polo brach 1271 mit seinem Vater Niccolò und seinem Onkel Maffeo von Venedig in den Osten auf und kehrte um 1295 zurück.",
+        "Das Buch über die Reise entstand, als Marco um 1298 als Gefangener in Genua Rustichello seine Geschichte erzählte.",
+        "Marco Polo starb im Januar 1324 in Venedig; sein Testament ist erhalten."
+      ],
+      "tartismali": [
+        "War Marco wirklich in China? Frances Wood (1995) misstraute dem Umstand, dass Tee, die Große Mauer und das Füßebinden im Buch nicht vorkommen; Hans Ulrich Vogel zeigte, dass die Angaben zu Papiergeld und Salzsteuer mit Yuan-Quellen übereinstimmen. Die meisten Historiker nehmen an, dass er dort war.",
+        "Einige Rollen Marcos im Buch werden durch unabhängige Quellen nicht bestätigt: Dazu gehört die Behauptung, er habe Yangzhou regiert und bei der Belagerung von Xiangyang Katapulte bauen lassen; auch die Daten der Belagerung stimmen nicht überein. Das wird als Übertreibung oder Überlieferungsfehler gedeutet.",
+        "Einen einzelnen Originaltext gibt es nicht; mehr als hundert Handschriften unterscheiden sich voneinander. Wie viel romanhafte Ausschmückung Rustichello dem Text hinzufügte und welche Abschnitte später ergänzt wurden, ist nicht sicher bekannt."
+      ]
+    }
   },
   "kolomb-ilk-yolculuk-1492": {
     "baslik": "Das Ufer um zwei Uhr nachts",

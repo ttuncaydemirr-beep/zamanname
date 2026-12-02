@@ -429,7 +429,19 @@
     ],
     "aciklama": "Nach dem Text erinnerte Papst Clemens VI. in zwei getrennten Bullen daran, dass die Vorwürfe nicht zutrafen und auch Juden an der Pest starben. Die Erklärung mit der Planetenkonjunktion stammte dagegen von den Ärzten der Universität Paris."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Der Erreger der Krankheit ist das Bakterium Yersinia pestis; dies ist durch DNA aus Knochen aus Pestgräbern des 14. Jahrhunderts bestätigt.",
+    "Die Seuche erreichte im Oktober 1347 Messina auf Sizilien und breitete sich zwischen 1348 und 1351 über große Teile Europas aus.",
+    "Als die Arbeitskräfte knapp wurden, stiegen die Löhne; in England versuchte die Arbeiterverordnung von 1349, die Löhne auf dem Niveau vor der Seuche einzufrieren."
+   ],
+   "tartismali": [
+    "Die Zahl der Toten ist nicht sicher. Die meisten Historiker gehen von einem Verlust zwischen einem Drittel und der Hälfte der Bevölkerung Europas aus; Ole Benedictow vertritt etwa 60 Prozent. Eine Studie von 2022 auf Grundlage von Pollendaten legte dagegen nahe, dass der Verlust von Region zu Region stark schwankte.",
+    "Der Ursprung der Seuche ist umstritten. Eine DNA-Studie von 2022 wies auf die Gegend um den Yssykkul in Kirgisistan; es gibt auch andere Vorschläge, etwa den Kaspischen Raum. Die Erzählung, bei der Belagerung von Kaffa seien die Toten über die Mauern geworfen worden, stützt sich auf einen einzigen italienischen Bericht und gilt nicht als gesichert.",
+    "Die Art der Übertragung ist umstritten. Die klassische Darstellung betont Ratten und Flöhe; einige Forscher meinen, Menschenflöhe und Läuse oder die von Mensch zu Mensch übertragene Lungenpest seien wichtiger gewesen. Einigkeit besteht nicht."
+   ]
+  }
  },
  "manchester-fabrika-iscisinin-gunu-1830": {
   "baslik": "Die Fabrikglocke von Cottonopolis",
@@ -993,7 +1005,7 @@
    },
    {
     "baslik": "Die Millet Mektepleri öffnen",
-    "metin": "Am 11. November 1928 wurde die Dienstanweisung für die Millet Mektepleri (Talimatname) veröffentlicht. Nach der Anweisung waren alle türkischen Staatsbürger natürliche Mitglieder dieser Schulen, und Generalvorsitzender der Organisation war Mustafa Kemal. Am 24. November 1928 nahm er den Titel „Başöğretmen“ („Oberlehrer“) an. Jahre später, ab 1981, begann man, dieses Datum in der Türkei als Tag der Lehrer zu feiern.\n\nDie Millet Mektepleri öffneten am 1. Januar 1929 ihre Türen. Neben den A-Klassen, die Lesen und Schreiben beibrachten, gab es B-Klassen, die das Gelernte vertieften. Die Kurse dauerten je nach Vorwissen der Teilnehmer zwischen zwei und vier Monaten. Der Unterricht fand meist abends nach der Arbeit statt; Frauen und Männer lernten in getrennten Klassen. In Dörfer ohne Schule wurden Wanderlehrer geschickt; auch in Kasernen für Soldaten und in Gefängnissen für Häftlinge wurde unterrichtet. Wer am Ende des Kurses die Prüfung ablegte, erhielt eine Bescheinigung.\n\nEine der ersten Musterklassen wurde im Dolmabahçe-Palast eröffnet. Auch für die, die lesen konnten, war die Arbeit nicht getan: Beamte, Schreiber und Journalisten, die an die alte Schrift gewöhnt waren, mussten ihre Gewohnheiten aufgeben und das Schreiben in den neuen Buchstaben neu lernen."
+    "metin": "Durch einen Erlass vom 11. November 1928 wurde die Dienstanweisung für die Millet Mektepleri (Talimatname) angenommen. Nach der Anweisung waren alle türkischen Staatsbürger natürliche Mitglieder dieser Schulen, und Generalvorsitzender der Organisation war Mustafa Kemal. Am 24. November 1928 nahm er den Titel „Başöğretmen“ („Oberlehrer“) an. Jahre später, ab 1981, begann man, dieses Datum in der Türkei als Tag der Lehrer zu feiern.\n\nDie Millet Mektepleri öffneten am 1. Januar 1929 ihre Türen. Neben den A-Klassen, die Lesen und Schreiben beibrachten, gab es B-Klassen, die das Gelernte vertieften. Die Kurse dauerten je nach Vorwissen der Teilnehmer zwischen zwei und vier Monaten. Der Unterricht fand meist abends nach der Arbeit statt; Frauen und Männer lernten in getrennten Klassen. In Dörfer ohne Schule wurden Wanderlehrer geschickt; auch in Kasernen für Soldaten und in Gefängnissen für Häftlinge wurde unterrichtet. Wer am Ende des Kurses die Prüfung ablegte, erhielt eine Bescheinigung.\n\nEine der ersten Musterklassen wurde im Dolmabahçe-Palast eröffnet. Auch für die, die lesen konnten, war die Arbeit nicht getan: Beamte, Schreiber und Journalisten, die an die alte Schrift gewöhnt waren, mussten ihre Gewohnheiten aufgeben und das Schreiben in den neuen Buchstaben neu lernen."
    },
    {
     "baslik": "Die Menschen hinter den Zahlen",
@@ -1006,7 +1018,7 @@
   ],
   "alinti": {
    "metin": "Unsere wohlklingende, reiche Sprache wird sich mit den neuen türkischen Buchstaben zeigen.",
-   "kaynak": "Mustafa Kemal, Rede in Sarayburnu (Gülhane-Park), 9. August 1928 (eigene deutsche Übersetzung)"
+   "kaynak": "Atatürk'ün Söylev ve Demeçleri II, Rede in Sarayburnu (Gülhane-Park), 9. August 1928 (eigene deutsche Übersetzung)"
   },
   "kronoloji": [
    {
@@ -1080,7 +1092,18 @@
     ],
     "aciklama": "Der Text erzählt, dass Mustafa Kemal am 24. November 1928 den Titel „Başöğretmen“ annahm und dieses Datum ab 1981 als Tag der Lehrer gefeiert wird. Die Schulen waren am 1. Januar 1929 eröffnet worden, das Gesetz am 1. November angenommen, die Ankündigung am 9. August erfolgt."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Die Große Nationalversammlung der Türkei (TBMM) nahm das neue, auf lateinischen Buchstaben beruhende türkische Alphabet am 1. November 1928 mit dem Gesetz Nr. 1353 an; das Gesetz trat am 3. November in Kraft.",
+    "Mustafa Kemal verkündete die neuen Buchstaben am 9. August 1928 in Sarayburnu; die Nationalschulen (Millet Mektepleri) begannen am 1. Januar 1929, Erwachsenen Lesen und Schreiben beizubringen.",
+    "Den Volkszählungen zufolge stieg die Alphabetisierungsrate von etwa 10,5 Prozent im Jahr 1927 auf etwa 20 Prozent im Jahr 1935."
+   ],
+   "tartismali": [
+    "Die nachhaltige Wirkung der Nationalschulen ist umstritten. Im ersten Jahr schrieben sich etwa 1,07 Millionen Menschen ein, und 597.010 erhielten ein Zeugnis; wie viele der Zeugnisinhaber weiterlasen, ist aber nicht bekannt, und diese Wirkung wird noch erforscht.",
+    "Die Bilanz der Reform wird unterschiedlich beurteilt. Befürworter sehen in der arabischen Schrift ein Hindernis, das nicht zu den Lauten des Türkischen passte; Kritiker betonen, dass der Zugang zum jahrhundertealten schriftlichen Erbe erschwert wurde."
+   ]
+  }
  },
  "takvim-ve-saat-reformu-1926": {
   "baslik": "Wenn die Sonne untergeht, ist es zwölf Uhr: Wie Kalender und Uhr in der Türkei vereinheitlicht wurden",

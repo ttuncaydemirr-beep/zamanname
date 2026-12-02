@@ -558,7 +558,19 @@
         "Hans Ulrich Vogel, Marco Polo Was in China: New Evidence from Currencies, Salts and Revenues (2013)",
         "Laurence Bergreen, Marco Polo: From Venice to Xanadu (2007)"
       ],
-      "kategori": "kesifler"
+      "kategori": "kesifler",
+      "kesinlik": {
+        "kesin": [
+          "Marco Polo, babası Niccolò ve amcası Maffeo ile 1271'de Venedik'ten Doğu'ya yola çıktı ve 1295 dolayında geri döndü.",
+          "Yolculuğu anlatan kitap, Marco'nun 1298 dolayında Cenova'da tutsakken Rusticello'ya anlatmasıyla yazıldı.",
+          "Marco Polo Ocak 1324'te Venedik'te öldü; vasiyetnamesi günümüze ulaştı."
+        ],
+        "tartismali": [
+          "Marco gerçekten Çin'e gitti mi? Frances Wood (1995), çay, Çin Seddi ve ayak bağlamanın kitapta geçmemesinden kuşkulandı; Hans Ulrich Vogel para ve tuz vergisi ayrıntılarının Yuan kaynaklarıyla örtüştüğünü gösterdi. Çoğu tarihçi gittiğini kabul eder.",
+          "Marco'nun kitaptaki bazı rolleri bağımsız kaynaklarla doğrulanmıyor: Yangzhou'yu yönettiği ve Xiangyang kuşatmasında mancınık yaptırdığı iddiası bunlardandır; kuşatma tarihleri de uyuşmaz. Bunlar abartı ya da aktarma hatası olarak yorumlanır.",
+          "Elimizde tek bir özgün metin yok; yüzü aşkın el yazması birbirinden farklıdır. Rusticello'nun metne ne kadar roman süsü kattığı ve hangi bölümlerin sonradan eklendiği kesin bilinmiyor."
+        ]
+      }
     },
     {
       "id": "kolomb-ilk-yolculuk-1492",

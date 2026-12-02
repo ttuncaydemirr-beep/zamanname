@@ -162,7 +162,19 @@
         "Paul Ratchnevsky, Genghis Khan: His Life and Legacy (1991)",
         "David Morgan, The Mongols (1986)"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "1206'da Onon Nehri kaynaklarında toplanan kurultayda Temuçin, Cengiz Han unvanıyla Moğol boylarının hükümdarı ilan edildi.",
+          "Halk onluk, yüzlük, binlik ve onbinlik birlikler halinde yeniden örgütlendi; Moğolca, Uygur alfabesiyle yazıya geçirilmeye başlandı.",
+          "Cengiz Han 1227'de Batı Xia seferi sırasında öldü."
+        ],
+        "tartismali": [
+          "Temuçin'in doğum yılı belirsizdir. Kaynaklar 1155, 1162 ve 1167 verir; çoğu tarihçi 1162'yi kabul eder, 1155'i Reşîdüddin ve bir Çin kaynağı, 1167'yi Paul Pelliot savunur.",
+          "“Cengiz” unvanının anlamı bilinmiyor. Kimileri “okyanus gibi geniş, evrensel hükümdar” der; kimileri sertlik ve güçle ilişkilendirir; kimileri de unvanın belirli bir anlamı olmadığını düşünür.",
+          "“Yasa”nın yazılı bir kanun metni olup olmadığı tartışılır. Cengiz yargı düzenini kurdu, ancak modern tarihçilere göre yasaları büyük olasılıkla yazıya dökmedi; bildiklerimiz sonraki yazarlara dayanır."
+        ]
+      }
     },
     {
       "id": "kanuni-sultan-suleyman-adalet-1520",
@@ -178,7 +190,7 @@
       "bolumler": [
         {
           "baslik": "Manisa'dan İstanbul'a",
-          "metin": "Eylül 1520'nin sonları. Manisa'daki sarayında sancakbeyi olarak görev yapan genç şehzadeye beklenmedik bir haber ulaşır: Babası Yavuz Sultan Selim, Edirne yolunda, Çorlu yakınlarında hayatını kaybetmiştir. Süleyman yola çıkar ve 30 Eylül'de İstanbul'a varır. Selim'in hayatta kalan tek oğlu olduğu için, Osmanlı tarihinde sık görülen taht kavgaları bu kez yaşanmaz.\n\nYirmili yaşlarının ortasındaki yeni padişah, sert ve hızlı seferleriyle tanınan bir babanın ardından tahta çıkıyordu. Yavuz'un sekiz yıllık saltanatında Osmanlı toprakları Suriye, Mısır ve Hicaz'a kadar genişlemişti. Ancak bu hızlı büyüme, yönetimde ve halk arasında çözülmeyi bekleyen pek çok sorun da bırakmıştı.\n\nSüleyman İstanbul'a vardığında önce Eyüp Sultan'ı ziyaret etti, ardından Topkapı Sarayı'na geçerek devlet adamlarından biat aldı. Babasının cenazesi de birkaç gün sonra İstanbul'a ulaştı ve törenle defnedildi."
+          "metin": "Eylül 1520'nin sonları. Manisa'daki sarayında sancakbeyi olarak görev yapan genç şehzadeye beklenmedik bir haber ulaşır: Babası Yavuz Sultan Selim, Edirne yolunda, Çorlu yakınlarında hayatını kaybetmiştir. Süleyman yola çıkar ve 30 Eylül'de İstanbul'a varır. Selim'in hayatta kalan tek oğlu olduğu için, Osmanlı tarihinde sık görülen taht kavgaları bu kez yaşanmaz.\n\nYirmili yaşlarının ortasındaki yeni padişah, sert ve hızlı seferleriyle tanınan bir babanın ardından tahta çıkıyordu. Yavuz'un sekiz yıllık saltanatında Osmanlı toprakları Suriye, Mısır ve Hicaz'a kadar genişlemişti. Ancak bu hızlı büyüme, yönetimde ve halk arasında çözülmeyi bekleyen pek çok sorun da bırakmıştı.\n\nSüleyman 30 Eylül'de Üsküdar'dan İstanbul'a geçti, saraya giderek tahta oturdu ve devlet adamlarından biat aldı. Ertesi gün babasının naaşını Edirnekapı'da karşıladı; cenaze namazı Fatih Camii'nde kılındı ve Selim törenle defnedildi."
         },
         {
           "baslik": "Bir şehzadenin yetişmesi",
@@ -186,7 +198,7 @@
         },
         {
           "baslik": "İlk kararlar",
-          "metin": "Tarihçi Halil İnalcık'ın da vurguladığı gibi Süleyman, saltanatının başında adaleti öne çıkaran kararlar aldı. Yavuz döneminde Mısır'dan İstanbul'a getirilen bazı zanaatkârların ve ailelerin memleketlerine dönmelerine izin verildi. İran ile yürütülen ticaret yasağı sırasında el konan tüccar mallarının sahiplerine iadesi kararlaştırıldı. Kroniklere göre görevini kötüye kullanmakla suçlanan bazı yöneticiler de cezalandırıldı.\n\nBu kararlar, genç sultanın kendini halka “adil hükümdar” olarak tanıtma çabası olarak yorumlanır. Osmanlı siyaset düşüncesinde adalet, devletin ayakta kalmasının temeli sayılırdı: Hükümdar adil olursa halk refah içinde olur, vergi düzenli toplanır, ordu güçlü kalır. Süleyman'ın ilk adımları, bu anlayışın açık bir ilanıydı.\n\nBu karar ve uygulamaların ayrıntılarını büyük ölçüde dönemin Osmanlı kroniklerinden öğreniyoruz. Bu kroniklerin sultanı övme eğiliminde olduğunu akılda tutmak gerekir; ancak yeni bir saltanatın başında adalet vurgusu yapmanın, Osmanlı geleneğinde bilinçli bir siyasi mesaj olduğu açıktır."
+          "metin": "Tarihçi Halil İnalcık'ın da vurguladığı gibi Süleyman, saltanatının başında adaleti öne çıkaran kararlar aldı. Yavuz döneminde Tebriz'den ve Kahire'den İstanbul'a getirilen bazı zanaatkârların ve ailelerin memleketlerine dönmelerine izin verildi. İran ile yürütülen ticaret yasağı sırasında el konan tüccar mallarının sahiplerine iadesi kararlaştırıldı. Kroniklere göre görevini kötüye kullanmakla suçlanan bazı yöneticiler de cezalandırıldı.\n\nBu kararlar, genç sultanın kendini halka “adil hükümdar” olarak tanıtma çabası olarak yorumlanır. Osmanlı siyaset düşüncesinde adalet, devletin ayakta kalmasının temeli sayılırdı: Hükümdar adil olursa halk refah içinde olur, vergi düzenli toplanır, ordu güçlü kalır. Süleyman'ın ilk adımları, bu anlayışın açık bir ilanıydı.\n\nBu karar ve uygulamaların ayrıntılarını büyük ölçüde dönemin Osmanlı kroniklerinden öğreniyoruz. Bu kroniklerin sultanı övme eğiliminde olduğunu akılda tutmak gerekir; ancak yeni bir saltanatın başında adalet vurgusu yapmanın, Osmanlı geleneğinde bilinçli bir siyasi mesaj olduğu açıktır."
         },
         {
           "baslik": "Kanun ve şeriat",
@@ -340,7 +352,19 @@
         "M. Şükrü Hanioğlu, Atatürk: An Intellectual Biography (2011)",
         "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, “Mustafa Kemal Atatürk” maddesi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Mustafa Kemal, Dokuzuncu Ordu Müfettişi olarak Bandırma Vapuru'yla 16 Mayıs 1919'da İstanbul'dan ayrıldı ve 19 Mayıs 1919'da Samsun'a ulaştı.",
+          "Yunan kuvvetleri 15 Mayıs 1919'da İzmir'e çıkmıştı; Mustafa Kemal 22 Haziran 1919'da Amasya Genelgesi'ni yayımladı.",
+          "Erzurum ve Sivas kongreleri 1919 yazı ve sonbaharında toplandı; Türkiye Büyük Millet Meclisi 23 Nisan 1920'de Ankara'da açıldı."
+        ],
+        "tartismali": [
+          "Bandırma'daki heyetin büyüklüğü kaynağa göre değişir. Sık anılan heyet listesi 18 kişidir; bazı kaynaklar ise Mustafa Kemal'le birlikte giden subay ve erlerle 40'ı aşkın kişiden söz eder.",
+          "Müfettişlik görevinin kimin girişimiyle verildiği farklı anlatılır. Bir çalışma Ali Fuat Paşa'dan Dahiliye Nazırı Mehmed Ali Bey'e, Damat Ferid'e ve padişaha uzanan bir tavsiye zinciri anlatır; başka anlatımlar İngiliz baskısını öne çıkarır.",
+          "1919'daki hedeflerin kapsamı tartışılır. Nutuk (1927) olayları sonradan, belgelere dayanarak anlatır; bazı tarihçiler anlatıyı seçici bulur ve hedeflerin zamanla şekillendiğini söyler. Nutuk'u temel kuruluş belgesi sayanlar da vardır."
+        ]
+      }
     },
     {
       "id": "nelson-mandela-ozgurluk-1990",

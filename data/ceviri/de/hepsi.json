@@ -1280,7 +1280,19 @@
         ],
         "aciklama": "Laut Text nutzte man für die Aufzeichnungen die uigurische Schrift, die man 1204 von uigurischen Schreibern gelernt hatte, die im Dienst der Naimanen standen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Auf dem Kurultai (der Versammlung), der 1206 im Quellgebiet des Onon zusammentrat, wurde Temüdschin unter dem Titel Dschingis Khan zum Herrscher der mongolischen Stämme ausgerufen.",
+        "Das Volk wurde in Einheiten zu zehn, hundert, tausend und zehntausend Mann neu organisiert; die mongolische Sprache wurde erstmals in uigurischer Schrift aufgeschrieben.",
+        "Dschingis Khan starb 1227 während des Feldzugs gegen West-Xia."
+      ],
+      "tartismali": [
+        "Temüdschins Geburtsjahr ist unsicher. Die Quellen nennen 1155, 1162 und 1167; die meisten Historiker folgen 1162, während 1155 von Raschid ad-Din und einer chinesischen Quelle und 1167 von Paul Pelliot vertreten wird.",
+        "Die Bedeutung des Titels „Dschingis“ ist nicht bekannt. Manche sagen „weit wie der Ozean, universeller Herrscher“; manche bringen ihn mit Härte und Stärke in Verbindung; andere glauben, der Titel habe keine bestimmte Bedeutung gehabt.",
+        "Ob die „Jasa“ ein schriftlicher Gesetzestext war, ist umstritten. Dschingis schuf eine Rechtsordnung, schrieb die Gesetze nach Ansicht moderner Historiker aber höchstwahrscheinlich nicht nieder; was wir wissen, beruht auf späteren Autoren."
+      ]
+    }
   },
   "kanuni-sultan-suleyman-adalet-1520": {
     "baslik": "Die Bewährungsprobe des jungen Sultans",
@@ -1292,7 +1304,7 @@
     "bolumler": [
       {
         "baslik": "Von Manisa nach Istanbul",
-        "metin": "Ende September 1520. Den jungen Prinzen, der in seinem Palast in Manisa als Sandschakbey – Statthalter einer Provinz – amtiert, erreicht eine unerwartete Nachricht: Sein Vater, Sultan Selim I., genannt Yavuz, ist auf dem Weg nach Edirne bei Çorlu gestorben. Süleyman bricht auf und trifft am 30. September in Istanbul ein. Da er Selims einziger überlebender Sohn ist, bleiben die in der osmanischen Geschichte so häufigen Thronkämpfe diesmal aus.\n\nDer neue Sultan, Mitte zwanzig, folgte einem Vater, der für seine harten und schnellen Feldzüge bekannt war. In Selims achtjähriger Regierungszeit hatte sich das osmanische Gebiet bis nach Syrien, Ägypten und in den Hedschas ausgedehnt. Dieses rasche Wachstum hatte jedoch auch viele Probleme in Verwaltung und Bevölkerung hinterlassen, die auf eine Lösung warteten.\n\nIn Istanbul angekommen, besuchte Süleyman zuerst das Grabmal von Eyüp Sultan, begab sich dann in den Topkapı-Palast und nahm die Huldigung der Würdenträger entgegen. Einige Tage später erreichte auch der Leichnam seines Vaters Istanbul und wurde feierlich beigesetzt."
+        "metin": "Ende September 1520. Den jungen Prinzen, der in seinem Palast in Manisa als Sandschakbey – Statthalter einer Provinz – amtiert, erreicht eine unerwartete Nachricht: Sein Vater, Sultan Selim I., genannt Yavuz, ist auf dem Weg nach Edirne bei Çorlu gestorben. Süleyman bricht auf und trifft am 30. September in Istanbul ein. Da er Selims einziger überlebender Sohn ist, bleiben die in der osmanischen Geschichte so häufigen Thronkämpfe diesmal aus.\n\nDer neue Sultan, Mitte zwanzig, folgte einem Vater, der für seine harten und schnellen Feldzüge bekannt war. In Selims achtjähriger Regierungszeit hatte sich das osmanische Gebiet bis nach Syrien, Ägypten und in den Hedschas ausgedehnt. Dieses rasche Wachstum hatte jedoch auch viele Probleme in Verwaltung und Bevölkerung hinterlassen, die auf eine Lösung warteten.\n\nAm 30. September setzte Süleyman von Üsküdar nach Istanbul über, begab sich in den Palast, bestieg den Thron und nahm die Huldigung der Würdenträger entgegen. Am nächsten Tag empfing er den Leichnam seines Vaters am Edirnekapı; das Totengebet wurde in der Fatih-Moschee verrichtet, und Selim wurde feierlich beigesetzt."
       },
       {
         "baslik": "Die Erziehung eines Prinzen",
@@ -1300,7 +1312,7 @@
       },
       {
         "baslik": "Die ersten Entscheidungen",
-        "metin": "Wie auch der Historiker Halil İnalcık hervorhebt, traf Süleyman zu Beginn seiner Herrschaft Entscheidungen, die die Gerechtigkeit in den Vordergrund stellten. Einigen Handwerkern und Familien, die unter Selim aus Ägypten nach Istanbul gebracht worden waren, wurde die Rückkehr in ihre Heimat erlaubt. Es wurde beschlossen, Kaufmannswaren, die während des Handelsverbots gegen Iran beschlagnahmt worden waren, ihren Eigentümern zurückzugeben. Den Chroniken zufolge wurden außerdem einige Amtsträger bestraft, denen Amtsmissbrauch vorgeworfen wurde.\n\nDiese Entscheidungen werden als Versuch des jungen Sultans gedeutet, sich dem Volk als „gerechter Herrscher“ zu präsentieren. Im osmanischen politischen Denken galt Gerechtigkeit als Grundlage für den Fortbestand des Staates: Ist der Herrscher gerecht, lebt das Volk im Wohlstand, die Steuern werden regelmäßig eingezogen, und das Heer bleibt stark. Süleymans erste Schritte waren eine offene Verkündung dieser Auffassung.\n\nDie Einzelheiten dieser Entscheidungen und Maßnahmen kennen wir größtenteils aus osmanischen Chroniken jener Zeit. Man muss im Blick behalten, dass diese Chroniken dazu neigten, den Sultan zu loben; klar ist aber, dass die Betonung der Gerechtigkeit zu Beginn einer neuen Herrschaft in der osmanischen Tradition eine bewusste politische Botschaft war."
+        "metin": "Wie auch der Historiker Halil İnalcık hervorhebt, traf Süleyman zu Beginn seiner Herrschaft Entscheidungen, die die Gerechtigkeit in den Vordergrund stellten. Einigen Handwerkern und Familien, die unter Selim aus Täbris und Kairo nach Istanbul gebracht worden waren, wurde die Rückkehr in ihre Heimat erlaubt. Es wurde beschlossen, Kaufmannswaren, die während des Handelsverbots gegen Iran beschlagnahmt worden waren, ihren Eigentümern zurückzugeben. Den Chroniken zufolge wurden außerdem einige Amtsträger bestraft, denen Amtsmissbrauch vorgeworfen wurde.\n\nDiese Entscheidungen werden als Versuch des jungen Sultans gedeutet, sich dem Volk als „gerechter Herrscher“ zu präsentieren. Im osmanischen politischen Denken galt Gerechtigkeit als Grundlage für den Fortbestand des Staates: Ist der Herrscher gerecht, lebt das Volk im Wohlstand, die Steuern werden regelmäßig eingezogen, und das Heer bleibt stark. Süleymans erste Schritte waren eine offene Verkündung dieser Auffassung.\n\nDie Einzelheiten dieser Entscheidungen und Maßnahmen kennen wir größtenteils aus osmanischen Chroniken jener Zeit. Man muss im Blick behalten, dass diese Chroniken dazu neigten, den Sultan zu loben; klar ist aber, dass die Betonung der Gerechtigkeit zu Beginn einer neuen Herrschaft in der osmanischen Tradition eine bewusste politische Botschaft war."
       },
       {
         "baslik": "Kanun und Scharia",
@@ -2272,7 +2284,7 @@
       },
       {
         "baslik": "Eine verlorene Schlacht, gewonnene Zeit",
-        "metin": "Nach den Thermopylen rückte das persische Heer nach Süden vor und nahm Athen ein. Die Athener hatten ihre Stadt jedoch zuvor geräumt. Einige Wochen später, im Herbst 480 v. Chr., besiegte die griechische Flotte die persische in der Meerenge von Salamis. Im folgenden Jahr beendete die Landschlacht bei Plataiai den persischen Feldzug.\n\nMilitärisch waren die Thermopylen eine Niederlage, doch sie verschafften den Griechen Zeit und zeigten, dass gemeinsamer Widerstand möglich war. Heute gilt die Schlacht als klassisches Beispiel dafür, wie ein gut gewähltes Gelände zahlenmäßige Unterlegenheit ausgleichen kann und welches Gewicht die Entscheidung eines Anführers in einem schweren Moment hat. Zugleich ist sie eine Lektion in Geschichtsschreibung: Der größte Teil unseres Wissens stützt sich auf einen einzigen Autor, Herodot; deshalb prüfen Historiker seine Darstellung sorgfältig und vergleichen sie mit anderen Belegen."
+        "metin": "Nach den Thermopylen rückte das persische Heer nach Süden vor und nahm Athen ein. Die Athener hatten ihre Stadt jedoch zuvor weitgehend geräumt. Einige Wochen später, im Herbst 480 v. Chr., besiegte die griechische Flotte die persische in der Meerenge von Salamis. Im folgenden Jahr beendete die Landschlacht bei Plataiai den persischen Feldzug.\n\nMilitärisch waren die Thermopylen eine Niederlage, doch sie verschafften den Griechen Zeit und zeigten, dass gemeinsamer Widerstand möglich war. Heute gilt die Schlacht als klassisches Beispiel dafür, wie ein gut gewähltes Gelände zahlenmäßige Unterlegenheit ausgleichen kann und welches Gewicht die Entscheidung eines Anführers in einem schweren Moment hat. Zugleich ist sie eine Lektion in Geschichtsschreibung: Der größte Teil unseres Wissens stützt sich auf einen einzigen Autor, Herodot; deshalb prüfen Historiker seine Darstellung sorgfältig und vergleichen sie mit anderen Belegen."
       }
     ],
     "alinti": {
@@ -2464,7 +2476,19 @@
         ],
         "aciklama": "Laut Text hatte der Hof in Romanos’ Abwesenheit einen neuen Kaiser ausgerufen; die neue Regierung, die Romanos nicht anerkannte, setzte auch das Abkommen nicht um."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 26. August 1071 besiegte bei Manzikert das seldschukische Heer von Sultan Alp Arslan das byzantinische Heer von Kaiser Romanos IV. Diogenes.",
+        "Romanos geriet in der Schlacht in Gefangenschaft und wurde aufgrund einer Vereinbarung freigelassen; in seiner Abwesenheit war jedoch in Istanbul Michael VII. zum Kaiser ausgerufen worden. Romanos, der den Thron nicht zurückgewinnen konnte, starb 1072.",
+        "Nach der Schlacht gingen die Thronstreitigkeiten in Byzanz weiter, und turkmenische Stämme siedelten sich in den folgenden Jahren im Inneren Anatoliens an."
+      ],
+      "tartismali": [
+        "Die Heeresstärken sind unsicher. Für das byzantinische Heer schätzen Historiker wie Haldon etwa 40 Tausend, die TDV İslâm Ansiklopedisi nennt etwa 200 Tausend; für das seldschukische Heer werden einige Zehntausend geschätzt. Die Zahlen mittelalterlicher Chroniken sind unzuverlässig.",
+        "Dass Andronikos Dukas die Reservetruppe nicht in die Schlacht führte, gilt in den meisten Darstellungen als Verrat aus höfischer Rivalität. Psellos, der der Familie Dukas nahestand, führt die Niederlage dagegen hauptsächlich auf Romanos' Entscheidungen zurück; wie vorsätzlich der Verrat war, ist unklar.",
+        "In der türkischen Geschichtsschreibung gilt Manzikert als der Augenblick, der das Tor Anatoliens öffnete. Viele moderne Historiker sagen dagegen, entscheidend seien weniger die Schlacht selbst als die darauf folgenden byzantinischen Bürgerkriege gewesen, und ob die Niederlage allein ein Wendepunkt war, bleibe umstritten."
+      ]
+    }
   },
   "istanbulun-fethi-1453": {
     "baslik": "Schiffe, die über Land zogen",
@@ -2571,7 +2595,19 @@
         ],
         "aciklama": "Laut Text ließ sich mit dieser 1452 erbauten Burg, „Boğazkesen“ genannt, die Hilfe kontrollieren, die vom Schwarzen Meer her in die Stadt hätte gelangen können."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Belagerung begann am 6. April 1453; beim Generalangriff am 29. Mai 1453 fiel die Stadt, und Mehmed II. zog noch am selben Tag ein.",
+        "Das osmanische Heer setzte sehr große Kanonen gegen die Mauern ein; am 22. April tauchten osmanische Schiffe im Goldenen Horn auf, das mit einer Kette abgesperrt war.",
+        "Die Eroberung beendete das Byzantinische Reich, und Istanbul wurde Hauptstadt des Osmanischen Reiches."
+      ],
+      "tartismali": [
+        "Die Heeresstärken sind unsicher. Neuere Studien nennen für das osmanische Heer 50.000–80.000 Mann, zeitgenössische westliche Augenzeugen sprechen von 160.000–300.000. Die Verteidiger werden einschließlich der Ausländer meist auf 7.000–8.000 geschätzt.",
+        "Die meisten Historiker nehmen an, dass die Schiffe über Land ins Goldene Horn gebracht wurden; die Zahl der Schiffe (in den meisten Darstellungen etwa siebzig), die Route und die Transportmethode unterscheiden sich jedoch von Quelle zu Quelle und sind umstritten.",
+        "Wie Konstantin XI. starb, ist nicht sicher bekannt. Der Venezianer Barbaro, der die Belagerung miterlebte, berichtet Gerüchte, sein Leichnam sei unter den Toten gesehen worden und er habe sich erhängt; osmanische Quellen erzählen dagegen, ihm sei im Kampf der Kopf abgeschlagen worden."
+      ]
+    }
   },
   "canakkale-cephesi-1915": {
     "baslik": "Die stillen Minen in der Meerenge",
@@ -2608,7 +2644,7 @@
     ],
     "alinti": {
       "metin": "Ich befehle euch nicht anzugreifen, ich befehle euch zu sterben. In der Zeit, die vergeht, bis wir sterben, können andere Truppen und Befehlshaber unseren Platz einnehmen.",
-      "kaynak": "Mustafa Kemal, Befehl an das 57. Regiment am 25. April 1915 bei Arıburnu; kein schriftliches Befehlsdokument, sondern beruht auf Mustafa Kemals eigener, später wiedergegebener Schilderung"
+      "kaynak": "Mustafa Kemal, Befehl an das 57. Regiment am 25. April 1915 bei Arıburnu; kein schriftliches Befehlsdokument; er findet sich in den Anafartalar-Erinnerungen, die Mustafa Kemal eigenhändig niederschrieb (Atatürk'ün Anafartalar Hatıraları, hg. von Uluğ İğdemir, Belleten, Türk Tarih Kurumu)"
     },
     "kronoloji": [
       {
@@ -2676,7 +2712,19 @@
         ],
         "aciklama": "Laut Text verhinderte Mustafa Kemals schnelle Entscheidung, dass die gelandeten Kräfte die beherrschenden Höhen der Halbinsel einnahmen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Der Angriff der alliierten Flotte auf die Meerenge am 18. März 1915 scheiterte; die Linienschiffe Bouvet, Irresistible und Ocean sanken.",
+        "In der Nacht vom 7. auf den 8. März legte der Minenleger Nusret in der Bucht von Erenköy 26 Minen; am 18. März liefen alliierte Schiffe in diesem Gebiet auf Minen.",
+        "Die Alliierten landeten am 25. April 1915 auf der Halbinsel Gallipoli; sie konnten die Halbinsel nicht einnehmen und schlossen ihren Rückzug am 9. Januar 1916 ab."
+      ],
+      "tartismali": [
+        "Für die Verluste gibt es keine einheitliche Zahl. Für beide Seiten werden jeweils mehr als 250.000 Ausfälle (Tote, Verwundete, Kranke) geschätzt; die Zahl der Toten wird für die Osmanen mit 56.900–87.000 und für die Alliierten mit 43.000–61.400 angegeben.",
+        "Die ANZAC-Truppen landeten etwa 2 Kilometer nördlich der geplanten Stelle, vor Arıburnu. Als Grund werden unsichtbare Strömungen oder ein Navigationsfehler genannt; ein endgültiges Urteil gibt es nicht.",
+        "Ob die Flotte die Meerenge hätte durchbrechen können, wenn sie den Angriff nach dem 18. März fortgesetzt hätte, ist umstritten. Offiziere wie Keyes glaubten, die Munition der osmanischen Forts sei fast aufgebraucht; der Befehlshaber de Robeck setzte den Angriff wegen der Minengefahr nicht fort."
+      ]
+    }
   },
   "normandiya-cikarmasi-1944": {
     "baslik": "Eine Entscheidung mitten im Sturm",

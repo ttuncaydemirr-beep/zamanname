@@ -9,7 +9,7 @@
     "bolumler": [
       {
         "baslik": "Spatenstiche auf dem windigen Hügel",
-        "metin": "Nahe dem Eingang der Dardanellen, am Rand einer flachen Ebene, erhebt sich ein niedriger Hügel. Der Wind weht von Norden und wirbelt Staub auf, in der Ferne schimmert das Blau der Ägäis. Die Dorfbewohner nennen den Hügel Hisarlık. Im Frühjahr 1870 beginnen hier Hunderte von Arbeitern auf Anweisung eines deutschen Geschäftsmannes, einen gewaltigen Graben auszuheben, der den Hügel mitten entzweischneidet.\n\nDer Mann war Heinrich Schliemann. Im Handel zu großem Vermögen gekommen, las er seit seiner Jugend Homers Ilias. Ihn trieb eine einzige Frage um: Hatte es die Stadt des Achilles, des Hektor und des Königs Priamos – Troja – wirklich gegeben?\n\nDer Ilias zufolge hatte der trojanische Prinz Paris die Spartanerin Helena entführt; die achaiischen (griechischen) Könige zogen aus, um sie zurückzuholen, und begannen eine zehn Jahre währende Belagerung. Die antiken Griechen und Römer hielten diesen Krieg für ein wirkliches Ereignis. Viele Gelehrte des 19. Jahrhunderts dagegen glaubten, die Geschichte sei zur Gänze Legende. Schliemann wollte diese Ansicht widerlegen."
+        "metin": "Nahe dem Eingang der Dardanellen, am Rand einer flachen Ebene, erhebt sich ein niedriger Hügel. Der Wind weht von Norden und wirbelt Staub auf, in der Ferne schimmert das Blau der Ägäis. Die Dorfbewohner nennen den Hügel Hisarlık. Im Frühjahr 1870 beginnt hier ein deutscher Geschäftsmann zu graben; in den folgenden Jahren werden täglich 80 bis 160 Arbeiter auf seine Anweisung einen gewaltigen Graben ausheben, der den Hügel mitten entzweischneidet.\n\nDer Mann war Heinrich Schliemann. Im Handel zu großem Vermögen gekommen, las er seit seiner Jugend Homers Ilias. Ihn trieb eine einzige Frage um: Hatte es die Stadt des Achilles, des Hektor und des Königs Priamos – Troja – wirklich gegeben?\n\nDer Ilias zufolge hatte der trojanische Prinz Paris die Spartanerin Helena entführt; die achaiischen (griechischen) Könige zogen aus, um sie zurückzuholen, und begannen eine zehn Jahre währende Belagerung. Die antiken Griechen und Römer hielten diesen Krieg für ein wirkliches Ereignis. Viele Gelehrte des 19. Jahrhunderts dagegen glaubten, die Geschichte sei zur Gänze Legende. Schliemann wollte diese Ansicht widerlegen."
       },
       {
         "baslik": "Bekannt: Der Hügel ist tatsächlich eine uralte Stadt",
@@ -105,7 +105,19 @@
         ],
         "aciklama": "Laut Text bestand Hisarlık nicht aus einer einzigen Stadt, sondern aus den Schichten von mindestens neun Siedlungen (Troja I–IX), die von etwa 3000 v. Chr. bis in die römische Zeit reichten. Eine Inschrift, die die Ilias bestätigt, wurde dagegen nicht gefunden."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Auf dem Hügel von Hisarlık liegen mindestens neun Siedlungsschichten übereinander (Troja I–IX); die älteste reicht bis etwa 3000 v. Chr., die jüngste bis in die römische Zeit.",
+        "Der „Schatz des Priamos“, den Schliemann 1873 fand, stammt aus der Schicht Troja II; diese Schicht ist etwa tausend Jahre älter als der von Homer geschilderte Krieg.",
+        "Hisarlık wurde 1998 in die UNESCO-Welterbeliste aufgenommen."
+      ],
+      "tartismali": [
+        "Hat der Krieg der Ilias wirklich stattgefunden? Als Kandidaten gelten die Schichten Troja VI (um 1300 v. Chr., vermutlich durch ein Erdbeben zerstört) und Troja VIIa (um 1180 v. Chr., durch Feuer beendet). Eine Inschrift oder ein sicherer Beleg für einen griechischen Angriff wurde nicht gefunden.",
+        "Dass Wilusa in den hethitischen Texten Troja ist, wird von den meisten Fachleuten angenommen, ist aber nicht endgültig bewiesen. Dass die Macht namens Ahhiyawa Homers Achaier, also die mykenischen Griechen, waren, ist ebenfalls eine Annahme.",
+        "Größe und Bedeutung von Troja VI sind umstritten. Korfmanns Team argumentierte, eine ausgedehnte Unterstadt und ein bedeutendes Handelszentrum gefunden zu haben; Kritiker wie Frank Kolb hielten diese Deutung Anfang der 2000er Jahre für übertrieben und die Stadt für eine kleinere Burgstadt."
+      ]
+    }
   },
   "piri-reis-haritasi-1513": {
     "baslik": "Ein Ozean auf Gazellenhaut",
@@ -208,7 +220,18 @@
         ],
         "aciklama": "Laut Text waren Informationen über neue Küsten im Zeitalter der Entdeckungen Geheimnisse, die die Staaten zu hüten versuchten. Deshalb ist es bemerkenswert, dass Piri Reis Karten in verschiedenen Sprachen zusammentragen konnte. Kolumbus hatte den Atlantik bereits 1492 überquert."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Piri Reis zeichnete die Karte in Gelibolu (Gallipoli) im Muharrem 919 (März–April 1513) auf Gazellenhaut.",
+        "Die Karte wurde 1929 im Topkapı-Palast gefunden und wird heute im Topkapı-Palastmuseum aufbewahrt.",
+        "In den Anmerkungen auf der Karte gibt Piri Reis an, etwa zwanzig Quellen benutzt zu haben; darunter befinden sich portugiesische Karten und eine Karte des Kolumbus."
+      ],
+      "tartismali": [
+        "Piri Reis schreibt, er sei über einen gefangenen spanischen Seemann an die Karte des Kolumbus gelangt. Da Kolumbus' eigene Karten verloren sind, lässt sich diese Behauptung nicht überprüfen; ob die Karte tatsächlich auf einer solchen Quelle beruht, bleibt unbewiesen.",
+        "Charles Hapgood behauptete, die Südküste sei das eisfreie Antarktika. Diese Ansicht wird wissenschaftlich zurückgewiesen; die meisten Forscher sehen in dem Gebiet den hypothetischen Südkontinent, der auf Karten der Zeit häufig gezeichnet wurde (Terra Australis), oder die Küste Südamerikas, die gebogen wurde, damit sie aufs Blatt passt."
+      ]
+    }
   },
   "kayip-roanoke-kolonisi-1590": {
     "baslik": "Ein einziges Wort, in einen Pfosten geritzt",

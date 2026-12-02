@@ -15,7 +15,7 @@
       "bolumler": [
         {
           "baslik": "Rüzgârlı bir tepede kazma sesleri",
-          "metin": "Çanakkale Boğazı'nın girişine yakın, düz bir ovanın kenarında alçak bir tepe yükseliyor. Kuzeyden esen rüzgâr toz kaldırıyor, uzakta Ege'nin mavisi görünüyor. Köylüler bu tepeye Hisarlık diyor. 1870 baharında burada yüzlerce işçi, bir Alman iş insanının emriyle tepeyi ortasından yaran devasa bir hendek açmaya başlıyor.\n\nBu adam Heinrich Schliemann'dı. Ticaretle büyük bir servet kazanmış, Homeros'un İlyada destanını gençliğinden beri okumuştu. Aklında tek bir soru vardı: Aşil'in, Hektor'un, Kral Priamos'un şehri Truva gerçekten var mıydı?\n\nİlyada'ya göre Truva prensi Paris, Spartalı Helene'yi kaçırmış; Akha (Yunan) kralları da onu geri almak için on yıl süren bir kuşatma başlatmıştı. Antik Yunanlar ve Romalılar bu savaşı gerçek bir olay sayıyordu. 19. yüzyılın birçok bilim insanı ise hikâyenin tamamen efsane olduğunu düşünüyordu. Schliemann bu görüşü yanlış çıkarmak istiyordu."
+          "metin": "Çanakkale Boğazı'nın girişine yakın, düz bir ovanın kenarında alçak bir tepe yükseliyor. Kuzeyden esen rüzgâr toz kaldırıyor, uzakta Ege'nin mavisi görünüyor. Köylüler bu tepeye Hisarlık diyor. 1870 baharında bir Alman iş insanı burada kazmaya başlıyor; sonraki yıllarda her gün 80 ila 160 işçi, onun emriyle tepeyi ortasından yaran devasa bir hendek açacak.\n\nBu adam Heinrich Schliemann'dı. Ticaretle büyük bir servet kazanmış, Homeros'un İlyada destanını gençliğinden beri okumuştu. Aklında tek bir soru vardı: Aşil'in, Hektor'un, Kral Priamos'un şehri Truva gerçekten var mıydı?\n\nİlyada'ya göre Truva prensi Paris, Spartalı Helene'yi kaçırmış; Akha (Yunan) kralları da onu geri almak için on yıl süren bir kuşatma başlatmıştı. Antik Yunanlar ve Romalılar bu savaşı gerçek bir olay sayıyordu. 19. yüzyılın birçok bilim insanı ise hikâyenin tamamen efsane olduğunu düşünüyordu. Schliemann bu görüşü yanlış çıkarmak istiyordu."
         },
         {
           "baslik": "Bilinen: Tepe gerçekten eski bir şehir",
@@ -80,7 +80,19 @@
         "UNESCO Dünya Mirası Merkezi, Archaeological Site of Troy kaydı",
         "Encyclopaedia Britannica, “Troy” maddesi"
       ],
-      "kategori": "gizemler"
+      "kategori": "gizemler",
+      "kesinlik": {
+        "kesin": [
+          "Hisarlık Tepesi'nde üst üste en az dokuz yerleşim katmanı (Truva I-IX) vardır; en eskisi MÖ 3000 dolaylarına, en yenisi Roma dönemine uzanır.",
+          "Schliemann'ın 1873'te bulduğu \"Priamos'un Hazinesi\" Truva II katmanından çıkmıştır; bu katman Homeros'un anlattığı savaştan yaklaşık bin yıl eskidir.",
+          "Hisarlık, 1998'de UNESCO Dünya Mirası Listesi'ne alındı."
+        ],
+        "tartismali": [
+          "İlyada'daki savaş gerçekten yaşandı mı? Adaylar Truva VI (MÖ 1300 dolayı, büyük olasılıkla depremle yıkıldı) ve Truva VIIa (MÖ 1180 dolayı, yangınla sona erdi) katmanlarıdır. Yunan saldırısını gösteren bir yazıt ya da kesin kanıt bulunmamıştır.",
+          "Hitit metinlerindeki Wilusa'nın Truva olduğu çoğu uzmanca kabul edilir ama kesin kanıtlanmış değildir. Ahhiyawa adlı gücün Homeros'un Akhaları, yani Miken Yunanları olduğu da bir varsayımdır.",
+          "Truva VI'nın büyüklüğü ve önemi tartışılır. Korfmann'ın ekibi geniş bir aşağı şehir ve önemli bir ticaret merkezi bulduğunu savundu; Frank Kolb gibi eleştirmenler 2000'lerin başında bu yorumun abartılı olduğunu, kentin daha küçük bir kale kenti olduğunu ileri sürdü."
+        ]
+      }
     },
     {
       "id": "piri-reis-haritasi-1513",
@@ -156,7 +168,18 @@
         "Svat Soucek, Piri Reis and Turkish Mapmaking after Columbus (Nour Foundation, 1996)",
         "TDV İslâm Ansiklopedisi, “Pîrî Reis” maddesi"
       ],
-      "kategori": "gizemler"
+      "kategori": "gizemler",
+      "kesinlik": {
+        "kesin": [
+          "Piri Reis haritayı Muharrem 919'da (Mart-Nisan 1513) Gelibolu'da, ceylan derisi üzerine çizdi.",
+          "Harita 1929'da Topkapı Sarayı'nda bulundu ve bugün Topkapı Sarayı Müzesi'nde saklanıyor.",
+          "Piri Reis, harita üzerindeki notlarda yaklaşık yirmi kaynaktan yararlandığını belirtir; bunlar arasında Portekiz haritaları ve bir Kolomb haritası da vardır."
+        ],
+        "tartismali": [
+          "Piri Reis, Kolomb'un haritasına ele geçirilen bir İspanyol denizci aracılığıyla ulaştığını yazar. Kolomb'un kendi haritaları kayıp olduğundan bu iddia doğrulanamıyor; haritanın gerçekten böyle bir kaynağa dayanıp dayanmadığı kanıtsız kalıyor.",
+          "Charles Hapgood, güneydeki kıyının buzsuz Antarktika olduğunu öne sürdü. Bu görüş bilimsel olarak reddedilir; çoğu araştırmacı orayı dönemin haritalarında sık çizilen varsayımsal güney kıtası (Terra Australis) ya da sığdırmak için bükülmüş Güney Amerika kıyısı sayar."
+        ]
+      }
     },
     {
       "id": "kayip-roanoke-kolonisi-1590",

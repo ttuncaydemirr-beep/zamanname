@@ -29,9 +29,13 @@ CARPAN = re.compile(r"(\d+(?:[.,]\d+)?)\s*(bin|milyon)\b", re.I)
 def _carp(m):
     return int(round(float(m.group(1).replace(",", ".")) * (1000 if m.group(2).lower().startswith("bin") else 1000000)))
 
+# Çeviride "1 million / 1,25 Millionen / 1.7 مليون" gibi yazılar da sayıya açılır (yanlış alarm olmasın)
+CARPAN_HEDEF = re.compile(r"(\d+(?:[.,]\d+)?)\s*(million|millionen|mio\.|مليون|ملايين)", re.I)
+
 def nums(t, kaynak=False):
     t = str(t or "").translate(AR_DIG)
     if kaynak: t = CARPAN.sub(lambda m: f"{m.group(0)} {_carp(m)}", t)
+    else: t = CARPAN_HEDEF.sub(lambda m: f"{m.group(0)} {int(round(float(m.group(1).replace(',', '.')) * 1000000))}", t)
     t = re.sub(r"(?<=\d)[.,٬   ](?=\d{3}\b)", "", t)  # binlik ayırıcı
     return set(re.findall(r"\d{2,}", t))
 
