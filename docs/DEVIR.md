@@ -26,7 +26,7 @@ v13.2 Umami ölçüm · v13.3 günün sorusu, okuma listesi, yeni eklenenler, pa
 Alan adı: isimtescil'de Whois gizliliği ve transfer kilidi açık; DNS'e ImprovMX MX+SPF eklendi.
 
 ## Sıradaki işler (onaylı sıra)
-1. Kaynak bağlantıları (500 kaynakta hiç bağlantı yok) + "kesin olan / tartışmalı olan" kutusu.
+1. Kesinlik kutusu kalan 103 hikâye (parti parti; hat: Sonnet yazar → bağımsız Opus denetçi → Sonnet çevirmen; araç: araclar/kesinlik_ekle.py). v14.5 (dal kaynak-kutu): 499/500 kaynağa bağlantı (data/_kaynak_url.json = doğrulanmış adresler, kitaplara otomatik WorldCat), 30 öncelikli hikâyede kutu, 14 hikâyede denetim düzeltmesi.
 2. Yeni 7 hikâye: Bastille (1789), Berlin Duvarı (1989), Apollo 13 (1970), Mohaç (1526), Rosetta Taşı (1799), Süveyş Kanalı (1869), ENIAC (1946). Haftada 1–2 hikâye temposu.
 3. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
 4. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
@@ -34,5 +34,5 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 
 ## Bekleyen dış durumlar
 - AdSense: "Hazırlanıyor". Onay gelince AB izin mesajı (docs/CEREZ_PLANI.md) + gizlilik sayfasının reklam bölümü güncellenecek.
-- Hatırlatmalar (eski sohbete bağlı, yeni sohbette yeniden kurulmalı): 7 Aralık 19:12 Umami verisi + ana sayfa reklamı kararı; 5 Ocak 19:07 Google başlıkları etkisi (Search Console karşılaştırması). Aylık Instagram planı görevi (her ayın 22'si) ayrıca çalışıyor.
+- Hatırlatmalar (2 Aralık sohbetinde yeniden kuruldu; sohbet değişirse yeniden kurulmalı): 7 Aralık 19:12 Umami verisi + ana sayfa reklamı kararı; 5 Ocak 19:07 Google başlıkları etkisi (Search Console karşılaştırması). Aylık Instagram planı görevi (her ayın 22'si) ayrıca çalışıyor.
 - Kullanım: haftalık sınır Cumartesi 13:00 (İstanbul) sıfırlanır.
