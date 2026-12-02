@@ -77,7 +77,19 @@
         "Paul Cartledge, Thermopylae: The Battle That Changed the World (2006)",
         "Tom Holland, Persian Fire (2005)"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "MÖ 480'de Kserkses'in Pers ordusu, Termopylae geçidinde Sparta Kralı Leonidas'ın başındaki Yunan kuvvetiyle çarpıştı.",
+          "Persler, dağ patikasından dolaşıp Yunanların arkasına çıkınca geçidi aştı; Leonidas ve Spartalılar o savaşta öldü.",
+          "Yunanlar aynı yıl Salamis'te Pers donanmasını, MÖ 479'da Plataea'da Pers ordusunu yendi."
+        ],
+        "tartismali": [
+          "Ordu sayıları kesin değil. Herodotos yaklaşık 1,7 milyon Pers piyadesinden söz eder; modern tahminler çok daha düşüktür, sık verilen bir rakam yaklaşık 200 bindir. Yunan kuvveti için çoğu kaynak yaklaşık 7.000 kişi der.",
+          "Leonidas neden geride kaldı? Herodotos müttefiklerini kurtarma ve şan gibi nedenler gösterir; bazı tarihçiler bilinçli bir artçı savaşı sayar. Başka araştırmacılar nedenini çözülmemiş bir bilmece olarak görür.",
+          "Ephialtes'in patikayı göstermesi Herodotos'a dayanır; Pers keşif kollarının yolu kendilerinin de bulabileceği, hikâyenin pek inandırıcı olmadığı öne sürülür. Savaşın günü de belirsiz: tahminler Ağustos'tan Eylül'e uzanır."
+        ]
+      }
     },
     {
       "id": "malazgirt-meydan-muharebesi-1071",

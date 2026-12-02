@@ -75,7 +75,19 @@
         "Garrett G. Fagan, Bathing in Public in the Roman World (Michigan, 1999)",
         "Fikret Yegül, Bathing in the Roman World (Cambridge, 2010)"
       ],
-      "kategori": "gundelik"
+      "kategori": "gundelik",
+      "kesinlik": {
+        "kesin": [
+          "Filozof Seneca, MS 60'lı yıllarda yazdığı 56. mektupta evinin bir hamamın üstünde olduğunu ve oradan gelen gürültüyü anlatır.",
+          "Traianus Hamamları MS 109'da açıldı; aynı yıl Roma'ya su getiren Aqua Traiana su kemeri de hizmete girdi.",
+          "Romalılar sabun yerine zeytinyağı sürüp strigil denen kazıyıcıyla temizlenirdi; büyük hamamlar, zemin altındaki hipokaust sistemiyle ısıtılırdı."
+        ],
+        "tartismali": [
+          "Roma'da kaç hamam vardı? 4. yüzyıl kent kataloglarının özet listesi 856 küçük hamam (balnea) sayar; modern kaynaklarda 354 yılı için 952 sayısı da sık geçer. Listeler geç döneme ait ve birbirini tutmadığından sayılar yaklaşık kabul edilir.",
+          "Kadınlar ve erkekler birlikte mi yıkanırdı? Martial ve Juvenalis karma yıkanmaya değinir; Historia Augusta, Hadrianus'un bunu yasakladığını yazar ama bu kaynağın güvenilirliği tartışmalıdır. Uzmanlar karma yıkanmayı kimi yaygın, kimi istisnai sayar.",
+          "Hamamlar sağlığa yarar mıydı? Cambridge'den Piers Mitchell'e göre bağırsak parazitleri Roma döneminde azalmadı; az değiştirilen hamam suyu yayılmaya katkı yapmış olabilir. Bu bir yorumdur, hamamın net etkisi kesin ölçülemiyor."
+        ]
+      }
     },
     {
       "id": "istanbulun-ilk-kahvehaneleri-1555",

@@ -75,7 +75,18 @@
         "Robin Lane Fox, Alexander the Great (1973)",
         "Peter Green, Alexander of Macedon, 356–323 B.C. (1991)"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "İskender MÖ 333 baharında, o sırada Pers yönetimindeki eski Frigya başkenti Gordion'a geldi.",
+          "Gordion gerçek bir yerdir: kazılarda sur, saray yapıları ve dev bir mezar höyüğü bulunmuştur.",
+          "Gordion'dan sonra İskender Kilikya'ya indi ve aynı yıl İssos'ta Pers Kralı III. Dareios'u yendi."
+        ],
+        "tartismali": [
+          "İskender düğümü nasıl çözdü? En yaygın anlatıma göre kılıçla kesti; Arrianos ve Plutarkhos'un Aristobulos'a dayandırdığı anlatım ise boyunduruğu tutan çivinin çekildiğini söyler. Hangisinin doğru olduğu bilinmiyor; bazı modern araştırmacılar çivi anlatımını daha makul bulur.",
+          "\"Midas Tümülüsü\" adı yanıltıcıdır. Mezar odasının ahşabı yaklaşık MÖ 740'a tarihlendiği için çoğu araştırmacı mezarın Midas'tan önce yapıldığını, belki babası Gordias'a ait olduğunu düşünür; Gordias'ın tarihî kişi olup olmadığı belgelerle kanıtlanmamıştır."
+        ]
+      }
     },
     {
       "id": "cengiz-han-kurultay-1206",
@@ -234,7 +245,19 @@
         "Celâlzâde Mustafa, Tabakâtü'l-Memâlik ve Derecâtü'l-Mesâlik",
         "Colin Imber, The Ottoman Empire, 1300–1650 (2002)"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Süleyman, babası Yavuz Selim'in Eylül 1520'de ölmesi üzerine tahta çıktı ve 1566'da Zigetvar Seferi sırasında ölene kadar 46 yıl hüküm sürdü.",
+          "Saltanatında Belgrad (1521) ve Rodos (1522) alındı, Mohaç'ta (1526) Macar ordusu yenildi.",
+          "Dönemde vergi, toprak ve ceza düzenlemelerini yazılı hâle getiren sancak kanunnameleri hazırlandı; kanun ile şeriatı uyumlu kılmada şeyhülislam Ebussuud Efendi öne çıktı."
+        ],
+        "tartismali": [
+          "Şehzade Mustafa neden 1553'te idam edildi? Osmanlı kronikleri Hürrem Sultan ile Rüstem Paşa'nın entrikasını anar. Başka açıklamalar Mustafa'nın tahta aday olarak yeniçeri ve sipahi arasındaki popülerliğini ve sultanın isyan kuşkusunu öne çıkarır; görüş birliği yok.",
+          "Kanuni dönemi sonraki Osmanlı yazarlarınca \"altın çağ\" ve ölçü alınacak düzen sayıldı. Günümüz tarihçileri bu imajın kısmen sonradan kurulduğunu ve dönemin kendi sorunları olduğunu vurgular; kroniklerin sultanı övme eğilimi de akılda tutulmalıdır.",
+          "Yavuz Selim'in ölüm nedeni kesin değil. TDV İslâm Ansiklopedisi'ne göre sırtında çıkan büyük ur muhtemelen veba yumrusuydu; başka anlatımlar farklı hastalıklardan söz eder."
+        ]
+      }
     },
     {
       "id": "mustafa-kemal-samsuna-cikis-1919",

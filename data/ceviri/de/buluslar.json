@@ -406,7 +406,19 @@
         ],
         "aciklama": "Laut Text hatte Fleming im Ersten Weltkrieg infizierte Wunden gesehen und 1922 das Lysozym entdeckt; das Wissen, um die Bedeutung des Schimmels zu begreifen, hatte er sich im Lauf der Jahre erworben."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Alexander Fleming bemerkte 1928 im St. Mary’s Hospital in London, dass in einer mit Schimmel verunreinigten Staphylokokkenkultur die Bakterien rund um den Schimmel abgestorben waren.",
+        "Fleming veröffentlichte seinen Befund 1929; die Arbeit, Penicillin zu reinigen und zu einem Medikament zu machen, leisteten nach 1939 in Oxford Florey, Chain und ihr Team.",
+        "Der Nobelpreis für Physiologie oder Medizin 1945 wurde unter Fleming, Florey und Chain geteilt."
+      ],
+      "tartismali": [
+        "Wie und wann der Schimmel auf die Platte gelangte, ist unklar. Fleming nannte das Fenster; Ronald Hare brachte das mykologische Labor im Stockwerk darunter und einen Urlaub ins Spiel, der in eine kühle Phase fiel. Der erste Notizbucheintrag, der die Entdeckung zeigt, stammt vom 30. Oktober 1928.",
+        "Wer hat die Priorität? Ernest Duchesne untersuchte in seiner Dissertation von 1897 den Wettbewerb zwischen Penicillium-Schimmel und Bakterien und berichtete, der Schimmel habe Meerschweinchen vor Bakterien geschützt. Er selbst hielt seine Ergebnisse für unzureichend und setzte die Arbeit nicht fort; manche sehen Fleming als Wiederentdecker.",
+        "Warum machte Fleming Penicillin nicht zu einem Medikament? Nach einer Ansicht hob er seine Heilkraft nicht genug hervor. Nach einer anderen war es mit den damaligen Mitteln sehr schwierig, Penicillin zu reinigen. Er bewahrte die Schimmelkultur auf und schickte sie weiterhin an Kollegen."
+      ]
+    }
   },
   "apollo-11-aya-inis-1969": {
     "baslik": "Der Adler ist gelandet: der erste Schritt der Menschheit auf dem Mond",
@@ -517,7 +529,19 @@
         ],
         "aciklama": "Laut Text war der Computer überlastet, doch die Software von Margaret Hamiltons Team gab den wichtigsten Aufgaben Vorrang; die Flugkontrolle entschied außerdem aufgrund ihrer Erfahrung aus den Simulationen, dass die Landung fortgesetzt werden konnte."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Landefähre „Eagle“ von Apollo 11 landete am 20. Juli 1969 um 20.17 Uhr UTC im Meer der Ruhe.",
+        "Neil Armstrong setzte am 21. Juli um 02.56 Uhr UTC den ersten Schritt auf die Mondoberfläche; danach stieg Buzz Aldrin hinab, während Michael Collins im Orbit blieb.",
+        "Die drei Astronauten wasserten nach Hin- und Rückflug zum Mond am 24. Juli 1969 sicher im Pazifischen Ozean."
+      ],
+      "tartismali": [
+        "Sagte Armstrong „a man“ oder „man“? Er selbst sagte, er habe „a“ gesagt, doch auf der Aufnahme ist es nicht zu hören. 2013 zeigten Forscher der Ohio State University und der Michigan State University, dass „for a“ in einem Ohio-Akzent zusammengepresst werden und verschwinden kann; andere Analysen meinen, das „a“ sei nicht gesprochen worden.",
+        "Treibstoffreserve bei der Landung: Nach dem damaligen Wissensstand glaubte man, es seien noch etwa 25 Sekunden Treibstoff übrig. Spätere Untersuchungen zeigten, dass die Warnung vor niedrigem Treibstoff früh kam und die Reserve etwa 50 Sekunden betrug; der Landeplatz lag etwa 6,4 km hinter dem Ziel.",
+        "Wie wurde entschieden, dass Armstrong den ersten Schritt tun würde? Aldrin wollte als Erster hinaus; die Entscheidung wurde am 14. April 1969 bekannt gegeben. Aldrin führt sie auf die Lage der Luke zurück, Chris Kraft in seinen Erinnerungen auf den Wunsch nach einem ruhigen ersten Menschen; die offizielle Begründung ist, dass der Kommandant zuerst aussteigt."
+      ]
+    }
   },
   "ibn-sina-kanun-1025": {
     "baslik": "Das vierzigmal gelesene Buch: Avicenna (Ibn Sina) und der Kanon der Medizin",
@@ -732,7 +756,19 @@
         ],
         "aciklama": "Laut Text wurden die ersten Seiten mit 40 Zeilen gesetzt, dann ging man durch Verringern des Zeilenabstands zu 42 Zeilen über und sparte so Papier."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Johannes Gutenberg druckte die 42-zeilige Bibel um 1454–1455 in Mainz mit beweglichen Metalllettern.",
+        "Ein Brief von Enea Silvio Piccolomini vom März 1455 belegt, dass Seiten dieser Bibel 1454 in Frankfurt gesehen wurden.",
+        "Gutenberg starb 1468 in Mainz; in keinem der von ihm gedruckten Bücher wird sein Name genannt, und die ihm zugeschriebenen Werke wurden anhand späterer Dokumente bestimmt."
+      ],
+      "tartismali": [
+        "Sein Geburtsjahr ist unbekannt: Mangels Dokumenten vermuten Historiker einen Zeitpunkt zwischen 1393 und 1406, und 1400 wird der Einfachheit halber verwendet. Die Straßburger Prozessakten von 1439 erwähnen ein Geheimunternehmen und eine Presse, schreiben aber nicht ausdrücklich vom Drucken; das ist ein Rückschluss.",
+        "Wie wurden die Lettern gegossen? Die klassische Darstellung ist ein System aus Metallform und Matrize. Needham und Agüera y Arcas (2001) schlugen anhand von Unregelmäßigkeiten in den Buchstaben sandähnliche Formen vor, die bei jedem Guss zerstört wurden; andere lehnen das ab. Eine endgültige Antwort gibt es nicht.",
+        "Wie viele Bibeln gedruckt wurden und wie viele erhalten sind, ist nicht sicher: Nach Piccolomini 158 oder 180; moderne Schätzungen liegen bei 160–185. Heute sind 49 Exemplare bekannt, die zumindest zu großen Teilen erhalten sind; die Zahl der vollständigen liegt je nach Quelle zwischen 21 und 25."
+      ]
+    }
   },
   "takiyuddin-istanbul-rasathanesi-1577": {
     "baslik": "Der Mann, der auf den Hügeln über Tophane den Himmel vermaß: Taqi ad-Din",
@@ -1059,7 +1095,19 @@
         ],
         "aciklama": "Laut Text erzeugt eine Seite mehr, die andere weniger Auftrieb, wenn man die beiden Enden der Tragflächen in entgegengesetzte Richtungen verwindet, und die Maschine lässt sich in die gewünschte Richtung neigen; das war die Lösung des Steuerungsproblems."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Orville und Wilbur Wright führten am 17. Dezember 1903 in der Nähe von Kitty Hawk in North Carolina vier Flüge mit einem motorisierten Flugzeug durch.",
+        "Der erste Flug dauerte etwa 12 Sekunden und führte 36 Meter weit; beim längsten Flug des Tages blieb Wilbur etwa 59 Sekunden in der Luft.",
+        "Die Brüder entwickelten mit ihren Gleitern von 1902 ein System, das das Flugzeug mit einem vorderen Höhenruder, Flügelverwindung und einem beweglichen Seitenruder um drei Achsen steuerte."
+      ],
+      "tartismali": [
+        "Wonach bemisst sich ein „erster Flug“? Der Start der Wrights wurde durch eine Schiene und Gegenwind unterstützt, und es gab keinen offiziellen Beobachter. Santos-Dumonts Flüge von 1906 dagegen wurden von Beobachtern des Aéro-Club de France dokumentiert; deshalb sehen ihn in Brasilien viele als den Ersten.",
+        "Die Behauptung, Gustave Whitehead sei 1901 geflogen, gilt der Smithsonian Institution, der Royal Aeronautical Society und den meisten Historikern als unbewiesen. Dennoch fasste der Bundesstaat Connecticut 2013 per Gesetz einen Beschluss, der ihn als Ersten anerkennt.",
+        "Die Smithsonian Institution stellte Samuel Langleys Aerodrome lange als „erste flugfähige Maschine“ aus; diese Sicht stützte sich auf Tests, die Curtiss 1914 mit heimlichen Änderungen durchführte. Die Institution zog ihre Auffassung 1942 zurück; die Bedingungen des Übergabevertrags von 1948 werden jedoch noch immer kritisiert."
+      ]
+    }
   },
   "marconi-atlantik-sinyali-1901": {
     "baslik": "Drei Punkte: Marconi und das Signal über den Ozean",

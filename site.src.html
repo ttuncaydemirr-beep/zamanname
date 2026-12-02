@@ -949,7 +949,7 @@ const eraName=e=>(ERA_T[LANG]&&ERA_T[LANG][e])||e;
 const catT=(key)=>CAT_T[LANG]&&CAT_T[LANG][key];
 const LA=h=>{const l=(h&&h._lang)||"tr";return `lang="${l}" dir="${l==="ar"?"rtl":"ltr"}"`};
 let CEV={};
-const FIELDS=["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","dk"];
+const FIELDS=["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","kaynakLink","kesinlik","dk"];
 function applyLoc(h){const c=LANG!=="tr"&&(CEV[LANG]||{})[h.id];FIELDS.forEach(f=>{h[f]=(c&&f in c&&c[f]!==""&&c[f]!==undefined)?c[f]:h._tr[f]});h._lang=c?LANG:"tr"}
 function localize(){ALL.forEach(applyLoc);for(const k in HAY)delete HAY[k]}
 function testsFor(h){const base=TESTS[h.id];if(!base)return null;const c=h._lang!=="tr"&&(CEV[LANG]||{})[h.id];if(c&&Array.isArray(c.test)&&c.test.length===base.length)return base.map((q,i)=>Object.assign({},q,c.test[i],{dogru:q.dogru}));return base}
@@ -1383,7 +1383,7 @@ function fillAds(){if(!ADS.client)return;
 /* ---------- Okuma ---------- */
 const paras=t=>String(t||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("");
 let io=null;
-const BODY=["bolumler","alinti","biliyorMuydun","kaynaklar"],LOADED={};
+const BODY=["bolumler","alinti","biliyorMuydun","kaynaklar","kaynakLink","kesinlik"],LOADED={};
 // Sitede hikâye gövdesi (bölümler, alıntı, bilgiler, kaynaklar, test) dil başına ayrı dosyada
 async function loadBody(h){const l=h._lang,k=l+"/"+h.id;if(LOADED[k])return;const f=D.files&&D.files[l]&&D.files[l][h.id];if(!f)throw new Error("gövde yok: "+k);
   const r=await fetch("/assets/data/"+l+"/"+h.id+"."+f+".json");if(!r.ok)throw new Error(r.status+" "+k);const b=await r.json();

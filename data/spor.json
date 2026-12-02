@@ -393,7 +393,19 @@
         "Uluslararası Halter Federasyonu (IWF), Naim Süleymanoğlu biyografisi",
         "Sports Illustrated, “The Weight of the World” (Temmuz 1992)"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Naim Süleymanoğlu 23 Ocak 1967'de Bulgaristan'da doğdu; Aralık 1986'da Melbourne'daki bir yarışmada Bulgar takımından ayrılıp Türkiye'ye sığındı.",
+          "20 Eylül 1988'de Seul Olimpiyatları'nda 60 kiloda altın madalya kazandı; 342,5 kiloluk toplamı dünya rekoruydu.",
+          "1988, 1992 ve 1996'da olimpiyat şampiyonu oldu; üç olimpiyat altını kazanan ilk halterci olarak anılır."
+        ],
+        "tartismali": [
+          "Türkiye'nin Bulgaristan'a ne kadar ödediği net değil. Genelde 1 milyon ya da 1,25 milyon dolar denir; eski Başbakan Yardımcısı Ekrem Pakdemirli ise 2009'da 7 milyon dolar verildiğini söyledi (Uluslararası Halter Federasyonu sitesine göre). Rakamlar belgeyle doğrulanmış değil.",
+          "Kaç dünya rekoru kırdı? Türk basınında ve Uluslararası Halter Federasyonu'nun haberinde 46, bazı kaynaklarda 51 denir. Seul'deki rekorlar da Türk kaynaklarında altı, bazı uluslararası tablolarda beştir (iki koparma, iki silkme, bir toplam).",
+          "Soya Dönüş kampanyasında ölenlerin sayısı tartışmalı: 1984–85 için tahminler yüzlerden 2.500'e uzanır. Bulgar yönetimi isim değişikliğini \"gönüllü\" diye sundu, insan hakları örgütleri zorla olduğunu belirtti. 1989'da 300 binden fazla kişi Türkiye'ye göç etti."
+        ]
+      }
     },
     {
       "id": "nika-ayaklanmasi-hipodrom-532",

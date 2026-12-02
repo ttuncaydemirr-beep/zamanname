@@ -552,7 +552,19 @@
         "A. R. George, The Epic of Gilgamesh (Penguin Classics, 1999)",
         "Cuneiform Digital Library Initiative (CDLI) proje yayınları"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Uruk'ta (bugünkü Warka, Irak) bulunan binlerce erken tablet, güney Mezopotamya'da yazının MÖ 4. binyılın sonlarında hesap tutma aracı olarak ortaya çıktığını gösterir.",
+          "Bu erken tabletlerin büyük çoğunluğu idari kayıtlardır: tahıl, bira, hayvan ve işçi listeleri.",
+          "Çivi yazısı sonraki yaklaşık üç bin yıl boyunca Sümerce, Akatça, Hititçe gibi birçok dili yazmak için kullanıldı."
+        ],
+        "tartismali": [
+          "Yazı ilk Uruk'ta mı doğdu? Mısır'daki Abydos U-j mezarından çıkan etiketler MÖ 3400–3200'e tarihlenir. Kimi araştırmacı Mısır yazısını bağımsız sayar, kimi yalnızca yazı fikrinin Mezopotamya'dan yayıldığını düşünür; kesin hüküm yok.",
+          "Kil pul ve zarflardan yazıya uzanan Schmandt-Besserat teorisi ilgi görür ama geniş ölçüde eleştirilir. Eleştirenlere göre her pul hesap için kullanılmadı ve pullarla yazı arasındaki nedensel bağ kanıtlanmış değildir.",
+          "Uruk \"dünyanın ilk kenti\" mi? MÖ 3100 dolaylarında nüfusunun 50.000'e kadar çıktığı tahmin edilir. Ama Hamoukar gibi kuzey Mezopotamya yerleşimleri Uruk'tan bağımsız gelişmiş olabilir; \"ilk\" sözü, kentin nasıl tanımlandığına bağlıdır."
+        ]
+      }
     },
     {
       "id": "hammurabi-kanunlari-mo-1754",

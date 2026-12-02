@@ -300,7 +300,19 @@
         "Gwyn Macfarlane, Alexander Fleming: The Man and the Myth (1984)",
         "Ronald Hare, The Birth of Penicillin (1970)"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Alexander Fleming, 1928'de Londra'daki St. Mary's Hastanesi'nde, küf bulaşmış bir stafilokok kültüründe bakterilerin küfün çevresinde yok olduğunu gördü.",
+          "Fleming bulgusunu 1929'da yayımladı; penisilini saflaştırıp ilaca çevirme işi 1939'dan sonra Oxford'da Florey, Chain ve ekibince yapıldı.",
+          "1945 Nobel Fizyoloji veya Tıp Ödülü Fleming, Florey ve Chain arasında paylaşıldı."
+        ],
+        "tartismali": [
+          "Küfün plakaya nasıl ve ne zaman bulaştığı belirsiz. Fleming pencereyi andı; Ronald Hare alt kattaki mikoloji laboratuvarını ve serin bir döneme denk gelen tatili öne sürdü. Keşfi gösteren ilk defter kaydı 30 Ekim 1928 tarihlidir.",
+          "Öncelik kimin? Ernest Duchesne 1897 tezinde Penicillium küfü ile bakteriler arasındaki rekabeti inceledi ve küfün kobayları bakteriye karşı koruduğunu bildirdi. Kendisi sonuçlarını yetersiz buldu ve çalışmayı sürdürmedi; bazıları Fleming'i yeniden keşfeden sayar.",
+          "Fleming penisilini neden ilaca dönüştürmedi? Bir görüşe göre tedavi gücünü yeterince öne çıkarmadı. Başka bir görüşe göre penisilini saflaştırmak o dönemin imkânlarıyla çok zordu. Küf kültürünü saklayıp meslektaşlarına göndermeyi sürdürdü."
+        ]
+      }
     },
     {
       "id": "apollo-11-aya-inis-1969",
@@ -384,7 +396,19 @@
         "James R. Hansen, First Man: The Life of Neil A. Armstrong (2005)",
         "James R. Hansen, Enchanted Rendezvous: John C. Houbolt and the Genesis of the Lunar-Orbit Rendezvous Concept (NASA, 1995)"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Apollo 11'in iniş aracı Kartal, 20 Temmuz 1969'da UTC 20.17'de Huzur Denizi'ne indi.",
+          "Neil Armstrong Ay yüzeyine ilk adımı UTC 21 Temmuz 02.56'da attı; ardından Buzz Aldrin indi, Michael Collins yörüngede kaldı.",
+          "Üç astronot, Ay'a gidiş ve dönüşün ardından 24 Temmuz 1969'da Pasifik Okyanusu'na güvenle indi."
+        ],
+        "tartismali": [
+          "Armstrong \"a man\" mi dedi, \"man\" mı? Kendisi \"a\" dediğini söyledi ama kayıtta duyulmaz. 2013'te Ohio State ve Michigan State araştırmacıları, Ohio aksanında \"for a\"nın sıkışarak kaybolabileceğini gösterdi; başka analizler ise \"a\"nın söylenmediğini düşünür.",
+          "İnişte yakıt payı: o anda eldeki bilgiyle yaklaşık 25 saniyelik yakıt kaldığı sanılıyordu. Sonraki incelemeler düşük yakıt uyarısının erken geldiğini, payın yaklaşık 50 saniye olduğunu gösterdi; iniş bölgesi hedefin yaklaşık 6,4 km ötesindeydi.",
+          "İlk adımı Armstrong'un atması nasıl karara bağlandı? Aldrin ilk çıkmak istedi; karar 14 Nisan 1969'da duyuruldu. Aldrin bunu kapının konumuna, Chris Kraft anılarında sakin bir ilk kişi istenmesine bağlar; resmî gerekçe komutanın önce çıkmasıdır."
+        ]
+      }
     },
     {
       "id": "ibn-sina-kanun-1025",
@@ -545,7 +569,19 @@
         "Elizabeth L. Eisenstein, The Printing Press as an Agent of Change (1979)",
         "Encyclopaedia Britannica, 'Johannes Gutenberg' maddesi"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Johannes Gutenberg, Mainz'da hareketli metal harflerle 42 satırlı İncil'i yaklaşık 1454–1455'te bastı.",
+          "Enea Silvio Piccolomini'nin Mart 1455 tarihli mektubu, bu İncil'in sayfalarının 1454'te Frankfurt'ta görüldüğünü belgeler.",
+          "Gutenberg 1468'de Mainz'da öldü; bastığı kitapların hiçbirinde adı geçmez, ona atfedilen eserler sonraki belgelerle belirlenmiştir."
+        ],
+        "tartismali": [
+          "Doğum yılı bilinmiyor: belge yokluğunda tarihçiler 1393 ile 1406 arasında tahmin yürütür, 1400 kolaylık için kullanılır. 1439 Strazburg dava kayıtları gizli bir iş ve bir presten söz eder ama baskıyı açıkça yazmaz; bu bir çıkarımdır.",
+          "Harfler nasıl dökülüyordu? Klasik anlatı metal kalıp ve matris sistemidir. Needham ile Agüera y Arcas (2001), harflerdeki düzensizliklere bakarak her dökümde yok edilen kum benzeri kalıplar önerdi; başkaları bunu reddeder. Kesin cevap yok.",
+          "Kaç İncil basıldığı ve kaçının kaldığı kesin değil: Piccolomini'ye göre 158 ya da 180; modern tahminler 160–185. Bugün en az büyük bölümüyle korunmuş 49 nüsha bilinir; bunların tam olanı kaynağa göre 21 ile 25 arasındadır."
+        ]
+      }
     },
     {
       "id": "takiyuddin-istanbul-rasathanesi-1577",
@@ -791,7 +827,19 @@
         "Fred C. Kelly (ed.), Miracle at Kitty Hawk: The Letters of Wilbur and Orville Wright (1951)",
         "U.S. National Park Service, Wright Brothers National Memorial, 'The First Flight'"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Orville ve Wilbur Wright, 17 Aralık 1903'te Kuzey Karolina'daki Kitty Hawk yakınlarında motorlu uçakla dört uçuş yaptı.",
+          "İlk uçuş yaklaşık 12 saniye ve 36 metre sürdü; günün en uzun uçuşunda Wilbur yaklaşık 59 saniye havada kaldı.",
+          "Kardeşler, öndeki yatay dümen, kanat bükme ve hareketli dikey dümenle uçağı üç eksende kontrol eden bir sistemi 1902 planörleriyle geliştirdi."
+        ],
+        "tartismali": [
+          "\"İlk uçuş\" neye göre sayılır? Wright'ların kalkışı ray ve karşı rüzgârla destekliydi, resmî gözlemci yoktu. Santos-Dumont'un 1906 uçuşlarını ise Aéro-Club de France gözlemcileri belgeledi; bu yüzden Brezilya'da onu ilk sayanlar çoktur.",
+          "Gustave Whitehead'in 1901'de uçtuğu iddiası, Smithsonian, Kraliyet Havacılık Cemiyeti ve çoğu tarihçi tarafından kanıtsız bulunur. Buna karşın Connecticut eyaleti 2013'te yasayla onu ilk sayan bir karar aldı.",
+          "Smithsonian, Samuel Langley'nin Aerodrome'unu uzun süre \"uçabilen ilk makine\" diye sergiledi; bu görüş, 1914'te Curtiss'in gizli değişikliklerle yaptığı testlere dayanıyordu. Kurum 1942'de görüşünü geri çekti; 1948 devir sözleşmesinin şartları ise hâlâ eleştirilir."
+        ]
+      }
     },
     {
       "id": "marconi-atlantik-sinyali-1901",

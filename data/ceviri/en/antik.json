@@ -534,7 +534,19 @@
     ],
     "aciklama": "According to the text, different counting systems were used for different goods; one of them was the base-60 system that lies at the root of why we count 60 minutes in an hour today."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The thousands of early tablets found at Uruk (modern Warka, Iraq) show that writing in southern Mesopotamia emerged as a bookkeeping tool in the late 4th millennium BC.",
+    "The great majority of these early tablets are administrative records: lists of grain, beer, animals and workers.",
+    "For roughly the next three thousand years, cuneiform was used to write many languages, such as Sumerian, Akkadian and Hittite."
+   ],
+   "tartismali": [
+    "Was writing born first at Uruk? Labels from tomb U-j at Abydos in Egypt are dated to 3400-3200 BC. Some scholars regard Egyptian writing as independent; others think that only the idea of writing spread from Mesopotamia; there is no definite verdict.",
+    "The Schmandt-Besserat theory, which traces writing back to clay tokens and envelopes, has attracted interest but is widely criticized. According to its critics, not every token was used for accounting, and the causal link between tokens and writing has not been proven.",
+    "Is Uruk \"the world's first city\"? Around 3100 BC its population is estimated to have reached as many as 50,000. But settlements in northern Mesopotamia such as Hamoukar may have developed independently of Uruk; the word \"first\" depends on how a city is defined."
+   ]
+  }
  },
  "hammurabi-kanunlari-mo-1754": {
   "baslik": "Justice Carved in Stone: The Code of Hammurabi",

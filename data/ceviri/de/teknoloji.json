@@ -104,7 +104,19 @@
         ],
         "aciklama": "Am 14. Juli 2008 gab Apple 10 Millionen Downloads in den ersten drei Tagen bekannt; der Laden war am 10. Juli eröffnet worden."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Steve Jobs stellte das iPhone am 9. Januar 2007 auf der Macworld-Messe in San Francisco vor; das Gerät kam am 29. Juni 2007 in den USA in den Verkauf.",
+        "Das erste iPhone kostete mit einem zweijährigen Cingular-Vertrag 499 Dollar für das Modell mit 4 GB und 599 Dollar für das Modell mit 8 GB.",
+        "Das Gerät hatte einen großen, mit dem Finger bedienten Bildschirm, keinen Stift und keine feste Tastatur; der App Store dagegen wurde am 10. Juli 2008 eröffnet."
+      ],
+      "tartismali": [
+        "Wer „erfand“ den Multitouch-Bildschirm? Jobs sagte auf der Bühne „wir haben ihn erfunden“; diese Technik war jedoch in den 1980er-Jahren in Toronto, bei Bell Labs und an der Carnegie Mellon entwickelt worden, und Apple kaufte 2005 FingerWorks. Laut Britannica hat Apple die Oberfläche zwar nicht erfunden, aber perfektioniert.",
+        "Nokias Niedergang wird oft dem iPhone zugeschrieben. Eine Studie von Vuori (Aalto) und Huy (INSEAD), die auf 76 Gesprächen mit Nokia-Managern beruht, führt die Hauptursache dagegen auf eine Kultur der Angst im Unternehmen und darauf zurück, dass schlechte Nachrichten nicht nach oben weitergegeben wurden; über eine einzige Ursache besteht keine Einigkeit.",
+        "Der Beginn des Projekts ist nicht sicher: Wired schreibt, Jobs habe um 2002 begonnen, über ein Telefon nachzudenken; Jean-Marie Hullot sagt, er habe Jobs 2000 auf ein Telefon gebracht; das offizielle Projekt wurde jedoch im November 2004 mit Jobs’ Auftrag an das Team gestartet."
+      ]
+    }
   },
   "arpanet-ilk-mesaj-lo-1969": {
     "baslik": "Lo: Warum die erste Nachricht des Internets auf halbem Weg abbrach",
@@ -771,7 +783,19 @@
         ],
         "aciklama": "Laut Text gab Elorg Nintendo zuerst die Rechte für die Handheld-Konsole und dann die Konsolenrechte; der Game Boy erschien 1989, und in Amerika lag Tetris dem Gerät bei."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Tetris wurde von Alexey Pajitnov entwickelt, der in Moskau in einem Rechenzentrum der Sowjetischen Akademie der Wissenschaften arbeitete; Vorbild war das Pentomino-Rätsel.",
+        "Die Game-Boy-Version erschien 1989; in Nordamerika und Europa dem Gerät beigelegt, verbreitete sich das Spiel weltweit.",
+        "Pajitnov und Henk Rogers gründeten 1996 The Tetris Company, um die Rechte am Spiel zu verwalten."
+      ],
+      "tartismali": [
+        "Das Datum der ersten Version ist umstritten. Viele Darstellungen nennen Juni 1984; Britannica nennt 1985. Der MoMA-Katalog erwähnt beide Jahre.",
+        "Waren die an den Westen verkauften Rechte legal? Robert Stein wertete Pajitnovs Telex-Antwort als Zustimmung und verkaufte die Rechte an Mirrorsoft; Elorg erklärte später, diese Verkäufe seien nicht legal gewesen. Die Parteien schildern den Vorgang unterschiedlich.",
+        "Verkaufszahlen wie „520 Millionen“ beruhen auf Angaben von The Tetris Company; sie sind nicht unabhängig bestätigt und schwanken je nachdem, wie die Versionen gezählt werden."
+      ]
+    }
   },
   "attention-is-all-you-need-2017": {
     "baslik": "Attention Is All You Need: Die Geburt des Transformers",

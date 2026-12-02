@@ -739,7 +739,19 @@
         ],
         "aciklama": "Laut Text verwendete man für verschiedene Güter verschiedene Zählsysteme; eines davon war das Sechziger-System, das noch heute am Ursprung unserer Zählung von 60 Minuten pro Stunde steht."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Tausenden frühen Tafeln, die in Uruk (heute Warka, Irak) gefunden wurden, zeigen, dass die Schrift in Südmesopotamien Ende des 4. Jahrtausends v. Chr. als Mittel der Buchführung entstand.",
+        "Die große Mehrheit dieser frühen Tafeln sind Verwaltungsunterlagen: Listen von Getreide, Bier, Tieren und Arbeitern.",
+        "Die Keilschrift wurde in den folgenden etwa dreitausend Jahren verwendet, um viele Sprachen zu schreiben, etwa Sumerisch, Akkadisch und Hethitisch."
+      ],
+      "tartismali": [
+        "Entstand die Schrift zuerst in Uruk? Etiketten aus dem Grab U-j in Abydos in Ägypten werden auf 3400–3200 v. Chr. datiert. Manche Forscher halten die ägyptische Schrift für unabhängig, andere meinen, nur die Idee der Schrift habe sich von Mesopotamien aus verbreitet; ein endgültiges Urteil gibt es nicht.",
+        "Die Theorie von Schmandt-Besserat, die von Tonmarken und Hüllen zur Schrift führt, findet Beachtung, wird aber weithin kritisiert. Nach Ansicht der Kritiker wurde nicht jede Marke für Abrechnungen verwendet, und der ursächliche Zusammenhang zwischen Marken und Schrift ist nicht bewiesen.",
+        "Ist Uruk „die erste Stadt der Welt“? Um 3100 v. Chr. soll die Einwohnerzahl auf bis zu 50.000 gestiegen sein. Aber Siedlungen in Nordmesopotamien wie Hamoukar könnten sich unabhängig von Uruk entwickelt haben; das Wort „erste“ hängt davon ab, wie man Stadt definiert."
+      ]
+    }
   },
   "hammurabi-kanunlari-mo-1754": {
     "baslik": "Gerechtigkeit in Stein gemeißelt: Der Kodex Hammurabi",

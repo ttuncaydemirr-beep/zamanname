@@ -14,7 +14,7 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.translate(TR).lower()).strip("-")
 
 
-# Kaynak bağlantıları: data/kaynak_url.json = {kaynak metni: doğrulanmış adres}.
+# Kaynak bağlantıları: data/_kaynak_url.json = {kaynak metni: doğrulanmış adres}.
 # Adresi olmayan kitaplara WorldCat (dünya kütüphaneleri kataloğu) araması bağlanır.
 KITAP_DEGIL = re.compile(r"maddesi|maddeleri|ansiklopedi|encyclop|arşiv|archive|\.(gov|org|com|edu|net)\b|web sitesi|website", re.I)
 SITE_GIBI = re.compile(r"^[^,“\"]{2,45}:\s")   # "Britannica: …", "NASA: …" gibi çevrimiçi kaynaklar
@@ -73,7 +73,7 @@ def veriyi_yukle(root=ROOT):
                 if kelime < 500: sorunlar.append(f"{h['id']}: kısa ({kelime} kelime)")
                 h["_dosya"] = str(p.relative_to(root))
                 hikayeler.append(h)
-    up = root / "data" / "kaynak_url.json"
+    up = root / "data" / "_kaynak_url.json"
     urller = oku(up) if up.exists() else {}
     for h in hikayeler:
         if any(u for u in (urller.get(k) for k in h.get("kaynaklar", [])) if u and not str((u.get("url") if isinstance(u, dict) else u) or "").startswith("https://")):

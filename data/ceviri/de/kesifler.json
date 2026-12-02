@@ -1066,6 +1066,18 @@
         ],
         "aciklama": "Dem Text zufolge gelangte die Nachricht durch die verschlüsselte Meldung des Times-Korrespondenten James Morris nach London und wurde am Morgen des 2. Juni, dem Krönungstag, bekannt gegeben."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Edmund Hillary und Tenzing Norgay erreichten den Gipfel des Everest am 29. Mai 1953 gegen 11.30 Uhr morgens; die Expedition leitete John Hunt.",
+        "Der Gipfelweg verlief von der nepalesischen Seite aus über den Khumbu-Gletscher und den Südsattel.",
+        "Die Nachricht wurde am 2. Juni 1953, dem Tag der Krönung Königin Elisabeths II., in London bekannt gegeben."
+      ],
+      "tartismali": [
+        "Erreichten George Mallory und Andrew Irvine 1924 den Gipfel? Noel Odell sah sie auf dem Grat, konnte den Ort aber nicht genau bestimmen. Mallorys Leichnam wurde 1999 gefunden, Überreste, die vermutlich Irvine gehören, 2024; da die Kamera nicht gefunden wurde, bleibt die Frage offen.",
+        "Ist die Hillary Step beim Erdbeben 2015 eingestürzt? Tim Mosedale sagte 2017, sie sei „nicht mehr da“; Ang Tshering Sherpa, der Präsident des nepalesischen Bergsteigerverbands, sagte dagegen, die Stufe sei noch an ihrem Platz und nur von dickem Schnee bedeckt.",
+        "Tenzing Norgays Geburtsort ist umstritten; die Aufzeichnungen sind unzureichend. Er selbst sagte, er sei als Kind einer tibetischen Familie in der nepalesischen Khumbu-Region geboren; spätere Darstellungen, etwa ein Buch, an dem sein Sohn als Koautor beteiligt war, schreiben, er sei in Tibet geboren. Sein Geburtsdatum ist unbekannt."
+      ]
+    }
   }
 }

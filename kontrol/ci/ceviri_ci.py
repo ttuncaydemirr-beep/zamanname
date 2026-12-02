@@ -13,6 +13,9 @@ BILINEN = [
     ("jesse-owens-berlin-1936", "1936100"),
     ("mavi-mermer-fotografi-1972", "00"),  # gece 00.33: EN "12:33 a.m.", DE "0:33 Uhr"
     ("jesse-owens-berlin-1936", "1936200"),
+    # kesinlik kutusu: "1 milyon / 1,7 milyon" gibi yazılar çeviride "1 million" biçiminde; sayılar doğru
+    ("naim-suleymanoglu-seul-1988", "1000000, 1250000, 7000000"),
+    ("termopylae-gecidi-mo-480", "1700000"),
 ]
 
 kalan = 0

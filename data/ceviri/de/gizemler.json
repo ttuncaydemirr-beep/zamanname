@@ -639,7 +639,19 @@
         ],
         "aciklama": "Laut Text beruhen diese Behauptungen auf keinerlei Beweis: Die Inschriften sind griechisch, die Astronomie beruht auf babylonischen und griechischen Beobachtungen, die Zahnräder wurden mit Handwerkzeugen geschnitten. Der Mechanismus zeigt das Wissen der hellenistischen Epoche."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Der Mechanismus wurde 1900–1901 aus einem antiken Schiffswrack nahe der Insel Antikythera geborgen; ein Zahnrad darin bemerkte 1902 Valerios Stais.",
+        "Die Bronzekonstruktion aus Zahnrädern, die mit einer Handkurbel angetrieben wurde, zeigte die Stellung von Sonne und Mond, die Mondphasen, den Kalender und Finsternisvorhersagen an.",
+        "Das Wrack wird auf etwa 70–60 v. Chr. datiert; der Mechanismus muss also früher gebaut worden sein."
+      ],
+      "tartismali": [
+        "Weder Entstehungszeit noch Herstellungsort stehen fest. Die Vorschläge reichen von etwa 205 v. Chr. bis 87 v. Chr.; als mögliche Orte werden Rhodos, die Gegend um Korinth und Pergamon genannt. Eine Verbindung zu Archimedes oder Hipparchos ist Vermutung.",
+        "Es ist umstritten, ob der Kalenderring einen Sonnenkalender mit 365 Tagen oder einen Mondkalender mit 354 Tagen anzeigte. Statistische Studien von 2020 und 2024, die die Löcher im bruchstückhaften Ring zählen, stützten eher die Variante 354 (oder 355); das ist jedoch keine direkte Beobachtung, sondern ein Rückschluss.",
+        "Die Inschriften erwähnen fünf Planeten, doch keines der Planetenzahnräder ist erhalten. Das 2021 vorgeschlagene Gesamtmodell ist eine Rekonstruktion; wie die Planetenanzeige tatsächlich funktionierte, ist unbekannt."
+      ]
+    }
   },
   "voynich-el-yazmasi-1420": {
     "baslik": "Das Buch, das niemand lesen kann",
@@ -1279,6 +1291,18 @@
         ],
         "aciklama": "Laut Text schwächte der für das Zelt geschnittene Einschnitt die Schneeschicht, vom Berg herabwehende Winde häuften langsam Schnee auf dem oberen Hang an, und Stunden später löste sich eine kleine Schneebrettlawine."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In der Nacht vom 1. auf den 2. Februar 1959 starben im nördlichen Ural neun Wanderer der Djatlow-Gruppe; das Zelt war von innen aufgeschnitten worden und wurde am 26. Februar leer gefunden.",
+        "Nach den Ermittlungen von 1959 starben sechs Personen an Unterkühlung und drei an schweren Verletzungen; die Akte wurde mit der Formel „unwiderstehliche Naturgewalt“ geschlossen.",
+        "Die russische Staatsanwaltschaft nahm die Ermittlungen 2019 wieder auf und erklärte im Juli 2020, die Todesursache sei eine Lawine gewesen."
+      ],
+      "tartismali": [
+        "Die Lawinenerklärung ist nicht gesichert. Es wurden keine Lawinenreste gefunden, und die Neigung des Hangs sowie die Lage des Zeltes wurden infrage gestellt. Ein Schweizer Modell von 2021 zeigte, dass dieses Szenario plausibel ist, doch auch seine Autoren sagen, dass dies ein Plausibilitätsnachweis und kein Beweis sei.",
+        "Die Ursache der schweren Brust- und Schädelverletzungen bei drei der vier im Bachbett gefundenen Personen ist umstritten. Simulationen zeigten, dass eine kleine Schneebrettlawine ähnliche Verletzungen verursachen kann; manche Fachleute finden das überraschend. Auch die Ursache der Weichteilverluste an einigen Leichen ist nicht sicher bekannt.",
+        "Es wurden Dutzende Theorien vorgebracht, etwa ein Militärtest, Strahlung, Infraschall oder ein Angriff von außen. Die gemeldete Strahlungsspur an der Kleidung eines Opfers nährte manche davon, doch rund um das Zelt gab es nur die Spuren der Gruppe selbst, und keine Theorie ist durch Dokumente belegt."
+      ]
+    }
   }
 }

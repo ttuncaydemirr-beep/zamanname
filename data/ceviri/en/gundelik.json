@@ -100,7 +100,19 @@
     ],
     "aciklama": "According to the text, the pool water might not be changed every day and the sick came to the baths; the findings show that intestinal parasites did not decline, so the bath was more a social habit than a matter of health."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "In letter 56, written in the AD 60s, the philosopher Seneca describes how his home was above a bathhouse and the noise that came from it.",
+    "The Baths of Trajan opened in AD 109; in the same year, the Aqua Traiana aqueduct, which brought water to Rome, also entered service.",
+    "Instead of soap, Romans rubbed themselves with olive oil and cleaned off with a scraper called a strigil; the large baths were heated by an underfloor hypocaust system."
+   ],
+   "tartismali": [
+    "How many baths were there in Rome? The summary list in the 4th-century city catalogs counts 856 small baths (balnea); in modern sources the number 952 for the year 354 also appears often. Because the lists date from a late period and do not agree with each other, the numbers are taken as approximate.",
+    "Did women and men bathe together? Martial and Juvenal refer to mixed bathing; the Historia Augusta writes that Hadrian banned it, but the reliability of this source is disputed. Experts consider mixed bathing common in some periods or places and exceptional in others.",
+    "Were the baths good for health? According to Piers Mitchell of Cambridge, intestinal parasites did not decline in the Roman period; bath water that was rarely changed may have helped them spread. This is an interpretation; the net effect of the baths cannot be measured with certainty."
+   ]
+  }
  },
  "istanbulun-ilk-kahvehaneleri-1555": {
   "baslik": "A Cup of Coffee in Tahtakale",

@@ -479,7 +479,19 @@
         "Freeth ve diğerleri, “Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism”, Nature (2006)",
         "Freeth ve diğerleri, “A Model of the Cosmos in the ancient Greek Antikythera Mechanism”, Scientific Reports (2021)"
       ],
-      "kategori": "gizemler"
+      "kategori": "gizemler",
+      "kesinlik": {
+        "kesin": [
+          "Mekanizma, 1900-1901'de Antikythera Adası yakınındaki bir antik gemi batığından çıkarıldı; içindeki dişliyi 1902'de Valerios Stais fark etti.",
+          "Elle çevrilen bir kolla çalışan bronz dişli düzeneği, Güneş ile Ay'ın konumunu, Ay evrelerini, takvimi ve tutulma tahminlerini gösteriyordu.",
+          "Batık MÖ 70-60 dolaylarına tarihlenir; mekanizma bundan önce yapılmış olmalıdır."
+        ],
+        "tartismali": [
+          "Yapım tarihi ve yeri kesin değil. Öneriler MÖ 205 dolayından MÖ 87'ye uzanır; Rodos, Korint çevresi ve Bergama gibi yerler aday gösterilir. Arşimet ya da Hipparkhos'la bağlantı ise tahmindir.",
+          "Takvim halkasının 365 günlük güneş takvimini mi, 354 günlük ay takvimini mi gösterdiği tartışılır. Parçalı halkadaki delikleri sayan 2020 ve 2024 tarihli istatistiksel çalışmalar 354 (ya da 355) seçeneğini güçlendirdi; ancak bu doğrudan gözlem değil, çıkarımdır.",
+          "Yazıtlar beş gezegenden söz eder, ancak gezegen dişlilerinin hiçbiri günümüze ulaşmadı. 2021'de önerilen tam model bir yeniden kurgudur; gezegen göstergesinin gerçekte nasıl çalıştığı bilinmiyor."
+        ]
+      }
     },
     {
       "id": "voynich-el-yazmasi-1420",
@@ -957,7 +969,19 @@
         "Smithsonian Magazine: Scientists May Have Finally Unraveled the Mystery of the Dyatlov Pass Incident",
         "National Geographic: Has science solved history's greatest adventure mystery? (Dyatlov Pass)",
         "Radio Free Europe/Radio Liberty: Dyatlov Pass soruşturması haberleri (2019, 2020)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "1-2 Şubat 1959 gecesi Kuzey Ural'da Dyatlov grubunun dokuz yürüyüşçüsü öldü; çadır içeriden kesilmişti ve 26 Şubat'ta boş bulundu.",
+          "1959 soruşturmasına göre altı kişi hipotermiden, üç kişi ağır yaralanmadan öldü; dosya \"karşı koyulamaz doğa gücü\" denilerek kapatıldı.",
+          "Rusya savcılığı soruşturmayı 2019'da yeniden açtı ve Temmuz 2020'de ölüm nedeninin çığ olduğunu açıkladı."
+        ],
+        "tartismali": [
+          "Çığ açıklaması kesin değil. Çığ kalıntısı bulunmamış, yamacın eğimi ve çadırın konumu sorgulanmıştır. 2021'deki İsviçre modeli bu senaryonun makul olduğunu gösterdi, ama yazarları da bunun kanıt değil makullük gösterimi olduğunu söyler.",
+          "Dere yatağında bulunan dört kişiden üçündeki ağır göğüs ve kafatası yaralarının kaynağı tartışılıyor. Simülasyonlar küçük bir levha çığın benzer yaralar açabileceğini gösterdi; bazı uzmanlar bunu şaşırtıcı buluyor. Bazı cesetlerdeki yumuşak doku kayıplarının nedeni de kesin bilinmiyor.",
+          "Askerî deney, radyasyon, infrasound ya da dış saldırı gibi onlarca teori öne sürüldü. Bir kurbanın giysisinde radyasyon izi bildirilmesi bazılarını besledi, ama çadır çevresinde yalnızca grubun izleri vardı ve hiçbir teori belgeyle kanıtlanmadı."
+        ]
+      }
     }
   ]
 }

@@ -1166,7 +1166,18 @@
         ],
         "aciklama": "Laut Text wird diese Redewendung in vielen Sprachen in der Bedeutung verwendet, ein scheinbar unlösbares Problem auf mutige und ungewöhnliche Weise zu bewältigen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Alexander kam im Frühjahr 333 v. Chr. nach Gordion, der alten phrygischen Hauptstadt, die damals unter persischer Herrschaft stand.",
+        "Gordion ist ein realer Ort: Bei Ausgrabungen wurden eine Stadtmauer, Palastbauten und ein riesiger Grabhügel gefunden.",
+        "Nach Gordion zog Alexander nach Kilikien hinab und besiegte im selben Jahr bei Issos den Perserkönig Dareios III."
+      ],
+      "tartismali": [
+        "Wie löste Alexander den Knoten? Nach der gängigsten Darstellung durchschlug er ihn mit dem Schwert; die Darstellung, die Arrian und Plutarch auf Aristobulos zurückführen, besagt dagegen, dass er den Nagel herauszog, der das Joch hielt. Welche stimmt, ist unbekannt; manche moderne Forscher halten die Variante mit dem Nagel für plausibler.",
+        "Der Name „Midas-Tumulus“ ist irreführend. Da das Holz der Grabkammer auf etwa 740 v. Chr. datiert wird, nehmen die meisten Forscher an, dass das Grab vor Midas gebaut wurde, vielleicht für seinen Vater Gordias; ob Gordias eine historische Person war, ist durch Dokumente nicht belegt."
+      ]
+    }
   },
   "cengiz-han-kurultay-1206": {
     "baslik": "Ein Kurultai am Ufer des Onon",
@@ -1379,7 +1390,19 @@
         ],
         "aciklama": "Laut Text legten die Kanunnames fest, wie viel Steuern die Bauern zahlen sollten und welche Befugnisse die Amtsträger hatten; die schriftliche Form der Regeln sollte willkürliche Forderungen begrenzen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Süleyman bestieg nach dem Tod seines Vaters Selim I. (genannt Yavuz) im September 1520 den Thron und regierte 46 Jahre lang, bis er 1566 während des Feldzugs von Szigetvár starb.",
+        "Während seiner Herrschaft wurden Belgrad (1521) und Rhodos (1522) erobert, und bei Mohács (1526) wurde das ungarische Heer besiegt.",
+        "In dieser Zeit wurden Sandschak-Gesetzbücher (Kanunname) erstellt, die Regelungen zu Steuern, Boden und Strafen schriftlich festhielten; bei der Abstimmung von Gesetz und Scharia trat der Scheichülislam Ebussuud Efendi hervor."
+      ],
+      "tartismali": [
+        "Warum wurde Prinz Mustafa 1553 hingerichtet? Osmanische Chroniken verweisen auf eine Intrige von Hürrem Sultan und Rüstem Pascha. Andere Erklärungen betonen Mustafas Beliebtheit als Thronanwärter bei den Janitscharen und Sipahi sowie den Verdacht des Sultans auf einen Aufstand; Einigkeit besteht nicht.",
+        "Spätere osmanische Autoren sahen Süleymans Zeit als „Goldenes Zeitalter“ und als vorbildliche Ordnung. Heutige Historiker betonen, dass dieses Bild teilweise erst nachträglich entstand und dass die Epoche ihre eigenen Probleme hatte; auch die Neigung der Chroniken, den Sultan zu preisen, muss bedacht werden.",
+        "Die Todesursache Selims I. ist nicht sicher. Nach der Enzyklopädie des Islam der TDV (TDV İslâm Ansiklopedisi) war die große Geschwulst an seinem Rücken wahrscheinlich eine Pestbeule; andere Darstellungen nennen andere Krankheiten."
+      ]
+    }
   },
   "saraybosna-suikasti-1914": {
     "baslik": "Das Auto an der falschen Ecke",
@@ -2322,7 +2345,19 @@
         ],
         "aciklama": "Laut Text hingen die Verteidigung zu Land und zu Wasser zusammen; als der Pass fiel, zog sich auch die Flotte nach Süden in Richtung Salamis zurück, blieb stark und bereitete sich auf die nächste große Auseinandersetzung vor."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Im Jahr 480 v. Chr. stieß das persische Heer des Xerxes am Pass der Thermopylen mit einem griechischen Aufgebot unter Leonidas, dem König von Sparta, zusammen.",
+        "Die Perser überwanden den Pass, als sie auf einem Bergpfad einen Umweg nahmen und den Griechen in den Rücken fielen; Leonidas und die Spartaner starben in diesem Kampf.",
+        "Im selben Jahr besiegten die Griechen bei Salamis die persische Flotte und 479 v. Chr. bei Plataiai das persische Heer."
+      ],
+      "tartismali": [
+        "Die Heeresstärken sind nicht gesichert. Herodot spricht von etwa 1,7 Millionen persischen Fußsoldaten; moderne Schätzungen liegen weit niedriger, eine häufig genannte Zahl beträgt etwa 200.000. Für das griechische Aufgebot nennen die meisten Quellen etwa 7.000 Mann.",
+        "Warum blieb Leonidas zurück? Herodot nennt Gründe wie die Rettung seiner Verbündeten und den Ruhm; manche Historiker halten es für ein bewusstes Rückzugsgefecht. Andere Forscher sehen seinen Beweggrund als ungelöstes Rätsel.",
+        "Dass Ephialtes den Pfad zeigte, beruht auf Herodot; es wird vorgebracht, die persischen Spähtrupps hätten den Weg auch selbst finden können, die Geschichte sei wenig glaubwürdig. Auch der Tag der Schlacht ist unsicher: Die Schätzungen reichen von August bis September."
+      ]
+    }
   },
   "malazgirt-meydan-muharebesi-1071": {
     "baslik": "Ein Freitag am Tor Anatoliens",

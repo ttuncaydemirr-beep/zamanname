@@ -798,7 +798,19 @@
         "Edmund Hillary, High Adventure (1955)",
         "Tenzing Norgay ve James Ramsey Ullman, Tiger of the Snows (1955)"
       ],
-      "kategori": "kesifler"
+      "kategori": "kesifler",
+      "kesinlik": {
+        "kesin": [
+          "Edmund Hillary ve Tenzing Norgay, 29 Mayıs 1953'te sabah 11.30 dolayında Everest'in zirvesine ulaştı; sefere John Hunt başkanlık ediyordu.",
+          "Zirve yolu Nepal tarafından, Khumbu Buzulu ve Güney Col üzerinden izlendi.",
+          "Haber, 2 Haziran 1953'te Kraliçe II. Elizabeth'in taç giyme günü Londra'da duyuruldu."
+        ],
+        "tartismali": [
+          "George Mallory ile Andrew Irvine 1924'te zirveye ulaştı mı? Noel Odell onları sırtta gördü ama yerini netleştiremedi. Mallory'nin cesedi 1999'da, Irvine'a ait olduğu düşünülen kalıntılar 2024'te bulundu; kamera bulunamadığı için soru açık.",
+          "Hillary Basamağı 2015 depreminde çöktü mü? Tim Mosedale 2017'de \"artık yok\" dedi; Nepal Dağcılık Derneği başkanı Ang Tshering Sherpa ise basamağın yerinde olduğunu, yalnızca kalın karla örtüldüğünü söyledi.",
+          "Tenzing Norgay'ın doğum yeri tartışmalıdır; kayıtlar yetersizdir. Kendisi Tibetli bir ailenin çocuğu olarak Nepal'in Khumbu bölgesinde doğduğunu söyledi; oğlunun ortak yazarı olduğu kitap gibi sonraki anlatımlar Tibet'te doğduğunu yazar. Doğum tarihi bilinmiyor."
+        ]
+      }
     }
   ]
 }

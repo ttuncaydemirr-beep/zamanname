@@ -639,7 +639,19 @@
     ],
     "aciklama": "According to the text, these claims rest on no evidence: the inscriptions are in Greek, the astronomy is based on Babylonian and Greek observations, and the gears were cut with hand tools. The mechanism shows the accumulated knowledge of the Hellenistic Age."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The mechanism was recovered in 1900-1901 from an ancient shipwreck near the island of Antikythera; Valerios Stais noticed a gear inside it in 1902.",
+    "A bronze gear assembly driven by a hand-turned crank, it displayed the positions of the Sun and Moon, the phases of the Moon, the calendar and eclipse predictions.",
+    "The wreck is dated to around 70-60 BC; the mechanism must therefore have been built earlier."
+   ],
+   "tartismali": [
+    "Neither the date nor the place of manufacture is certain. Proposals range from around 205 BC to 87 BC; Rhodes, the area around Corinth and Pergamon are among the candidate locations. Any link to Archimedes or Hipparchus is speculation.",
+    "It is debated whether the calendar ring showed a 365-day solar calendar or a 354-day lunar calendar. Statistical studies from 2020 and 2024 that count the holes in the fragmentary ring strengthened the case for 354 (or 355) days; however, this is an inference, not a direct observation.",
+    "The inscriptions mention five planets, but none of the planetary gears has survived. The full model proposed in 2021 is a reconstruction; how the planetary display actually worked is unknown."
+   ]
+  }
  },
  "voynich-el-yazmasi-1420": {
   "baslik": "The Book No One Can Read",
@@ -1279,6 +1291,18 @@
     ],
     "aciklama": "According to the text, the cut made for the tent weakened the snow layer, winds coming down the mountain slowly piled snow on the upper slope, and hours later a small slab avalanche broke loose."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "On the night of 1-2 February 1959, nine hikers of the Dyatlov group died in the northern Urals; the tent had been cut open from the inside and was found empty on 26 February.",
+    "According to the 1959 investigation, six died of hypothermia and three of severe injuries; the case was closed with the words \"an irresistible natural force\".",
+    "The Russian prosecutor's office reopened the investigation in 2019 and announced in July 2020 that the cause of death was an avalanche."
+   ],
+   "tartismali": [
+    "The avalanche explanation is not certain. No avalanche debris was found, and the slope's gradient and the tent's position have been questioned. A 2021 Swiss model showed that this scenario is plausible, but its authors also say that this is a demonstration of plausibility, not proof.",
+    "The origin of the severe chest and skull injuries in three of the four people found in the stream bed is disputed. Simulations showed that a small slab avalanche could cause similar injuries; some experts find this surprising. The cause of the soft-tissue losses on some of the bodies is also not known for certain.",
+    "Dozens of theories have been put forward, such as a military test, radiation, infrasound or an outside attack. The reported trace of radiation on a victim's clothing fed some of them, but around the tent there were only the group's own tracks, and no theory has been proven by documents."
+   ]
+  }
  }
 }

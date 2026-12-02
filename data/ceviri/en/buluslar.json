@@ -406,7 +406,19 @@
     ],
     "aciklama": "According to the text, Fleming had seen infected wounds in the First World War and had discovered lysozyme in 1922; over the years he had built up the knowledge to grasp what the mold meant."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "In 1928, at St. Mary's Hospital in London, Alexander Fleming noticed that in a staphylococcus culture contaminated with mold, the bacteria had died around the mold.",
+    "Fleming published his finding in 1929; the work of purifying penicillin and turning it into a drug was carried out after 1939 at Oxford by Florey, Chain and their team.",
+    "The 1945 Nobel Prize in Physiology or Medicine was shared among Fleming, Florey and Chain."
+   ],
+   "tartismali": [
+    "How and when the mold got onto the plate is unclear. Fleming mentioned the window; Ronald Hare suggested the mycology laboratory downstairs and a holiday that coincided with a cool spell. The first notebook entry showing the discovery is dated 30 October 1928.",
+    "Who has priority? In his 1897 thesis, Ernest Duchesne studied the competition between Penicillium mold and bacteria and reported that the mold protected guinea pigs against bacteria. He himself found his results insufficient and did not continue the work; some regard Fleming as having rediscovered it.",
+    "Why did Fleming not turn penicillin into a drug? According to one view, he did not emphasize its curative power enough. According to another, purifying penicillin was very difficult with the means of the time. He kept the mold culture and went on sending it to colleagues."
+   ]
+  }
  },
  "apollo-11-aya-inis-1969": {
   "baslik": "The Eagle Has Landed: Humanity's First Step on the Moon",
@@ -517,7 +529,19 @@
     ],
     "aciklama": "According to the text, the computer was overloaded, but the software of Margaret Hamilton's team gave priority to the most important tasks; mission control also decided, from its experience in simulations, that the landing could continue."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Apollo 11's lunar module, the Eagle, landed in the Sea of Tranquility on 20 July 1969 at 20:17 UTC.",
+    "Neil Armstrong took his first step onto the lunar surface at 02:56 UTC on 21 July; Buzz Aldrin then descended, while Michael Collins stayed in orbit.",
+    "After their journey to the Moon and back, the three astronauts splashed down safely in the Pacific Ocean on 24 July 1969."
+   ],
+   "tartismali": [
+    "Did Armstrong say \"a man\" or \"man\"? He said that he had said \"a\", but it is not audible on the recording. In 2013, researchers at Ohio State and Michigan State showed that in an Ohio accent \"for a\" can be squeezed together and lost; other analyses think the \"a\" was not spoken.",
+    "Fuel margin at landing: with the information at hand at the time, about 25 seconds of fuel was thought to remain. Later reviews showed that the low-fuel warning had come early and that the margin was about 50 seconds; the landing site was about 6.4 km beyond the target.",
+    "How was it decided that Armstrong would take the first step? Aldrin wanted to go out first; the decision was announced on 14 April 1969. Aldrin attributes it to the position of the hatch, and Chris Kraft in his memoirs to a wish for a calm first person; the official reason is that the commander goes out first."
+   ]
+  }
  },
  "ibn-sina-kanun-1025": {
   "baslik": "The Book Read Forty Times: Ibn Sina and al-Qanun",
@@ -732,7 +756,19 @@
     ],
     "aciklama": "According to the text, the first pages were set at 40 lines, then the line spacing was narrowed and the page moved to 42 lines, and paper was saved this way."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Johannes Gutenberg printed the 42-line Bible in Mainz with movable metal type around 1454-1455.",
+    "A letter of March 1455 by Enea Silvio Piccolomini documents that pages of this Bible were seen in Frankfurt in 1454.",
+    "Gutenberg died in Mainz in 1468; his name does not appear in any of the books he printed, and the works attributed to him have been identified through later documents."
+   ],
+   "tartismali": [
+    "His year of birth is unknown: in the absence of documents, historians guess between 1393 and 1406, and 1400 is used for convenience. The 1439 Strasbourg court records mention a secret business and a press but do not explicitly mention printing; this is an inference.",
+    "How were the letters cast? The classic account is a system of metal mold and matrix. Needham and Agüera y Arcas (2001), looking at irregularities in the letters, proposed sand-like molds that were destroyed in each casting; others reject this. There is no definite answer.",
+    "How many Bibles were printed and how many survive is not certain: according to Piccolomini 158 or 180; modern estimates are 160-185. Today 49 copies are known that survive at least in large part; the number of complete ones is between 21 and 25, depending on the source."
+   ]
+  }
  },
  "takiyuddin-istanbul-rasathanesi-1577": {
   "baslik": "The Man Who Measured the Sky on the Heights of Tophane: Taqi al-Din",
@@ -1059,7 +1095,19 @@
     ],
     "aciklama": "According to the text, if the two tips of the wings were twisted in opposite directions, one side produced more lift and the other less, and the machine could be banked in the desired direction; this was the solution to the control problem."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "On 17 December 1903, Orville and Wilbur Wright made four flights in a powered aircraft near Kitty Hawk, North Carolina.",
+    "The first flight lasted about 12 seconds and covered 36 meters; on the longest flight of the day, Wilbur stayed in the air for about 59 seconds.",
+    "With their 1902 gliders, the brothers developed a system that controlled the aircraft on three axes, using a front horizontal rudder, wing warping and a movable vertical rudder."
+   ],
+   "tartismali": [
+    "By what standard is a \"first flight\" counted? The Wrights' takeoff was assisted by a rail and a headwind, and there was no official observer. Santos-Dumont's 1906 flights, by contrast, were documented by observers of the Aéro-Club de France; for this reason, many people in Brazil regard him as the first.",
+    "The claim that Gustave Whitehead flew in 1901 is considered unproven by the Smithsonian, the Royal Aeronautical Society and most historians. Even so, the state of Connecticut in 2013 passed a law recognizing him as the first.",
+    "For a long time the Smithsonian displayed Samuel Langley's Aerodrome as \"the first machine capable of flight\"; this view was based on tests that Curtiss carried out in 1914 with secret modifications. The institution withdrew its position in 1942; the terms of the 1948 transfer agreement, however, are still criticized."
+   ]
+  }
  },
  "marconi-atlantik-sinyali-1901": {
   "baslik": "Three Dots: Marconi and the Signal That Crossed the Ocean",

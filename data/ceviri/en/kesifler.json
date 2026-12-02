@@ -1066,6 +1066,18 @@
     ],
     "aciklama": "According to the text, the news reached London through a coded message from James Morris, the correspondent of The Times, and was announced on the morning of 2 June, the coronation day."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Edmund Hillary and Tenzing Norgay reached the summit of Everest at about 11:30 in the morning on 29 May 1953; John Hunt was leading the expedition.",
+    "The route to the summit was followed from the Nepal side, via the Khumbu Icefall and the South Col.",
+    "The news was announced in London on 2 June 1953, the day of Queen Elizabeth II's coronation."
+   ],
+   "tartismali": [
+    "Did George Mallory and Andrew Irvine reach the summit in 1924? Noel Odell saw them on the ridge but could not pin down where. Mallory's body was found in 1999, and remains thought to be Irvine's were found in 2024; because the camera has not been found, the question remains open.",
+    "Did the Hillary Step collapse in the 2015 earthquake? Tim Mosedale said in 2017 that it was \"no longer there\"; Ang Tshering Sherpa, president of the Nepal Mountaineering Association, said that the step was still in place and was only covered by thick snow.",
+    "Tenzing Norgay's birthplace is disputed; the records are inadequate. He himself said that he was born in Nepal's Khumbu region to a Tibetan family; later accounts, such as a book co-written by his son, say he was born in Tibet. His date of birth is unknown."
+   ]
+  }
  }
 }

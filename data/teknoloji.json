@@ -79,7 +79,19 @@
         "Britannica: iPhone",
         "Fred Vogelstein, \"The Untold Story: How the iPhone Blew Up the Wireless Industry\", Wired, Ocak 2008",
         "Fred Vogelstein, \"And Then Steve Said, 'Let There Be an iPhone'\", The New York Times Magazine, Ekim 2013"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Steve Jobs iPhone'u 9 Ocak 2007'de San Francisco'daki Macworld fuarında tanıttı; cihaz ABD'de 29 Haziran 2007'de satışa çıktı.",
+          "İlk iPhone'un fiyatı iki yıllık Cingular sözleşmesiyle 4 GB'lık model için 499, 8 GB'lık model için 599 dolardı.",
+          "Cihaz parmakla yönetilen geniş bir ekrana sahipti, kalem ya da sabit klavye yoktu; uygulama mağazası App Store ise 10 Temmuz 2008'de açıldı."
+        ],
+        "tartismali": [
+          "Çoklu dokunmatik ekranı \"icat eden\" kim? Jobs sahnede \"icat ettik\" dedi; oysa bu teknoloji 1980'lerde Toronto, Bell Labs ve Carnegie Mellon'da geliştirilmişti ve Apple 2005'te FingerWorks'ü satın aldı. Britannica'ya göre Apple arayüzü icat etmese de mükemmelleştirdi.",
+          "Nokia'nın gerilemesi sık sık iPhone'a bağlanır. Aalto'dan Vuori ve INSEAD'den Huy'un Nokia yöneticileriyle 76 görüşmeye dayanan çalışması ise asıl nedeni şirket içi korku kültürüne ve kötü haberin yukarı iletilmemesine bağlar; tek bir neden üzerinde uzlaşı yok.",
+          "Projenin başlangıcı kesin değil: Wired, Jobs'un telefonu 2002 dolaylarında düşünmeye başladığını yazar; Jean-Marie Hullot 2000'de Jobs'u telefona yönlendirdiğini söyler; resmî proje ise Kasım 2004'te Jobs'un ekibe talebiyle başlatıldı."
+        ]
+      }
     },
     {
       "id": "arpanet-ilk-mesaj-lo-1969",
@@ -584,7 +596,19 @@
         "The Strong National Museum of Play: Marc Check, \"Russian-born Tetris illustrates good design\" (2010)",
         "Britannica: Tetris ve Alexey Pajitnov maddeleri",
         "Jimmy Maher, \"A Tale of the Mirror World, Part 3: A Game of Falling Shapes\", The Digital Antiquarian (2017); CNN Style, \"Tetris video game history\"; Wikipedia: Tetris ve Alexey Pajitnov maddeleri (kaynakçalarıyla)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Tetris'i Moskova'da Sovyet Bilimler Akademisi'ne bağlı bir bilgisayar merkezinde çalışan Alexey Pajitnov geliştirdi; esin kaynağı pentomino bulmacasıydı.",
+          "Game Boy sürümü 1989'da çıktı; oyun Kuzey Amerika'da ve Avrupa'da konsolla birlikte kutudan çıkan oyun olarak dünya çapında yayıldı.",
+          "Pajitnov ile Henk Rogers 1996'da oyunun haklarını yönetmek için The Tetris Company'yi kurdu."
+        ],
+        "tartismali": [
+          "İlk sürümün tarihi tartışmalı. Pek çok anlatım Haziran 1984'ü verir; Britannica 1985 der. MoMA kataloğu ise iki yılı da anar.",
+          "Batı'ya satılan haklar yasal mıydı? Robert Stein, Pajitnov'un teleks yanıtını onay saydı ve hakları Mirrorsoft'a sattı; Elorg ise sonradan bu satışların yasal olmadığını söyledi. Taraflar olayı farklı anlatıyor.",
+          "\"520 milyon\" gibi satış rakamları The Tetris Company'nin açıklamasına dayanıyor; bağımsız olarak doğrulanmış değildir ve sürümlerin nasıl sayıldığına göre değişir."
+        ]
+      }
     },
     {
       "id": "attention-is-all-you-need-2017",

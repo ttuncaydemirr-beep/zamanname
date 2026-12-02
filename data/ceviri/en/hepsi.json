@@ -1588,7 +1588,18 @@
         ],
         "aciklama": "According to the text, in many languages this expression is used to mean overcoming a seemingly insoluble problem in a bold and unconventional way."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Alexander arrived in Gordion, the ancient Phrygian capital then under Persian rule, in the spring of 333 BC.",
+        "Gordion is a real place: excavations have uncovered a fortification wall, palace buildings and a huge burial mound.",
+        "After Gordion, Alexander descended into Cilicia and defeated the Persian King Darius III at Issus the same year."
+      ],
+      "tartismali": [
+        "How did Alexander undo the knot? In the most common version he cut it with his sword; the account that Arrian and Plutarch trace to Aristobulus says that he pulled out the pin holding the yoke. Which one is true is unknown; some modern scholars find the pin account more plausible.",
+        "The name \"Midas Mound\" is misleading. Because the timber of the burial chamber dates to about 740 BC, most scholars think the tomb was built before Midas, perhaps for his father Gordias; whether Gordias was a historical person has not been proven by documents."
+      ]
+    }
   },
   "cengiz-han-kurultay-1206": {
     "baslik": "A Kurultai on the Banks of the Onon",
@@ -1801,7 +1812,19 @@
         ],
         "aciklama": "According to the text, the kanunnames determined how much tax the peasant would pay and what powers officials held; having the rules in writing was intended to limit arbitrary demands."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Suleiman came to the throne in September 1520 upon the death of his father Selim I (known as Yavuz), and reigned for 46 years until he died during the Szigetvár campaign in 1566.",
+        "During his reign Belgrade (1521) and Rhodes (1522) were taken, and the Hungarian army was defeated at Mohács (1526).",
+        "In this period, sanjak law codes (kanunnames) were prepared that put regulations on taxes, land and penalties in writing; in harmonizing state law with the sharia, the Shaykh al-Islam Ebussuud Efendi stood out."
+      ],
+      "tartismali": [
+        "Why was Prince Mustafa executed in 1553? Ottoman chronicles point to an intrigue by Hürrem Sultan and Rüstem Pasha. Other explanations stress Mustafa's popularity among the janissaries and sipahis as a candidate for the throne and the sultan's suspicion of rebellion; there is no consensus.",
+        "Later Ottoman writers regarded Suleiman's era as a \"golden age\" and as a model order. Present-day historians stress that this image was partly constructed afterwards and that the era had its own problems; the tendency of the chronicles to praise the sultan must also be kept in mind.",
+        "The cause of Selim I's death is not certain. According to the TDV Encyclopedia of Islam (TDV İslâm Ansiklopedisi), the large tumor on his back was probably a plague bubo; other accounts mention different illnesses."
+      ]
+    }
   },
   "mustafa-kemal-samsuna-cikis-1919": {
     "baslik": "One Morning on the Samsun Pier",
@@ -3291,7 +3314,19 @@
         ],
         "aciklama": "According to the text, the land and sea defences were bound together; when the pass fell, the fleet withdrew south to Salamis and, remaining strong, prepared for the next great encounter."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In 480 BC, Xerxes's Persian army clashed at the pass of Thermopylae with a Greek force led by Leonidas, King of Sparta.",
+        "The Persians crossed the pass when they went around by a mountain path and came up behind the Greeks; Leonidas and the Spartans died in that battle.",
+        "The same year the Greeks defeated the Persian fleet at Salamis, and in 479 BC the Persian army at Plataea."
+      ],
+      "tartismali": [
+        "The size of the armies is not certain. Herodotus speaks of about 1.7 million Persian infantry; modern estimates are far lower, and one frequently given figure is about 200,000. For the Greek force, most sources say about 7,000 men.",
+        "Why did Leonidas stay behind? Herodotus gives reasons such as saving his allies and winning glory; some historians regard it as a deliberate rearguard action. Other scholars see his reason as an unsolved riddle.",
+        "Ephialtes's showing of the path rests on Herodotus; it has been suggested that the Persian scouting parties could have found the way themselves, and that the story is not very convincing. The day of the battle is also uncertain: estimates range from August to September."
+      ]
+    }
   },
   "malazgirt-meydan-muharebesi-1071": {
     "baslik": "A Friday at the Gates of Anatolia",
