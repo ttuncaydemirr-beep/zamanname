@@ -745,7 +745,19 @@
     ],
     "aciklama": "According to the text, Kublai asked the Polos to accompany Princess Kokachin; the fleet set out from China's southern ports and followed the coasts of Sumatra and India."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Marco Polo set out from Venice for the East in 1271 with his father Niccolò and his uncle Maffeo, and returned around 1295.",
+    "The book recounting the journey was written when Marco, a prisoner in Genoa around 1298, told his story to Rustichello.",
+    "Marco Polo died in Venice in January 1324; his will has survived."
+   ],
+   "tartismali": [
+    "Did Marco really go to China? Frances Wood (1995) was suspicious that tea, the Great Wall and foot-binding do not appear in the book; Hans Ulrich Vogel showed that the details on paper money and the salt tax match Yuan sources. Most historians accept that he went.",
+    "Some of Marco's roles in the book are not confirmed by independent sources: the claim that he governed Yangzhou and had catapults built at the siege of Xiangyang is among them; the dates of the siege also do not agree. These are interpreted as exaggeration or errors of transmission.",
+    "There is no single original text; more than a hundred manuscripts differ from one another. How much romance embroidery Rustichello added to the text, and which sections were added later, is not known for certain."
+   ]
+  }
  },
  "kolomb-ilk-yolculuk-1492": {
   "baslik": "A Shore Seen at Two in the Morning",
@@ -1066,6 +1078,18 @@
     ],
     "aciklama": "According to the text, the news reached London through a coded message from James Morris, the correspondent of The Times, and was announced on the morning of 2 June, the coronation day."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Edmund Hillary and Tenzing Norgay reached the summit of Everest at about 11:30 in the morning on 29 May 1953; John Hunt was leading the expedition.",
+    "The route to the summit was followed from the Nepal side, via the Khumbu Icefall and the South Col.",
+    "The news was announced in London on 2 June 1953, the day of Queen Elizabeth II's coronation."
+   ],
+   "tartismali": [
+    "Did George Mallory and Andrew Irvine reach the summit in 1924? Noel Odell saw them on the ridge but could not pin down where. Mallory's body was found in 1999, and remains thought to be Irvine's were found in 2024; because the camera has not been found, the question remains open.",
+    "Did the Hillary Step collapse in the 2015 earthquake? Tim Mosedale said in 2017 that it was \"no longer there\"; Ang Tshering Sherpa, president of the Nepal Mountaineering Association, said that the step was still in place and was only covered by thick snow.",
+    "Tenzing Norgay's birthplace is disputed; the records are inadequate. He himself said that he was born in Nepal's Khumbu region to a Tibetan family; later accounts, such as a book co-written by his son, say he was born in Tibet. His date of birth is unknown."
+   ]
+  }
  }
 }

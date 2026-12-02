@@ -75,7 +75,19 @@
         "Garrett G. Fagan, Bathing in Public in the Roman World (Michigan, 1999)",
         "Fikret Yegül, Bathing in the Roman World (Cambridge, 2010)"
       ],
-      "kategori": "gundelik"
+      "kategori": "gundelik",
+      "kesinlik": {
+        "kesin": [
+          "Filozof Seneca, MS 60'lı yıllarda yazdığı 56. mektupta evinin bir hamamın üstünde olduğunu ve oradan gelen gürültüyü anlatır.",
+          "Traianus Hamamları MS 109'da açıldı; aynı yıl Roma'ya su getiren Aqua Traiana su kemeri de hizmete girdi.",
+          "Romalılar sabun yerine zeytinyağı sürüp strigil denen kazıyıcıyla temizlenirdi; büyük hamamlar, zemin altındaki hipokaust sistemiyle ısıtılırdı."
+        ],
+        "tartismali": [
+          "Roma'da kaç hamam vardı? 4. yüzyıl kent kataloglarının özet listesi 856 küçük hamam (balnea) sayar; modern kaynaklarda 354 yılı için 952 sayısı da sık geçer. Listeler geç döneme ait ve birbirini tutmadığından sayılar yaklaşık kabul edilir.",
+          "Kadınlar ve erkekler birlikte mi yıkanırdı? Martial ve Juvenalis karma yıkanmaya değinir; Historia Augusta, Hadrianus'un bunu yasakladığını yazar ama bu kaynağın güvenilirliği tartışmalıdır. Uzmanlar karma yıkanmayı kimi yaygın, kimi istisnai sayar.",
+          "Hamamlar sağlığa yarar mıydı? Cambridge'den Piers Mitchell'e göre bağırsak parazitleri Roma döneminde azalmadı; az değiştirilen hamam suyu yayılmaya katkı yapmış olabilir. Bu bir yorumdur, hamamın net etkisi kesin ölçülemiyor."
+        ]
+      }
     },
     {
       "id": "istanbulun-ilk-kahvehaneleri-1555",
@@ -311,7 +323,19 @@
         "Ole J. Benedictow, The Black Death 1346-1353: The Complete History (2004)",
         "Giovanni Boccaccio, Decameron (giriş bölümü)"
       ],
-      "kategori": "gundelik"
+      "kategori": "gundelik",
+      "kesinlik": {
+        "kesin": [
+          "Hastalığın etkeni Yersinia pestis bakterisidir; 14. yüzyıl veba mezarlarından alınan kemiklerdeki DNA ile doğrulanmıştır.",
+          "Salgın Ekim 1347'de Sicilya'daki Messina'ya ulaştı ve 1348-1351 arasında Avrupa'nın büyük bölümüne yayıldı.",
+          "İşgücü azalınca ücretler yükseldi; İngiltere'de 1349 tarihli İşçiler Kararnamesi ücretleri salgın öncesi düzeyde dondurmaya çalıştı."
+        ],
+        "tartismali": [
+          "Ölü sayısı kesin değil. Çoğu tarihçi Avrupa nüfusunun üçte biri ile yarısı arasında bir kayıp öngörür; Ole Benedictow yaklaşık yüzde 60 savunur. 2022'deki polen verilerine dayanan bir çalışma ise kaybın bölgeden bölgeye çok değiştiğini öne sürdü.",
+          "Salgının kökeni tartışılır. 2022'deki bir DNA çalışması Kırgızistan'daki Issık Göl çevresini işaret etti; Hazar çevresi gibi başka öneriler de var. Kefe kuşatmasında ölülerin surlara atıldığı anlatısı ise tek bir İtalyan anlatıya dayanır ve kesin kabul edilmez.",
+          "Bulaşma biçimi tartışmalı. Klasik anlatı sıçan ve pireyi öne çıkarır; bazı araştırmacılar insan pirelerinin ve bitlerin ya da insandan insana bulaşan akciğer vebasının daha önemli olduğunu savunur. Görüş birliği yoktur."
+        ]
+      }
     },
     {
       "id": "manchester-fabrika-iscisinin-gunu-1830",
@@ -744,7 +768,7 @@
         },
         {
           "baslik": "Millet Mektepleri açılıyor",
-          "metin": "11 Kasım 1928'de Millet Mektepleri Talimatnamesi yayımlandı. Talimatnameye göre bütün Türk vatandaşları bu okulların doğal üyesiydi ve teşkilatın genel başkanı Mustafa Kemal'di. 24 Kasım 1928'de “Başöğretmen” unvanını kabul etti. Yıllar sonra, 1981'den itibaren, bu tarih Türkiye'de Öğretmenler Günü olarak kutlanmaya başlandı.\n\nMillet Mektepleri 1 Ocak 1929'da kapılarını açtı. Okuma yazma öğreten A dershanelerinin yanında, öğrenilenleri ilerleten B dershaneleri de vardı. Kurslar, katılımcının önceki bilgisine göre iki ile dört ay arasında sürüyordu. Dersler genellikle akşamları, işten sonra yapılıyordu; kadınlar ve erkekler ayrı sınıflarda okuyordu. Okulu olmayan köylere gezici öğretmenler gönderildi; kışlalarda askerlere, cezaevlerinde mahkûmlara da dersler verildi. Kurs sonunda sınava girenlere belge verildi.\n\nİlk örnek dershanelerden biri Dolmabahçe Sarayı'nda açıldı. Okuyabilenler için de iş bitmemişti: Eski harflerle yazmaya alışmış memurlar, kâtipler ve gazeteciler, alışkanlıklarını bırakıp yeni harflerle yeniden yazmayı öğrenmek zorundaydı."
+          "metin": "11 Kasım 1928 tarihli kararnameyle Millet Mektepleri Talimatnamesi kabul edildi. Talimatnameye göre bütün Türk vatandaşları bu okulların doğal üyesiydi ve teşkilatın genel başkanı Mustafa Kemal'di. 24 Kasım 1928'de “Başöğretmen” unvanını kabul etti. Yıllar sonra, 1981'den itibaren, bu tarih Türkiye'de Öğretmenler Günü olarak kutlanmaya başlandı.\n\nMillet Mektepleri 1 Ocak 1929'da kapılarını açtı. Okuma yazma öğreten A dershanelerinin yanında, öğrenilenleri ilerleten B dershaneleri de vardı. Kurslar, katılımcının önceki bilgisine göre iki ile dört ay arasında sürüyordu. Dersler genellikle akşamları, işten sonra yapılıyordu; kadınlar ve erkekler ayrı sınıflarda okuyordu. Okulu olmayan köylere gezici öğretmenler gönderildi; kışlalarda askerlere, cezaevlerinde mahkûmlara da dersler verildi. Kurs sonunda sınava girenlere belge verildi.\n\nİlk örnek dershanelerden biri Dolmabahçe Sarayı'nda açıldı. Okuyabilenler için de iş bitmemişti: Eski harflerle yazmaya alışmış memurlar, kâtipler ve gazeteciler, alışkanlıklarını bırakıp yeni harflerle yeniden yazmayı öğrenmek zorundaydı."
         },
         {
           "baslik": "Rakamların arkasındaki insanlar",
@@ -757,7 +781,7 @@
       ],
       "alinti": {
         "metin": "Bizim ahenktar, zengin lisanımız yeni Türk harfleriyle kendini gösterecektir.",
-        "kaynak": "Mustafa Kemal, Sarayburnu (Gülhane Parkı) konuşması, 9 Ağustos 1928"
+        "kaynak": "Atatürk'ün Söylev ve Demeçleri II, Sarayburnu (Gülhane Parkı) konuşması, 9 Ağustos 1928"
       },
       "kronoloji": [
         {
@@ -800,7 +824,18 @@
         "Bernard Lewis, The Emergence of Modern Turkey",
         "Falih Rıfkı Atay, Çankaya"
       ],
-      "kategori": "gundelik"
+      "kategori": "gundelik",
+      "kesinlik": {
+        "kesin": [
+          "TBMM, Latin harflerine dayanan yeni Türk alfabesini 1 Kasım 1928'de 1353 sayılı kanunla kabul etti; kanun 3 Kasım'da yürürlüğe girdi.",
+          "Mustafa Kemal yeni harfleri 9 Ağustos 1928'de Sarayburnu'nda duyurdu; Millet Mektepleri 1 Ocak 1929'da yetişkinlere okuma yazma öğretmeye başladı.",
+          "Nüfus sayımlarına göre okuma yazma oranı 1927'de yaklaşık yüzde 10,5'ten 1935'te yaklaşık yüzde 20'ye çıktı."
+        ],
+        "tartismali": [
+          "Millet Mektepleri'nin kalıcı etkisi tartışılır. İlk yıl yaklaşık 1,07 milyon kişi kaydoldu ve 597.010 kişi belge aldı; ama belge alanların ne kadarının okumayı sürdürdüğü bilinmiyor ve bu etki hâlâ araştırılıyor.",
+          "Reformun bilançosu farklı değerlendirilir. Savunanlar Arap yazısını Türkçenin seslerine uymayan bir engel sayar; eleştirenler yüzyıllık yazılı mirasa erişimin zorlaştığını vurgular."
+        ]
+      }
     },
     {
       "id": "takvim-ve-saat-reformu-1926",

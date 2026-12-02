@@ -15,7 +15,7 @@
       "bolumler": [
         {
           "baslik": "Rüzgârlı bir tepede kazma sesleri",
-          "metin": "Çanakkale Boğazı'nın girişine yakın, düz bir ovanın kenarında alçak bir tepe yükseliyor. Kuzeyden esen rüzgâr toz kaldırıyor, uzakta Ege'nin mavisi görünüyor. Köylüler bu tepeye Hisarlık diyor. 1870 baharında burada yüzlerce işçi, bir Alman iş insanının emriyle tepeyi ortasından yaran devasa bir hendek açmaya başlıyor.\n\nBu adam Heinrich Schliemann'dı. Ticaretle büyük bir servet kazanmış, Homeros'un İlyada destanını gençliğinden beri okumuştu. Aklında tek bir soru vardı: Aşil'in, Hektor'un, Kral Priamos'un şehri Truva gerçekten var mıydı?\n\nİlyada'ya göre Truva prensi Paris, Spartalı Helene'yi kaçırmış; Akha (Yunan) kralları da onu geri almak için on yıl süren bir kuşatma başlatmıştı. Antik Yunanlar ve Romalılar bu savaşı gerçek bir olay sayıyordu. 19. yüzyılın birçok bilim insanı ise hikâyenin tamamen efsane olduğunu düşünüyordu. Schliemann bu görüşü yanlış çıkarmak istiyordu."
+          "metin": "Çanakkale Boğazı'nın girişine yakın, düz bir ovanın kenarında alçak bir tepe yükseliyor. Kuzeyden esen rüzgâr toz kaldırıyor, uzakta Ege'nin mavisi görünüyor. Köylüler bu tepeye Hisarlık diyor. 1870 baharında bir Alman iş insanı burada kazmaya başlıyor; sonraki yıllarda her gün 80 ila 160 işçi, onun emriyle tepeyi ortasından yaran devasa bir hendek açacak.\n\nBu adam Heinrich Schliemann'dı. Ticaretle büyük bir servet kazanmış, Homeros'un İlyada destanını gençliğinden beri okumuştu. Aklında tek bir soru vardı: Aşil'in, Hektor'un, Kral Priamos'un şehri Truva gerçekten var mıydı?\n\nİlyada'ya göre Truva prensi Paris, Spartalı Helene'yi kaçırmış; Akha (Yunan) kralları da onu geri almak için on yıl süren bir kuşatma başlatmıştı. Antik Yunanlar ve Romalılar bu savaşı gerçek bir olay sayıyordu. 19. yüzyılın birçok bilim insanı ise hikâyenin tamamen efsane olduğunu düşünüyordu. Schliemann bu görüşü yanlış çıkarmak istiyordu."
         },
         {
           "baslik": "Bilinen: Tepe gerçekten eski bir şehir",
@@ -80,7 +80,19 @@
         "UNESCO Dünya Mirası Merkezi, Archaeological Site of Troy kaydı",
         "Encyclopaedia Britannica, “Troy” maddesi"
       ],
-      "kategori": "gizemler"
+      "kategori": "gizemler",
+      "kesinlik": {
+        "kesin": [
+          "Hisarlık Tepesi'nde üst üste en az dokuz yerleşim katmanı (Truva I-IX) vardır; en eskisi MÖ 3000 dolaylarına, en yenisi Roma dönemine uzanır.",
+          "Schliemann'ın 1873'te bulduğu \"Priamos'un Hazinesi\" Truva II katmanından çıkmıştır; bu katman Homeros'un anlattığı savaştan yaklaşık bin yıl eskidir.",
+          "Hisarlık, 1998'de UNESCO Dünya Mirası Listesi'ne alındı."
+        ],
+        "tartismali": [
+          "İlyada'daki savaş gerçekten yaşandı mı? Adaylar Truva VI (MÖ 1300 dolayı, büyük olasılıkla depremle yıkıldı) ve Truva VIIa (MÖ 1180 dolayı, yangınla sona erdi) katmanlarıdır. Yunan saldırısını gösteren bir yazıt ya da kesin kanıt bulunmamıştır.",
+          "Hitit metinlerindeki Wilusa'nın Truva olduğu çoğu uzmanca kabul edilir ama kesin kanıtlanmış değildir. Ahhiyawa adlı gücün Homeros'un Akhaları, yani Miken Yunanları olduğu da bir varsayımdır.",
+          "Truva VI'nın büyüklüğü ve önemi tartışılır. Korfmann'ın ekibi geniş bir aşağı şehir ve önemli bir ticaret merkezi bulduğunu savundu; Frank Kolb gibi eleştirmenler 2000'lerin başında bu yorumun abartılı olduğunu, kentin daha küçük bir kale kenti olduğunu ileri sürdü."
+        ]
+      }
     },
     {
       "id": "piri-reis-haritasi-1513",
@@ -156,7 +168,18 @@
         "Svat Soucek, Piri Reis and Turkish Mapmaking after Columbus (Nour Foundation, 1996)",
         "TDV İslâm Ansiklopedisi, “Pîrî Reis” maddesi"
       ],
-      "kategori": "gizemler"
+      "kategori": "gizemler",
+      "kesinlik": {
+        "kesin": [
+          "Piri Reis haritayı Muharrem 919'da (Mart-Nisan 1513) Gelibolu'da, ceylan derisi üzerine çizdi.",
+          "Harita 1929'da Topkapı Sarayı'nda bulundu ve bugün Topkapı Sarayı Müzesi'nde saklanıyor.",
+          "Piri Reis, harita üzerindeki notlarda yaklaşık yirmi kaynaktan yararlandığını belirtir; bunlar arasında Portekiz haritaları ve bir Kolomb haritası da vardır."
+        ],
+        "tartismali": [
+          "Piri Reis, Kolomb'un haritasına ele geçirilen bir İspanyol denizci aracılığıyla ulaştığını yazar. Kolomb'un kendi haritaları kayıp olduğundan bu iddia doğrulanamıyor; haritanın gerçekten böyle bir kaynağa dayanıp dayanmadığı kanıtsız kalıyor.",
+          "Charles Hapgood, güneydeki kıyının buzsuz Antarktika olduğunu öne sürdü. Bu görüş bilimsel olarak reddedilir; çoğu araştırmacı orayı dönemin haritalarında sık çizilen varsayımsal güney kıtası (Terra Australis) ya da sığdırmak için bükülmüş Güney Amerika kıyısı sayar."
+        ]
+      }
     },
     {
       "id": "kayip-roanoke-kolonisi-1590",
@@ -479,7 +502,19 @@
         "Freeth ve diğerleri, “Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism”, Nature (2006)",
         "Freeth ve diğerleri, “A Model of the Cosmos in the ancient Greek Antikythera Mechanism”, Scientific Reports (2021)"
       ],
-      "kategori": "gizemler"
+      "kategori": "gizemler",
+      "kesinlik": {
+        "kesin": [
+          "Mekanizma, 1900-1901'de Antikythera Adası yakınındaki bir antik gemi batığından çıkarıldı; içindeki dişliyi 1902'de Valerios Stais fark etti.",
+          "Elle çevrilen bir kolla çalışan bronz dişli düzeneği, Güneş ile Ay'ın konumunu, Ay evrelerini, takvimi ve tutulma tahminlerini gösteriyordu.",
+          "Batık MÖ 70-60 dolaylarına tarihlenir; mekanizma bundan önce yapılmış olmalıdır."
+        ],
+        "tartismali": [
+          "Yapım tarihi ve yeri kesin değil. Öneriler MÖ 205 dolayından MÖ 87'ye uzanır; Rodos, Korint çevresi ve Bergama gibi yerler aday gösterilir. Arşimet ya da Hipparkhos'la bağlantı ise tahmindir.",
+          "Takvim halkasının 365 günlük güneş takvimini mi, 354 günlük ay takvimini mi gösterdiği tartışılır. Parçalı halkadaki delikleri sayan 2020 ve 2024 tarihli istatistiksel çalışmalar 354 (ya da 355) seçeneğini güçlendirdi; ancak bu doğrudan gözlem değil, çıkarımdır.",
+          "Yazıtlar beş gezegenden söz eder, ancak gezegen dişlilerinin hiçbiri günümüze ulaşmadı. 2021'de önerilen tam model bir yeniden kurgudur; gezegen göstergesinin gerçekte nasıl çalıştığı bilinmiyor."
+        ]
+      }
     },
     {
       "id": "voynich-el-yazmasi-1420",
@@ -957,7 +992,19 @@
         "Smithsonian Magazine: Scientists May Have Finally Unraveled the Mystery of the Dyatlov Pass Incident",
         "National Geographic: Has science solved history's greatest adventure mystery? (Dyatlov Pass)",
         "Radio Free Europe/Radio Liberty: Dyatlov Pass soruşturması haberleri (2019, 2020)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "1-2 Şubat 1959 gecesi Kuzey Ural'da Dyatlov grubunun dokuz yürüyüşçüsü öldü; çadır içeriden kesilmişti ve 26 Şubat'ta boş bulundu.",
+          "1959 soruşturmasına göre altı kişi hipotermiden, üç kişi ağır yaralanmadan öldü; dosya \"karşı koyulamaz doğa gücü\" denilerek kapatıldı.",
+          "Rusya savcılığı soruşturmayı 2019'da yeniden açtı ve Temmuz 2020'de ölüm nedeninin çığ olduğunu açıkladı."
+        ],
+        "tartismali": [
+          "Çığ açıklaması kesin değil. Çığ kalıntısı bulunmamış, yamacın eğimi ve çadırın konumu sorgulanmıştır. 2021'deki İsviçre modeli bu senaryonun makul olduğunu gösterdi, ama yazarları da bunun kanıt değil makullük gösterimi olduğunu söyler.",
+          "Dere yatağında bulunan dört kişiden üçündeki ağır göğüs ve kafatası yaralarının kaynağı tartışılıyor. Simülasyonlar küçük bir levha çığın benzer yaralar açabileceğini gösterdi; bazı uzmanlar bunu şaşırtıcı buluyor. Bazı cesetlerdeki yumuşak doku kayıplarının nedeni de kesin bilinmiyor.",
+          "Askerî deney, radyasyon, infrasound ya da dış saldırı gibi onlarca teori öne sürüldü. Bir kurbanın giysisinde radyasyon izi bildirilmesi bazılarını besledi, ama çadır çevresinde yalnızca grubun izleri vardı ve hiçbir teori belgeyle kanıtlanmadı."
+        ]
+      }
     }
   ]
 }

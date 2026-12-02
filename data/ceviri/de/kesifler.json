@@ -745,7 +745,19 @@
         ],
         "aciklama": "Dem Text zufolge bat Kublai die Polos, die Prinzessin Kökečin zu begleiten; die Flotte lief aus den südchinesischen Häfen aus und folgte den Küsten Sumatras und Indiens."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Marco Polo brach 1271 mit seinem Vater Niccolò und seinem Onkel Maffeo von Venedig in den Osten auf und kehrte um 1295 zurück.",
+        "Das Buch über die Reise entstand, als Marco um 1298 als Gefangener in Genua Rustichello seine Geschichte erzählte.",
+        "Marco Polo starb im Januar 1324 in Venedig; sein Testament ist erhalten."
+      ],
+      "tartismali": [
+        "War Marco wirklich in China? Frances Wood (1995) misstraute dem Umstand, dass Tee, die Große Mauer und das Füßebinden im Buch nicht vorkommen; Hans Ulrich Vogel zeigte, dass die Angaben zu Papiergeld und Salzsteuer mit Yuan-Quellen übereinstimmen. Die meisten Historiker nehmen an, dass er dort war.",
+        "Einige Rollen Marcos im Buch werden durch unabhängige Quellen nicht bestätigt: Dazu gehört die Behauptung, er habe Yangzhou regiert und bei der Belagerung von Xiangyang Katapulte bauen lassen; auch die Daten der Belagerung stimmen nicht überein. Das wird als Übertreibung oder Überlieferungsfehler gedeutet.",
+        "Einen einzelnen Originaltext gibt es nicht; mehr als hundert Handschriften unterscheiden sich voneinander. Wie viel romanhafte Ausschmückung Rustichello dem Text hinzufügte und welche Abschnitte später ergänzt wurden, ist nicht sicher bekannt."
+      ]
+    }
   },
   "kolomb-ilk-yolculuk-1492": {
     "baslik": "Das Ufer um zwei Uhr nachts",
@@ -1066,6 +1078,18 @@
         ],
         "aciklama": "Dem Text zufolge gelangte die Nachricht durch die verschlüsselte Meldung des Times-Korrespondenten James Morris nach London und wurde am Morgen des 2. Juni, dem Krönungstag, bekannt gegeben."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Edmund Hillary und Tenzing Norgay erreichten den Gipfel des Everest am 29. Mai 1953 gegen 11.30 Uhr morgens; die Expedition leitete John Hunt.",
+        "Der Gipfelweg verlief von der nepalesischen Seite aus über den Khumbu-Gletscher und den Südsattel.",
+        "Die Nachricht wurde am 2. Juni 1953, dem Tag der Krönung Königin Elisabeths II., in London bekannt gegeben."
+      ],
+      "tartismali": [
+        "Erreichten George Mallory und Andrew Irvine 1924 den Gipfel? Noel Odell sah sie auf dem Grat, konnte den Ort aber nicht genau bestimmen. Mallorys Leichnam wurde 1999 gefunden, Überreste, die vermutlich Irvine gehören, 2024; da die Kamera nicht gefunden wurde, bleibt die Frage offen.",
+        "Ist die Hillary Step beim Erdbeben 2015 eingestürzt? Tim Mosedale sagte 2017, sie sei „nicht mehr da“; Ang Tshering Sherpa, der Präsident des nepalesischen Bergsteigerverbands, sagte dagegen, die Stufe sei noch an ihrem Platz und nur von dickem Schnee bedeckt.",
+        "Tenzing Norgays Geburtsort ist umstritten; die Aufzeichnungen sind unzureichend. Er selbst sagte, er sei als Kind einer tibetischen Familie in der nepalesischen Khumbu-Region geboren; spätere Darstellungen, etwa ein Buch, an dem sein Sohn als Koautor beteiligt war, schreiben, er sei in Tibet geboren. Sein Geburtsdatum ist unbekannt."
+      ]
+    }
   }
 }

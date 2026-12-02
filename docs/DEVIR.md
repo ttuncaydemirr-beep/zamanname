@@ -1,0 +1,38 @@
+# Zamanname — Devir notu (2 Aralık 2026)
+
+Bu dosya, önceki uzun sohbetten yeni sohbete geçiş için hazırlandı. Yeni sohbette ilk iş bunu oku.
+
+## Sabit kurallar (kullanıcının kesin istekleri)
+- Her zaman Türkçe, sade dille konuş; kullanıcı programcı değil. Her dosya/CI/sayfa için doğrudan bağlantı ver.
+- Sarı ile laciverti (ve sarının yanında hiçbir mavi tonu) ASLA yan yana kullanma.
+- Dinî konular yok (Ramazan geceleri, Evliya Çelebi, Canossa kalabilir); 2003 sonrası Türk siyaseti yok.
+- Reklam: ana sayfada, testlerde ve Atatürk hikâyelerinde reklam YOK; sticky/vignette yok.
+- Her iş ayrı dalda; kullanıcı onayı olmadan main'e birleştirme yok; her yayın bir sürüm adı alır (v14.x). Not: git etiketleri (tag) bu ortamdan GitHub'a gönderilemiyor (403); sürüm adı birleştirme mesajında yazılı.
+- Her iş bitince onay iste, işin adını ve büyüklüğünü söyle. Ekip ajanları varsayılan Sonnet; en fazla 3 Opus; zor görsel tasarımda Fable.
+- Toplu e-posta asla. Stüdyo adı: Demir Games Studio. Sitenin iletişim adresi: iletisim@zamanname.com (ImprovMX ile Gmail'e yönleniyor).
+- Search Console TXT kaydını silme. Kullanıcının bilgisayarı şirket bilgisayarı: program kuramaz, zip açamaz.
+- Doğruluk: hikâyeler yapay zekâyla yazılıyor; "Nasıl hazırlıyoruz?" sayfasında dürüstçe yazıyor (insan uzman denetimi yok). Yalan yok.
+
+## Teknik
+- Depo: github.com/ttuncaydemirr-beep/zamanname (herkese açık). `main` = kaynak; push sonrası CI (derle-denetle-yayinla) `dist`'i `yayin` dalına yayınlar → zamanname.com. `insta` dalı = Instagram görselleri + araclar/ (kart_uret.py, hikaye_uret.py, NASIL.md) + plan/.
+- Derleme: `python3 build.py && python3 build_site.py --og-yok`. Yerel sunucu: `python3 kontrol/adim3/sunucu.py 8731 &`. Denetim: `python3 kontrol/tasarim/dogrula.py` (96 madde), `python3 kontrol/ci/ceviri_ci.py`. Test sonrası `git checkout -- kontrol`.
+- Veri: `data/<kategori>.json`, `data/test/testler.json`, `data/ceviri/<dil>/<kategori>.json`. Yazım kuralları: YAZAR_REHBERI.md, TEST_REHBERI.md, CEVIRI_REHBERI.md, ATATURK_REHBERI.md. Hikâye birleştirme betiği: `araclar/ekle.py` (devir dalında). Yazım ekip görev örnekleri: `araclar/yazim/`.
+- Hikâye hattı: Sonnet yazar → bağımsız Opus doğruluk denetçisi → Sonnet düzeltici (4 dil) → birleştir, test, onay, yayın.
+- Ölçüm: Umami Cloud (çerezsiz), Website ID build_site.py'de. Olaylar: okundu, test-bitti, dinle, gunun-sorusu, kaydet, paylas.
+- Google başlığı: isteğe bağlı `seoBaslik` alanı (hikâye + çeviri). 30 öncelikli hikâyede dolu (docs/oncelikli30.txt, docs/seo30.md).
+
+## Yapılanlar (30 Kasım – 1 Aralık)
+v13.2 Umami ölçüm · v13.3 günün sorusu, okuma listesi, yeni eklenenler, paylaşım, içindekiler · v14.0 Zaman Garı ana sayfası + Günün Nüshası (prototip: docs/tasarim-gar/) · v14.1 "Nasıl hazırlıyoruz?" sayfası + Hakkımızda düzeltmeleri · v14.2 seoBaslik altyapısı · v14.3 30 hikâyeye 4 dilde Google başlığı · v14.4 iletisim@zamanname.com.
+Alan adı: isimtescil'de Whois gizliliği ve transfer kilidi açık; DNS'e ImprovMX MX+SPF eklendi.
+
+## Sıradaki işler (onaylı sıra)
+1. Kesinlik kutusu kalan 103 hikâye (parti parti; hat: Sonnet yazar → bağımsız Opus denetçi → Sonnet çevirmen; araç: araclar/kesinlik_ekle.py). v14.5 (dal kaynak-kutu): 499/500 kaynağa bağlantı (data/_kaynak_url.json = doğrulanmış adresler, kitaplara otomatik WorldCat), 30 öncelikli hikâyede kutu, 14 hikâyede denetim düzeltmesi.
+2. Yeni 7 hikâye: Bastille (1789), Berlin Duvarı (1989), Apollo 13 (1970), Mohaç (1526), Rosetta Taşı (1799), Süveyş Kanalı (1869), ENIAC (1946). Haftada 1–2 hikâye temposu.
+3. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
+4. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
+Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (veriye göre, onaysız eklenmez); e-posta bülteni (toplu e-posta kuralı nedeniyle yok).
+
+## Bekleyen dış durumlar
+- AdSense: "Hazırlanıyor". Onay gelince AB izin mesajı (docs/CEREZ_PLANI.md) + gizlilik sayfasının reklam bölümü güncellenecek.
+- Hatırlatmalar (2 Aralık sohbetinde yeniden kuruldu; sohbet değişirse yeniden kurulmalı): 7 Aralık 19:12 Umami verisi + ana sayfa reklamı kararı; 5 Ocak 19:07 Google başlıkları etkisi (Search Console karşılaştırması). Aylık Instagram planı görevi (her ayın 22'si) ayrıca çalışıyor.
+- Kullanım: haftalık sınır Cumartesi 13:00 (İstanbul) sıfırlanır.

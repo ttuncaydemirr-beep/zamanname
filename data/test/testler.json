@@ -3046,15 +3046,15 @@
   ],
   "istanbul-depremi-kiyamet-i-sugra-1509": [
     {
-      "soru": "1509 depreminden sonra çıkarılan fermanla yeni yapılar için ne istendi?",
+      "soru": "Metne göre, depremden sonra dolgu zeminlere bina yapılmasını yasaklayan ferman için ne söylenebilir?",
       "secenekler": [
-        "Dolgu zemine bina yapılmaması ve evlerin ahşap iskeletli (hımış) olması",
-        "Bütün yeni evlerin kalın taş ve kerpiç duvarlarla yapılması",
-        "Hiçbir binanın, cami ve saraylar dışında, iki kattan yüksek yapılmaması",
-        "Kıyıdaki evlerin dalgalardan korunmak için surların dışına taşınması"
+        "Ferman metni bugün Topkapı Sarayı'nda sergilenmektedir",
+        "Bazı aktarımlarda geçer, ancak kaynağı tartışmalıdır",
+        "Ferman yalnızca saraylar ve camiler için geçerliydi",
+        "Ferman ancak 1999 depreminden sonra ortaya çıkarıldı"
       ],
-      "dogru": 0,
-      "aciklama": "Metne göre fermanla dolgu zeminlere bina yapılması yasaklandı ve yeni evlerin ahşap iskeletli, yani hımış tekniğiyle yapılması istendi."
+      "dogru": 1,
+      "aciklama": "Metin, dolgu zemin yasağı ve ahşap ev fermanından 'bazı aktarımlara göre' diye söz eder ve bu fermanın kaynağının tartışmalı olduğunu belirtir."
     },
     {
       "soru": "Yeni evlerde ahşap iskelet neden tercih edildi?",

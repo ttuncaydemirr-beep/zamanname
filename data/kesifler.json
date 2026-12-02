@@ -558,7 +558,19 @@
         "Hans Ulrich Vogel, Marco Polo Was in China: New Evidence from Currencies, Salts and Revenues (2013)",
         "Laurence Bergreen, Marco Polo: From Venice to Xanadu (2007)"
       ],
-      "kategori": "kesifler"
+      "kategori": "kesifler",
+      "kesinlik": {
+        "kesin": [
+          "Marco Polo, babası Niccolò ve amcası Maffeo ile 1271'de Venedik'ten Doğu'ya yola çıktı ve 1295 dolayında geri döndü.",
+          "Yolculuğu anlatan kitap, Marco'nun 1298 dolayında Cenova'da tutsakken Rusticello'ya anlatmasıyla yazıldı.",
+          "Marco Polo Ocak 1324'te Venedik'te öldü; vasiyetnamesi günümüze ulaştı."
+        ],
+        "tartismali": [
+          "Marco gerçekten Çin'e gitti mi? Frances Wood (1995), çay, Çin Seddi ve ayak bağlamanın kitapta geçmemesinden kuşkulandı; Hans Ulrich Vogel para ve tuz vergisi ayrıntılarının Yuan kaynaklarıyla örtüştüğünü gösterdi. Çoğu tarihçi gittiğini kabul eder.",
+          "Marco'nun kitaptaki bazı rolleri bağımsız kaynaklarla doğrulanmıyor: Yangzhou'yu yönettiği ve Xiangyang kuşatmasında mancınık yaptırdığı iddiası bunlardandır; kuşatma tarihleri de uyuşmaz. Bunlar abartı ya da aktarma hatası olarak yorumlanır.",
+          "Elimizde tek bir özgün metin yok; yüzü aşkın el yazması birbirinden farklıdır. Rusticello'nun metne ne kadar roman süsü kattığı ve hangi bölümlerin sonradan eklendiği kesin bilinmiyor."
+        ]
+      }
     },
     {
       "id": "kolomb-ilk-yolculuk-1492",
@@ -798,7 +810,19 @@
         "Edmund Hillary, High Adventure (1955)",
         "Tenzing Norgay ve James Ramsey Ullman, Tiger of the Snows (1955)"
       ],
-      "kategori": "kesifler"
+      "kategori": "kesifler",
+      "kesinlik": {
+        "kesin": [
+          "Edmund Hillary ve Tenzing Norgay, 29 Mayıs 1953'te sabah 11.30 dolayında Everest'in zirvesine ulaştı; sefere John Hunt başkanlık ediyordu.",
+          "Zirve yolu Nepal tarafından, Khumbu Buzulu ve Güney Col üzerinden izlendi.",
+          "Haber, 2 Haziran 1953'te Kraliçe II. Elizabeth'in taç giyme günü Londra'da duyuruldu."
+        ],
+        "tartismali": [
+          "George Mallory ile Andrew Irvine 1924'te zirveye ulaştı mı? Noel Odell onları sırtta gördü ama yerini netleştiremedi. Mallory'nin cesedi 1999'da, Irvine'a ait olduğu düşünülen kalıntılar 2024'te bulundu; kamera bulunamadığı için soru açık.",
+          "Hillary Basamağı 2015 depreminde çöktü mü? Tim Mosedale 2017'de \"artık yok\" dedi; Nepal Dağcılık Derneği başkanı Ang Tshering Sherpa ise basamağın yerinde olduğunu, yalnızca kalın karla örtüldüğünü söyledi.",
+          "Tenzing Norgay'ın doğum yeri tartışmalıdır; kayıtlar yetersizdir. Kendisi Tibetli bir ailenin çocuğu olarak Nepal'in Khumbu bölgesinde doğduğunu söyledi; oğlunun ortak yazarı olduğu kitap gibi sonraki anlatımlar Tibet'te doğduğunu yazar. Doğum tarihi bilinmiyor."
+        ]
+      }
     }
   ]
 }

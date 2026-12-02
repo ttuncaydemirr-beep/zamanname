@@ -9,7 +9,7 @@
     "bolumler": [
       {
         "baslik": "Spatenstiche auf dem windigen Hügel",
-        "metin": "Nahe dem Eingang der Dardanellen, am Rand einer flachen Ebene, erhebt sich ein niedriger Hügel. Der Wind weht von Norden und wirbelt Staub auf, in der Ferne schimmert das Blau der Ägäis. Die Dorfbewohner nennen den Hügel Hisarlık. Im Frühjahr 1870 beginnen hier Hunderte von Arbeitern auf Anweisung eines deutschen Geschäftsmannes, einen gewaltigen Graben auszuheben, der den Hügel mitten entzweischneidet.\n\nDer Mann war Heinrich Schliemann. Im Handel zu großem Vermögen gekommen, las er seit seiner Jugend Homers Ilias. Ihn trieb eine einzige Frage um: Hatte es die Stadt des Achilles, des Hektor und des Königs Priamos – Troja – wirklich gegeben?\n\nDer Ilias zufolge hatte der trojanische Prinz Paris die Spartanerin Helena entführt; die achaiischen (griechischen) Könige zogen aus, um sie zurückzuholen, und begannen eine zehn Jahre währende Belagerung. Die antiken Griechen und Römer hielten diesen Krieg für ein wirkliches Ereignis. Viele Gelehrte des 19. Jahrhunderts dagegen glaubten, die Geschichte sei zur Gänze Legende. Schliemann wollte diese Ansicht widerlegen."
+        "metin": "Nahe dem Eingang der Dardanellen, am Rand einer flachen Ebene, erhebt sich ein niedriger Hügel. Der Wind weht von Norden und wirbelt Staub auf, in der Ferne schimmert das Blau der Ägäis. Die Dorfbewohner nennen den Hügel Hisarlık. Im Frühjahr 1870 beginnt hier ein deutscher Geschäftsmann zu graben; in den folgenden Jahren werden täglich 80 bis 160 Arbeiter auf seine Anweisung einen gewaltigen Graben ausheben, der den Hügel mitten entzweischneidet.\n\nDer Mann war Heinrich Schliemann. Im Handel zu großem Vermögen gekommen, las er seit seiner Jugend Homers Ilias. Ihn trieb eine einzige Frage um: Hatte es die Stadt des Achilles, des Hektor und des Königs Priamos – Troja – wirklich gegeben?\n\nDer Ilias zufolge hatte der trojanische Prinz Paris die Spartanerin Helena entführt; die achaiischen (griechischen) Könige zogen aus, um sie zurückzuholen, und begannen eine zehn Jahre währende Belagerung. Die antiken Griechen und Römer hielten diesen Krieg für ein wirkliches Ereignis. Viele Gelehrte des 19. Jahrhunderts dagegen glaubten, die Geschichte sei zur Gänze Legende. Schliemann wollte diese Ansicht widerlegen."
       },
       {
         "baslik": "Bekannt: Der Hügel ist tatsächlich eine uralte Stadt",
@@ -105,7 +105,19 @@
         ],
         "aciklama": "Laut Text bestand Hisarlık nicht aus einer einzigen Stadt, sondern aus den Schichten von mindestens neun Siedlungen (Troja I–IX), die von etwa 3000 v. Chr. bis in die römische Zeit reichten. Eine Inschrift, die die Ilias bestätigt, wurde dagegen nicht gefunden."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Auf dem Hügel von Hisarlık liegen mindestens neun Siedlungsschichten übereinander (Troja I–IX); die älteste reicht bis etwa 3000 v. Chr., die jüngste bis in die römische Zeit.",
+        "Der „Schatz des Priamos“, den Schliemann 1873 fand, stammt aus der Schicht Troja II; diese Schicht ist etwa tausend Jahre älter als der von Homer geschilderte Krieg.",
+        "Hisarlık wurde 1998 in die UNESCO-Welterbeliste aufgenommen."
+      ],
+      "tartismali": [
+        "Hat der Krieg der Ilias wirklich stattgefunden? Als Kandidaten gelten die Schichten Troja VI (um 1300 v. Chr., vermutlich durch ein Erdbeben zerstört) und Troja VIIa (um 1180 v. Chr., durch Feuer beendet). Eine Inschrift oder ein sicherer Beleg für einen griechischen Angriff wurde nicht gefunden.",
+        "Dass Wilusa in den hethitischen Texten Troja ist, wird von den meisten Fachleuten angenommen, ist aber nicht endgültig bewiesen. Dass die Macht namens Ahhiyawa Homers Achaier, also die mykenischen Griechen, waren, ist ebenfalls eine Annahme.",
+        "Größe und Bedeutung von Troja VI sind umstritten. Korfmanns Team argumentierte, eine ausgedehnte Unterstadt und ein bedeutendes Handelszentrum gefunden zu haben; Kritiker wie Frank Kolb hielten diese Deutung Anfang der 2000er Jahre für übertrieben und die Stadt für eine kleinere Burgstadt."
+      ]
+    }
   },
   "piri-reis-haritasi-1513": {
     "baslik": "Ein Ozean auf Gazellenhaut",
@@ -208,7 +220,18 @@
         ],
         "aciklama": "Laut Text waren Informationen über neue Küsten im Zeitalter der Entdeckungen Geheimnisse, die die Staaten zu hüten versuchten. Deshalb ist es bemerkenswert, dass Piri Reis Karten in verschiedenen Sprachen zusammentragen konnte. Kolumbus hatte den Atlantik bereits 1492 überquert."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Piri Reis zeichnete die Karte in Gelibolu (Gallipoli) im Muharrem 919 (März–April 1513) auf Gazellenhaut.",
+        "Die Karte wurde 1929 im Topkapı-Palast gefunden und wird heute im Topkapı-Palastmuseum aufbewahrt.",
+        "In den Anmerkungen auf der Karte gibt Piri Reis an, etwa zwanzig Quellen benutzt zu haben; darunter befinden sich portugiesische Karten und eine Karte des Kolumbus."
+      ],
+      "tartismali": [
+        "Piri Reis schreibt, er sei über einen gefangenen spanischen Seemann an die Karte des Kolumbus gelangt. Da Kolumbus' eigene Karten verloren sind, lässt sich diese Behauptung nicht überprüfen; ob die Karte tatsächlich auf einer solchen Quelle beruht, bleibt unbewiesen.",
+        "Charles Hapgood behauptete, die Südküste sei das eisfreie Antarktika. Diese Ansicht wird wissenschaftlich zurückgewiesen; die meisten Forscher sehen in dem Gebiet den hypothetischen Südkontinent, der auf Karten der Zeit häufig gezeichnet wurde (Terra Australis), oder die Küste Südamerikas, die gebogen wurde, damit sie aufs Blatt passt."
+      ]
+    }
   },
   "kayip-roanoke-kolonisi-1590": {
     "baslik": "Ein einziges Wort, in einen Pfosten geritzt",
@@ -639,7 +662,19 @@
         ],
         "aciklama": "Laut Text beruhen diese Behauptungen auf keinerlei Beweis: Die Inschriften sind griechisch, die Astronomie beruht auf babylonischen und griechischen Beobachtungen, die Zahnräder wurden mit Handwerkzeugen geschnitten. Der Mechanismus zeigt das Wissen der hellenistischen Epoche."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Der Mechanismus wurde 1900–1901 aus einem antiken Schiffswrack nahe der Insel Antikythera geborgen; ein Zahnrad darin bemerkte 1902 Valerios Stais.",
+        "Die Bronzekonstruktion aus Zahnrädern, die mit einer Handkurbel angetrieben wurde, zeigte die Stellung von Sonne und Mond, die Mondphasen, den Kalender und Finsternisvorhersagen an.",
+        "Das Wrack wird auf etwa 70–60 v. Chr. datiert; der Mechanismus muss also früher gebaut worden sein."
+      ],
+      "tartismali": [
+        "Weder Entstehungszeit noch Herstellungsort stehen fest. Die Vorschläge reichen von etwa 205 v. Chr. bis 87 v. Chr.; als mögliche Orte werden Rhodos, die Gegend um Korinth und Pergamon genannt. Eine Verbindung zu Archimedes oder Hipparchos ist Vermutung.",
+        "Es ist umstritten, ob der Kalenderring einen Sonnenkalender mit 365 Tagen oder einen Mondkalender mit 354 Tagen anzeigte. Statistische Studien von 2020 und 2024, die die Löcher im bruchstückhaften Ring zählen, stützten eher die Variante 354 (oder 355); das ist jedoch keine direkte Beobachtung, sondern ein Rückschluss.",
+        "Die Inschriften erwähnen fünf Planeten, doch keines der Planetenzahnräder ist erhalten. Das 2021 vorgeschlagene Gesamtmodell ist eine Rekonstruktion; wie die Planetenanzeige tatsächlich funktionierte, ist unbekannt."
+      ]
+    }
   },
   "voynich-el-yazmasi-1420": {
     "baslik": "Das Buch, das niemand lesen kann",
@@ -1279,6 +1314,18 @@
         ],
         "aciklama": "Laut Text schwächte der für das Zelt geschnittene Einschnitt die Schneeschicht, vom Berg herabwehende Winde häuften langsam Schnee auf dem oberen Hang an, und Stunden später löste sich eine kleine Schneebrettlawine."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In der Nacht vom 1. auf den 2. Februar 1959 starben im nördlichen Ural neun Wanderer der Djatlow-Gruppe; das Zelt war von innen aufgeschnitten worden und wurde am 26. Februar leer gefunden.",
+        "Nach den Ermittlungen von 1959 starben sechs Personen an Unterkühlung und drei an schweren Verletzungen; die Akte wurde mit der Formel „unwiderstehliche Naturgewalt“ geschlossen.",
+        "Die russische Staatsanwaltschaft nahm die Ermittlungen 2019 wieder auf und erklärte im Juli 2020, die Todesursache sei eine Lawine gewesen."
+      ],
+      "tartismali": [
+        "Die Lawinenerklärung ist nicht gesichert. Es wurden keine Lawinenreste gefunden, und die Neigung des Hangs sowie die Lage des Zeltes wurden infrage gestellt. Ein Schweizer Modell von 2021 zeigte, dass dieses Szenario plausibel ist, doch auch seine Autoren sagen, dass dies ein Plausibilitätsnachweis und kein Beweis sei.",
+        "Die Ursache der schweren Brust- und Schädelverletzungen bei drei der vier im Bachbett gefundenen Personen ist umstritten. Simulationen zeigten, dass eine kleine Schneebrettlawine ähnliche Verletzungen verursachen kann; manche Fachleute finden das überraschend. Auch die Ursache der Weichteilverluste an einigen Leichen ist nicht sicher bekannt.",
+        "Es wurden Dutzende Theorien vorgebracht, etwa ein Militärtest, Strahlung, Infraschall oder ein Angriff von außen. Die gemeldete Strahlungsspur an der Kleidung eines Opfers nährte manche davon, doch rund um das Zelt gab es nur die Spuren der Gruppe selbst, und keine Theorie ist durch Dokumente belegt."
+      ]
+    }
   }
 }

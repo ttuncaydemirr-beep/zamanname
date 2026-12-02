@@ -30,7 +30,7 @@ YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
     "de": ["/de/datenschutz/", "/de/ueber-uns/", "/de/kontakt/", "/de/so-arbeiten-wir/"],
     "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/", "/ar/how-we-work/"],
 }
-GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar"]
+GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar", "kaynakLink", "kesinlik"]   # kaynakLink: zn_ortak hesaplar; kesinlik: "kesin olan / tartışmalı olan" kutusu
 LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji", "seoBaslik"]   # seoBaslik: isteğe bağlı Google başlığı
 OG_SURUM = "og-v4"   # v4: oxipng ile kayıpsız ek sıkıştırma
 DIST = ROOT / "dist"
@@ -343,6 +343,7 @@ def main():
             c = cev.get(l, {}).get(h["id"])
             if not c: continue
             g = {f: (c[f] if (f in c and c[f] != "") else h.get(f)) for f in GOVDE}
+            if "kesinlik" not in c: g["kesinlik"] = None   # çevirisi yoksa kutu Türkçe gösterilmez
             base = tests.get(h["id"])
             if base:
                 ct = c.get("test")

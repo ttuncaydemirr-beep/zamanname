@@ -17,7 +17,7 @@
       },
       {
         "baslik": "A world carved in stone",
-        "metin": "The archaeological evidence is clear: the largest structures contain two giant central pillars, surrounded by smaller pillars linked to one another by walls. The tallest pillars, the two central pillars of Enclosure D, reach about 5.5 metres; according to the excavation team's calculations, each weighs roughly 8 to 10 tonnes. The surrounding pillars are smaller, but still around 4 metres tall. The stones were carved in a single piece from the hill's own limestone, and unfinished pillars still lie in the nearby quarries. One of them is about 7 metres long; had it been completed, it is estimated that it would have weighed around 50 tonnes.\n\nOn the sides of some central pillars, arms and hands are carved in relief, and on the front a belt and loincloth. These details suggest that the T shape is in fact a faceless, abstracted human body. The stones depict a wide range of animals: foxes, wild boars, snakes, vultures, wild ducks, gazelles, wild sheep, lions, bulls, scorpions and insects. The excavations have also yielded flint tools, grinding stones and thousands of animal bones.\n\nAll of this was made in the Pre-Pottery Neolithic, an age when people did not yet produce fired clay vessels. The hill is thought to have been in use until around 8000 BC, for at least 1,500 years.\n\nWhy do these details matter? Because quarrying a single pillar, moving it up the hill and standing it upright requires dozens of people working together for days, someone planning the work, and everyone being fed in the meantime. In other words, the builders of Göbeklitepe, hunter-gatherers though they were, lived in far larger and better-organised communities than once believed. The large quantities of grinding stones and wild cereal remains found in the excavations suggest that food was prepared here on a large scale, and, according to some researchers, that communal feasts were held. The idea of feasting, however, is more interpretation than finding."
+        "metin": "The archaeological evidence is clear: the largest structures contain two giant central pillars, surrounded by smaller pillars linked to one another by walls. The tallest pillars, the two central pillars of Enclosure D, reach about 5.5 metres; according to the excavation team's calculations, each weighs roughly 8 to 10 tonnes. The surrounding pillars are smaller, but still around 4 metres tall. The stones were carved in a single piece from the hill's own limestone, and unfinished pillars still lie in the nearby quarries. One of them is about 7 metres long; had it been completed, it is estimated that it would have weighed around 50 tonnes.\n\nOn the sides of some central pillars, arms and hands are carved in relief, and on the front a belt and loincloth. These details suggest that the T shape is in fact a faceless, abstracted human body. The stones depict a wide range of animals: foxes, wild boars, snakes, vultures, wild ducks, gazelles, wild sheep, lions, bulls, scorpions and insects. The excavations have also yielded flint tools, grinding stones and thousands of animal bones.\n\nAll of this was made in the Pre-Pottery Neolithic, an age when people did not yet produce fired clay vessels. The hill is thought to have been in use until around 8000 BC, for at least 1,500 years.\n\nWhy do these details matter? Because quarrying a single pillar, moving it up the hill and standing it upright requires many people working together, someone planning the work, and everyone being fed in the meantime. For this reason many researchers think that the builders of Göbeklitepe, hunter-gatherers though they were, lived in more organised communities than once believed; how many people the work took, however, is disputed. The large quantities of grinding stones and wild cereal remains found in the excavations suggest that food was prepared here on a large scale, and, according to some researchers, that communal feasts were held. The idea of feasting, however, is more interpretation than finding."
       },
       {
         "baslik": "Temple or village?",
@@ -100,7 +100,19 @@
         ],
         "aciklama": "According to the text, the idea of deliberate burial is no longer widely accepted; it is debated whether some of the structures may have filled up with debris sliding down the slope. The other options are supported by excavation findings."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Göbeklitepe is an archaeological site near Şanlıurfa, famous for its circular structures and giant T-shaped stone pillars, and dated to roughly 9500–8000 BC.",
+        "The structures were built in the Pre-Pottery Neolithic, when people had not yet made pottery, thousands of years before the first phase of Stonehenge.",
+        "Excavations led by Klaus Schmidt began in 1995; the site was inscribed on the UNESCO World Heritage List in 2018."
+      ],
+      "tartismali": [
+        "A temple or a village? Schmidt regarded the site as a ceremonial centre that nobody lived in. Researchers such as Banning argued that it was a settlement; residential buildings and cisterns found since 2019 have strengthened that view, but the debate continues.",
+        "Were the structures buried on purpose? It was once thought that the rings were deliberately filled in; today many researchers point to fill that built up through landslides and repairs. Why the pillars were replaced is unknown.",
+        "Monument first, or farming? It has been suggested that the great gatherings sped up the domestication of wild cereals; however, it is unclear whether the grain found here was wild or cultivated, and whether settled life came before or after farming remains debated."
+      ]
+    }
   },
   "hititler-kades-antlasmasi-mo-1259": {
     "baslik": "The Silver Tablet: From Kadesh to a Lasting Peace",
@@ -1588,7 +1600,18 @@
         ],
         "aciklama": "According to the text, in many languages this expression is used to mean overcoming a seemingly insoluble problem in a bold and unconventional way."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Alexander arrived in Gordion, the ancient Phrygian capital then under Persian rule, in the spring of 333 BC.",
+        "Gordion is a real place: excavations have uncovered a fortification wall, palace buildings and a huge burial mound.",
+        "After Gordion, Alexander descended into Cilicia and defeated the Persian King Darius III at Issus the same year."
+      ],
+      "tartismali": [
+        "How did Alexander undo the knot? In the most common version he cut it with his sword; the account that Arrian and Plutarch trace to Aristobulus says that he pulled out the pin holding the yoke. Which one is true is unknown; some modern scholars find the pin account more plausible.",
+        "The name \"Midas Mound\" is misleading. Because the timber of the burial chamber dates to about 740 BC, most scholars think the tomb was built before Midas, perhaps for his father Gordias; whether Gordias was a historical person has not been proven by documents."
+      ]
+    }
   },
   "cengiz-han-kurultay-1206": {
     "baslik": "A Kurultai on the Banks of the Onon",
@@ -1691,7 +1714,19 @@
         ],
         "aciklama": "According to the text, the records used the Uyghur script, learned from Uyghur scribes who had served the Naimans in 1204."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "At the kurultai (assembly) held at the headwaters of the Onon River in 1206, Temüjin was proclaimed ruler of the Mongol tribes with the title Genghis Khan.",
+        "The people were reorganised into units of ten, a hundred, a thousand and ten thousand; the Mongolian language began to be written down in the Uyghur alphabet.",
+        "Genghis Khan died in 1227 during the campaign against Western Xia."
+      ],
+      "tartismali": [
+        "Temüjin's year of birth is uncertain. The sources give 1155, 1162 and 1167; most historians accept 1162, while 1155 is supported by Rashid al-Din and a Chinese source, and 1167 by Paul Pelliot.",
+        "The meaning of the title “Genghis” is not known. Some say “vast as the ocean, universal ruler”; some link it with hardness and strength; others think the title had no particular meaning.",
+        "Whether the “Yasa” was a written legal code is debated. Genghis set up a judicial order, but according to modern historians he most likely did not put the laws in writing; what we know rests on later writers."
+      ]
+    }
   },
   "kanuni-sultan-suleyman-adalet-1520": {
     "baslik": "The Young Sultan's Test of Justice",
@@ -1703,7 +1738,7 @@
     "bolumler": [
       {
         "baslik": "From Manisa to Istanbul",
-        "metin": "Late September 1520. Unexpected news reaches the young prince serving as sanjak bey (provincial governor) in his palace at Manisa: his father, Sultan Selim I, known as Yavuz, “the Grim,” has died on the road to Edirne, near Çorlu. Suleiman sets out and arrives in Istanbul on 30 September. Because he is Selim's only surviving son, the struggles for the throne so common in Ottoman history do not take place this time.\n\nThe new sultan, in his mid-twenties, was coming to the throne after a father known for his harsh and swift campaigns. During Selim's eight-year reign, Ottoman territory had expanded as far as Syria, Egypt and the Hejaz. But this rapid growth had also left behind many problems in government and among the people that were waiting to be solved.\n\nWhen Suleiman reached Istanbul, he first visited the shrine of Eyüp Sultan, then went on to Topkapı Palace, where he received the oath of allegiance (biat) from the statesmen. A few days later his father's body also arrived in Istanbul and was buried with ceremony."
+        "metin": "Late September 1520. Unexpected news reaches the young prince serving as sanjak bey (provincial governor) in his palace at Manisa: his father, Sultan Selim I, known as Yavuz, “the Grim,” has died on the road to Edirne, near Çorlu. Suleiman sets out and arrives in Istanbul on 30 September. Because he is Selim's only surviving son, the struggles for the throne so common in Ottoman history do not take place this time.\n\nThe new sultan, in his mid-twenties, was coming to the throne after a father known for his harsh and swift campaigns. During Selim's eight-year reign, Ottoman territory had expanded as far as Syria, Egypt and the Hejaz. But this rapid growth had also left behind many problems in government and among the people that were waiting to be solved.\n\nOn 30 September Suleiman crossed from Üsküdar to Istanbul, went to the palace, took his seat on the throne and received the oath of allegiance (biat) from the statesmen. The next day he received his father's body at Edirnekapı; the funeral prayer was performed at the Fatih Mosque, and Selim was buried with ceremony."
       },
       {
         "baslik": "The making of a prince",
@@ -1711,7 +1746,7 @@
       },
       {
         "baslik": "The first decisions",
-        "metin": "As the historian Halil İnalcık has emphasised, at the start of his reign Suleiman took decisions that put justice in the foreground. Some craftsmen and families who had been brought from Egypt to Istanbul under Selim were allowed to return home. It was decided that goods confiscated from merchants during the trade embargo against Iran should be returned to their owners. According to the chronicles, some officials accused of abusing their positions were also punished.\n\nThese decisions are interpreted as the young sultan's effort to present himself to the people as a “just ruler.” In Ottoman political thought, justice was regarded as the foundation on which the survival of the state rested: if the ruler is just, the people prosper, taxes are collected regularly and the army remains strong. Suleiman's first steps were an open declaration of this idea.\n\nWe learn the details of these decisions and measures largely from the Ottoman chronicles of the period. It should be kept in mind that these chronicles tended to praise the sultan; but it is clear that emphasising justice at the start of a new reign was a deliberate political message in the Ottoman tradition."
+        "metin": "As the historian Halil İnalcık has emphasised, at the start of his reign Suleiman took decisions that put justice in the foreground. Some craftsmen and families who had been brought from Tabriz and Cairo to Istanbul under Selim were allowed to return home. It was decided that goods confiscated from merchants during the trade embargo against Iran should be returned to their owners. According to the chronicles, some officials accused of abusing their positions were also punished.\n\nThese decisions are interpreted as the young sultan's effort to present himself to the people as a “just ruler.” In Ottoman political thought, justice was regarded as the foundation on which the survival of the state rested: if the ruler is just, the people prosper, taxes are collected regularly and the army remains strong. Suleiman's first steps were an open declaration of this idea.\n\nWe learn the details of these decisions and measures largely from the Ottoman chronicles of the period. It should be kept in mind that these chronicles tended to praise the sultan; but it is clear that emphasising justice at the start of a new reign was a deliberate political message in the Ottoman tradition."
       },
       {
         "baslik": "Kanun and sharia",
@@ -1801,7 +1836,19 @@
         ],
         "aciklama": "According to the text, the kanunnames determined how much tax the peasant would pay and what powers officials held; having the rules in writing was intended to limit arbitrary demands."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Suleiman came to the throne in September 1520 upon the death of his father Selim I (known as Yavuz), and reigned for 46 years until he died during the Szigetvár campaign in 1566.",
+        "During his reign Belgrade (1521) and Rhodes (1522) were taken, and the Hungarian army was defeated at Mohács (1526).",
+        "In this period, sanjak law codes (kanunnames) were prepared that put regulations on taxes, land and penalties in writing; in harmonizing state law with the sharia, the Shaykh al-Islam Ebussuud Efendi stood out."
+      ],
+      "tartismali": [
+        "Why was Prince Mustafa executed in 1553? Ottoman chronicles point to an intrigue by Hürrem Sultan and Rüstem Pasha. Other explanations stress Mustafa's popularity among the janissaries and sipahis as a candidate for the throne and the sultan's suspicion of rebellion; there is no consensus.",
+        "Later Ottoman writers regarded Suleiman's era as a \"golden age\" and as a model order. Present-day historians stress that this image was partly constructed afterwards and that the era had its own problems; the tendency of the chronicles to praise the sultan must also be kept in mind.",
+        "The cause of Selim I's death is not certain. According to the TDV Encyclopedia of Islam (TDV İslâm Ansiklopedisi), the large tumor on his back was probably a plague bubo; other accounts mention different illnesses."
+      ]
+    }
   },
   "mustafa-kemal-samsuna-cikis-1919": {
     "baslik": "One Morning on the Samsun Pier",
@@ -1911,7 +1958,19 @@
         ],
         "aciklama": "According to the text, the Istanbul government recalled him and dismissed him at the beginning of July; on the night of 8–9 July 1919 Mustafa Kemal resigned from the army and chose to remain in Anatolia."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "As Inspector of the Ninth Army, Mustafa Kemal left Istanbul aboard the steamer Bandırma on 16 May 1919 and reached Samsun on 19 May 1919.",
+        "Greek forces had landed at Izmir on 15 May 1919; on 22 June 1919 Mustafa Kemal issued the Amasya Circular.",
+        "The Erzurum and Sivas congresses met in the summer and autumn of 1919; the Grand National Assembly of Turkey opened in Ankara on 23 April 1920."
+      ],
+      "tartismali": [
+        "The size of the party aboard the Bandırma varies by source. The frequently cited list of the party has 18 names; some sources, counting the officers and soldiers who travelled with Mustafa Kemal, speak of more than 40 people.",
+        "Accounts differ on whose initiative led to the inspectorate being granted. One study describes a chain of recommendations running from Ali Fuat Pasha to the Minister of the Interior Mehmed Ali Bey, to Damat Ferid and to the sultan; other accounts stress British pressure.",
+        "The scope of the 1919 aims is debated. The Nutuk (1927) recounts events after the fact, drawing on documents; some historians find the account selective and say the aims took shape over time. There are also those who regard the Nutuk as the foundational document."
+      ]
+    }
   },
   "nelson-mandela-ozgurluk-1990": {
     "baslik": "The Man Who Walked Out of the Prison Gate",
@@ -3218,7 +3277,7 @@
       },
       {
         "baslik": "A battle lost, time won",
-        "metin": "After Thermopylae the Persian army advanced south and captured Athens. But the Athenians had already evacuated their city. A few weeks later, in the autumn of 480 BC, the Greek fleet defeated the Persian fleet in the Strait of Salamis. The following year, the land battle at Plataea brought the Persian campaign to an end.\n\nMilitarily, Thermopylae was a defeat, but it bought the Greeks time and showed that a common resistance was possible. Today the battle is read as a classic example of how well-chosen terrain can offset a difference in numbers, and of a leader's decision at a moment of crisis. It is also a lesson in the writing of history: most of what we know rests on a single author, Herodotus, so historians weigh his account carefully and compare it with other evidence."
+        "metin": "After Thermopylae the Persian army advanced south and captured Athens. But the Athenians had already largely evacuated their city. A few weeks later, in the autumn of 480 BC, the Greek fleet defeated the Persian fleet in the Strait of Salamis. The following year, the land battle at Plataea brought the Persian campaign to an end.\n\nMilitarily, Thermopylae was a defeat, but it bought the Greeks time and showed that a common resistance was possible. Today the battle is read as a classic example of how well-chosen terrain can offset a difference in numbers, and of a leader's decision at a moment of crisis. It is also a lesson in the writing of history: most of what we know rests on a single author, Herodotus, so historians weigh his account carefully and compare it with other evidence."
       }
     ],
     "alinti": {
@@ -3291,7 +3350,19 @@
         ],
         "aciklama": "According to the text, the land and sea defences were bound together; when the pass fell, the fleet withdrew south to Salamis and, remaining strong, prepared for the next great encounter."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In 480 BC, Xerxes's Persian army clashed at the pass of Thermopylae with a Greek force led by Leonidas, King of Sparta.",
+        "The Persians crossed the pass when they went around by a mountain path and came up behind the Greeks; Leonidas and the Spartans died in that battle.",
+        "The same year the Greeks defeated the Persian fleet at Salamis, and in 479 BC the Persian army at Plataea."
+      ],
+      "tartismali": [
+        "The size of the armies is not certain. Herodotus speaks of about 1.7 million Persian infantry; modern estimates are far lower, and one frequently given figure is about 200,000. For the Greek force, most sources say about 7,000 men.",
+        "Why did Leonidas stay behind? Herodotus gives reasons such as saving his allies and winning glory; some historians regard it as a deliberate rearguard action. Other scholars see his reason as an unsolved riddle.",
+        "Ephialtes's showing of the path rests on Herodotus; it has been suggested that the Persian scouting parties could have found the way themselves, and that the story is not very convincing. The day of the battle is also uncertain: estimates range from August to September."
+      ]
+    }
   },
   "malazgirt-meydan-muharebesi-1071": {
     "baslik": "A Friday at the Gates of Anatolia",
@@ -3398,7 +3469,19 @@
         ],
         "aciklama": "According to the text, the court had proclaimed a new emperor in Romanos's absence; the new government, which did not recognise Romanos, did not honour the agreement either."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On 26 August 1071, near Manzikert, the Seljuk army of Sultan Alp Arslan defeated the Byzantine army of Emperor Romanos IV Diogenes.",
+        "Romanos was taken prisoner in the battle and released under an agreement; but in his absence Michael VII had been proclaimed emperor in Istanbul. Romanos, who could not regain the throne, died in 1072.",
+        "After the battle, throne struggles continued in Byzantium, and Turkmen tribes settled in the interior of Anatolia in the following years."
+      ],
+      "tartismali": [
+        "The sizes of the armies are uncertain. For the Byzantine army, historians such as Haldon estimate about 40 thousand, while the TDV İslâm Ansiklopedisi gives about 200 thousand; for the Seljuk army, a few tens of thousands are estimated. The figures in medieval chronicles are unreliable.",
+        "Most accounts regard Andronikos Dukas's failure to commit the reserve force to the battle as a betrayal born of court rivalry. Psellos, however, who was close to the Dukas family, attributes the defeat mainly to Romanos's decisions; how deliberate the betrayal was remains unclear.",
+        "In Turkish historiography, Manzikert is regarded as the moment that opened the gates of Anatolia. Many modern historians, however, say that what proved decisive was less the battle itself than the Byzantine civil wars that followed it, and that whether the defeat alone was a turning point remains disputed."
+      ]
+    }
   },
   "istanbulun-fethi-1453": {
     "baslik": "Ships That Marched Overland",
@@ -3505,7 +3588,19 @@
         ],
         "aciklama": "According to the text, this castle, built in 1452 and called the “Throat-Cutter,” brought under control any help that might reach the city from the Black Sea."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "The siege began on 6 April 1453; the city fell in the general assault of 29 May 1453, and Mehmed II entered it the same day.",
+        "The Ottoman army used very large cannon against the walls; on 22 April Ottoman ships appeared inside the Golden Horn, which had been closed off with a chain.",
+        "The conquest ended the Byzantine Empire, and Istanbul became the capital of the Ottoman state."
+      ],
+      "tartismali": [
+        "The sizes of the armies are uncertain. Recent studies give 50,000–80,000 men for the Ottoman army, while contemporary Western witnesses speak of 160,000–300,000. The defenders, foreigners included, are generally counted at 7,000–8,000.",
+        "Most historians accept that the ships were brought down into the Golden Horn overland; however, the number of ships (about seventy in most accounts), the route taken and the method of transport vary from source to source and are debated.",
+        "How Constantine XI died is not known for certain. Barbaro, a Venetian who lived through the siege, reports rumours that his body was seen among the dead and that he hanged himself, while Ottoman sources say he was beheaded in the fighting."
+      ]
+    }
   },
   "canakkale-cephesi-1915": {
     "baslik": "Silent Mines in the Strait",
@@ -3542,7 +3637,7 @@
     ],
     "alinti": {
       "metin": "I don't order you to fight, I order you to die. In the time which passes until we die, other troops and commanders can come forward and take our places.",
-      "kaynak": "Mustafa Kemal, order given to the 57th Regiment at Arıburnu on 25 April 1915; this is not a written order but rests on Mustafa Kemal's own later account"
+      "kaynak": "Mustafa Kemal, order given to the 57th Regiment at Arıburnu on 25 April 1915; this is not a written order document; it appears in the Anafartalar memoirs that Mustafa Kemal wrote down in his own hand (Atatürk'ün Anafartalar Hatıraları, ed. Uluğ İğdemir, Belleten, Türk Tarih Kurumu)"
     },
     "kronoloji": [
       {
@@ -3610,7 +3705,19 @@
         ],
         "aciklama": "According to the text, Mustafa Kemal's swift decision prevented the landing forces from seizing the commanding heights of the peninsula."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "The Allied fleet's attack on the Straits on 18 March 1915 failed; the battleships Bouvet, Irresistible and Ocean were sunk.",
+        "On the night of 7–8 March the minelayer Nusret laid 26 mines in Erenköy Bay; on 18 March Allied ships struck mines in this area.",
+        "The Allies landed on the Gallipoli Peninsula on 25 April 1915; they failed to take the peninsula and completed their withdrawal on 9 January 1916."
+      ],
+      "tartismali": [
+        "There is no single figure for the casualties. Each side is estimated to have lost more than 250,000 men (dead, wounded and sick); deaths are put at between 56,900 and 87,000 for the Ottomans and between 43,000 and 61,400 for the Allies.",
+        "The ANZAC troops landed about 2 kilometres north of the planned site, off Arıburnu. Unseen currents or a navigational error are put forward as the reason; there is no definitive verdict.",
+        "Whether the fleet could have forced the Straits had it kept up the attack after 18 March is debated. Officers such as Keyes believed that the ammunition of the Ottoman forts was close to running out; the commander, de Robeck, did not continue the attack because of the danger from mines."
+      ]
+    }
   },
   "normandiya-cikarmasi-1944": {
     "baslik": "A Decision in the Eye of the Storm",

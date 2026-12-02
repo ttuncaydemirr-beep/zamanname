@@ -13,7 +13,7 @@
    },
    {
     "baslik": "One pharaoh, one tomb",
-    "metin": "The Great Pyramid was built in Egypt's Old Kingdom for Khufu (known by his Greek name, Cheops), a pharaoh of the 4th Dynasty. Khufu's reign is usually dated to roughly 2589–2566 BC, although dates for this early period of Egyptian history can shift by decades. The construction is thought to have taken some 20 to 27 years and to have been completed around 2560 BC.\n\nThe numbers are dizzying. The pyramid's original height was about 146.6 metres; today it stands at about 138.5 metres, because most of the outer casing stones were stripped away in later centuries and reused in other buildings. Each side of its base measures about 230 metres. It is estimated to contain some 2,300,000 stone blocks. The core is mostly local limestone; the outer casing was fine white limestone from the quarries of Tura on the opposite bank of the Nile; and the granite in the King's Chamber was brought from Aswan, about 800 kilometres to the south along the Nile. Its sides are aligned with the cardinal directions almost perfectly, with an average deviation of about one-tenth of a degree.\n\nInside the pyramid there are three main chambers: an unfinished underground chamber cut into the bedrock, and two within the structure itself. The uppermost, the King's Chamber, is built of granite blocks and contains a granite sarcophagus with no lid. It is reached by the Grand Gallery, a passage about 8.6 metres high with a corbelled ceiling. Some of the granite beams above the King's Chamber are calculated to weigh dozens of tons."
+    "metin": "The Great Pyramid was built in Egypt's Old Kingdom for Khufu (known by his Greek name, Cheops), a pharaoh of the 4th Dynasty. Khufu's reign is usually dated to roughly 2589–2566 BC, although dates for this early period of Egyptian history can shift by decades. The construction is thought to have taken some 20 to 27 years and to have been completed around 2560 BC.\n\nThe numbers are dizzying. The pyramid's original height was about 146.6 metres; today it stands at about 138.5 metres, because most of the outer casing stones were stripped away in later centuries and reused in other buildings. Each side of its base measures about 230 metres. It is estimated to contain some 2,300,000 stone blocks. The core is mostly local limestone; the outer casing was fine white limestone from the quarries of Tura on the opposite bank of the Nile; and the granite in the King's Chamber was brought from Aswan, about 800 kilometres to the south along the Nile. Its sides are aligned with the cardinal directions almost perfectly, with an average deviation of less than one-tenth of a degree.\n\nInside the pyramid there are three main chambers: an unfinished underground chamber cut into the bedrock, and two within the structure itself. The uppermost, the King's Chamber, is built of granite blocks and contains a granite sarcophagus with no lid. It is reached by the Grand Gallery, a passage about 8.6 metres high with a corbelled ceiling. Some of the granite beams above the King's Chamber are calculated to weigh dozens of tons."
    },
    {
     "baslik": "Merer's logbook",
@@ -100,7 +100,19 @@
     ],
     "aciklama": "According to the text, most of the casing stones were removed and used in other buildings. As a result, the pyramid both lost height and looks grey-brown today."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Great Pyramid was built at Giza in Egypt's Old Kingdom, for Pharaoh Khufu of the 4th Dynasty; its original height was about 146.6 metres.",
+    "The papyri of Merer, found at Wadi al-Jarf in 2013, document in writing the transport of limestone from Tura to Giza.",
+    "The workers' settlement and tombs at Giza show that the workers were regularly fed and received medical care; the evidence today does not support slave labour."
+   ],
+   "tartismali": [
+    "How many people worked on it? Herodotus says 100,000. Mark Lehner estimates about 5,000 and Zahi Hawass about 36,000; a 1999 construction-management study calculates an average of 13,000 and 40,000 at the busiest period.",
+    "How were the blocks raised? There are proposals involving straight, spiral and internal ramps, as well as levers. Many Egyptologists consider ramps the most likely, but no ramp remains have been found at the Great Pyramid; no model is proven.",
+    "The dates are not certain. Radiocarbon samples taken from the mortar came out hundreds of years older than the accepted chronology; experts attribute this to an “old wood” effect. The dates of Khufu's reign and of the pyramid's completion could shift by several decades."
+   ]
+  }
  },
  "vezuv-pompeii-ms-79": {
   "baslik": "The Cloud That Darkened the Sky: Vesuvius and Pompeii",
@@ -210,7 +222,19 @@
     ],
     "aciklama": "The text explains that while other ancient cities were torn down and rebuilt, Pompeii froze in a single moment, which is how we can learn about ordinary people's meals, shopping and election arguments. It notes that the first excavations were not scientific."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Vesuvius erupted in AD 79; Pompeii, Herculaneum and Stabiae were buried under ash, pumice and pyroclastic flows.",
+    "Pliny the Younger described the eruption years later in two letters to Tacitus; these are the main written eyewitness account of the event.",
+    "Excavations began at Herculaneum in 1738 and at Pompeii in 1748; these sites were inscribed on the UNESCO World Heritage List in 1997."
+   ],
+   "tartismali": [
+    "The date of the eruption is disputed. The traditional date is 24 August and rests on copies of Pliny's letter; but the copies also give other dates. Autumn fruits and a charcoal inscription dated 17 October, found in 2018, suggest autumn.",
+    "The number of dead is unknown. The remains of more than 1,500 people have been found in the two towns; estimates for the total are generally a few thousand, and some go as high as 16,000. Only a small part of the Herculaneum shore has been excavated.",
+    "The cause of the elder Pliny's death is uncertain. His nephew blames poisonous gas; because those with him were not affected, many researchers today consider a heart attack, a stroke or an asthma attack more likely."
+   ]
+  }
  },
  "efes-celsus-kutuphanesi-ms-117": {
   "baslik": "A Son's Gift: The Library of Celsus at Ephesus",
@@ -443,7 +467,7 @@
    },
    {
     "baslik": "From tokens to tablets",
-    "metin": "Even thousands of years before writing, people in Mesopotamia kept accounts with small clay tokens, that is, “counters” that were conical, spherical or disc-shaped. From the middle of the 4th millennium BC, these tokens were sometimes placed inside hollow clay balls, envelopes known as “bullae,” and sealed. The impressions of the tokens inside were pressed onto the outside of the envelope. Later, flat clay tablets appeared, impressed only with number signs.\n\nThe archaeologist Denise Schmandt-Besserat proposed a line of development running from tokens to envelopes, from there to numerical tablets and finally to writing. This explanation is widely accepted, but its details are still debated; it is also known that not every token was used for accounting. What is certain is that writing was not invented in a single moment but was born step by step out of a long tradition of record keeping."
+    "metin": "Even thousands of years before writing, people in Mesopotamia kept accounts with small clay tokens, that is, “counters” that were conical, spherical or disc-shaped. From the middle of the 4th millennium BC, these tokens were sometimes placed inside hollow clay balls, envelopes known as “bullae,” and sealed. The impressions of the tokens inside were pressed onto the outside of the envelope. Later, flat clay tablets appeared, impressed only with number signs.\n\nThe archaeologist Denise Schmandt-Besserat proposed a line of development running from tokens to envelopes, from there to numerical tablets and finally to writing. This explanation attracted wide interest, but it is criticised by many researchers and its details are still debated; it is also known that not every token was used for accounting. What is certain is that writing was not invented in a single moment but was born step by step out of a long tradition of record keeping."
    },
    {
     "baslik": "What do the tablets tell us?",
@@ -534,7 +558,19 @@
     ],
     "aciklama": "According to the text, different counting systems were used for different goods; one of them was the base-60 system that lies at the root of why we count 60 minutes in an hour today."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The thousands of early tablets found at Uruk (modern Warka, Iraq) show that writing in southern Mesopotamia emerged as a bookkeeping tool in the late 4th millennium BC.",
+    "The great majority of these early tablets are administrative records: lists of grain, beer, animals and workers.",
+    "For roughly the next three thousand years, cuneiform was used to write many languages, such as Sumerian, Akkadian and Hittite."
+   ],
+   "tartismali": [
+    "Was writing born first at Uruk? Labels from tomb U-j at Abydos in Egypt are dated to 3400-3200 BC. Some scholars regard Egyptian writing as independent; others think that only the idea of writing spread from Mesopotamia; there is no definite verdict.",
+    "The Schmandt-Besserat theory, which traces writing back to clay tokens and envelopes, has attracted interest but is widely criticized. According to its critics, not every token was used for accounting, and the causal link between tokens and writing has not been proven.",
+    "Is Uruk \"the world's first city\"? Around 3100 BC its population is estimated to have reached as many as 50,000. But settlements in northern Mesopotamia such as Hamoukar may have developed independently of Uruk; the word \"first\" depends on how a city is defined."
+   ]
+  }
  },
  "hammurabi-kanunlari-mo-1754": {
   "baslik": "Justice Carved in Stone: The Code of Hammurabi",

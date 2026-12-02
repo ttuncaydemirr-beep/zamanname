@@ -29,9 +29,13 @@ CARPAN = re.compile(r"(\d+(?:[.,]\d+)?)\s*(bin|milyon)\b", re.I)
 def _carp(m):
     return int(round(float(m.group(1).replace(",", ".")) * (1000 if m.group(2).lower().startswith("bin") else 1000000)))
 
+# Çeviride "1 million / 1,25 Millionen / 1.7 مليون" gibi yazılar da sayıya açılır (yanlış alarm olmasın)
+CARPAN_HEDEF = re.compile(r"(\d+(?:[.,]\d+)?)\s*(million|millionen|mio\.|مليون|ملايين)", re.I)
+
 def nums(t, kaynak=False):
     t = str(t or "").translate(AR_DIG)
     if kaynak: t = CARPAN.sub(lambda m: f"{m.group(0)} {_carp(m)}", t)
+    else: t = CARPAN_HEDEF.sub(lambda m: f"{m.group(0)} {int(round(float(m.group(1).replace(',', '.')) * 1000000))}", t)
     t = re.sub(r"(?<=\d)[.,٬   ](?=\d{3}\b)", "", t)  # binlik ayırıcı
     return set(re.findall(r"\d{2,}", t))
 
@@ -56,6 +60,12 @@ for h in src:
     pairs += [(f"bolum {i+1}", b.get("metin"), cb[i].get("metin") if i < len(cb) else "") for i, b in enumerate(h.get("bolumler", []))]
     pairs += [(f"kronoloji {i+1}", k.get("tarih", "") + " " + k.get("olay", ""),
                (ck[i].get("tarih", "") + " " + ck[i].get("olay", "")) if i < len(ck) else "") for i, k in enumerate(h.get("kronoloji", []))]
+    hk, ckz = h.get("kesinlik"), c.get("kesinlik")
+    if hk and not ckz: problems.append(f"{hid}: kesinlik kutusu çevrilmemiş")
+    if hk and ckz:
+        for a in ("kesin", "tartismali"):
+            chk(f"kesinlik.{a}", hk.get(a), ckz.get(a))
+            pairs += [(f"kesinlik.{a} {i+1}", x, (ckz.get(a) or [""] * 9)[i] if i < len(ckz.get(a) or []) else "") for i, x in enumerate(hk.get(a) or [])]
     for name, a, b in pairs:
         na, nb = nums(a, True), nums(b)
         alt = {str(_carp(m)): m.group(1).replace(",", ".").split(".")[0] for m in CARPAN.finditer(str(a or ""))}

@@ -425,7 +425,7 @@
   "baslik": "The Pocket Hercules in Seoul",
   "seoBaslik": "Naim Süleymanoğlu 1988: The Pocket Hercules in Seoul",
   "altBaslik": "A weightlifter whose name was forcibly changed set world records with the weights he lifted for his new homeland.",
-  "ozet": "Naim Süleymanoğlu, who had been forced to change his name in Bulgaria, took refuge in Turkey in 1986 and won the gold medal at the 1988 Seoul Olympics in the 60 kg class with six world records.",
+  "ozet": "Naim Süleymanoğlu, who had been forced to change his name in Bulgaria, took refuge in Turkey in 1986 and won the gold medal at the 1988 Seoul Olympics in the 60 kg class with world records.",
   "yer": "Seoul, South Korea",
   "yilEtiketi": "20 September 1988",
   "bolumler": [
@@ -435,14 +435,14 @@
    },
    {
     "baslik": "A name changed by force",
-    "metin": "Naim Süleymanoğlu was born on 23 January 1967 in the village of Ptichar in the Kardzhali region of Bulgaria, the child of an ethnic Turkish family. His talent for weightlifting was discovered at a young age, and he soon began setting world records: he broke his first world record at only 15 years old.\n\nBut in 1984-1985, Bulgaria's communist government launched a campaign it called the \"Revival Process\" (\"Soya Dönüş\" in Turkish) with the aim of assimilating the country's Turks. The names of Turks were forcibly replaced with Bulgarian names. Naim's name too was made \"Naum Shalamanov.\" He was sent out to international competitions under this name for Bulgaria. This was a deep wound to the identity of him and his family. The campaign was not limited to names; speaking Turkish, traditional dress and religious practices were also restricted. These pressures were met with protest in international public opinion as well."
+    "metin": "Naim Süleymanoğlu was born on 23 January 1967 in the village of Ptichar in the Kardzhali region of Bulgaria, the child of an ethnic Turkish family. His talent for weightlifting was discovered at a young age, and he soon began setting world records: he broke his first world record at only 15-16 years old.\n\nBut in 1984-1985, Bulgaria's communist government launched a campaign it called the \"Revival Process\" (\"Soya Dönüş\" in Turkish) with the aim of assimilating the country's Turks. The names of Turks were forcibly replaced with Bulgarian names. Naim's name too was made \"Naum Shalamanov.\" He was sent out to international competitions under this name for Bulgaria. This was a deep wound to the identity of him and his family. The campaign was not limited to names; speaking Turkish, traditional dress and religious practices were also restricted. These pressures were met with protest in international public opinion as well."
    },
    {
     "baslik": "An escape in Melbourne",
-    "metin": "In December 1986, Naim was at a competition in Melbourne, Australia, with the Bulgarian team. During a dinner one evening he slipped away from his minders, hid for a while in the home of a local Turk he knew, and then took refuge with Turkish diplomats. Soon afterward he came to Turkey and was welcomed with great enthusiasm. He changed his name back to Süleymanoğlu.\n\nBut there was a problem: under international rules, an athlete who changed countries could not compete at the Olympics for his new country for a certain period. After talks with Bulgaria, Turkey made a payment of more than 1,000,000 dollars to Bulgaria to have this obstacle lifted (in some sources this figure is given as 1.25 million, or 1,250,000, dollars). Thus Naim would be able to compete for Turkey at the 1988 Seoul Olympics. His family, meanwhile, was still in Bulgaria, and he could talk with them only in brief telephone calls."
+    "metin": "In December 1986, Naim was at a competition in Melbourne, Australia, with the Bulgarian team. During a dinner one evening he slipped away from his minders, hid for a while in the home of a local Turk he knew, and then took refuge with Turkish diplomats. Soon afterward he came to Turkey and was welcomed with great enthusiasm. He changed his name back to Süleymanoğlu.\n\nBut there was a problem: under international rules, an athlete who changed countries could not compete at the Olympics for his new country for a certain period. After talks with Bulgaria, Turkey made a payment to Bulgaria, generally reported as 1 million dollars, to have this obstacle lifted (in some sources this figure is given as 1.25 million, or 1,250,000, dollars). Thus Naim would be able to compete for Turkey at the 1988 Seoul Olympics. His family, meanwhile, was still in Bulgaria, and he could talk with them only in brief telephone calls."
    },
    {
-    "baslik": "Six world records",
+    "baslik": "Gold that came with records",
     "metin": "In the 60 kg category in Seoul, Naim lifted 145, 150.5 and 152.5 kilos in the snatch, in that order. The last two lifts were world records. In the clean and jerk he lifted 175, 188.5 and 190 kilos; again the last two lifts were world records. In total he reached 342.5 kilos. This too was a world record. In Turkish sources the number of world records broken that night is given as six; in international results tables they are marked as the best snatch, the best clean and jerk, and the total record. This is regarded as one of the most impressive performances in the history of Olympic weightlifting.\n\nThe second-place Bulgarian lifter Stefan Topurov lifted 312.5 kilos, and the third-place Chinese lifter Ye Huanming 287.5. Naim's margin over his closest rival was 30 kilos. The 190-kilo clean and jerk was more than three times his own body weight. The total Naim lifted was high enough to have won the gold medal even in the next category up, 67.5 kg.\n\nThe silver medal going to Topurov, who competed for Bulgaria, added its own meaning to the picture on the podium: Naim, who had worn the jersey of the same country two years earlier, was now on the top step under the Turkish flag. The success in Seoul was greeted in Turkey with great joy, and Naim soon became one of the country's best-known athletes."
    },
    {
@@ -470,7 +470,7 @@
    },
    {
     "tarih": "20 September 1988",
-    "olay": "In Seoul he becomes Olympic champion at 60 kg with six world records."
+    "olay": "In Seoul he becomes Olympic champion at 60 kg with world records."
    },
    {
     "tarih": "1992",
@@ -488,7 +488,7 @@
   "biliyorMuydun": [
    "Naim Süleymanoğlu was only 1.47 meters tall; this is where the nickname \"Pocket Hercules\" comes from.",
    "His 342.5-kilo total in Seoul was high enough to have won gold even in the next category up, 67.5 kg.",
-   "He broke his first world record at 15; he won his first senior world championship in 1985, at the age of 18."
+   "He broke his first world record at 15-16; he won his first senior world championship in 1985, at the age of 18."
   ],
   "kaynaklar": [
    "Olympedia, 1988 Seul Olimpiyatları halter 60 kg sonuçları",
@@ -526,7 +526,19 @@
     ],
     "aciklama": "According to the text, Naim's margin over his closest rival was 30 kilos, and the total he lifted was high enough to have won the gold medal even in the next category up, 67.5 kg."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Naim Süleymanoğlu was born on 23 January 1967 in Bulgaria; in December 1986, at a competition in Melbourne, he left the Bulgarian team and took refuge in Turkey.",
+    "On 20 September 1988 he won the gold medal in the 60 kg class at the Seoul Olympics; his total of 342.5 kilograms was a world record.",
+    "He became Olympic champion in 1988, 1992 and 1996; he is remembered as the first weightlifter to win three Olympic golds."
+   ],
+   "tartismali": [
+    "How much Turkey paid Bulgaria is not clear. It is generally said to be 1 million or 1.25 million dollars; former Deputy Prime Minister Ekrem Pakdemirli, however, said in 2009 that 7 million dollars had been paid (according to the International Weightlifting Federation's website). The figures have not been verified by documents.",
+    "How many world records did he set? In the Turkish press and in a news item of the International Weightlifting Federation the number is 46; some sources say 51. The records in Seoul are also six in Turkish sources and five in some international tables (two snatch, two clean and jerk, one total).",
+    "The number of people who died in the Revival Process (Soya Dönüş) campaign is disputed: for 1984-85, estimates range from hundreds to 2,500. The Bulgarian authorities presented the name change as \"voluntary\"; human rights organizations stated that it was forced. In 1989, more than 300,000 people emigrated to Turkey."
+   ]
+  }
  },
  "nika-ayaklanmasi-hipodrom-532": {
   "baslik": "\"Nika!\" Rising from the Hippodrome",

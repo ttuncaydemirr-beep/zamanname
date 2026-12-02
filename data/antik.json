@@ -23,7 +23,7 @@
         },
         {
           "baslik": "Taşın üstündeki dünya",
-          "metin": "Arkeolojik bulgular açık: En büyük yapılarda iki dev orta dikme ve çevresinde duvarlarla birbirine bağlanmış daha küçük dikmeler var. En yüksek dikmeler, D Yapısı'nın iki orta dikmesi, yaklaşık 5,5 metreye ulaşıyor; kazı ekibinin hesaplarına göre her biri yaklaşık 8 ila 10 ton ağırlığında. Çevredeki dikmeler daha küçük ama yine de 4 metre kadar. Taşlar tepenin kendi kireçtaşından tek parça halinde oyulmuş; yakındaki taş ocaklarında yarım kalmış dikmeler de var. Bunlardan biri yaklaşık 7 metre uzunluğunda; tamamlanabilseydi ağırlığının 50 ton civarında olacağı tahmin ediliyor.\n\nBazı orta dikmelerin yanlarına kollar ve eller, önlerine bir kemer ve bel örtüsü kabartılmış. Bu ayrıntılar, T biçiminin aslında yüzsüz, soyutlanmış bir insan bedeni olduğunu düşündürüyor. Taşlarda tilki, yaban domuzu, yılan, akbaba, yaban ördeği, ceylan, yaban koyunu, aslan, boğa, akrep ve böcekler gibi pek çok hayvan betimlenmiş. Kazılarda çakmaktaşı aletler, öğütme taşları ve binlerce hayvan kemiği de bulundu.\n\nBütün bunlar Çanak Çömleksiz Neolitik dönemde, yani insanların henüz pişmiş toprak kap üretmediği bir çağda yapıldı. Tepenin yaklaşık MÖ 8000'lere kadar, en az 1.500 yıl boyunca kullanıldığı düşünülüyor.\n\nBu ayrıntılar neden önemli? Çünkü tek bir dikmeyi ocaktan çıkarıp tepeye taşımak ve dikmek, onlarca kişinin günlerce birlikte çalışmasını, birinin işi planlamasını ve bu sürede herkesin beslenmesini gerektirir. Yani Göbeklitepe'yi yapanlar, avcı-toplayıcı olmalarına rağmen, sanıldığından çok daha kalabalık ve örgütlü topluluklar halinde yaşıyordu. Kazılarda bulunan büyük miktarda öğütme taşı ve yaban tahılı kalıntısı, burada büyük ölçekte yemek hazırlandığını; bazı araştırmacılara göre topluca şölenler düzenlendiğini düşündürüyor. Şölen fikri ise bulgudan çok yorumdur."
+          "metin": "Arkeolojik bulgular açık: En büyük yapılarda iki dev orta dikme ve çevresinde duvarlarla birbirine bağlanmış daha küçük dikmeler var. En yüksek dikmeler, D Yapısı'nın iki orta dikmesi, yaklaşık 5,5 metreye ulaşıyor; kazı ekibinin hesaplarına göre her biri yaklaşık 8 ila 10 ton ağırlığında. Çevredeki dikmeler daha küçük ama yine de 4 metre kadar. Taşlar tepenin kendi kireçtaşından tek parça halinde oyulmuş; yakındaki taş ocaklarında yarım kalmış dikmeler de var. Bunlardan biri yaklaşık 7 metre uzunluğunda; tamamlanabilseydi ağırlığının 50 ton civarında olacağı tahmin ediliyor.\n\nBazı orta dikmelerin yanlarına kollar ve eller, önlerine bir kemer ve bel örtüsü kabartılmış. Bu ayrıntılar, T biçiminin aslında yüzsüz, soyutlanmış bir insan bedeni olduğunu düşündürüyor. Taşlarda tilki, yaban domuzu, yılan, akbaba, yaban ördeği, ceylan, yaban koyunu, aslan, boğa, akrep ve böcekler gibi pek çok hayvan betimlenmiş. Kazılarda çakmaktaşı aletler, öğütme taşları ve binlerce hayvan kemiği de bulundu.\n\nBütün bunlar Çanak Çömleksiz Neolitik dönemde, yani insanların henüz pişmiş toprak kap üretmediği bir çağda yapıldı. Tepenin yaklaşık MÖ 8000'lere kadar, en az 1.500 yıl boyunca kullanıldığı düşünülüyor.\n\nBu ayrıntılar neden önemli? Çünkü tek bir dikmeyi ocaktan çıkarıp tepeye taşımak ve dikmek, birçok kişinin birlikte çalışmasını, birinin işi planlamasını ve bu sürede herkesin beslenmesini gerektirir. Bu yüzden pek çok araştırmacı, Göbeklitepe'yi yapanların avcı-toplayıcı olmalarına rağmen sanıldığından daha örgütlü topluluklar halinde yaşadığını düşünüyor; işin kaç kişiyle yapıldığı ise tartışmalı. Kazılarda bulunan büyük miktarda öğütme taşı ve yaban tahılı kalıntısı, burada büyük ölçekte yemek hazırlandığını; bazı araştırmacılara göre topluca şölenler düzenlendiğini düşündürüyor. Şölen fikri ise bulgudan çok yorumdur."
         },
         {
           "baslik": "Tapınak mı, köy mü?",
@@ -75,7 +75,19 @@
         "UNESCO Dünya Mirası Merkezi, Göbekli Tepe kayıt dosyası (2018)",
         "Alman Arkeoloji Enstitüsü (DAI), Göbekli Tepe Araştırma Projesi yayınları"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Göbeklitepe, Şanlıurfa yakınında bulunan; dairesel yapıları ve T biçimli dev taş dikmeleriyle ünlü, yaklaşık MÖ 9500–8000 arasına tarihlenen bir arkeolojik alandır.",
+          "Yapılar, insanların henüz çanak çömlek yapmadığı Çanak Çömleksiz Neolitik dönemde, Stonehenge'in ilk evresinden binlerce yıl önce inşa edildi.",
+          "Klaus Schmidt yönetiminde kazılar 1995'te başladı; alan 2018'de UNESCO Dünya Mirası Listesi'ne girdi."
+        ],
+        "tartismali": [
+          "Tapınak mı, köy mü? Schmidt burayı içinde yaşanmayan bir tören merkezi sayıyordu. Banning gibi araştırmacılar yerleşim olduğunu savundu; 2019'dan beri bulunan konut yapıları ve sarnıçlar bu görüşü güçlendirdi, ama tartışma sürüyor.",
+          "Yapılar bilerek mi gömüldü? Eskiden halkaların bilinçli doldurulduğu düşünülürdü; bugün birçok araştırmacı heyelan ve onarımlarla biriken dolguyu öne sürüyor. Dikmelerin neden yenilendiği ise bilinmiyor.",
+          "Önce tarım mı, anıt mı? Büyük buluşmaların yaban tahılının ehlileşmesini hızlandırdığı öne sürülür; ancak buradaki tahılın yabani mi ekili mi olduğu belirsizdir ve yerleşikliğin tarımdan önce mi sonra mı geldiği tartışmalıdır."
+        ]
+      }
     },
     {
       "id": "hititler-kades-antlasmasi-mo-1259",
@@ -170,7 +182,7 @@
         },
         {
           "baslik": "Bir firavun, bir mezar",
-          "metin": "Büyük Piramit, Mısır'ın Eski Krallık döneminde, 4. Hanedan'dan Firavun Khufu (Yunanca adıyla Keops) için yapıldı. Khufu'nun saltanatı genellikle yaklaşık MÖ 2589–2566 arasına tarihlenir; ancak Mısır'ın bu erken dönemine ait tarihler onlarca yıl oynayabilir. İnşaatın yaklaşık 20 ila 27 yıl sürdüğü ve MÖ 2560 civarında tamamlandığı düşünülüyor.\n\nRakamlar baş döndürücü. Piramidin özgün yüksekliği yaklaşık 146,6 metreydi; dış kaplama taşlarının büyük kısmı sonraki çağlarda sökülüp başka yapılarda kullanıldığı için bugün yaklaşık 138,5 metre. Taban kenarı yaklaşık 230 metre. Tahminlere göre yaklaşık 2,3 milyon taş bloktan oluşuyor. Gövde çoğunlukla yerel kireçtaşından; dış kaplama Nil'in karşı kıyısındaki Tura ocaklarının ince beyaz kireçtaşından; Kral Odası'ndaki granit ise Nil boyunca yaklaşık 800 kilometre güneydeki Asvan'dan getirildi. Kenarları ana yönlere neredeyse kusursuz biçimde, ortalama bir derecenin yaklaşık onda biri sapmayla hizalanmış.\n\nPiramidin içinde üç ana oda var: Biri ana kayaya oyulmuş ve yarım bırakılmış bir yeraltı odası, ikisi ise yapının kendi içinde. En üstteki Kral Odası, granit bloklardan yapılmış ve içinde kapağı olmayan bir granit lahit bulunuyor. Bu odaya, yaklaşık 8,6 metre yüksekliğinde, kademeli tavanlı bir geçit olan Büyük Galeri'den ulaşılıyor. Kral Odası'nın tavanındaki bazı granit kirişlerin onlarca ton ağırlığında olduğu hesaplanıyor."
+          "metin": "Büyük Piramit, Mısır'ın Eski Krallık döneminde, 4. Hanedan'dan Firavun Khufu (Yunanca adıyla Keops) için yapıldı. Khufu'nun saltanatı genellikle yaklaşık MÖ 2589–2566 arasına tarihlenir; ancak Mısır'ın bu erken dönemine ait tarihler onlarca yıl oynayabilir. İnşaatın yaklaşık 20 ila 27 yıl sürdüğü ve MÖ 2560 civarında tamamlandığı düşünülüyor.\n\nRakamlar baş döndürücü. Piramidin özgün yüksekliği yaklaşık 146,6 metreydi; dış kaplama taşlarının büyük kısmı sonraki çağlarda sökülüp başka yapılarda kullanıldığı için bugün yaklaşık 138,5 metre. Taban kenarı yaklaşık 230 metre. Tahminlere göre yaklaşık 2,3 milyon taş bloktan oluşuyor. Gövde çoğunlukla yerel kireçtaşından; dış kaplama Nil'in karşı kıyısındaki Tura ocaklarının ince beyaz kireçtaşından; Kral Odası'ndaki granit ise Nil boyunca yaklaşık 800 kilometre güneydeki Asvan'dan getirildi. Kenarları ana yönlere neredeyse kusursuz biçimde, ortalama bir derecenin onda birinden az sapmayla hizalanmış.\n\nPiramidin içinde üç ana oda var: Biri ana kayaya oyulmuş ve yarım bırakılmış bir yeraltı odası, ikisi ise yapının kendi içinde. En üstteki Kral Odası, granit bloklardan yapılmış ve içinde kapağı olmayan bir granit lahit bulunuyor. Bu odaya, yaklaşık 8,6 metre yüksekliğinde, kademeli tavanlı bir geçit olan Büyük Galeri'den ulaşılıyor. Kral Odası'nın tavanındaki bazı granit kirişlerin onlarca ton ağırlığında olduğu hesaplanıyor."
         },
         {
           "baslik": "Merer'in günlüğü",
@@ -226,7 +238,19 @@
         "Pierre Tallet ve Mark Lehner, The Red Sea Scrolls (Thames & Hudson)",
         "Encyclopaedia Britannica, “Pyramids of Giza” maddesi"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Büyük Piramit, Mısır'ın Eski Krallık döneminde 4. Hanedan'dan Firavun Khufu için Gize'de yapıldı; özgün yüksekliği yaklaşık 146,6 metreydi.",
+          "Wadi al-Jarf'ta 2013'te bulunan Merer'in papirüsleri, Tura'dan Gize'ye kireçtaşı taşınmasını yazılı olarak belgeler.",
+          "Gize'deki işçi yerleşimi ve mezarları, işçilerin düzenli beslendiğini ve tıbbi bakım gördüğünü gösterir; bugünkü kanıtlar köle emeğini desteklemez."
+        ],
+        "tartismali": [
+          "Kaç kişi çalıştı? Herodotos 100.000 der. Mark Lehner yaklaşık 5.000, Zahi Hawass yaklaşık 36.000 kişi tahmin eder; 1999 tarihli bir inşaat yönetimi çalışması ortalama 13.000, en yoğun dönemde 40.000 kişi hesaplar.",
+          "Bloklar yukarı nasıl çıkarıldı? Düz, spiral ve iç rampalar ile kaldıraç önerileri var. Birçok Mısırbilimci rampaları en olası görür, ama Büyük Piramit'te rampa kalıntısı bulunmadı; hiçbir model kanıtlanmış değildir.",
+          "Tarihler kesin değildir. Harçtan alınan radyokarbon örnekleri kabul edilen kronolojiden yüzlerce yıl eski çıktı; uzmanlar bunu “eski odun” etkisine bağlar. Khufu'nun saltanat ve piramidin bitiş tarihleri onlarca yıl oynayabilir."
+        ]
+      }
     },
     {
       "id": "vezuv-pompeii-ms-79",
@@ -309,7 +333,19 @@
         "Genç Plinius, Mektuplar (VI.16 ve VI.20)",
         "Encyclopaedia Britannica, “Pompeii” ve “Mount Vesuvius” maddeleri"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Vezüv MS 79'da patladı; Pompeii, Herculaneum ve Stabiae kül, süngertaşı ve piroklastik akıntıların altında kaldı.",
+          "Genç Plinius, patlamayı yıllar sonra Tacitus'a yazdığı iki mektupta anlattı; bunlar olayın başlıca yazılı görgü tanıklığıdır.",
+          "Kazılar Herculaneum'da 1738'de, Pompeii'de 1748'de başladı; bu alanlar 1997'de UNESCO Dünya Mirası Listesi'ne girdi."
+        ],
+        "tartismali": [
+          "Patlama tarihi tartışmalıdır. Geleneksel tarih 24 Ağustos'tur ve Plinius'un mektubunun kopyalarına dayanır; ancak kopyalar farklı tarihler de verir. Sonbahar meyveleri ve 2018'de bulunan 17 Ekim tarihli kömür yazıtı sonbaharı düşündürür.",
+          "Ölü sayısı bilinmiyor. İki kentte 1.500'den fazla kişinin kalıntısı bulundu; toplam için tahminler genellikle birkaç bin kişidir, bazıları 16.000'e kadar çıkar. Herculaneum kıyısının yalnızca küçük bir bölümü kazılmıştır.",
+          "Yaşlı Plinius'un ölüm nedeni belirsizdir. Yeğeni zehirli gazı sorumlu tutar; yanındakiler etkilenmediği için bugün birçok araştırmacı kalp krizi, felç ya da astım krizini daha olası görür."
+        ]
+      }
     },
     {
       "id": "efes-celsus-kutuphanesi-ms-117",
@@ -492,7 +528,7 @@
         },
         {
           "baslik": "Pullardan tabletlere",
-          "metin": "Mezopotamya'da yazıdan binlerce yıl önce bile insanlar küçük kil pullarla, yani konik, küresel ya da disk biçimli “sayma taşlarıyla” hesap tutuyordu. MÖ 4. binyılın ortalarından itibaren bu pullar bazen içi boş kil kürelerin, yani “bulla” denen zarfların içine konup mühürlendi. Zarfın dış yüzüne de içindeki pulların izi bastırıldı. Daha sonra yalnızca üzerine sayı işaretleri basılmış düz kil tabletler ortaya çıktı.\n\nArkeolog Denise Schmandt-Besserat, pullardan zarflara, oradan sayı tabletlerine ve sonunda yazıya uzanan bir gelişim çizgisi önerdi. Bu açıklama yaygın kabul görüyor, ama ayrıntıları hâlâ tartışılıyor; her pulun hesap için kullanılmadığı da biliniyor. Kesin olan şu ki yazı bir anda icat edilmemiş, uzun bir kayıt tutma geleneğinden adım adım doğmuştur."
+          "metin": "Mezopotamya'da yazıdan binlerce yıl önce bile insanlar küçük kil pullarla, yani konik, küresel ya da disk biçimli “sayma taşlarıyla” hesap tutuyordu. MÖ 4. binyılın ortalarından itibaren bu pullar bazen içi boş kil kürelerin, yani “bulla” denen zarfların içine konup mühürlendi. Zarfın dış yüzüne de içindeki pulların izi bastırıldı. Daha sonra yalnızca üzerine sayı işaretleri basılmış düz kil tabletler ortaya çıktı.\n\nArkeolog Denise Schmandt-Besserat, pullardan zarflara, oradan sayı tabletlerine ve sonunda yazıya uzanan bir gelişim çizgisi önerdi. Bu açıklama geniş ilgi gördü, ama pek çok araştırmacı tarafından eleştiriliyor ve ayrıntıları hâlâ tartışılıyor; her pulun hesap için kullanılmadığı da biliniyor. Kesin olan şu ki yazı bir anda icat edilmemiş, uzun bir kayıt tutma geleneğinden adım adım doğmuştur."
         },
         {
           "baslik": "Tabletler ne anlatıyor?",
@@ -552,7 +588,19 @@
         "A. R. George, The Epic of Gilgamesh (Penguin Classics, 1999)",
         "Cuneiform Digital Library Initiative (CDLI) proje yayınları"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Uruk'ta (bugünkü Warka, Irak) bulunan binlerce erken tablet, güney Mezopotamya'da yazının MÖ 4. binyılın sonlarında hesap tutma aracı olarak ortaya çıktığını gösterir.",
+          "Bu erken tabletlerin büyük çoğunluğu idari kayıtlardır: tahıl, bira, hayvan ve işçi listeleri.",
+          "Çivi yazısı sonraki yaklaşık üç bin yıl boyunca Sümerce, Akatça, Hititçe gibi birçok dili yazmak için kullanıldı."
+        ],
+        "tartismali": [
+          "Yazı ilk Uruk'ta mı doğdu? Mısır'daki Abydos U-j mezarından çıkan etiketler MÖ 3400–3200'e tarihlenir. Kimi araştırmacı Mısır yazısını bağımsız sayar, kimi yalnızca yazı fikrinin Mezopotamya'dan yayıldığını düşünür; kesin hüküm yok.",
+          "Kil pul ve zarflardan yazıya uzanan Schmandt-Besserat teorisi ilgi görür ama geniş ölçüde eleştirilir. Eleştirenlere göre her pul hesap için kullanılmadı ve pullarla yazı arasındaki nedensel bağ kanıtlanmış değildir.",
+          "Uruk \"dünyanın ilk kenti\" mi? MÖ 3100 dolaylarında nüfusunun 50.000'e kadar çıktığı tahmin edilir. Ama Hamoukar gibi kuzey Mezopotamya yerleşimleri Uruk'tan bağımsız gelişmiş olabilir; \"ilk\" sözü, kentin nasıl tanımlandığına bağlıdır."
+        ]
+      }
     },
     {
       "id": "hammurabi-kanunlari-mo-1754",
