@@ -26,10 +26,11 @@ v13.2 Umami ölçüm · v13.3 günün sorusu, okuma listesi, yeni eklenenler, pa
 Alan adı: isimtescil'de Whois gizliliği ve transfer kilidi açık; DNS'e ImprovMX MX+SPF eklendi.
 
 ## Sıradaki işler (onaylı sıra)
-1. Kesinlik kutusu kalan 103 hikâye (parti parti; hat: Sonnet yazar → bağımsız Opus denetçi → Sonnet çevirmen; araç: araclar/kesinlik_ekle.py). v14.5 (dal kaynak-kutu): 499/500 kaynağa bağlantı (data/_kaynak_url.json = doğrulanmış adresler, kitaplara otomatik WorldCat), 30 öncelikli hikâyede kutu, 14 hikâyede denetim düzeltmesi.
+1. Kesinlik kutusu kalan 103 hikâye (parti parti; hat: Sonnet yazar → bağımsız Opus denetçi → Sonnet çevirmen; araç: araclar/kesinlik_ekle.py). v14.5 YAYINDA (2 Aralık): 499/500 kaynağa bağlantı (data/_kaynak_url.json = doğrulanmış adresler, kitaplara otomatik WorldCat), 30 öncelikli hikâyede kutu, 14 hikâyede denetim düzeltmesi.
 2. Yeni 7 hikâye: Bastille (1789), Berlin Duvarı (1989), Apollo 13 (1970), Mohaç (1526), Rosetta Taşı (1799), Süveyş Kanalı (1869), ENIAC (1946). Haftada 1–2 hikâye temposu.
-3. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
-4. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
+3. "Bugün tarihte ne oldu?" gün sayfaları (/bugun/2-aralik/ gibi; kronolojideki gün-ay tarihlerinden; 2 Aralık onaylı). Reels/Shorts ve Telegram kanalı sıraya ALINMADI.
+4. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
+5. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
 Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (veriye göre, onaysız eklenmez); e-posta bülteni (toplu e-posta kuralı nedeniyle yok).
 
 ## Bekleyen dış durumlar
