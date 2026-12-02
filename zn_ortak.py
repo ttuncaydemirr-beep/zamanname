@@ -6,12 +6,35 @@ import json, re, pathlib
 ROOT = pathlib.Path(__file__).parent
 SAHNELER = {"savas","kale","deniz","tac","kitap","bilim","gokyuzu","stadyum","kosu","dag","sehir","harita","piramit","sutun","siper","meclis","devre","roket"}
 DONEMLER = {"Antik Çağ","Orta Çağ","Yeni Çağ","Yakın Çağ","Çağdaş Dönem"}
-ALANLAR = ["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","test","seoBaslik"]
+ALANLAR = ["baslik","altBaslik","ozet","yer","yilEtiketi","bolumler","alinti","kronoloji","biliyorMuydun","kaynaklar","test","seoBaslik","kesinlik"]
 TR = str.maketrans("çğıöşüÇĞİÖŞÜâîû", "cgiosuCGIOSUaiu")
 
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.translate(TR).lower()).strip("-")
+
+
+# Kaynak bağlantıları: data/kaynak_url.json = {kaynak metni: doğrulanmış adres}.
+# Adresi olmayan kitaplara WorldCat (dünya kütüphaneleri kataloğu) araması bağlanır.
+KITAP_DEGIL = re.compile(r"maddesi|maddeleri|ansiklopedi|encyclop|arşiv|archive|\.(gov|org|com|edu|net)\b|web sitesi|website", re.I)
+SITE_GIBI = re.compile(r"^[^,“\"]{2,45}:\s")   # "Britannica: …", "NASA: …" gibi çevrimiçi kaynaklar
+
+
+def worldcat(metin):
+    from urllib.parse import quote
+    m = re.split(r"\s\(|;", metin)[0]
+    m = re.sub(r"[“”\"«»]", "", m).strip(" .,")
+    return "https://search.worldcat.org/search?q=" + quote(m[:150])
+
+
+def kaynak_linkleri(kaynaklar, urller):
+    out = []
+    for k in kaynaklar:
+        u = (urller.get(k) or {}).get("url") if isinstance(urller.get(k), dict) else urller.get(k)
+        if u: out.append({"u": u, "t": "d"})
+        elif ("(ed.)" in k or not KITAP_DEGIL.search(k)) and not SITE_GIBI.match(k): out.append({"u": worldcat(k), "t": "k"})
+        else: out.append(None)
+    return out
 
 
 def oku(p):
@@ -50,6 +73,15 @@ def veriyi_yukle(root=ROOT):
                 if kelime < 500: sorunlar.append(f"{h['id']}: kısa ({kelime} kelime)")
                 h["_dosya"] = str(p.relative_to(root))
                 hikayeler.append(h)
+    up = root / "data" / "kaynak_url.json"
+    urller = oku(up) if up.exists() else {}
+    for h in hikayeler:
+        if any(u for u in (urller.get(k) for k in h.get("kaynaklar", [])) if u and not str((u.get("url") if isinstance(u, dict) else u) or "").startswith("https://")):
+            sorunlar.append(f"{h['id']}: kaynak adresi https değil")
+        h["kaynakLink"] = kaynak_linkleri(h.get("kaynaklar", []), urller)
+        kz = h.get("kesinlik")
+        if kz is not None and not (isinstance(kz, dict) and all(isinstance(kz.get(a), list) and 1 <= len(kz[a]) <= 4 for a in ("kesin", "tartismali"))):
+            sorunlar.append(f"{h['id']}: kesinlik biçimi hatalı, atlandı"); h.pop("kesinlik")
     ids = {h["id"] for h in hikayeler}
     byid = {h["id"]: h for h in hikayeler}
 
@@ -78,6 +110,9 @@ def veriyi_yukle(root=ROOT):
                 if not h: sorunlar.append(f"çeviri {lang}/{cp.name}: bilinmeyen id {k!r}"); continue
                 if len(c.get("bolumler") or []) != len(h.get("bolumler") or []) or not c.get("baslik"):
                     sorunlar.append(f"çeviri {lang}/{cp.name}: {sk} yapı uyuşmuyor, atlandı"); continue
+                kz, hk = c.get("kesinlik"), h.get("kesinlik")
+                if kz is not None and not (hk and isinstance(kz, dict) and all(len(kz.get(a) or []) == len(hk[a]) for a in ("kesin", "tartismali"))):
+                    sorunlar.append(f"çeviri {lang}/{cp.name}: {sk} kesinlik yapısı uyuşmuyor, atlandı"); c.pop("kesinlik")
                 if c.get("test") and len(c["test"]) != len(testler.get(sk) or []): c.pop("test")
                 ceviri[lang][sk] = {f: c[f] for f in ALANLAR if f in c}
                 ceviri_dosya[(lang, sk)] = str(cp.relative_to(root))

@@ -56,6 +56,12 @@ for h in src:
     pairs += [(f"bolum {i+1}", b.get("metin"), cb[i].get("metin") if i < len(cb) else "") for i, b in enumerate(h.get("bolumler", []))]
     pairs += [(f"kronoloji {i+1}", k.get("tarih", "") + " " + k.get("olay", ""),
                (ck[i].get("tarih", "") + " " + ck[i].get("olay", "")) if i < len(ck) else "") for i, k in enumerate(h.get("kronoloji", []))]
+    hk, ckz = h.get("kesinlik"), c.get("kesinlik")
+    if hk and not ckz: problems.append(f"{hid}: kesinlik kutusu çevrilmemiş")
+    if hk and ckz:
+        for a in ("kesin", "tartismali"):
+            chk(f"kesinlik.{a}", hk.get(a), ckz.get(a))
+            pairs += [(f"kesinlik.{a} {i+1}", x, (ckz.get(a) or [""] * 9)[i] if i < len(ckz.get(a) or []) else "") for i, x in enumerate(hk.get(a) or [])]
     for name, a, b in pairs:
         na, nb = nums(a, True), nums(b)
         alt = {str(_carp(m)): m.group(1).replace(",", ".").split(".")[0] for m in CARPAN.finditer(str(a or ""))}
