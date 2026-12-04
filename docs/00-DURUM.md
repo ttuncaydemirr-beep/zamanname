@@ -6,6 +6,8 @@ Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir 
 ## Açık dallar ve bekleyen onaylar
 - `sohbet/devir-kurali`: 4 Aralık'ta main'e birleştirildi (v14.5.1, yalnız belge).
 - `devir` ve `sohbet/devir-kurali` dalları artık gereksiz (silmek kullanıcı onayıyla).
+- 4 Aralık v14.5.2: `sohbet/okunabilirlik` birleştirildi (15px altındaki 59 yazı boyutu büyütüldü; Copilot değerlendirmesi 1. madde).
+- Zamanlanmış: 5 Aralık 13:05 kesinlik kutusu kalan 103 hikâye (dal sohbet/kesinlik-103); 5 Aralık 22:00 ana sayfa kısaltma (her rafta 4 kart + Tümünü gör, dal sohbet/ana-sayfa-kisa) ve 30 hikâyeye özgü sahne (dal sohbet/sahne-ozgun, önce 3 örnek onaya).
 
 ## Sabit kurallar (kullanıcının kesin istekleri)
 - Her zaman Türkçe, sade dille konuş; kullanıcı programcı değil. Her dosya/CI/sayfa için doğrudan bağlantı ver.
