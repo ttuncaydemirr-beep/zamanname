@@ -1,6 +1,11 @@
-# Zamanname — Devir notu (2 Aralık 2026)
+# Zamanname — Durum ve devir notu (son güncelleme: 3 Aralık 2026)
 
-Bu dosya, önceki uzun sohbetten yeni sohbete geçiş için hazırlandı. Yeni sohbette ilk iş bunu oku.
+Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir kuralı için CLAUDE.md'ye bak.
+(Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
+
+## Açık dallar ve bekleyen onaylar
+- `sohbet/devir-kurali`: CLAUDE.md (devir kuralı) + bu dosyanın yeni adı. "birleştir" onayı bekliyor.
+- `devir` dalı: eski devir notu dalı; bu dal birleşince gereksizleşir (silmek kullanıcı onayıyla).
 
 ## Sabit kurallar (kullanıcının kesin istekleri)
 - Her zaman Türkçe, sade dille konuş; kullanıcı programcı değil. Her dosya/CI/sayfa için doğrudan bağlantı ver.
@@ -26,10 +31,12 @@ v13.2 Umami ölçüm · v13.3 günün sorusu, okuma listesi, yeni eklenenler, pa
 Alan adı: isimtescil'de Whois gizliliği ve transfer kilidi açık; DNS'e ImprovMX MX+SPF eklendi.
 
 ## Sıradaki işler (onaylı sıra)
-1. Kesinlik kutusu kalan 103 hikâye (parti parti; hat: Sonnet yazar → bağımsız Opus denetçi → Sonnet çevirmen; araç: araclar/kesinlik_ekle.py). v14.5 (dal kaynak-kutu): 499/500 kaynağa bağlantı (data/_kaynak_url.json = doğrulanmış adresler, kitaplara otomatik WorldCat), 30 öncelikli hikâyede kutu, 14 hikâyede denetim düzeltmesi.
+1. Kesinlik kutusu kalan 103 hikâye (parti parti; hat: Sonnet yazar → bağımsız Opus denetçi → Sonnet çevirmen; araç: araclar/kesinlik_ekle.py). v14.5 YAYINDA (2 Aralık): 499/500 kaynağa bağlantı (data/_kaynak_url.json = doğrulanmış adresler, kitaplara otomatik WorldCat), 30 öncelikli hikâyede kutu, 14 hikâyede denetim düzeltmesi.
 2. Yeni 7 hikâye: Bastille (1789), Berlin Duvarı (1989), Apollo 13 (1970), Mohaç (1526), Rosetta Taşı (1799), Süveyş Kanalı (1869), ENIAC (1946). Haftada 1–2 hikâye temposu.
-3. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
-4. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
+3. "Bugün tarihte ne oldu?" gün sayfaları (/bugun/2-aralik/ gibi; kronolojideki gün-ay tarihlerinden; 2 Aralık onaylı). Telegram kanalı sıraya ALINMADI.
+   ★ Instagram Reels denemesi (2 Aralık onaylı): ilk video Cumartesi 5 Aralık akşamı (kullanım sınırı sıfırlandıktan sonra). Konsept: seslendirme YOK, yalnız yazı + hareket + telifsiz müzik; 15–30 sn, "…ve" diye merak bırakıp "Devamı sitede" ile biter; tamamen Claude üretir ve Metricool ile Reels olarak paylaşır. İlk örnek kullanıcı onayına sunulur; beğenilirse düzenli takvime alınır.
+4. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
+5. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
 Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (veriye göre, onaysız eklenmez); e-posta bülteni (toplu e-posta kuralı nedeniyle yok).
 
 ## Bekleyen dış durumlar
