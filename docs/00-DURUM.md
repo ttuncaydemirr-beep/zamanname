@@ -39,6 +39,8 @@ Alan adı: isimtescil'de Whois gizliliği ve transfer kilidi açık; DNS'e Impro
    ★ Instagram Reels denemesi (2 Aralık onaylı): ilk video Cumartesi 5 Aralık akşamı (kullanım sınırı sıfırlandıktan sonra). Konsept: seslendirme YOK, yalnız yazı + hareket + telifsiz müzik; 15–30 sn, "…ve" diye merak bırakıp "Devamı sitede" ile biter; tamamen Claude üretir ve Metricool ile Reels olarak paylaşır. İlk örnek kullanıcı onayına sunulur; beğenilirse düzenli takvime alınır.
 4. Konu rehberi sayfaları (Osmanlı Tarihi, Antik Çağ, Tarihin Gizemleri… giriş + kronoloji + hikâyeler).
 5. Instagram metinlerinde "devamı sitede" (merak bırakma) kuralı → aylık Instagram plan görevine eklenecek.
+6. Search Console ilk veri (4 Aralık, 29 Kas–2 Ara): 540 gösterim, 0 tıklama, ort. sıra ~22; gösterimlerin çoğu EN/DE (Almanya 128, ABD 127, Türkiye 25). Plan: 5 Ocak 19:07 seoBaslik ölçümü, 19:20 yüksek gösterimli EN/DE/AR sayfalara dile özel seoBaslik önerisi (hatırlatma kurulu; onaysız başlanmaz).
+7. YouTube kanalı (4 Aralık): ayrı kanal "Zamanname" https://www.youtube.com/@zamannamecom (kanal ID UC9xm46ZShXLNoP8-6OpBl8A). Metricool'daki zamanname.com.tr markasına bağlı (önceden yanlışlıkla Fındık'ın Masal Ormanı bağlıydı, düzeltildi). Açıklama 4 dilde ve profil resmi (Zamanın Kitabı amblemi) hazır. Plan: Reels videoları onaydan sonra Shorts olarak da paylaşılır; yapay zekâ kullanımı belirtilir; YouTube'un "inauthentic content" kuralı nedeniyle şablon görünümünden kaçınılır. Kanal kapağı (banner) sonraki hafta. v14.5.3: sitede alt bilgi + 4 dilde iletişim sayfası + sameAs'a kanal eklendi.
 Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (veriye göre, onaysız eklenmez); e-posta bülteni (toplu e-posta kuralı nedeniyle yok).
 
 ## Bekleyen dış durumlar
