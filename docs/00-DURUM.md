@@ -1,11 +1,11 @@
-# Zamanname — Durum ve devir notu (son güncelleme: 3 Aralık 2026)
+# Zamanname — Durum ve devir notu (son güncelleme: 4 Aralık 2026)
 
 Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir kuralı için CLAUDE.md'ye bak.
 (Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
 
 ## Açık dallar ve bekleyen onaylar
-- `sohbet/devir-kurali`: CLAUDE.md (devir kuralı) + bu dosyanın yeni adı. "birleştir" onayı bekliyor.
-- `devir` dalı: eski devir notu dalı; bu dal birleşince gereksizleşir (silmek kullanıcı onayıyla).
+- `sohbet/devir-kurali`: 4 Aralık'ta main'e birleştirildi (v14.5.1, yalnız belge).
+- `devir` ve `sohbet/devir-kurali` dalları artık gereksiz (silmek kullanıcı onayıyla).
 
 ## Sabit kurallar (kullanıcının kesin istekleri)
 - Her zaman Türkçe, sade dille konuş; kullanıcı programcı değil. Her dosya/CI/sayfa için doğrudan bağlantı ver.
