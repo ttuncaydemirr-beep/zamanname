@@ -22,7 +22,7 @@ ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı ki
 UMAMI_ID = "b15865dc-9d25-410f-8d03-90b09e52efb8"   # Umami Cloud "Website ID" (çerezsiz ziyaretçi ölçümü); boşsa ölçüm kodu eklenmez
 DILLER = ["tr", "en", "de", "ar"]
 OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
-YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}
+YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/", "https://www.youtube.com/@zamannamecom"]}
 LOGO = {"@type": "ImageObject", "url": "https://zamanname.com/icon-512.png", "width": 512, "height": 512}
 YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
     "tr": ["/gizlilik/", "/hakkimizda/", "/iletisim/", "/nasil-hazirliyoruz/"],
@@ -459,7 +459,7 @@ def main():
             {"@type": "WebSite", "@id": url(l) + "#site", "name": "Zamanname", "url": url(l), "inLanguage": l,
              "description": aciklama, "publisher": YAYINCI},
             {"@type": "Organization", "@id": KOK + "/#zamanname", "name": "Zamanname", "url": KOK + "/", "logo": LOGO,
-             "sameAs": ["https://www.instagram.com/zamanname.com.tr/"]}]}
+             "sameAs": ["https://www.instagram.com/zamanname.com.tr/", "https://www.youtube.com/@zamannamecom"]}]}
         def doldur(s, hp=hp):
             for k in ["stats", "chips"]:
                 kal = {"stats": '<div class="stats" id="stats"></div>', "ribbon": '<div class="ribbon" id="ribbon"></div>',
