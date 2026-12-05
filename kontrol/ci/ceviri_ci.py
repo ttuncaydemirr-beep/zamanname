@@ -13,6 +13,7 @@ BILINEN = [
     ("jesse-owens-berlin-1936", "1936100"),
     ("mavi-mermer-fotografi-1972", "00"),  # gece 00.33: EN "12:33 a.m.", DE "0:33 Uhr"
     ("jesse-owens-berlin-1936", "1936200"),
+    ("bastille-baskini-1789", "1789250"),  # "12 Temmuz 1789" + "250 varil" birleşik okunuyor (Arapça)
     # Arapçada "مليون دولار" (rakamsız "bir milyon") doğal yazım; sayı doğru
     ("naim-suleymanoglu-seul-1988", "kesinlik.tartismali 1 içinde çeviride bulunmayan sayılar: 1000000"),
 ]

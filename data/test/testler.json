@@ -4723,5 +4723,75 @@
       "dogru": 2,
       "aciklama": "Metne göre Macaristan sınırından kaçışlar ve büyüyen Leipzig gösterileri yönetimi sıkıştırdı; güvenlik güçleri müdahale etmedi ve bu baskı altında Honecker 18 Ekim'de görevden ayrıldı, yerine Krenz geçti. Birleşme ise 3 Ekim 1990'da oldu."
     }
+  ],
+  "bastille-baskini-1789": [
+    {
+      "soru": "Kalabalık Invalides'ten tüfek aldıktan sonra neden Bastille'e yöneldi?",
+      "secenekler": [
+        "Mahkûmları kurtarmak için",
+        "Kralın o gün orada olduğunu sandığı için",
+        "Barut orada, kalede saklıydı",
+        "Komutan görüşmeyi reddettiği için"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre tüfekler barutsuz işe yaramazdı; barut Invalides'te değil, 12 Temmuz'da 250 varil taşınan Bastille'deydi."
+    },
+    {
+      "soru": "Bastille'in alındığı gün kalede kaç mahkûm tutuluyordu?",
+      "secenekler": [
+        "Yedi",
+        "Yetmiş",
+        "Kırk iki",
+        "Yüz yirmi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre kalede yalnızca yedi mahkûm vardı ve hepsi serbest bırakıldı."
+    },
+    {
+      "soru": "14 Temmuz neden Fransa'da ulusal bayram oldu?",
+      "secenekler": [
+        "Louis XVI'nın tahta çıkış günü olduğu için",
+        "Fransa-İngiltere savaşının o gün sona ermesi yüzünden",
+        "Maliye Bakanı Necker'in göreve döndüğü gün olduğu için",
+        "1789 ve 1790 olayları birlikte anıldığı için"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre 1880 tarihli yasa, 14 Temmuz'u hem Bastille'in alınışının hem de 1790'daki birlik bayramının anısı olarak ulusal bayram yaptı."
+    }
+  ],
+  "apollo-13-1970": [
+    {
+      "soru": "Oksijen tankı patladıktan sonra mürettebat neden Ay modülü Aquarius'a geçti?",
+      "secenekler": [
+        "Komuta modülünün yakıtı tamamen bitmişti ve Ay'a inişte kullanılacaktı",
+        "Ay modülü, komuta modülünden çok daha hızlı biçimde Dünya'ya dönebilirdi",
+        "Komuta modülünün elektrik ve oksijeni azalmıştı; Ay modülü yaşatabilirdi",
+        "Yerdeki ekip iki aracın hemen birbirinden ayrılmasını ve ayrı dönmesini istedi"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre tankın patlamasıyla komuta modülünün elektrik ve oksijen kaynakları hızla azaldı; Aquarius cankurtaran sandalı olarak kullanıldı."
+    },
+    {
+      "soru": "Kare filtreler Ay modülündeki yuvarlak filtrelerin yerine takılamayınca karbondioksit sorunu nasıl çözüldü?",
+      "secenekler": [
+        "Filtreler kesilerek yuvarlak hale getirildi ve yeniden kullanıldı",
+        "Mürettebat kabinin havasını dışarı verip yeniden doldurdu",
+        "Yedek filtreler yerden gönderilen küçük bir araçla getirildi",
+        "Mühendisler torba, bant ve hortumla bir düzenek tasarladı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre mühendisler araçtaki malzemelerle bir düzenek tasarladı, adımlar telsizden okundu ve karbondioksit seviyesi düştü."
+    },
+    {
+      "soru": "İnceleme kurulu, ikinci oksijen tankındaki patlamanın zincirleme nedenini neye bağladı?",
+      "secenekler": [
+        "Şalterler 28 volta göre yapılmıştı, testte 65 volt kullanıldı",
+        "Roketin fırlatma sırasında oksijen tankına çarpması ve tankı çatlatması",
+        "Mürettebatın fanları yanlış zamanda ve yanlış sırayla çalıştırması",
+        "Servis modülünün Ay yakınında küçük bir göktaşıyla çarpışması"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre şalterler 28 voltluk sistem için yapılmıştı; yerdeki testte 65 volt kullanıldı, şalterler zarar gördü, kısa devre tankın patlamasına yol açtı."
+    }
   ]
 }
