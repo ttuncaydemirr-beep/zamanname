@@ -174,7 +174,19 @@
         "Internet Society: \"A Brief History of the Internet\"",
         "Computer History Museum: Internet History of the 1960s; \"Networking Takes Off\"",
         "Britannica: ARPANET"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "29 Ekim 1969'da UCLA'daki öğrenci programcı Charley Kline, ARPANET üzerinden Stanford Araştırma Enstitüsü'ndeki bilgisayara “LOGIN” yazmaya çalıştı; yalnızca “LO” ulaştı ve sistem çöktü. Yaklaşık bir saat sonra sözcük eksiksiz iletildi.",
+          "Bu, ARPANET'in ilk bilgisayardan bilgisayara mesajıdır; ağ, mesajları küçük parçalara bölen paket anahtarlamaya dayanıyordu.",
+          "Bugünkü internet daha sonra TCP/IP ile ortaya çıktı; ARPANET 1 Ocak 1983'te TCP/IP'ye geçti."
+        ],
+        "tartismali": [
+          "Mesaj saat kaçta gönderildi? UCLA kayıt defterindeki 22.30 girdisinin neyin saati olduğu kaynaklarda ayrışır: Kleinrock'un sayfası ve IEEE bunu ilk mesajın saati sayar; NPR'ın 2009 haberi ise 22.30'u tam LOGIN'in saati gibi okutur.",
+          "“Lo” bilinçli bir espri miydi? “Lo and behold” (bakın hele) ilişkilendirmesi sonradan yapıldı; yarım kalan mesaj bir plan değil, tesadüftü.",
+          "İnternetin doğum günü hangisi? 1969 ARPANET'in başlangıcıdır; “internet” için çoğu zaman 1983'teki TCP/IP geçişi esas alınır. Hangi tarihin “doğum” sayılacağı tanıma bağlıdır."
+        ]
+      }
     },
     {
       "id": "kisisel-bilgisayar-ucluusu-1977",
@@ -254,7 +266,19 @@
         "Smithsonian Ulusal Amerikan Tarihi Müzesi: TRS-80 Model 1 ve Commodore PET 2001 koleksiyon kayıtları",
         "Smithsonian Magazine: August 3, 1977: The TRS-80 Personal Computer Goes On Sale",
         "Britannica: Apple II; The History of Computing Project (THOCP): Commodore PET 2001"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "1977'de Commodore PET (Ocak'ta CES'te), Apple II (Nisan'da West Coast Computer Faire'de) ve TRS-80 (3 Ağustos'ta duyuruldu) çıktı; üçü de klavyesi ve BASIC'iyle prize takıp kullanılan, hazır bilgisayarlardı.",
+          "1977'den önce evde kullanılan bilgisayarların çoğu, lehimlenip birleştirilen kitlerdi; bu alanı genellikle 1975'teki MITS Altair başlatmış sayılır.",
+          "Apple II'nin 4 KB'lık modeli 1.298 dolardı; BASIC kalıcı bellekteydi. 1979'da VisiCalc elektronik tablo programı Apple II için yayımlandı."
+        ],
+        "tartismali": [
+          "İlk kişisel bilgisayar hangisi? Altair, Kenbak-1 ve Micral N gibi daha eski makineler de bu unvanla anılır. “İlk” demek, kişisel bilgisayarı nasıl tanımladığınıza bağlıdır; 1977'nin üçlüsü için doğrusu “ilk hazır paketler arasında” demektir.",
+          "Üçlüye “Trinity” demek yerinde mi? Bu ad sonradan verilmiş bir etikettir (kimi kaynaklara göre Byte dergisi); 1977'de piyasada başka makineler de vardı.",
+          "Fiyat ve tarih ayrıntıları kesin değil. PET'in fiyatı kaynaklara göre 495, 595 ya da 795 dolar; Apple II'nin tanıtım günü ise 16 veya 17 Nisan olarak geçer."
+        ]
+      }
     },
     {
       "id": "kasparov-deep-blue-1997",
@@ -337,7 +361,18 @@
         "Britannica: Deep Blue",
         "Computer History Museum: Deep Blue II ve Kasparov-Deep Blue 1996 koleksiyon kayıtları",
         "Associated Press, Deep Blue–Kasparov altıncı oyun haberi, 12 Mayıs 1997 (Spokesman-Review'da yeniden yayımlandı)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "11 Mayıs 1997'de New York'ta Garry Kasparov, altıncı ve son oyunda 19 hamle sonra teslim oldu; IBM'in Deep Blue'su maçı 3,5-2,5 kazandı.",
+          "Şubat 1996'da Philadelphia'da Deep Blue ilk oyunu kazanarak turnuva süre sınırlarıyla bir dünya şampiyonunu ilk kez yenen bilgisayar olmuştu; ama maçı Kasparov 4-2 aldı.",
+          "IBM'e göre 1997 sürümü saniyede yaklaşık 200 milyon satranç konumunu değerlendirebiliyordu."
+        ],
+        "tartismali": [
+          "İkinci oyunda insan müdahalesi var mıydı? Kasparov, makinenin fazla “insanca” oynadığını düşünüp IBM'den hile şüphesiyle hamle dökümünü istedi. IBM ekibi müdahale olmadığını söyler, Kasparov kuşkusunu sürdürdü. Bazı sonraki analizler, Kasparov'un teslim olduğu konumda beraberliğin mümkün olduğunu gösterdi.",
+          "Birinci oyundaki tuhaf hamle bir hata mıydı? Murray Campbell'in, Nate Silver'ın 2012 tarihli kitabında aktarılan anlatımına göre Deep Blue yazılım hatası yüzünden rastgele bir hamle yaptı ve bu Kasparov'u yanıltmış olabilir. Bu, ekip üyesinin sonradan yaptığı bir anlatımdır; Kasparov'un moralini ne kadar etkilediği kanıtlanmış değildir."
+        ]
+      }
     },
     {
       "id": "ilk-web-sitesi-cern-1991",
@@ -424,7 +459,18 @@
         "W3C: \"A Little History of the World Wide Web\"; \"Information Management: A Proposal\" (1989)",
         "Computer History Museum: \"Inventing the Web\"; \"Mosaic\"",
         "Britannica: World Wide Web"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Tim Berners-Lee, Mart 1989'da CERN'de “Information Management: A Proposal” belgesini dolaştırdı; 1990 sonunda bir NeXT bilgisayarında ilk tarayıcı ve ilk Web sunucusu çalışıyordu.",
+          "6 Ağustos 1991'de Berners-Lee projeyi alt.hypertext haber grubunda duyurdu.",
+          "CERN, 30 Nisan 1993'te Web yazılımının haklarından vazgeçip onu herkesin kullanımına açtı."
+        ],
+        "tartismali": [
+          "Öneri resmen onaylandı mı? Amirin düştüğü “belirsiz ama heyecan verici” notu bazı kaynaklarda onay sayılır; Bilgisayar Tarihi Müzesi ise iki önerinin de onaylanmadığını, resmî olmayan destekle ilerlendiğini yazar. W3C'ye göre Eylül 1990'da amir bir NeXT bilgisayarının alınmasını onayladı.",
+          "Web'in doğum günü hangisi? 1989 (öneri), 1990'ın sonu (ilk sunucu ve tarayıcı), 6 Ağustos 1991 (duyuru) ve 30 Nisan 1993 (herkese açılış) farklı kaynaklarda dönüm noktası olarak anılır. Hangisinin “doğum” sayılacağı tanıma bağlıdır."
+        ]
+      }
     },
     {
       "id": "nokia-snake-1998",
@@ -511,7 +557,19 @@
         "It's Nice That: \"Taneli Armanto: the history of Snake\" (Design Legacies, 2023) ve MEL Magazine: \"An Oral History of 'Snake' on Nokia\"",
         "MoMA, \"Video Games: 14 in the Collection, for Starters\" (29 Kasım 2012) ve Game Developer'ın 40 oyunluk listeyi aktaran haberi",
         "Pocket Gamer: \"Finnish mobile game industry, part 1\" ve Wikipedia: \"Snake (video game genre)\", \"Nokia 6110\", \"Snake II\" maddeleri (kaynakçalarıyla)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Snake'i Nokia'nın Finlandiya'daki ekibinde çalışan Taneli Armanto, 6110 telefonu için yazdı; ekran 84 × 48 piksellik tek renkli bir ekrandı.",
+          "Türün kökü, 1976'da Gremlin Industries'in yayımladığı iki kişilik arcade oyunu Blockade'e uzanır.",
+          "Nokia 6110'u 18 Aralık 1997'de duyurdu; telefon 1998'de satışa çıktı. Snake II 1999'da Nokia 7110'la, 2000'de 3310'la geldi."
+        ],
+        "tartismali": [
+          "Snake 1997 mi, 1998 mi? Kaynaklarda iki yıl da geçer; telefon Aralık 1997'de duyuruldu, oyun kullanıcıya 1998'de ulaştı.",
+          "Snake'i kim icat etti? Fikrin tek sahibi yoktur: Blockade (1976), Worm (1978) ve Nibbler (1982) gibi öncüller ve çok sayıda benzeri vardı. Nokia türü icat etmedi, yaygınlaştırdı.",
+          "Tetris neden bırakıldı? Armanto'nun MEL dergisine anlattığına göre hak sahipleri her telefondan pay istediği için Nokia vazgeçti. Bu, yalnızca Armanto'nun anlatımıdır; kaynaklarda bağımsız bir belge bulunmaz."
+        ]
+      }
     },
     {
       "id": "tetris-1984",
@@ -691,7 +749,19 @@
         "Jakob Uszkoreit, \"Transformer: A Novel Neural Network Architecture for Language Understanding\", Google Research Blog, 31 Ağustos 2017",
         "Steven Levy, \"8 Google Employees Invented Modern AI. Here's the Inside Story\", Wired, Mart 2024",
         "Financial Times, \"Generative AI exists because of the transformer\", 2023"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "12 Haziran 2017'de arXiv'e yüklenen “Attention Is All You Need” makalesi, sekiz yazarın imzasını taşır ve yalnızca dikkat mekanizmasına dayanan Transformer mimarisini tanıttı.",
+          "Model, WMT 2014 İngilizce-Almanca çeviri testinde 28,4 BLEU puanı aldı; büyük model sekiz GPU'da yaklaşık 3,5 günde eğitildi.",
+          "GPT (Haziran 2018) ve BERT (Ekim 2018), Transformer'ın farklı yarılarına dayanır; bugünkü büyük dil modellerinin çoğu bu mimariyi kullanır."
+        ],
+        "tartismali": [
+          "Fikir kime ait? Makalenin katkı notları işi yazarlar arasında paylaştırır, ama dikkat mekanizması 2014'te Bahdanau, Cho ve Bengio'dan gelir. Jürgen Schmidhuber gibi bazı araştırmacılar da kendi 1990'lardaki çalışmalarının Transformer'ın öncülü olduğunu savunur; bu görüş yaygın kabul görmüş değildir.",
+          "Adın ve başlığın hikâyesi doğru mu? Başlığın Beatles'ın “All You Need Is Love” şarkısına gönderme olduğu ve “Transformer” adının nasıl seçildiği (sözcüğün sesinin beğenilmesi ya da Transformers çizgi dizisine şakayla gönderme) yazarların sonradan yaptığı anlatımlara dayanır; anlatımlar birbirinden biraz farklıdır ve belgelenmiş bir tutanak yoktur.",
+          "Yazar sırası katkıyı gösterir mi? Hayır: makaledeki dipnot, bütün yazarların eşit katkıda bulunduğunu ve sıranın rastgele olduğunu belirtir. Kimin hangi parçayı yaptığı yalnızca kısa katkı notundan ve yazarların sonraki anlatımlarından bilinir."
+        ]
+      }
     }
   ]
 }

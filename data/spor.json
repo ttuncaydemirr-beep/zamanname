@@ -78,7 +78,19 @@
         "M. I. Finley ve H. W. Pleket, The Olympic Games: The First Thousand Years (1976)",
         "Encyclopaedia Britannica, “Olympic Games” maddesi"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Antik Olimpiyat Oyunları, Olympia'da Zeus onuruna dört yılda bir yapılan dinî bir bayramdı; anlatılan ilk yarışma, yaklaşık 192 metrelik stadion koşusudur.",
+          "Elisli bilgin Hippias'ın derlediği galipler listesi Yunanlılara ortak bir zaman ölçüsü verdi; dört yıllık dönemler o yılın stadion galibinin adıyla anıldı.",
+          "Kayıtlara geçen son antik oyunlar, geleneksel kabule göre MS 393'te, I. Theodosius döneminde yapıldı."
+        ],
+        "tartismali": [
+          "MÖ 776 gerçekten başlangıç yılı mı? Bu tarih kesin bir arşiv kaydından değil, sonradan galipler listesinden geriye doğru sayılarak bulundu. Arkeolojik bulgular Olympia'da çok daha eski dinsel törenler yapıldığını, yarışmaların büyük olasılıkla MÖ 8. yüzyılda başladığını gösterir; tam yıl doğrulanmış değildir.",
+          "Oyunları kim kurdu? Antik yazarlar Herakles'ten Kral Pelops'un araba yarışına kadar farklı efsaneler anlatır. Bunlar kaynaklarda doğrulanmaz; tarihî bilgi değil, oyunların ne kadar kutsal sayıldığının göstergesidir.",
+          "Oyunlar gerçekten 393'te mi bitti? Bu yıl yazılı kayıtlara dayanan geleneksel tarihtir; bazı arkeolojik bulgular yarışmaların bir süre daha, belki 5. yüzyıla kadar sürmüş olabileceğini düşündürür."
+        ]
+      }
     },
     {
       "id": "kirkpinar-yagli-gures-1361",
@@ -157,7 +169,18 @@
         "UNESCO Somut Olmayan Kültürel Miras listesi, “Kırkpınar Oil Wrestling Festival” (2010)",
         "T.C. Kültür ve Turizm Bakanlığı, Edirne İl Kültür ve Turizm Müdürlüğü, Kırkpınar yayını"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Kırkpınar yağlı güreşleri bugün her yaz Edirne'de, Sarayiçi'nde yapılır; güreşler 1924'ten beri bu alanda düzenleniyor.",
+          "Osmanlılar 1350'lerde Rumeli'de kalıcı olarak tutundu, Edirne 1360'lı yıllarda Osmanlı yönetimine geçti; güreş ise Türklerin eskiden beri sevdiği, Osmanlı ordusunda da önemli yeri olan bir spordu.",
+          "UNESCO, Kırkpınar'ı 2010'da İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi'ne aldı."
+        ],
+        "tartismali": [
+          "Kırk akıncı ile Ali ve Selim efsanesi gerçek mi? Bu anlatı yazılı bir kayda değil, sözlü geleneğe dayanır; kaynaklarda doğrulanmaz. Komutanın adı, yerin adı ve yıl anlatıdan anlatıya değişir.",
+          "Kırkpınar hangi yıl başladı? Organizatörlerin sayımı genellikle 1361'i başlangıç sayar; Kültür ve Turizm Bakanlığı'nın bir tanıtım metni ise efsaneyi 1346'ya tarihler. Kesin başlangıç yılı bilinmiyor, “665.” gibi sıra sayıları bir gelenek hesabıdır."
+        ]
+      }
     },
     {
       "id": "floransa-kusatmasinda-calcio-1530",
@@ -232,7 +255,18 @@
         "Encyclopaedia Britannica, “Siege of Florence” ve “Calcio” maddeleri",
         "Cecil Roth, The Last Florentine Republic (1925)"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Medicileri 1527'de çıkarıp cumhuriyeti yeniden kuran Floransa, Papa VII. Clemens ile İmparator V. Karl'ın ordusu tarafından Ekim 1529'dan Ağustos 1530'a kadar kuşatıldı; surların tahkimatını Michelangelo üstlendi.",
+          "17 Şubat 1530'da Santa Croce Meydanı'nda, kuşatma ordusunun görebileceği bir yerde bir calcio maçı oynandı.",
+          "Şehir Ağustos 1530'da teslim oldu; Medici ailesi geri döndü ve cumhuriyet bir daha kurulmadı."
+        ],
+        "tartismali": [
+          "Müzisyenler kilisenin çatısında mı çaldı? Düşmanın şenliği duyması için müzisyenlerin çatıya çıktığı anlatısı sonradan aktarılan bir rivayettir; ne kadarının gerçek olduğu tartışmalıdır ve kaynaklarda doğrulanmaz.",
+          "Maç bilinçli bir meydan okuma mıydı? “Düşmana mesaj” yorumu daha çok sonraki anlatılardan gelir. Calcio zaten kış aylarında, Karnaval döneminde oynanan bir gelenekti; maçın tam amacı bir yorum meselesidir."
+        ]
+      }
     },
     {
       "id": "jesse-owens-berlin-1936",
@@ -313,7 +347,19 @@
         "Encyclopaedia Britannica, “Jesse Owens” maddesi",
         "Olympedia, 1936 Berlin Olimpiyat Oyunları atletizm sonuçları"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Jesse Owens, 1936 Berlin Olimpiyatları'nda 100 metre (10,3), uzun atlama (8,06 metre), 200 metre (20,7) ve 4x100 metre bayrak (39,8, dünya rekoru) yarışlarını kazanıp dört altın madalya aldı.",
+          "Uzun atlamada gümüşü, Alman atlet Luz Long 7,87 metreyle kazandı.",
+          "Owens yurduna kahraman olarak döndü, ama ABD'de ırk ayrımı sürüyordu; Başkan Roosevelt onu Beyaz Saray'a davet etmedi."
+        ],
+        "tartismali": [
+          "Hitler Owens'la el sıkışmayı reddetti mi? Hitler ilk günün sonunda, IOC'nin uyarısı üzerine ya bütün galipleri tebrik etmeyi ya da hiçbirini kabul etmemeyi seçmek zorunda kaldı ve ikincisini seçti. “Owens özellikle görmezden gelindi” anlatısı abartılıdır; Owens da sonradan asıl görmezden gelenin kendi başkanı olduğunu söyledi.",
+          "Long gerçekten tavsiye verdi mi? Owens yıllar sonra, Long'un yarış sırasında kendisine atlama çizgisiyle ilgili bir öneri verdiğini anlattı; ama bu ayrıntının doğru olmadığını sonradan kendisi de kabul etti. İki atlet yarıştan önce değil, sonra tanıştı; tavsiye anlatısı bu yüzden efsane sayılır.",
+          "Bayrak takımında kim koştu? Yahudi sporcular Marty Glickman ile Sam Stoller son anda takımdan çıkarılıp yerlerine Owens ve Metcalfe konuldu. ABD'li yetkililerin bunu ırkçılıkla mı yoksa yarış taktiğiyle mi yaptığı tartışılır."
+        ]
+      }
     },
     {
       "id": "naim-suleymanoglu-seul-1988",
@@ -484,7 +530,19 @@
         "Geoffrey Greatrex, “The Nika Riot: A Reappraisal”, Journal of Hellenic Studies (1997)",
         "Encyclopaedia Britannica, “Nika Revolt” maddesi"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Ocak 532'de Konstantinopolis'te Mavi ve Yeşil taraftar grupları “Nika!” sloganıyla birleşip İmparator Justinianus'a karşı ayaklandı; isyan yaklaşık bir hafta sürdü.",
+          "Yangınlar o dönemki Ayasofya'yı ve kent merkezinin büyük bölümünü yaktı; isyancılar Hypatios'u imparator ilan etti.",
+          "Belisarios ve Mundus'un askerleri Hipodromdaki kalabalığı bastırdı, Hypatios idam edildi; Justinianus yeni Ayasofya'yı yaptırdı ve yapı 27 Aralık 537'de açıldı."
+        ],
+        "tartismali": [
+          "Hipodromda kaç kişi öldü? Prokopios 30.000'den fazla der; Chronicon Paschale gibi sonraki Bizans kaynakları 35.000 rakamını verir. Modern tarihçiler bu sayıları kesin sayım değil, katliamın büyüklüğünü anlatan tahminler sayar; ölenlerin bir kısmı izdihamda ölmüş olabilir.",
+          "Theodora gerçekten o konuşmayı yaptı mı? Prokopios, imparatoriçenin kaçmaya karşı çıkıp hükümdarlığın güzel bir kefen olduğunu söylediğini yazar. Bugünkü tarihçiler bu sözlerin kelimesi kelimesine ona ait olmayabileceğini, saraydaki tartışmanın edebî biçimde aktarılmış olabileceğini düşünür.",
+          "İsyan neden çıktı? Ayaklanma yalnızca taraftar kavgası olarak değil, imparatorun üç yöneticisine duyulan öfkeyle ve yönetime tepkiyle birlikte anlatılır; bunların ağırlığı kaynaklara ve yoruma göre değişir."
+        ]
+      }
     },
     {
       "id": "okmeydani-menzil-taslari-1835",
@@ -564,7 +622,19 @@
         "Kani Mustafa Efendi, Telhîs-i Resâil-i Rümât (1847)",
         "Paul E. Klopsteg, Turkish Archery and the Composite Bow (1934)"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "Okmeydanı, TDV İslâm Ansiklopedisi'ne göre Fatih Sultan Mehmed'in fetihten sonra Kasımpaşa sırtlarında okçulara ayırdığı meydandır.",
+          "Menzil atışının rekor sayılması için tanıklar gerekirdi; okun düştüğü yere atıcının adını, mesafeyi ve tarihi taşıyan bir taş dikilirdi.",
+          "II. Mahmud 1829-1835 arasında Okmeydanı'nda çok sayıda menzil atışı yaptı; Kani Mustafa Efendi'nin okçuluk kitabı 1847'de basıldı."
+        ],
+        "tartismali": [
+          "Bir gez kaç metre? Ünsal Yücel'e göre yaklaşık 66 santimetre; 2016'da II. Mahmud'a ait bir menzilde yapılan ölçüme göre yaklaşık 60,7 santimetre. Bu yüzden rekorların metre karşılıkları yaklaşık değerlerdir ve atışlar bugün yeniden ölçülemez.",
+          "En uzun atış kimin? Tozkoparan İskender'e atfedilen 1281,5 gezlik (yaklaşık 845 metre) atış en uzunu sayılır; TDV İslâm Ansiklopedisi aynı mesafeyi Tozkoparan Ahmed adıyla verir. Mesafe aşağı yukarı aynıdır, adı tartışmalıdır.",
+          "Kaç taş vardı? TDV İslâm Ansiklopedisi meydanda 132 ok âbidesi saptandığını, 55'inin günümüze ulaştığını yazar; başka çalışmalar yaklaşık 300 taştan, bugün 40 kadarının kaldığından söz eder."
+        ]
+      }
     },
     {
       "id": "spyridon-louis-atina-maratonu-1896",
@@ -643,7 +713,19 @@
         "David E. Martin ve Roger W. H. Gynn, The Olympic Marathon (2000)",
         "Bill Mallon ve Ture Widlund, The 1896 Olympic Games: Results for All Competitors in All Events (1998)"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "10 Nisan 1896'da Maraton'dan Atina'ya yaklaşık 40 kilometrelik ilk olimpiyat maratonu koşuldu; Yunan Spyridon Louis 2 saat 58 dakika 50 saniyeyle kazandı.",
+          "Maraton yarışı fikri Fransız dilbilimci Michel Bréal'den geldi; bugünkü 42,195 kilometre ilk kez 1908 Londra Olimpiyatları'nda koşuldu, 1921'de resmî standart oldu.",
+          "İkinciliği Kharilaos Vasilakos aldı; üçüncü gelen Spyridon Belokas, Macar Gyula Kellner'in itirazı üzerine diskalifiye edildi ve bronz Kellner'e verildi."
+        ],
+        "tartismali": [
+          "Habercinin Atina'ya koşup ölmesi gerçek mi? Herodotos yalnızca Pheidippides'in Atina'dan Sparta'ya yardım istemeye gittiğini anlatır. Maraton'dan Atina'ya koşup ölen haberci hikâyesi çok sonraki yazarlarda geçer; tarihçiler onu efsane sayar.",
+          "Yarışı yalnız erkekler mi koştu? Stamata Revithi başvurusu kabul edilmediği için ertesi gün aynı yolu tek başına koştu; süresi kaynaklara göre dört buçuk ile beş buçuk saat arasındadır. “Melpomene” adlı bir kadının koştuğu da anlatılır; bunun ayrı biri mi yoksa Revithi mi olduğu tartışmalıdır.",
+          "Louis kimdi? Su taşıyıcısı olduğu yaygın anlatıdır; zaferinden sonra kendisine önerilen hediyelerin hangilerini kabul ettiği ise belli değildir."
+        ]
+      }
     },
     {
       "id": "abebe-bikila-roma-maratonu-1960",
@@ -722,7 +804,19 @@
         "Tim Judah, Bikila: Ethiopia's Barefoot Olympian (2008)",
         "World Athletics, “Remembering Bikila's 1960 Olympic marathon victory on its 60th anniversary” (Steve Landells, 2020)"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "10 Eylül 1960'ta Roma'da Abebe Bikila maratonu 2:15:16,2'lik dünya en iyi derecesiyle kazandı; Rhadi Ben Abdesselam ikinci, Barry Magee üçüncü oldu. Bitiş çizgisi Konstantin Takı'nın altındaydı.",
+          "Bikila, 42 kilometrenin tamamını ayakkabısız koştu; bu, Etiyopya'nın ilk olimpiyat altın madalyasıydı.",
+          "Dört yıl sonra Tokyo'da ayakkabılarla 2:12:11,2 yaparak olimpiyat maratonunu üst üste iki kez kazanan ilk atlet oldu."
+        ],
+        "tartismali": [
+          "Neden ayakkabısız koştu? World Athletics'in aktardığı anlatıya göre ayakkabıları parçalanmıştı ve Roma'da aldığı yeni çift ayaklarını su toplatmıştı; ayakkabısız antrenman da yapıyordu. Ayrıntılar kaynaktan kaynağa değişir.",
+          "Belirleyici atak nerede geldi? World Athletics'e göre bitişe yaklaşık 500 metre kala, Aksum Dikilitaşı'nın yanında; bazı anlatılarda bir kilometre kala. Dikilitaşla kurulan sembolik bağ hikâyenin en çok anlatılan, ama anlatıdan anlatıya oynayan kısmıdır.",
+          "Bu bir dünya rekoru muydu? Derece “dünya en iyi derecesi” diye anılır; çünkü maraton parkurları standart olmadığından resmî dünya rekorları o dönem onaylanmıyordu."
+        ]
+      }
     },
     {
       "id": "londra-1948-turk-guresciler",
@@ -797,7 +891,18 @@
         "Janie Hampton, The Austerity Olympics: When the Games Came to London in 1948 (2008)",
         "Selami Özsoy, “1948 Londra Olimpiyat Oyunları Türk Basınında”, Sportif Bakış: Spor ve Eğitim Bilimleri Dergisi, 4 (2), 2017"
       ],
-      "kategori": "spor"
+      "kategori": "spor",
+      "kesinlik": {
+        "kesin": [
+          "1948 Londra Olimpiyatları'nda Türkiye 6 altın, 4 gümüş ve 2 bronz madalya kazandı; 12 madalyanın 11'i güreşten geldi, altı altının tamamı güreşteydi.",
+          "Serbest stilde Nasuh Akar, Gazanfer Bilge, Celal Atik ve Yaşar Doğu; grekoromende Mehmet Oktav ile Ahmet Kireççi olimpiyat şampiyonu oldu.",
+          "Ruhi Sarıalp üç adım atlamada bronz madalya aldı; bu, Türkiye'nin olimpiyatlardaki ilk atletizm madalyasıydı."
+        ],
+        "tartismali": [
+          "Türkiye gerçekten yedinci miydi? Olimpiyatlarda resmî bir ülke sıralaması yoktur; “yedinci” sıra, altın madalya sayısına göre yapılan yaygın gösterimdir. Toplam madalya sayısına göre dizilince Türkiye daha geride kalır.",
+          "Bu başarının nedeni neydi? Yağlı güreş ve karakucak geleneğinin, devlet desteğinin ve savaş sonrası zayıflamış rakiplerin payı sık anılır; ama bunlar yorumdur, ölçülebilir tek bir neden yoktur. Almanya, Japonya ve Sovyetler Birliği'nin katılmadığı bir oyundu."
+        ]
+      }
     }
   ]
 }

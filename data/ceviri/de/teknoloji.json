@@ -226,7 +226,19 @@
         ],
         "aciklama": "Die Internet Society schreibt, sie sei für das ARPANET nie wahr gewesen und die Studie zum Atomkrieg sei ein davon unabhängiges RAND-Projekt; Britannica beschreibt Barans Auftrag dagegen als ein Netz, das einen Atomangriff überstehen könne."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 29. Oktober 1969 versuchte der studentische Programmierer Charley Kline von der UCLA, über das ARPANET „LOGIN“ an den Rechner im Stanford Research Institute zu schicken; nur „LO“ kam an, und das System stürzte ab. Etwa eine Stunde später wurde das Wort vollständig übertragen.",
+        "Dies war die erste Nachricht von Computer zu Computer im ARPANET; das Netz beruhte auf der Paketvermittlung, die Nachrichten in kleine Teile zerlegt.",
+        "Das heutige Internet entstand später mit TCP/IP; das ARPANET wechselte am 1. Januar 1983 zu TCP/IP."
+      ],
+      "tartismali": [
+        "Um wie viel Uhr wurde die Nachricht gesendet? Wofür der Eintrag 22.30 Uhr im UCLA-Logbuch die Uhrzeit ist, wird in den Quellen unterschiedlich gesehen: Kleinrocks Seite und das IEEE zählen ihn als Zeitpunkt der ersten Nachricht, während der NPR-Bericht von 2009 22.30 Uhr als Zeitpunkt des vollständigen LOGIN lesen lässt.",
+        "War „Lo“ ein bewusster Scherz? Die Verbindung zu „Lo and behold“ wurde nachträglich hergestellt; die halbfertige Nachricht war ein Zufall, kein Plan.",
+        "Welcher Tag ist der Geburtstag des Internets? 1969 ist der Beginn des ARPANET; für das „Internet“ wird meist der TCP/IP-Wechsel von 1983 zugrunde gelegt. Welches Datum als „Geburt“ gilt, hängt von der Definition ab."
+      ]
+    }
   },
   "kisisel-bilgisayar-ucluusu-1977": {
     "baslik": "Einstecken und loslegen: Die drei Computer von 1977",
@@ -333,7 +345,19 @@
         ],
         "aciklama": "Laut Text war VisiCalc die erste Tabellenkalkulation für Personal Computer und erschien zuerst für den Apple II; das Computer History Museum nennt es die \"Killer-App\" des Apple II, weil viele Kunden einen Apple II kauften, um es auszuführen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "1977 kamen der Commodore PET (im Januar auf der CES), der Apple II (im April auf der West Coast Computer Faire) und der TRS-80 (am 3. August angekündigt) heraus; alle drei waren fertige Computer mit Tastatur und BASIC, die man einfach einsteckte und benutzte.",
+        "Die meisten Computer, die vor 1977 zu Hause genutzt wurden, waren Bausätze, die gelötet und zusammengebaut werden mussten; dieses Feld hat in der Regel der MITS Altair von 1975 eröffnet.",
+        "Das 4-KB-Modell des Apple II kostete 1.298 Dollar; BASIC lag im Festspeicher. 1979 erschien für den Apple II das Tabellenkalkulationsprogramm VisiCalc."
+      ],
+      "tartismali": [
+        "Welcher war der erste Personal Computer? Auch ältere Maschinen wie der Altair, der Kenbak-1 und der Micral N werden mit diesem Titel genannt. „Erster“ zu sagen hängt davon ab, wie man den Personal Computer definiert; für das Trio von 1977 trifft „unter den ersten Fertigpaketen“ zu.",
+        "Ist es passend, das Trio „Trinity“ zu nennen? Dieser Name ist eine nachträglich vergebene Bezeichnung (nach manchen Quellen vom Magazin Byte); 1977 gab es auf dem Markt auch andere Maschinen.",
+        "Die Angaben zu Preis und Datum sind nicht gesichert. Der Preis des PET wird je nach Quelle mit 495, 595 oder 795 Dollar angegeben; der Vorstellungstag des Apple II erscheint als 16. oder 17. April."
+      ]
+    }
   },
   "kasparov-deep-blue-1997": {
     "baslik": "Neunzehn Züge: Kasparow, Deep Blue und die einstündige letzte Partie",
@@ -443,7 +467,18 @@
         ],
         "aciklama": "Laut Text opferte Deep Blue im achten Zug einen Springer für einen Bauern; Kasparow gab nach dem 19. Zug auf."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 11. Mai 1997 gab Garri Kasparow in New York die sechste und letzte Partie nach 19 Zügen auf; IBMs Deep Blue gewann den Wettkampf mit 3,5:2,5.",
+        "Im Februar 1996 hatte Deep Blue in Philadelphia die erste Partie gewonnen und war damit der erste Computer, der unter Turnierbedenkzeit einen Weltmeister besiegte; den Wettkampf gewann jedoch Kasparow mit 4:2.",
+        "Laut IBM konnte die Version von 1997 etwa 200 Millionen Schachstellungen pro Sekunde bewerten."
+      ],
+      "tartismali": [
+        "Gab es in der zweiten Partie menschliches Eingreifen? Kasparow fand, die Maschine spiele zu „menschlich“, und verlangte von IBM aus Betrugsverdacht den Ausdruck der Züge. Das IBM-Team sagt, es habe keinen Eingriff gegeben; Kasparow hielt an seinem Verdacht fest. Einige spätere Analysen zeigten, dass in der Stellung, in der Kasparow aufgab, ein Remis möglich war.",
+        "War der seltsame Zug in der ersten Partie ein Fehler? Nach Murray Campbells Darstellung, die in Nate Silvers Buch von 2012 wiedergegeben wird, machte Deep Blue wegen eines Softwarefehlers einen zufälligen Zug, und das könnte Kasparow in die Irre geführt haben. Das ist eine nachträgliche Darstellung eines Teammitglieds; wie stark sie Kasparows Moral beeinflusste, ist nicht bewiesen."
+      ]
+    }
   },
   "ilk-web-sitesi-cern-1991": {
     "baslik": "Diese Maschine ist ein Server: Die erste Website und die Öffnung des Web für alle",
@@ -557,7 +592,18 @@
         ],
         "aciklama": "Dem Dokument zufolge verzichtete das CERN auf alle Rechte an geistigem Eigentum am Code und erlaubte jedem, ihn zu nutzen, zu verändern und weiterzuverbreiten."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Tim Berners-Lee ließ im März 1989 am CERN das Dokument „Information Management: A Proposal“ zirkulieren; Ende 1990 liefen auf einem NeXT-Rechner der erste Browser und der erste Web-Server.",
+        "Am 6. August 1991 gab Berners-Lee das Projekt in der Newsgroup alt.hypertext bekannt.",
+        "Am 30. April 1993 verzichtete das CERN auf die Rechte an der Web-Software und machte sie für alle nutzbar."
+      ],
+      "tartismali": [
+        "Wurde der Vorschlag offiziell genehmigt? Die Notiz „vage, aber aufregend“, die sein Vorgesetzter hinschrieb, gilt in manchen Quellen als Genehmigung; das Computer History Museum schreibt dagegen, keiner der beiden Vorschläge sei genehmigt worden, man habe mit inoffizieller Unterstützung weitergearbeitet. Laut W3C genehmigte der Vorgesetzte im September 1990 die Anschaffung eines NeXT-Rechners.",
+        "Welcher Tag ist der Geburtstag des Web? 1989 (der Vorschlag), Ende 1990 (erster Server und Browser), der 6. August 1991 (die Ankündigung) und der 30. April 1993 (die Öffnung für alle) werden in verschiedenen Quellen als Wendepunkte genannt. Welcher als „Geburt“ gilt, hängt von der Definition ab."
+      ]
+    }
   },
   "nokia-snake-1998": {
     "baslik": "Die Schlange in der Hosentasche: Nokia und Snake",
@@ -671,7 +717,19 @@
         ],
         "aciklama": "Laut Text erwarb das MoMA 14 Spiele (darunter Pac-Man und Tetris, nicht aber Snake); Snake stand auf der Liste von etwa 40 Spielen, die das Museum künftig erwerben wollte."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Snake schrieb Taneli Armanto, der im Team von Nokia in Finnland arbeitete, für das Telefon 6110; der Bildschirm war ein einfarbiges Display mit 84 × 48 Pixeln.",
+        "Die Wurzeln des Genres reichen zu Blockade zurück, einem Zwei-Personen-Arcade-Spiel, das 1976 von Gremlin Industries veröffentlicht wurde.",
+        "Nokia kündigte das 6110 am 18. Dezember 1997 an; das Telefon kam 1998 in den Handel. Snake II erschien 1999 mit dem Nokia 7110 und im Jahr 2000 mit dem 3310."
+      ],
+      "tartismali": [
+        "Ist Snake von 1997 oder 1998? In den Quellen erscheinen beide Jahre; das Telefon wurde im Dezember 1997 angekündigt, das Spiel erreichte die Nutzer 1998.",
+        "Wer hat Snake erfunden? Die Idee hat keinen einzelnen Urheber: Es gab Vorläufer wie Blockade (1976), Worm (1978) und Nibbler (1982) und zahlreiche ähnliche Spiele. Nokia hat das Genre nicht erfunden, sondern verbreitet.",
+        "Warum wurde Tetris fallen gelassen? Nach dem, was Armanto dem Magazin MEL erzählte, verzichtete Nokia darauf, weil die Rechteinhaber von jedem Telefon einen Anteil wollten. Das ist allein Armantos Darstellung; in den Quellen findet sich kein unabhängiges Dokument."
+      ]
+    }
   },
   "tetris-1984": {
     "baslik": "Fallende Blöcke: Tetris von Moskau in die Welt",
@@ -905,6 +963,18 @@
         ],
         "aciklama": "Laut Text erinnerte Jones daran, dass das Team LSTMs zugunsten der Aufmerksamkeit aufgegeben hatte; der Titel wurde zur Anspielung auf den Beatles-Song. Jones sagte das auch gegenüber Forbes."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Das am 12. Juni 2017 auf arXiv hochgeladene Paper „Attention Is All You Need“ trägt die Namen von acht Autoren und stellte die Transformer-Architektur vor, die allein auf dem Aufmerksamkeitsmechanismus beruht.",
+        "Das Modell erreichte im Übersetzungstest Englisch–Deutsch der WMT 2014 einen BLEU-Wert von 28,4; das große Modell wurde in etwa 3,5 Tagen auf acht GPUs trainiert.",
+        "GPT (Juni 2018) und BERT (Oktober 2018) beruhen auf unterschiedlichen Hälften des Transformers; die meisten heutigen großen Sprachmodelle verwenden diese Architektur."
+      ],
+      "tartismali": [
+        "Wem gehört die Idee? Die Beitragsvermerke des Papers verteilen die Arbeit unter den Autoren, doch der Aufmerksamkeitsmechanismus stammt von Bahdanau, Cho und Bengio aus dem Jahr 2014. Einige Forscher wie Jürgen Schmidhuber vertreten außerdem die Ansicht, ihre eigenen Arbeiten aus den 1990er-Jahren seien ein Vorläufer des Transformers; diese Sicht ist nicht allgemein anerkannt.",
+        "Stimmt die Geschichte hinter Namen und Titel? Dass der Titel eine Anspielung auf den Beatles-Song „All You Need Is Love“ ist und wie der Name „Transformer“ gewählt wurde (weil einem der Klang des Wortes gefiel oder als scherzhafte Anspielung auf die Zeichentrickserie Transformers), beruht auf späteren Schilderungen der Autoren; die Schilderungen weichen leicht voneinander ab, und es gibt kein dokumentiertes Protokoll.",
+        "Zeigt die Reihenfolge der Autoren den Beitrag? Nein: Die Fußnote im Paper besagt, dass alle Autoren gleich viel beigetragen haben und die Reihenfolge zufällig ist. Wer welchen Teil gemacht hat, ist nur aus dem kurzen Beitragsvermerk und aus späteren Schilderungen der Autoren bekannt."
+      ]
+    }
   }
 }

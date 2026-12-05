@@ -226,7 +226,19 @@
         ],
         "aciklama": "The Internet Society writes that it was never true of the ARPANET and that the study that considered nuclear war was an unrelated RAND project; Britannica, however, describes Baran's task as a network that could survive a nuclear attack."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On 29 October 1969 Charley Kline, a student programmer at UCLA, tried to type “LOGIN” over the ARPANET to the computer at the Stanford Research Institute; only “LO” got through and the system crashed. About an hour later the word was transmitted in full.",
+        "This was the first computer-to-computer message on the ARPANET; the network was based on packet switching, which breaks messages into small pieces.",
+        "Today's internet emerged later with TCP/IP; the ARPANET switched to TCP/IP on 1 January 1983."
+      ],
+      "tartismali": [
+        "What time was the message sent? What the 22.30 entry in the UCLA logbook is the time of differs between sources: Kleinrock's page and the IEEE count it as the time of the first message, while NPR's 2009 report makes it read as the time of the full LOGIN.",
+        "Was “Lo” a deliberate joke? The “Lo and behold” association was made afterwards; the half-finished message was an accident, not a plan.",
+        "Which day is the internet's birthday? 1969 is the start of the ARPANET; for the “internet”, the 1983 TCP/IP switch is most often taken as the basis. Which date counts as the “birth” depends on the definition."
+      ]
+    }
   },
   "kisisel-bilgisayar-ucluusu-1977": {
     "baslik": "Plug In and Use: The Three Computers of 1977",
@@ -333,7 +345,19 @@
         ],
         "aciklama": "According to the text, VisiCalc was the first spreadsheet for personal computers and first came out for the Apple II; the Computer History Museum calls it the Apple II's \"killer app\" because many customers bought an Apple II to run it."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In 1977 the Commodore PET (at CES in January), the Apple II (at the West Coast Computer Faire in April) and the TRS-80 (announced on 3 August) appeared; all three were ready-made computers that you plugged in and used, with a keyboard and BASIC.",
+        "Most computers used at home before 1977 were kits that had to be soldered and assembled; the 1975 MITS Altair is generally considered to have started this field.",
+        "The 4 KB model of the Apple II cost $1,298; BASIC was in permanent memory. In 1979 the VisiCalc spreadsheet program was released for the Apple II."
+      ],
+      "tartismali": [
+        "Which was the first personal computer? Older machines such as the Altair, the Kenbak-1 and the Micral N are also given that title. Calling something “first” depends on how you define a personal computer; for the 1977 trio, the correct statement is “among the first ready-made packages”.",
+        "Is it fitting to call the trio the “Trinity”? This name is a label given later (according to some sources, by Byte magazine); there were other machines on the market in 1977.",
+        "The price and date details are not certain. The PET's price is given as $495, $595 or $795 depending on the source; the Apple II's launch day appears as 16 or 17 April."
+      ]
+    }
   },
   "kasparov-deep-blue-1997": {
     "baslik": "Nineteen Moves: Kasparov, Deep Blue and the One-Hour Final Game",
@@ -443,7 +467,18 @@
         ],
         "aciklama": "According to the text, Deep Blue sacrificed a knight for a pawn on move eight; Kasparov resigned after the 19th move."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On 11 May 1997 in New York, Garry Kasparov resigned the sixth and final game after 19 moves; IBM's Deep Blue won the match 3.5-2.5.",
+        "In February 1996 in Philadelphia, Deep Blue had won the first game and become the first computer to beat a world champion under tournament time controls; but Kasparov took the match 4-2.",
+        "According to IBM, the 1997 version could evaluate about 200 million chess positions per second."
+      ],
+      "tartismali": [
+        "Was there human intervention in the second game? Kasparov thought the machine played too “humanly” and, suspecting cheating, asked IBM for the move printouts. The IBM team says there was no intervention; Kasparov kept his suspicion. Some later analyses showed that a draw was possible in the position in which Kasparov resigned.",
+        "Was the strange move in the first game a mistake? According to Murray Campbell's account as relayed in Nate Silver's 2012 book, Deep Blue made a random move because of a software bug, and this may have misled Kasparov. This is an after-the-fact account by a team member; how much it affected Kasparov's morale has not been proven."
+      ]
+    }
   },
   "ilk-web-sitesi-cern-1991": {
     "baslik": "This Machine Is a Server: The First Website and the Web's Opening to Everyone",
@@ -557,7 +592,18 @@
         ],
         "aciklama": "According to the document, CERN relinquished all intellectual property rights to the code and allowed anyone to use, modify and redistribute it."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Tim Berners-Lee circulated the document “Information Management: A Proposal” at CERN in March 1989; by the end of 1990 the first browser and the first Web server were running on a NeXT computer.",
+        "On 6 August 1991 Berners-Lee announced the project in the alt.hypertext newsgroup.",
+        "On 30 April 1993 CERN waived its rights to the Web software and made it available for everyone to use."
+      ],
+      "tartismali": [
+        "Was the proposal officially approved? The note “vague but exciting” jotted down by his boss is counted as approval in some sources; the Computer History Museum, however, writes that neither proposal was approved and that the work went ahead with unofficial support. According to the W3C, in September 1990 the boss approved the purchase of a NeXT computer.",
+        "What is the Web's birthday? 1989 (the proposal), the end of 1990 (the first server and browser), 6 August 1991 (the announcement) and 30 April 1993 (the opening to all) are cited as milestones in different sources. Which one counts as the “birth” depends on the definition."
+      ]
+    }
   },
   "nokia-snake-1998": {
     "baslik": "The Snake in Your Pocket: Nokia and Snake",
@@ -671,7 +717,19 @@
         ],
         "aciklama": "According to the text, MoMA acquired 14 games (including Pac-Man and Tetris, but not Snake); Snake was on the museum's list of about 40 games it hoped to acquire in future."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Snake was written for the 6110 phone by Taneli Armanto, who worked on Nokia's team in Finland; the screen was a monochrome display of 84 × 48 pixels.",
+        "The genre's roots go back to Blockade, a two-player arcade game published by Gremlin Industries in 1976.",
+        "Nokia announced the 6110 on 18 December 1997; the phone went on sale in 1998. Snake II came in 1999 with the Nokia 7110, and in 2000 with the 3310."
+      ],
+      "tartismali": [
+        "Is Snake from 1997 or 1998? Both years appear in the sources; the phone was announced in December 1997, and the game reached users in 1998.",
+        "Who invented Snake? The idea has no single owner: there were precursors such as Blockade (1976), Worm (1978) and Nibbler (1982), and many similar games. Nokia did not invent the genre; it popularised it.",
+        "Why was Tetris dropped? According to what Armanto told MEL magazine, Nokia gave it up because the rights holders wanted a cut from every phone. This is Armanto's account alone; no independent document is found in the sources."
+      ]
+    }
   },
   "tetris-1984": {
     "baslik": "Falling Blocks: Tetris from Moscow to the World",
@@ -905,6 +963,18 @@
         ],
         "aciklama": "According to the text, Jones pointed out that the team had abandoned LSTMs for attention, and the title became a nod to the Beatles song; Jones has also told Forbes so."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "The paper “Attention Is All You Need”, uploaded to arXiv on 12 June 2017, bears the names of eight authors and introduced the Transformer architecture, built solely on the attention mechanism.",
+        "The model scored 28.4 BLEU on the WMT 2014 English-German translation test; the large model was trained in about 3.5 days on eight GPUs.",
+        "GPT (June 2018) and BERT (October 2018) are based on different halves of the Transformer; most of today's large language models use this architecture."
+      ],
+      "tartismali": [
+        "Whose idea is it? The paper's contribution notes divide the work among the authors, but the attention mechanism comes from Bahdanau, Cho and Bengio in 2014. Some researchers, such as Jürgen Schmidhuber, also argue that their own work from the 1990s was a precursor of the Transformer; this view is not widely accepted.",
+        "Is the story of the name and the title true? That the title is a nod to the Beatles' song “All You Need Is Love”, and how the name “Transformer” was chosen (liking the sound of the word, or a joking reference to the Transformers cartoon), rest on the authors' later accounts; the accounts differ slightly from one another, and there is no documented record.",
+        "Does the author order show contribution? No: the footnote in the paper states that all authors contributed equally and that the order is random. Who did which part is known only from the short contribution note and the authors' later accounts."
+      ]
+    }
   }
 }

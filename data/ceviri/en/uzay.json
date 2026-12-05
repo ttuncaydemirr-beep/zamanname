@@ -107,7 +107,18 @@
         ],
         "aciklama": "The fire took place on 27 January 1967 and Apollo 7 was launched on 11 October 1968; the gap is about 20 months."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On 27 January 1967 at Launch Complex 34, during a “plugs-out” rehearsal with an unfuelled rocket, a fire broke out in the cabin at 18.31; Gus Grissom, Ed White and Roger Chaffee lost their lives.",
+        "The cabin was filled with pure oxygen at a pressure of 16.7 psia; the inward-opening part of the three-piece hatch could not be opened while the cabin was pressurized.",
+        "The Apollo 204 Review Board named an electrical arc as the most likely initiator and found no evidence of sabotage; the hatch and materials were redesigned and crewed flights resumed with Apollo 7 on 11 October 1968."
+      ],
+      "tartismali": [
+        "Where exactly did the spark come from? The Board found an arc in the cabin's left-hand equipment bay, near the wiring of the environmental control system; but a single ignition source could not be determined with certainty. This remains uncertain today.",
+        "Who bears the main responsibility? The Board highlighted the conditions that made the fire deadly (pure oxygen, flammable materials, careless wiring, inadequate escape) and shortcomings in program management. Historians and commentators of the time have put different emphasis on how responsibility was shared between NASA and the contractor."
+      ]
+    }
   },
   "mavi-mermer-fotografi-1972": {
     "baslik": "The Blue Marble: A Portrait of Earth Taken on the Way to the Moon",
@@ -216,7 +227,19 @@
         ],
         "aciklama": "According to the text, the 2012 images were composites stitched together from Suomi NPP data, while the 1972 frame was a single exposure from a hand-held camera."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "The frame taken on 7 December 1972 on Apollo 17's way to the Moon, about five hours after launch (NASA archive no. AS17-148-22727), shows the Earth fully illuminated; Africa and Antarctica are visible in the frame.",
+        "Apollo 17 was the first US crewed flight launched at night and the last crewed Moon mission of the Apollo program; the crew were Eugene Cernan, Ronald Evans and Harrison Schmitt.",
+        "The photograph was taken with a hand-held 70-millimetre Hasselblad."
+      ],
+      "tartismali": [
+        "Who pressed the shutter? NASA officially attributes the frame to the crew. Schmitt remembers taking it himself; according to former NASA archivist Mike Gentry, all three have said “I did”, and NASA's internal review could neither confirm nor refute any claim. The most common guess is Schmitt, but there is no definitive document.",
+        "Was the photograph flipped? According to compiled sources, in the raw frame the South Pole was at the top and the published version was rotated by about 180 degrees. This detail does not appear on NASA's promotional pages.",
+        "Is the claim “the most reproduced photograph” certain? This description rests not on a definitive ranking but on assessments by people such as Gentry. The time of the shot and the distance from Earth also vary by source."
+      ]
+    }
   },
   "gagarin-vostok-1-1961": {
     "baslik": "Poyekhali! Gagarin's First Spaceflight",
@@ -326,7 +349,19 @@
         ],
         "aciklama": "According to the text, the FAI required the pilot to land inside the craft for the record to be valid; the documents were prepared without mentioning the ejection."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On 12 April 1961 Yuri Gagarin lifted off from Baikonur in Vostok 1 and became the first human to complete an orbit of the Earth; the flight lasted 108 minutes in the official record.",
+        "Gagarin did not land inside the capsule: he ejected at an altitude of about 7 kilometres and descended on his own parachute; the capsule landed separately.",
+        "On 27 March 1968, on a MiG-15UTI training flight with the instructor Vladimir Seryogin, the aircraft crashed and Gagarin died at the age of 34."
+      ],
+      "tartismali": [
+        "Why was the ejection detail concealed? Under the FAI rule that applied to aircraft pilots, for a record to count the pilot had to land inside his craft. The Smithsonian writes that the detail emerged with Titov's 1961 statement; other sources describe the timing differently. The FAI later redefined the achievement and recognised the records as valid.",
+        "Why are the details of the flight inconsistent? The highest point of the orbit is 301 or 327 kilometres depending on the source; the landing time differs by about 10 minutes between sources; and the names of the woman who first saw Gagarin, and of the girl, are also written differently.",
+        "What caused the 1968 crash? The official investigation said the aircraft went out of control while avoiding a bird or a balloon; in 2013 Alexei Leonov stated that a Su-15 passing close by put the aircraft into a dive. The exact cause is still debated."
+      ]
+    }
   },
   "laika-sputnik-2-1957": {
     "baslik": "Laika: From the Street to Orbit, a Flight with No Return",
@@ -436,7 +471,19 @@
         ],
         "aciklama": "According to the text, Belka and Strelka made 18 orbits aboard Korabl-Sputnik 2 and returned safely. Laika's flight, by contrast, was designed with no return from the start."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Laika, who went into orbit aboard Sputnik 2 on 3 November 1957, was the first animal to orbit the Earth; the satellite had no return system, and the flight was one-way from the start.",
+        "Sputnik 2 re-entered the atmosphere and burned up on 14 April 1958.",
+        "After Laika, Belka and Strelka went into orbit on 19 August 1960 and returned safely to Earth."
+      ],
+      "tartismali": [
+        "When did Laika die? The Soviets presented shifting accounts for years; in October 2002 Dimitri Malashenkov disclosed that she died a few hours into the flight, from stress and overheating. Sources give the time as five to seven hours or at most seven hours; NASA says only “a few hours”.",
+        "Why did the cabin overheat? Whether the satellite's remaining attached to the rocket's core stage was a malfunction or by design, why part of the thermal insulation was lost, and the effect of the sunlit parts of the orbit vary by source.",
+        "Was there a plan to put her to sleep with poisoned food? The plan under which the dog would live a few days and then be put to sleep without suffering is reported in the sources, but its details are disputed."
+      ]
+    }
   },
   "opportunity-mars-2004": {
     "baslik": "Opportunity: A 90-Day Mission, a 15-Year Journey",
@@ -546,7 +593,19 @@
         ],
         "aciklama": "According to the text, the mission had been planned for 90 sols; Opportunity worked for about 15 years, and NASA describes this as about 60 times its planned life."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Opportunity landed on airbags at Meridiani Planum on Mars on 25 January 2004 (Greenwich time); it was designed for 90 sols (about three months) and worked for about 15 years.",
+        "The rover found evidence that liquid water had existed in the past: haematite spherules (“blueberries”), sedimentary rocks, gypsum veins and clay minerals. Its total drive was about 45 kilometres.",
+        "Its last signal came during the great dust storm of 10 June 2018; NASA declared the mission complete on 13 February 2019."
+      ],
+      "tartismali": [
+        "Was “My battery is low and it's getting dark” really its last message? No. That line was an interpretation by KPCC reporter Jacob Margolis; the rover sent numerical data, not words. Translations from the team give a plainer meaning such as “we have run out of power”. It is not verified in the sources that the rover said these words.",
+        "Why did Opportunity fall silent? The storm cutting off its solar power is the leading cause; but whether it was dust covering the panels or a fault that could not be recovered was not determined with certainty. If no response came within 45 days after the storm cleared, a permanent fault would be assumed; NASA nevertheless kept listening for about eight months, in the hope that wind might clean the panels.",
+        "Was the landing day 24 or 25 January? By Greenwich time it was 25 January, whereas at the control centre in California it was the evening of 24 January; the date varies with the time zone."
+      ]
+    }
   },
   "pluton-kesfi-1930": {
     "baslik": "Blinking Plates and a Schoolgirl's Name: The Discovery of Pluto",
@@ -656,7 +715,18 @@
         ],
         "aciklama": "According to the text, of the planet criteria Pluto met orbiting the Sun and being nearly round, but not having cleared the neighbourhood around its orbit."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Clyde Tombaugh found Pluto with a blink comparator at Lowell Observatory on 18 February 1930; the discovery was announced on 13 March 1930.",
+        "Its name was suggested by 11-year-old Venetia Burney in Oxford; the observatory staff voted among Minerva, Cronus and Pluto, Pluto was chosen, and the name was announced on 1 May 1930.",
+        "On 24 August 2006 the International Astronomical Union, by Resolution 6A (237 yes, 157 no, 17 abstentions), classed Pluto as a dwarf planet; on 14 July 2015 New Horizons passed within about 12,500 kilometres (about 7,800 miles) of Pluto."
+      ],
+      "tartismali": [
+        "Is Pluto a planet? The IAU's planet criteria (especially the “cleared its orbit” condition) are criticised by some planetary scientists, and the decision was taken by the vote of the astronomers attending the general assembly in Prague. The debate in the scientific community has not entirely ended.",
+        "Did the discovery confirm Lowell's prediction? Pluto is much lighter than the Planet X that Lowell was looking for; its mass is less than 0.25 percent of Earth's, and the 1989 Voyager 2 flyby showed that Neptune's mass explained the deviations. For this reason the discovery is most often seen as the result of Tombaugh's systematic survey rather than of Lowell's calculation."
+      ]
+    }
   },
   "sputnik-1-1957": {
     "baslik": "Beep Beep: Sputnik 1 and the First Sound of the Space Age",
@@ -766,7 +836,19 @@
         ],
         "aciklama": "According to the text, engineers estimated that the batteries would last about two weeks; the signal lasted 22 days. The 92 days is the total time the satellite spent in space."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Sputnik 1, launched on 4 October 1957 (22.28 Moscow time) from Tyuratam on an R-7 rocket, was the first artificial satellite, 58 centimetres in diameter; it transmitted a radio signal for about 22 days.",
+        "The satellite was the work of Sergey Korolyov's team; Korolyov's name was kept secret from the public at the time.",
+        "The launch set off the “Sputnik shock” in the United States; NASA was founded in 1958."
+      ],
+      "tartismali": [
+        "How big was the Sputnik shock? Public opinion and politics in the United States reacted strongly to the satellite; historians debate how much of the fear was real and how much was magnified by politics and the press. The truly striking thing about the satellite was the power of the rocket that carried it.",
+        "Why did Korolyov hurry? Korolyov's worry that the United States would launch a satellite first appears in the sources; but the historian Asif Siddiqi notes that his information about an American attempt may have been mistaken.",
+        "There are small numerical discrepancies: the Smithsonian gives the diameter as 58.3 centimetres and NASA 58 centimetres; the signal duration also varies between 21 and 22 days depending on the source."
+      ]
+    }
   },
   "tereskova-vostok-6-1963": {
     "baslik": "Chaika: Valentina Tereshkova's Three Days",
@@ -876,7 +958,19 @@
         ],
         "aciklama": "According to the text, Svetlana Savitskaya flew on Soyuz T-7 on 19 August 1982; that was 19 years after Tereshkova's flight."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On 16 June 1963 Valentina Tereshkova, who flew into space in Vostok 6, became the first woman in space; she orbited the Earth 48 times in about 71 hours.",
+        "Tereshkova was not a pilot but an experienced parachutist; like Gagarin she ejected from the capsule at about 7 kilometres and landed by parachute.",
+        "The second woman, Svetlana Savitskaya, flew only on 19 August 1982."
+      ],
+      "tartismali": [
+        "Were there problems during the flight? Tereshkova said that the craft's orientation programme raised the orbit instead of lowering it, and that this was corrected; RussianSpaceWeb, however, notes that in her log she wrote that the craft wobbled on its roll axis. The accounts and the log do not fully match; because it was kept secret for years, the exact picture is still unclear today.",
+        "Who made the choice, and how well did the flight go? According to NASA the final choice was made by Khrushchev; RussianSpaceWeb calls this an oversimplification. Some contemporaries' later criticism of Tereshkova rests on anonymous and contradictory accounts; it is not verified in the sources.",
+        "Where exactly was the landing site? The sources describe the same region, near the Kazakhstan–Altai border, differently: RussianSpaceWeb writes about 620 kilometres north-east of Karaganda, other sources about 200 kilometres west of Barnaul. The exact point does not match across the sources."
+      ]
+    }
   },
   "voyager-altin-plak-1977": {
     "baslik": "Greetings from Earth: The Voyager Golden Records",
@@ -982,6 +1076,18 @@
         ],
         "aciklama": "According to the text, Voyager 1 crossed into interstellar space on 25 August 2012; Voyager 2 crossed the same boundary on 5 November 2018."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Voyager 2 was launched on 20 August and Voyager 1 on 5 September 1977; each carries a 30-centimetre gold-plated copper record prepared by a committee chaired by Carl Sagan.",
+        "The record contains greetings in 55 languages, 115 images, sounds of nature and about 90 minutes of music made up of 27 pieces.",
+        "Voyager 1 entered interstellar space on 25 August 2012, Voyager 2 on 5 November 2018."
+      ],
+      "tartismali": [
+        "Why is the Beatles' “Here Comes the Sun” not on it? Ann Druyan recounts that EMI asked a high fee for the licence, while all four Beatles agreed immediately. Timothy Ferris, however, has said the song was never seriously considered. The two accounts do not fit together; which one is true is not known.",
+        "How long will the record last? The phrase “millions, even billions of years” is an estimate, not a measured value. Whether anyone will ever find the record is also unknown.",
+        "When did Voyager 1 enter interstellar space? The date 25 August 2012 rests on a sudden change in particle density, and the findings were announced in 2013; because one of the signs of the crossing (the direction of the magnetic field) did not change as expected, some scientists were cautious at first."
+      ]
+    }
   }
 }

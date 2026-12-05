@@ -103,7 +103,19 @@
     ],
     "aciklama": "According to the text, the truce did not stop all wars; its aim was to ensure that competitors and spectators could travel to and from Olympia in safety."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The ancient Olympic Games were a religious festival held at Olympia every four years in honour of Zeus; the first contest on record is the stadion footrace, of about 192 metres.",
+    "The list of victors compiled by the scholar Hippias of Elis gave the Greeks a common measure of time; four-year periods were named after that year's stadion winner.",
+    "The last ancient Games on record were held, according to the traditional view, in AD 393, under Theodosius I."
+   ],
+   "tartismali": [
+    "Is 776 BC really the starting year? This date was not taken from a firm archive record but worked out backwards from the list of victors later on. Archaeological finds show that far older religious rites took place at Olympia and that the contests most likely began in the 8th century BC; the exact year has not been verified.",
+    "Who founded the Games? Ancient writers tell different legends, from Heracles to the chariot race of King Pelops. These are not verified in the sources; they are not historical information but a sign of how sacred the Games were held to be.",
+    "Did the Games really end in 393? This year is the traditional date based on written records; some archaeological finds suggest the contests may have continued for some time longer, perhaps into the 5th century."
+   ]
+  }
  },
  "kirkpinar-yagli-gures-1361": {
   "baslik": "The Legend of the Forty Springs",
@@ -209,7 +221,18 @@
     ],
     "aciklama": "The text explains that olive oil makes it hard to grip the opponent, and that for this reason balance, patience and technique matter as much as strength."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Kırkpınar oil wrestling championships are held every summer today at Sarayiçi in Edirne; the wrestling has been held on this site since 1924.",
+    "The Ottomans gained a lasting foothold in Rumelia in the 1350s and Edirne passed to Ottoman rule in the 1360s; wrestling, for its part, was a sport the Turks had long loved and one that held an important place in the Ottoman army.",
+    "UNESCO inscribed Kırkpınar on the Representative List of the Intangible Cultural Heritage of Humanity in 2010."
+   ],
+   "tartismali": [
+    "Are the forty akıncı and the legend of Ali and Selim real? This tale rests not on a written record but on oral tradition; it is not verified in the sources. The commander's name, the name of the place and the year vary from telling to telling.",
+    "In what year did Kırkpınar begin? The organizers' count generally takes 1361 as the start, while a promotional text of the Ministry of Culture and Tourism dates the legend to 1346. The exact starting year is unknown; ordinal numbers such as “665th” are a calculation of tradition."
+   ]
+  }
  },
  "floransa-kusatmasinda-calcio-1530": {
   "baslik": "A Match Under Siege",
@@ -311,7 +334,18 @@
     ],
     "aciklama": "According to the text, the morale the match gave was not enough to save the city: Ferruccio's army was defeated at Gavinana on 3 August, Florence surrendered on 10 August, and the Medici family returned."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Florence, which had expelled the Medici in 1527 and re-established the republic, was besieged from October 1529 to August 1530 by the army of Pope Clement VII and Emperor Charles V; Michelangelo took charge of strengthening the walls.",
+    "On 17 February 1530 a calcio match was played in the Piazza Santa Croce, in a spot the besieging army could see.",
+    "The city surrendered in August 1530; the Medici family returned and the republic was never re-established."
+   ],
+   "tartismali": [
+    "Did musicians play on the church roof? The story that musicians climbed onto the roof so that the enemy would hear the festivities is a rumour reported later; how much of it is true is disputed, and it is not verified in the sources.",
+    "Was the match a deliberate act of defiance? The “message to the enemy” reading comes mostly from later accounts. Calcio was in any case a tradition played in the winter months, during Carnival; the exact purpose of the match is a matter of interpretation."
+   ]
+  }
  },
  "jesse-owens-berlin-1936": {
   "baslik": "Four Golds in Berlin",
@@ -419,7 +453,19 @@
     ],
     "aciklama": "According to the text, President Roosevelt did not invite Owens to the White House and did not send a message of congratulations; at a rally Owens said it was his own president who had snubbed him. The parade, however, had been held."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "At the 1936 Berlin Olympics Jesse Owens won four gold medals, taking the 100 metres (10.3), the long jump (8.06 metres), the 200 metres (20.7) and the 4x100 metre relay (39.8, a world record).",
+    "Silver in the long jump went to the German athlete Luz Long, with 7.87 metres.",
+    "Owens returned home a hero, but racial segregation continued in the United States; President Roosevelt did not invite him to the White House."
+   ],
+   "tartismali": [
+    "Did Hitler refuse to shake hands with Owens? At the end of the first day, after a warning from the IOC, Hitler had to choose between congratulating all the winners or receiving none, and he chose the latter. The story that “Owens was deliberately snubbed” is exaggerated; Owens himself said later that the one who really snubbed him was his own president.",
+    "Did Long really give advice? Years later Owens recounted that Long gave him a tip about the takeoff line during the competition; but he himself later admitted that this detail was not true. The two athletes met after the competition, not before; for that reason the story of the advice is considered a legend.",
+    "Who ran in the relay team? The Jewish athletes Marty Glickman and Sam Stoller were taken off the team at the last moment and replaced by Owens and Metcalfe. Whether the American officials did this out of racism or for reasons of racing tactics is disputed."
+   ]
+  }
  },
  "naim-suleymanoglu-seul-1988": {
   "baslik": "The Pocket Hercules in Seoul",
@@ -644,7 +690,19 @@
     ],
     "aciklama": "According to the text, the revolt strengthened Justinian's rule rather than overthrowing it; the emperor had the new Hagia Sophia built, and it opened on 27 December 537. The political power of the supporter factions, however, gradually declined."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "In January 532 in Constantinople, the Blue and Green supporter groups united under the cry of “Nika!” and rose against Emperor Justinian; the revolt lasted about a week.",
+    "Fires burned the Hagia Sophia of that time and much of the city centre; the rebels proclaimed Hypatius emperor.",
+    "The soldiers of Belisarius and Mundus put down the crowd in the Hippodrome, and Hypatius was executed; Justinian had a new Hagia Sophia built, and the building opened on 27 December 537."
+   ],
+   "tartismali": [
+    "How many people died in the Hippodrome? Procopius says more than 30,000; later Byzantine sources such as the Chronicon Paschale give the figure 35,000. Modern historians regard these numbers not as an exact count but as estimates conveying the scale of the massacre; some of the dead may have died in the crush.",
+    "Did Theodora really give that speech? Procopius writes that the empress opposed fleeing and said that sovereignty is a fine burial shroud. Historians today think these words may not be hers word for word, and that the debate in the palace may have been relayed in literary form.",
+    "Why did the revolt break out? The uprising is told not merely as a fight between fans but together with anger at the emperor's three officials and a reaction against the government; the weight of these varies according to the sources and the interpretation."
+   ]
+  }
  },
  "okmeydani-menzil-taslari-1835": {
   "baslik": "The Stones That Bear the Wind's Name",
@@ -751,7 +809,19 @@
     ],
     "aciklama": "According to the text, as Istanbul grew in the 20th century, houses, roads and hospitals were built over the meadow; some of the range stones disappeared and some were pulled out of their places."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "According to the TDV Encyclopedia of Islam (TDV İslâm Ansiklopedisi), Okmeydanı is the field that Mehmed the Conqueror set aside for archers on the ridges of Kasımpaşa after the conquest.",
+    "For a distance shot to count as a record, witnesses were needed; a stone bearing the archer's name, the distance and the date was erected where the arrow landed.",
+    "Mahmud II made many distance shots at Okmeydanı between 1829 and 1835; Kani Mustafa Efendi's archery book was printed in 1847."
+   ],
+   "tartismali": [
+    "How many metres is a gez? According to Ünsal Yücel, about 66 centimetres; according to a measurement made in 2016 at a range (menzil) belonging to Mahmud II, about 60.7 centimetres. For this reason the metre equivalents of the records are approximate, and the shots can no longer be re-measured today.",
+    "Who made the longest shot? The shot of 1,281.5 gez (about 845 metres) attributed to Tozkoparan İskender is considered the longest; the TDV Encyclopedia of Islam gives the same distance under the name Tozkoparan Ahmed. The distance is roughly the same; the name is disputed.",
+    "How many stones were there? The TDV Encyclopedia of Islam writes that 132 arrow monuments were identified on the field, of which 55 survive to the present; other studies speak of about 300 stones, of which some 40 remain today."
+   ]
+  }
  },
  "spyridon-louis-atina-maratonu-1896": {
   "baslik": "The Water Carrier from Marousi",
@@ -857,7 +927,19 @@
     ],
     "aciklama": "According to the text, Kellner objected, claiming that Belokas had traveled part of the way by carriage; the objection was upheld, Belokas was disqualified, and third place was given to Kellner."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "On 10 April 1896 the first Olympic marathon, of about 40 kilometres, was run from Marathon to Athens; the Greek Spyridon Louis won it in 2 hours 58 minutes 50 seconds.",
+    "The idea of a marathon race came from the French linguist Michel Bréal; today's 42.195 kilometres was first run at the 1908 London Olympics and became the official standard in 1921.",
+    "Kharilaos Vasilakos took second place; Spyridon Belokas, who came in third, was disqualified after a protest by the Hungarian Gyula Kellner, and the bronze medal was given to Kellner."
+   ],
+   "tartismali": [
+    "Is it true that the messenger ran to Athens and died? Herodotus says only that Pheidippides went from Athens to Sparta to ask for help. The story of a messenger who ran from Marathon to Athens and died appears in much later writers; historians regard it as a legend.",
+    "Was the race run by men only? Because her application was not accepted, Stamata Revithi ran the same route alone the next day; her time, according to the sources, lies between four and a half and five and a half hours. It is also told that a woman named “Melpomene” ran; whether she was a separate person or Revithi is disputed.",
+    "Who was Louis? That he was a water carrier is the common account; which of the gifts offered to him after his victory he accepted is unclear."
+   ]
+  }
  },
  "abebe-bikila-roma-maratonu-1960": {
   "baslik": "Bare Feet on the Appian Way",
@@ -963,7 +1045,19 @@
     ],
     "aciklama": "The text notes that a soldier from a country that had been invaded by Italy in 1935-1936 won in the invader's capital, on the stones of ancient Rome. The obelisk was returned only in 2005."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "On 10 September 1960 in Rome, Abebe Bikila won the marathon in a world best time of 2:15:16.2; Rhadi Ben Abdesselam was second and Barry Magee third. The finish line was beneath the Arch of Constantine.",
+    "Bikila ran the entire 42 kilometres barefoot; this was Ethiopia's first Olympic gold medal.",
+    "Four years later in Tokyo, running in shoes in 2:12:11.2, he became the first athlete to win the Olympic marathon twice in a row."
+   ],
+   "tartismali": [
+    "Why did he run barefoot? According to the account relayed by World Athletics, his shoes had fallen apart and the new pair he got in Rome gave him blisters; he also trained barefoot. The details vary from source to source.",
+    "Where did the decisive surge come? According to World Athletics, about 500 metres from the finish, beside the Obelisk of Axum; in some accounts, one kilometre from the finish. The symbolic link with the obelisk is the most-told part of the story, but also the part that shifts from account to account.",
+    "Was this a world record? The time is called a “world best” because marathon courses were not standardized, and so official world records were not ratified at that time."
+   ]
+  }
  },
  "londra-1948-turk-guresciler": {
   "baslik": "Six Golds in London",
@@ -1065,6 +1159,17 @@
     ],
     "aciklama": "According to the text, behind the success lay the generations-old wrestling tradition in Anatolia and the regular work in the Olympic styles of wrestling from the 1930s on."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "At the 1948 London Olympics Turkey won 6 gold, 4 silver and 2 bronze medals; 11 of the 12 medals came from wrestling, and all six golds were in wrestling.",
+    "In freestyle Nasuh Akar, Gazanfer Bilge, Celal Atik and Yaşar Doğu, and in Greco-Roman Mehmet Oktav and Ahmet Kireççi became Olympic champions.",
+    "Ruhi Sarıalp won the bronze medal in the triple jump; it was Turkey's first athletics medal at the Olympics."
+   ],
+   "tartismali": [
+    "Was Turkey really seventh? There is no official country ranking at the Olympics; the “seventh” place is a common presentation ordered by number of gold medals. Ranked by total medals, Turkey falls further behind.",
+    "What was the reason for this success? The share of the oil wrestling and karakucak traditions, state support and rivals weakened by the war is often cited; but these are interpretations, and there is no single measurable cause. It was a Games in which Germany, Japan and the Soviet Union did not take part."
+   ]
+  }
  }
 }
