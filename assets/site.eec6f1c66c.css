@@ -231,6 +231,7 @@ mark{background:color-mix(in srgb,var(--accent) 32%,transparent);color:inherit;b
 .rtools button:hover{border-color:var(--fg)}
 .rtools button.tts{display:inline-flex;align-items:center;gap:6px}
 .rtools button.tts[hidden]{display:none}
+@media(max-width:560px){.rtools #ttsAuto .tx{display:none}.rtools #ttsAuto{padding:0 11px}}
 @media(max-width:560px){.rtools #share .tx{display:none}.rtools #share{padding:0 11px}.reader-top{flex-wrap:wrap;row-gap:10px}.reader-top .back{white-space:nowrap}.rtools{flex-wrap:nowrap;margin-inline-start:auto}}
 .rtools button.tts.on{border-color:var(--cc,var(--fg));color:var(--cc,var(--fg))}
 .rtools button.tts svg{width:14px;height:14px;fill:currentColor}
