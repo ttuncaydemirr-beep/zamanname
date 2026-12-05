@@ -1,4 +1,4 @@
-# Zamanname — Durum ve devir notu (son güncelleme: 4 Aralık 2026)
+# Zamanname — Durum ve devir notu (son güncelleme: 5 Aralık 2026)
 
 Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir kuralı için CLAUDE.md'ye bak.
 (Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
@@ -53,3 +53,12 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Aynı dalda iki metin düzeltmesi: Talas (Zehebî 14. yüzyıl), Kolomb bölüm başlığı "otuz altı gün" (4 dil).
 - Denetçilerin önerdiği, henüz YAPILMAMIŞ metin düzeltmeleri (CEO kararı bekliyor): Marconi (kâğıda basılan alım ~1.551 mil, 2.099 mil yalnız kulakla); Anafartalar saat olayı "Mustafa Kemal'in 1918'de Ruşen Eşref'e anlattığına göre" + Servet Bey ayrıntısı; TBMM "Yunus Nadi'ye göre 22 Nisan" anlatısı doğrulanamadı; Selanik kronolojisi babanın ölümü 1888–1890; Karun (1998'de 10 eser ele geçti, 2000'de 8 eser Paris'te görüldü; ceza 2009'da 12 yıl 11 ay, 2011'de 17 yıl 6 ay, Yargıtay onadı); Zigetvar (Zrínyi 7 Eylül'de öldü, kale çoğu kaynakta 7 Eylül); Takvim reformu ("1914 Paris kongresi" gerçekte 1912 Saat Konferansı olabilir); Jesse Owens yarda/metre rekor açıklaması (isteğe bağlı); Kaşgarlı ilk baskı 1915–1917 (isteğe bağlı).
 - Açık dal: sohbet/otomatik-dinle (Dinle bitince sıradaki hikâyeye otomatik geçiş; v14.5.4; "birleştir" bekliyor).
+
+## 5 Aralık 2026 — günün yayınları (v14.5.4 → v14.8.1)
+- v14.5.4 Dinle: hikâye bitince sıradakine otomatik geçiş (varsayılan açık). v14.6.1 uyku zamanlayıcısı (15/30/45/60 dk, "bu hikâye bitince").
+- v14.6 kesinlik kutusu 133/133 (yukarıdaki bölüm). v14.6.2 denetçi önerili 7 metin düzeltmesi (Marconi, Anafartalar, TBMM, Karun, Zigetvar, Takvim reformu, Selanik) — "onay bekliyor" listesi kapandı.
+- v14.6.3 ana sayfa: her rafta en fazla 4 kart + "+N hikâye daha" kartı (masaüstü ~%38 kısaldı). Copilot değerlendirmesinden 1 (okunabilirlik, v14.5.2), 2 ve 3 tamamlandı.
+- v14.7 / v14.7.1 / v14.8.1 hikâyeye özgü kapak sahneleri: docs/oncelikli30.txt'teki 30 hikâyenin hepsi. Kod site.src.html'de `OZEL_SAHNE` (scene() içinde varsa kalıp sahnenin yerine geçer). Kural: sağ alt köşe (x≳320, y≳270) yıl yazısı için boş; yalnız palet renkleri; gerçek kişi portresi, logo, olimpiyat halkası yok. Çizimler Fable 5.2 ile; test araçları /tmp'de geçiciydi, yeni sahne eklerken mevcut fonksiyonları örnek al.
+- v14.8 yeni hikâye: "Meclis'in Sıralarında On Yedi Kadın" (kadinlara-secme-secilme-hakki-1934, Atatürk kategorisi, 4 dil, test + kesinlik). Toplam 134 hikâye.
+- Instagram/YouTube: 1. Shorts (İstanbul Depremi 1509) 4 Aralık yayınlandı; 2. Shorts (Mary Celeste) 6 Aralık 19:30 zamanlı. 3. videodan itibaren ElevenLabs seslendirmeli (kredi Fındık kanalıyla ortak). Ayrıntı: insta dalı video/NASIL-VIDEO.md. 5 Aralık 19:00 akış gönderisi ve 20:30 Story kadın hakları yıl dönümüne çevrildi.
+- Sıradaki fikirler: kalan 104 hikâyeye özgü sahne (parti parti, CEO onayıyla); YouTube kanal kapağı; 7 Aralık Umami değerlendirmesi; 5 Ocak Google başlık ölçümü + yabancı dil başlıkları.
