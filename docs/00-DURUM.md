@@ -62,3 +62,10 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - v14.8 yeni hikâye: "Meclis'in Sıralarında On Yedi Kadın" (kadinlara-secme-secilme-hakki-1934, Atatürk kategorisi, 4 dil, test + kesinlik). Toplam 134 hikâye.
 - Instagram/YouTube: 1. Shorts (İstanbul Depremi 1509) 4 Aralık yayınlandı; 2. Shorts (Mary Celeste) 6 Aralık 19:30 zamanlı. 3. videodan itibaren ElevenLabs seslendirmeli (kredi Fındık kanalıyla ortak). Ayrıntı: insta dalı video/NASIL-VIDEO.md. 5 Aralık 19:00 akış gönderisi ve 20:30 Story kadın hakları yıl dönümüne çevrildi.
 - Sıradaki fikirler: kalan 104 hikâyeye özgü sahne (parti parti, CEO onayıyla); YouTube kanal kapağı; 7 Aralık Umami değerlendirmesi; 5 Ocak Google başlık ölçümü + yabancı dil başlıkları.
+
+## 5 Aralık 2026 akşam (bu sohbet)
+- v14.8.2: devir notu ana dala alındı. Eski sohbetlere bağlı 3 gereksiz hatırlatma silindi (ilk Reels, Shorts başlangıcı, 22:00 ana sayfa + sahneler).
+- 3. Shorts/Reels: İlk Nobel Töreni 1901 (125. yıl), seslendirmeli (Kemal sesi), 38 sn; CEO onayladı, Metricool'da 10 Aralık 19:30 YouTube + Instagram zamanlı. Dosya insta dalı video/shorts-03-ilk-nobel-toreni-1901.mp4.
+- CEO kuralı: her videoda aynı ses yok; ses hikâyenin yapısına göre seçilir, arka arkaya aynı ses olmaz (insta dalı video/NASIL-VIDEO.md).
+- YouTube kanal kapağı hazırlandı ve CEO yükledi (insta dalı video/youtube-kanal-kapagi.png; üretici video/araclar/kanal_kapagi.py).
+- ElevenLabs: ~3.600 kredi kaldı (Fındık kanalıyla ortak), yenileme 23 Aralık.
