@@ -100,3 +100,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - dogrula.py: telefon ana sayfa yükseklik sınırı 11800 → 12000 px (138 hikâyede 360 px'te 11825 px ölçüldü).
 - Ortak görev şablonları (geçici, /home/claude/yeni/): SAHNE_GOREV.md (Fable kapak ajanı kuralları; dogrula.py'den önce sunucu başlatılmalı), CEVIRI_GOREV.md (tek hikâye çevirisi).
 - Sıradaki: sonraki 10 kapak sahnesi (dal sohbet/sahne-10b; Pearl Harbor ve Çernobil hazır), kalan 3 hikâye (Rosetta, Süveyş, ENIAC).
+
+## 6 Aralık 2026 gece — 10 yeni kapak (dal sohbet/sahne-10b, önerilen sürüm v14.12, CEO "birleştir" bekliyor)
+- Özel kapak eklenenler: Pearl Harbor, Çernobil, Stalingrad, Normandiya, Tutankamon, Gagarin, Waterloo, Kolomb, Voynich, Sakarya. Toplam 54 hikâyede özel sahne (84 kaldı). Her biri ayrı Fable 5.2 ajanı, ayrı worktree; derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti. Toplu önizleme: /home/claude/yeni/Kapaklar-10.jpg (geçici).
+- Sıradaki öneriler: kalan 3 hikâye (Rosetta, Süveyş, ENIAC); sonraki 10 kapak; 5. Shorts (17 Aralık Wright Kardeşler).
