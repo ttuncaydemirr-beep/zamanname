@@ -107,7 +107,19 @@
         ],
         "aciklama": "Dieser Satz ist nicht der Ausspruch eines Einzelnen, sondern der erste Artikel des am 20. Januar 1921 angenommenen Verfassungsgesetzes; er besagt, dass die Souveränität ohne Vorbehalt und ohne Bedingung der Nation gehört."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Große Nationalversammlung der Türkei (TBMM) wurde am Freitag, dem 23. April 1920, in Ankara eröffnet. Als ältestes Mitglied eröffnete der Abgeordnete von Sinop, Şerif Bey, die Versammlung.",
+        "Am 24. April wurde Mustafa Kemal zum Präsidenten der Versammlung gewählt; am 3. Mai 1920 wurde der erste Ministerrat (İcra Vekilleri Heyeti) gebildet.",
+        "Artikel 1 des Verfassungsgesetzes (Teşkilât-ı Esasiye Kanunu) vom 20. Januar 1921 übertrug die Souveränität der Nation."
+      ],
+      "tartismali": [
+        "Wie viele Abgeordnete waren bei der Eröffnung anwesend? Die Zahl wird in den Quellen meist mit 115 angegeben; diese Zahl ist nicht gesichert.",
+        "War das Erste Parlament eine verfassunggebende Versammlung? Das Parlament trat mit außerordentlichen Befugnissen zusammen, übernahm Gesetzgebung und Exekutive zugleich und verabschiedete 1921 eine Verfassung. Rechtshistoriker beurteilen unterschiedlich, ob es als verfassunggebende Versammlung oder als Legislative mit außerordentlichen Befugnissen anzusehen ist.",
+        "Was strebte das Parlament an? In den Eröffnungsdokumenten wird auch die Rettung von Sultan und Kalif zu den Zielen gezählt. Historiker diskutieren, ob das die politische Sprache der Zeit war oder echte Loyalität; wie die Staatsform aussehen würde, war noch nicht entschieden."
+      ]
+    }
   },
   "buyuk-taarruz-1922": {
     "baslik": "Morgengrauen auf dem Kocatepe",
@@ -217,7 +229,19 @@
         ],
         "aciklama": "Laut Text wurde mit dem Waffenstillstand von Mudanya Ostthrakien ohne Kampf zurückgewonnen. Die Grenzen wurden in Lausanne festgelegt, die Südfront war bereits 1921 mit dem Vertrag von Ankara geregelt worden."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Große Offensive begann am 26. August 1922, vom Kocatepe aus geleitet; am 27. August wurde Afyonkarahisar zurückerobert.",
+        "Am 30. August wurde die Schlacht des Oberbefehlshabers (Başkomutan Meydan Muharebesi) gewonnen. Am 1. September erging Mustafa Kemals Befehl: „Armeen! Euer erstes Ziel ist das Mittelmeer. Vorwärts!“",
+        "Die türkische Armee zog am 9. September 1922 in Izmir ein."
+      ],
+      "tartismali": [
+        "Verluste. Auf beiden Seiten starben oder wurden Tausende Soldaten verwundet; die Verlustzahlen werden in den Quellen unterschiedlich angegeben.",
+        "Wo wurde der Befehl geschrieben? Zu dem Ort, an dem der Befehl vom 1. September diktiert wurde, nennen die Quellen unterschiedliche Orte: Nach der einen Ansicht das Dorf Takmak im Landkreis Eşme in Uşak, nach einer anderen Çalköy in der Gegend von Dumlupınar in Kütahya.",
+        "Der Brand von Izmir. Wie der große Brand, der am 13. September 1922 ausbrach, begann und wer dafür verantwortlich war, ist bis heute umstritten. Türkische Quellen führen den Brand meist auf armenische und griechische Kräfte zurück; einige westliche Zeugen und Autoren machen türkische Soldaten verantwortlich. Unter den Historikern gibt es keine gemeinsame Auffassung."
+      ]
+    }
   },
   "cumhuriyetin-ilani-1923": {
     "baslik": "Ein Abendessen in Çankaya",
@@ -327,7 +351,19 @@
         ],
         "aciklama": "Bei den Wahlen vom 8. Februar 1935 zogen 17 weibliche Abgeordnete ins Parlament ein; erst durch die Nachwahl 1936 stieg die Zahl auf 18."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am Abend des 29. Oktober 1923 nahm die Versammlung die Verfassungsänderung an: Die Staatsform des Türkischen Staates wurde die Republik, und Mustafa Kemal wurde zum ersten Staatspräsidenten gewählt.",
+        "Ankara war am 13. Oktober 1923 zur Hauptstadt erklärt worden; am 27. Oktober trat die Regierung von Fethi Bey zurück.",
+        "Das Kalifat wurde am 3. März 1924 abgeschafft; am 5. Dezember 1934 erhielten die Frauen das aktive und passive Wahlrecht für das Parlament."
+      ],
+      "tartismali": [
+        "Wie lange im Voraus war die Entscheidung vorbereitet? Falih Rıfkı Atay schildert in seinen Erinnerungen, dass die Entscheidung schon früher gereift war. Einige Weggefährten wie Rauf Bey sagten dagegen, die Entscheidung sei übereilt getroffen worden.",
+        "Der Satz beim Essen. Der Satz „Morgen werden wir die Republik ausrufen“ beruht auf Mustafa Kemals eigener Schilderung im Nutuk. Die verbreitete Form „Meine Herren, morgen werden wir die Republik ausrufen“ kommt im Satz des Nutuk nicht vor; auch wer beim Essen anwesend war, wird in den Schilderungen mit kleinen Abweichungen angegeben.",
+        "Warum nahmen so wenige Abgeordnete an der Abstimmung teil? An der Abstimmung über das Präsidentenamt nahmen 158 Abgeordnete teil; das Parlament hatte weit mehr Mitglieder, und einige prominente Namen wie Rauf Bey befanden sich außerhalb von Ankara. Inwieweit dies mit dem Zeitpunkt zusammenhing, deuten die Historiker unterschiedlich."
+      ]
+    }
   },
   "nutuk-1927": {
     "baslik": "Sechs Tage, sechsunddreißig Stunden",
@@ -437,7 +473,19 @@
         ],
         "aciklama": "Die Ansprache beginnt mit dem Satz: „Türkische Jugend! Deine erste Pflicht ist es, die türkische Unabhängigkeit und die türkische Republik für immer zu bewahren und zu verteidigen.“"
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Mustafa Kemal trug den Nutuk (Die Rede) vom 15. bis 20. Oktober 1927 auf dem Zweiten Großen Parteitag der Republikanischen Volkspartei (Cumhuriyet Halk Fırkası) vor. Die Rede behandelt die Zeit von 1919 bis 1927 und dauerte insgesamt 36 Stunden und 31 Minuten.",
+        "Der Nutuk endet mit der Ansprache, die mit „Türkische Jugend“ beginnt. Obwohl auf dem Umschlag der ersten Ausgabe 1927 steht, zog sich der Druck bis in den Sommer 1928 hin; die erste Ausgabe in den neuen Buchstaben wurde 1934 in der Staatsdruckerei (Devlet Matbaası) gedruckt.",
+        "Dem Text wurden auch Dokumente und Telegrammbeispiele beigefügt; so wurden dem Leser die Texte vorgelegt, auf denen die Erzählung beruht."
+      ],
+      "tartismali": [
+        "Warum beginnt die Erzählung am 19. Mai 1919? Der Nutuk lässt die Ereignisse mit der Landung in Samsun beginnen. Einige Historiker weisen darauf hin, dass diese Wahl die Rolle früher entstandener lokaler Widerstandsorganisationen und der Vereine zur Verteidigung der Rechte (Müdafaa-i Hukuk) in den Hintergrund rückt; andere erklären sie mit dem Zweck und dem Umfang der Rede.",
+        "Ist der Nutuk eine neutrale Geschichtsdarstellung? Historiker sehen in ihm sowohl eine wertvolle Primärquelle als auch einen politischen Text. Die Erinnerungen von Kâzım Karabekir, Ali Fuat Cebesoy und Rauf Orbay bringen zu denselben Ereignissen andere Deutungen.",
+        "Vereinfachte Ausgaben. Über die Unterschiede zwischen dem Originaltext und vereinfachten Fassungen wird gelegentlich gestritten; für ein ernsthaftes Studium werden Ausgaben bevorzugt, die auf dem Originaltext beruhen."
+      ]
+    }
   },
   "son-yillar-1938": {
     "baslik": "Das letzte Fenster zum Bosporus",
@@ -544,7 +592,18 @@
         ],
         "aciklama": "Der Leichnam wurde am 21. November 1938 im vorläufigen Grab im Ethnografischen Museum Ankara beigesetzt und blieb dort, bis er am 10. November 1953 in das Anıtkabir überführt wurde."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 24. November 1934 gab das Parlament Mustafa Kemal mit dem Gesetz Nr. 2587 den Familiennamen „Atatürk“.",
+        "Atatürk starb am 10. November 1938 um 09.05 Uhr im Dolmabahçe-Palast. Die Ärzte hatten bei seiner Krankheit eine Leberzirrhose diagnostiziert.",
+        "Sein Leichnam wurde am 21. November 1938 in der provisorischen Grabstätte im Ethnographischen Museum Ankara beigesetzt und am 10. November 1953 in das Anıtkabir überführt."
+      ],
+      "tartismali": [
+        "Der Verlauf der Krankheit. Der genaue Zeitpunkt der Diagnose und die Schilderungen der Ärzte unterscheiden sich je nach Quelle; ein Teil der Einzelheiten beruht auf Zeugenerinnerungen.",
+        "Der Anschluss Hatays. Der Staat Hatay wurde am 2. September 1938 ausgerufen und schloss sich im Juni 1939 der Türkei an. Wie die Wahlen und die Volkszählung in diesem Prozess durchgeführt wurden, wird in türkischen, französischen und syrischen Quellen unterschiedlich geschildert; Syrien widersprach diesem Anschluss lange."
+      ]
+    }
   },
   "selanikte-bir-cocuk-1881": {
     "baslik": "Das rosa Haus in der Islahhane-Straße",
@@ -647,7 +706,19 @@
         ],
         "aciklama": "Laut Text verließ Mustafa – nach seiner eigenen Schilderung – diese Schule, nachdem ihn ein Lehrer, den man Kaymak Hafız nannte, zu Unrecht geschlagen hatte."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Mustafa wurde 1881 in Thessaloniki als Sohn von Ali Rıza Efendi und Zübeyde Hanım geboren.",
+        "1893 trat er in die Militärische Mittelschule (Askerî Rüştiye) in Thessaloniki ein, 1896 in das Militärgymnasium (Askerî İdadi) in Monastir; am 13. März 1899 schrieb er sich in Istanbul an der Kriegsakademie (Harbiye) ein.",
+        "Das Geburtshaus in Thessaloniki wurde am 10. November 1953 als Museum eröffnet."
+      ],
+      "tartismali": [
+        "An welchem Tag wurde er geboren? Tag und Monat sind nicht sicher bekannt; die Quellen stimmen nur im Jahr 1881 überein. Es wird berichtet, dass der 19. Mai später als Geburtstag angenommen wurde.",
+        "Wann starb sein Vater? Für den Tod von Ali Rıza Efendi nennen die Quellen unterschiedliche Jahre zwischen 1888 und 1890.",
+        "Wie kam er zum Namen „Kemal“? Der Überlieferung zufolge, die am häufigsten erzählt wird, gab ihm sein Mathematiklehrer, der denselben Vornamen trug, diesen Namen. Diese Erzählung beruht auf späteren Überlieferungen, und ihre Einzelheiten unterscheiden sich von Quelle zu Quelle; als gesichertes Wissen gilt sie nicht."
+      ]
+    }
   },
   "trablusgarp-derne-1911": {
     "baslik": "Şerif, der Journalist, der die Wüste durchquerte",
@@ -753,7 +824,19 @@
         ],
         "aciklama": "Im Text wird erklärt, dass das Osmanische Reich nach Ausbruch des Balkankriegs erkannte, nicht an zwei Fronten zugleich kämpfen zu können, und am 18. Oktober 1912 in Ouchy Frieden schloss."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Italien erklärte dem Osmanischen Reich am 29. September 1911 den Krieg. Mustafa Kemal verließ im Oktober 1911 Istanbul und gelangte über Ägypten nach Tripolitanien.",
+        "Am 22. Dezember 1911 nahm er bei Tobruk an Gefechten gegen die Italiener teil; am 12. März 1912 wurde er zum Kommandanten von Derna ernannt.",
+        "Der Vertrag von Ouchy wurde am 18. Oktober 1912 unterzeichnet, und Tripolitanien fiel an Italien. Mustafa Kemal verließ die Region am 24. Oktober 1912."
+      ],
+      "tartismali": [
+        "Einzelheiten der Reise. Die Journalistenidentität, die Route und die Daten beruhen größtenteils auf Erinnerungen, die Jahre später aufgeschrieben wurden; in den Quellen werden sie mit kleinen Abweichungen erzählt.",
+        "Wer trug die Last des Widerstands? Osmanische Offiziere führten die Organisation, doch die Hauptlast des Krieges trugen die einheimischen libyschen Kämpfer und die Senussi. Den Erfolg allein einem einzigen Kommandeur zuzuschreiben, ist nach Ansicht der Historiker eine unvollständige Sicht.",
+        "Datum der Verwundung. Der Tag seiner Augenverletzung wird in den Quellen unterschiedlich angegeben; auch die Dauer der Behandlung unterscheidet sich je nach Erinnerungen und Briefen."
+      ]
+    }
   },
   "anafartalar-grup-komutani-1915": {
     "baslik": "Der Befehl kurz vor Mitternacht",
@@ -859,7 +942,19 @@
         ],
         "aciklama": "Laut Text stürmten die Soldaten, um den Feind nicht zu warnen, ohne zu schießen mit dem Bajonett vor; der Angriff begann im Morgengrauen gegen 04.30 Uhr."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In der Nacht zum 8. August 1915 wurde Mustafa Kemal zum Kommandeur der Anafartalar-Gruppe ernannt; die Ernennung nahm Marschall Liman von Sanders, der Befehlshaber der Fünften Armee, vor.",
+        "Am 9. August fand die Erste Schlacht von Anafartalar statt; am 10. August wurde im Morgengrauen der Conkbayırı (Chunuk Bair) angegriffen und der Gipfel zurückerobert.",
+        "Die August-Offensive verhinderte, dass die Entente-Streitkräfte ihr Ziel auf Gallipoli erreichten. Mustafa Kemal verließ die Halbinsel am 10. Dezember 1915 wegen einer Erkrankung."
+      ],
+      "tartismali": [
+        "Warum verzögerte sich der Angriff? Die Quellen erzählen es unterschiedlich: Nach einer Darstellung meldeten die Divisionskommandeure, die Truppen seien nicht bereit; nach einer anderen empfahl der frühere Gruppenkommandeur Feyzi Bey, den Angriff zu verschieben. Deshalb ist die Absetzung von Feyzi Bey umstritten.",
+        "Der Vorfall mit der Uhr. Dass ein Granatsplitter, der seine Brust traf, die Uhr in seiner Tasche zertrümmerte, hat Mustafa Kemal 1918 in einem Interview mit Ruşen Eşref selbst erzählt; dort sagt er auch, dass er die Uhr später Liman von Sanders gab. Die Einzelheiten des Vorfalls beruhen größtenteils auf dieser Schilderung, und wo sich die zertrümmerte Uhr heute befindet, ist nicht bekannt.",
+        "Wie hoch waren die Verluste? Bei den Kämpfen im August verloren beide Seiten Tausende Soldaten; die genauen Zahlen unterscheiden sich je nach Quelle."
+      ]
+    }
   },
   "erzurum-kongresi-1919": {
     "baslik": "Ein Delegierter ohne Rang",
@@ -957,7 +1052,19 @@
         ],
         "aciklama": "Laut Text enthielt die am 7. August angenommene Erklärung, dass Mandat und Protektorat nicht angenommen würden und die sofortige Einberufung des osmanischen Abgeordnetenhauses verlangt werde."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Mustafa Kemal traf am 3. Juli 1919 in Erzurum ein und trat in der Nacht zum 9. Juli (8./9. Juli) von seinem Amt und aus dem Militärdienst zurück. Am Kongress nahm er als ziviler Delegierter teil.",
+        "Der Kongress tagte vom 23. Juli bis zum 7. August 1919; Mustafa Kemal wurde mit Stimmenmehrheit zum Vorsitzenden gewählt.",
+        "Die verabschiedete Erklärung machte die Unversehrtheit des Vaterlandes und die Souveränität des Nationalwillens zum Grundsatz und lehnte Mandat und Protektorat ab. Der Kongress wählte ein Repräsentativkomitee (Heyet-i Temsiliye)."
+      ],
+      "tartismali": [
+        "Wie viele Delegierte waren anwesend? In einer Aufstellung sind 56 Delegierte genannt; andere Arbeiten nennen Zahlen über 60. Die genaue Zahl ist nicht bekannt.",
+        "Wer widersprach auf dem Kongress wem? Einige Delegierte wandten sich gegen den Vorsitz Mustafa Kemals und gegen die Befugnisse des Repräsentativkomitees und legten ein anderes Programm vor. Die Beschlüsse entstanden in langen Debatten und Kompromissen.",
+        "Karabekirs Empfang. Es wird berichtet, dass Kâzım Karabekir Mustafa Kemal mit den Offizieren seines Hauptquartiers empfing und erklärte, er stehe unter seinem Befehl; die Einzelheiten beruhen auf Erinnerungen."
+      ]
+    }
   },
   "sivas-kongresi-1919": {
     "baslik": "Der Kongress im Schulgebäude von Sivas",
@@ -1063,7 +1170,19 @@
         ],
         "aciklama": "Laut Text wurden alle nationalen Vereine in Anatolien und Rumelien unter dem Namen Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti (Verein zur Verteidigung der Rechte Anatoliens und Rumeliens) zusammengeschlossen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Der Kongress von Sivas tagte vom 4. bis 11. September 1919 im Gebäude des Sivas Sultanisi (Gymnasium); Mustafa Kemal wurde zum Vorsitzenden gewählt.",
+        "Der Kongress fasste die regionalen Vereine unter einem Dach zusammen, und das Repräsentativkomitee wurde zur Vertretung des ganzen Landes. Die Verbindung zur Istanbuler Regierung wurde am 12. September gekappt.",
+        "Ein Versuch des Gouverneurs von Elazığ, Ali Galip, den Kongress aufzulösen, kam ans Licht. Am 22. September traf General Harbord in Sivas mit Mustafa Kemal zusammen."
+      ],
+      "tartismali": [
+        "Wie viele Delegierte nahmen teil? Bei der Eröffnung waren es zwanzig bis fünfundzwanzig Delegierte; die Zahl stieg später auf achtunddreißig. Die in den Quellen genannten Zahlen schwanken zwischen 28 und 48.",
+        "Wie viel Unterstützung fand ein amerikanisches Mandat? Das Thema wurde auf dem Kongress lange diskutiert; es gab sowohl Befürworter als auch Gegner eines Mandats. Die Debatte beruhigte sich mit dem Vorschlag, vom US-Senat eine Untersuchungskommission anzufordern, und die Beschlüsse lehnten Mandat und Protektorat ab. Die Einzelheiten der Debatte beruhen größtenteils auf dem Nutuk und auf Zeugenerinnerungen.",
+        "War der Kongress eine unionistische Bewegung? Seine Gegner deuteten das an; die Delegierten schworen, das Komitee für Einheit und Fortschritt nicht wiederzubeleben. Unter den Delegierten gab es ehemalige Unionisten; das Gewicht dieser Verbindung beurteilen die Historiker unterschiedlich."
+      ]
+    }
   },
   "iskender-gordion-dugumu-mo333": {
     "baslik": "Ein Knoten in Gordion",

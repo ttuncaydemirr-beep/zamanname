@@ -340,7 +340,19 @@
     ],
     "aciklama": "According to the text, the facade was brought down by an earthquake in the 10th or 11th century; in 1970–1978, under Strocka's leadership, it was rebuilt from the original pieces by the method of anastylosis."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Library of Celsus was built at Ephesus by his son Aquila in memory of Tiberius Julius Celsus Polemaeanus, a former governor of the Roman province of Asia. Construction began in the early 2nd century, after Celsus's death.",
+    "Celsus's sarcophagus was found in the burial chamber beneath the library floor; the building is thus also a funerary monument.",
+    "Austrian archaeologists uncovered the ruin in 1903–1904. The facade was re-erected between 1970 and 1978 using original pieces found on the spot."
+   ],
+   "tartismali": [
+    "How many scrolls did it hold? The frequently cited figure of 12,000 is an estimate based on the volume of the niches; no ancient inventory exists. The phrase “third-largest library of the ancient world” is also a modern interpretation.",
+    "When exactly was it finished? Celsus's death is thought to have occurred around AD 114, and the exact year is unknown. Researchers propose a date between AD 117 and 135 for the library's completion.",
+    "What happened in AD 262? Sources mention a fire; whether it was connected to an earthquake or to Gothic raids is uncertain."
+   ]
+  }
  },
  "catalhoyuk-mo-7400": {
   "baslik": "The Town You Walked Across on Rooftops: Çatalhöyük",
@@ -447,7 +459,19 @@
     ],
     "aciklama": "According to the text, genetic ties within houses passed more through the maternal line and gifts were left more often for girls. But the text stresses that this points to an order of descent and should not be taken as evidence of matriarchal rule."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Çatalhöyük is a settlement on the Konya Plain that was inhabited for more than a thousand years in the Neolithic period; newer dating gives a range of about 7100–5950 BC. Houses were entered through the roof and were built tightly adjoining one another.",
+    "The dead were mostly buried beneath house floors; paintings, bulls' heads and reliefs were found on the walls.",
+    "James Mellaart noticed the site in 1958 and excavated it in 1961–1965. New excavations were carried out under Ian Hodder between 1993 and 2017; the site was inscribed on the UNESCO World Heritage List in 2012."
+   ],
+   "tartismali": [
+    "How many people lived there? For a long time, figures between 2,800 and 10,000 were cited. In 2024, Ian Kuijt and Arkadiusz Marciniak suggested that only 600–800 people lived there at its peak. The question is still debated.",
+    "Was there a Mother Goddess? Mellaart took the seated female figurines as evidence of a Mother Goddess cult. The later excavation team found this interpretation too simple; what the figurines were used for is uncertain.",
+    "Were those buried together in a house relatives? Ancient DNA studies show that ties within a house were not always a simple family relationship; how the society was organised is still debated."
+   ]
+  }
  },
  "uruk-yazinin-dogusu-mo-3200": {
   "baslik": "From Barley Accounts to Epic: The Birth of Writing at Uruk",
@@ -675,7 +699,19 @@
     ],
     "aciklama": "The text states that the stele was found not in Babylon but at Susa, in what is now south-western Iran, by a French mission in 1901–1902."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Hammurabi ruled as King of Babylon for more than forty years. His laws were carved in Akkadian cuneiform on a basalt stele; modern scholars number the provisions up to 282.",
+    "The stele was found at Susa (in present-day Iran) by a French expedition in 1901–1902 and is now displayed in the Louvre. It is thought that an Elamite king brought it to Susa later.",
+    "The Code of Hammurabi is not the oldest known law text; the Code of Ur-Nammu is older. Punishments vary according to a person's social class."
+   ],
+   "tartismali": [
+    "Were the laws really applied? Court documents of the period make no reference to this text. Many researchers regard the stone less as a law book than as a text reflecting the king's image as a just ruler; this view is not certain.",
+    "Missing provisions. Seven columns of text on the front of the stone were deliberately erased in antiquity. Because some of the missing parts can be completed from other tablet copies, the total number of provisions depends on the modern numbering.",
+    "The date is not certain. According to the “middle chronology,” Hammurabi's reign falls between 1792 and 1750 BC; the “short chronology” puts all dates about 64 years later."
+   ]
+  }
  },
  "lidya-ilk-sikke-mo-600": {
   "baslik": "A Lion in the Palm: The First Coins of Lydia",
@@ -782,7 +818,19 @@
     ],
     "aciklama": "According to the text, Croesus took the oracle's answer as a herald of victory; but Cyrus took Sardis and Lydia came under Persian rule. The great empire that fell was Croesus's own kingdom."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Lydia was a kingdom centred on Sardis (Sart) in western Anatolia. In the late 7th century BC, stamped coins of electrum, a natural gold–silver alloy, were struck here and in the surrounding area.",
+    "It is widely accepted that under King Croesus there was a switch to pure gold and pure silver coins. Early electrum coins found in the foundation deposits of the Temple of Artemis at Ephesus are among the most important finds on this subject.",
+    "The Persian king Cyrus captured Sardis around 547–546 BC, and the Lydian kingdom came to an end."
+   ],
+   "tartismali": [
+    "Who struck the first coin? Herodotus writes that the Lydians were the first people to strike gold and silver coins. However, early coins have also been found in Greek cities such as Ephesus; whether the first minting belongs to the Lydians or to the Greek cities of western Anatolia is uncertain. In China, money developed along a separate path.",
+    "The exact date is not known. Sources give roughly 650 to 600 BC for the early electrum coins; researchers still debate the dating methods for the finds.",
+    "Whose work were Croesus's coins? The view that attributes the pure gold and silver coins to Croesus is widespread. Some researchers date these coins later, to the Persian period. In 2002, examples found at Sardis in the destruction layer of the Persian conquest strengthened the Croesus view, but the debate has not been completely closed."
+   ]
+  }
  },
  "terrakota-ordusu-mo-210": {
   "baslik": "The Army Beneath the Earth: Qin Shi Huang and the Terracotta Warriors",
@@ -888,6 +936,18 @@
     ],
     "aciklama": "According to the chronology, 246 BC is the accession, 221 BC the unification and the title, 210 BC the death, and 206 BC the year the Qin dynasty fell."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Qin Shi Huang unified China for the first time in 221 BC and took the title “First Emperor”; he died in 210 BC and was buried near Lintong.",
+    "The Terracotta Army was found on 29 March 1974 by villagers digging a well. The pits yielded life-size fired-clay soldiers, horses, chariots and real bronze weapons.",
+    "The soldiers were originally painted; the paint flaked off quickly on contact with air. The tomb complex was inscribed on the UNESCO World Heritage List in 1987."
+   ],
+   "tartismali": [
+    "How many figures are there? “More than 8,000 soldiers” is an estimate; only part of the pits has been excavated, and the exact number is unknown.",
+    "Why was the army made? The common interpretation is that it was meant to protect the emperor in the afterlife. However, Sima Qian describes the tomb in detail but never mentions the army; the purpose rests on archaeological interpretation, not on a written source.",
+    "What is the main tomb like? According to Sima Qian, the burial chamber had rivers of mercury. High mercury levels in the soil of the mound seem to support this account; but the main tomb has not been opened and its contents have not been verified."
+   ]
+  }
  }
 }

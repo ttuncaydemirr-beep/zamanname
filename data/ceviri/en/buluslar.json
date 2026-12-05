@@ -103,7 +103,19 @@
     ],
     "aciklama": "According to the text, the weight of the small amount of water the nail displaces is less than its own weight; the broad-hulled ship floats because it displaces an enormous volume of water."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Archimedes lived in Syracuse in Sicily and died in 212 BC as the Romans captured the city.",
+    "He explained the buoyant force on submerged bodies in his work On Floating Bodies. The only known Greek text of this work survived in a parchment on which prayers were later written, the Archimedes Palimpsest.",
+    "The story of the crown was written by the Roman architect Vitruvius, who lived about two hundred years after Archimedes."
+   ],
+   "tartismali": [
+    "Is the bath story true? The story of “Eureka!” and the naked run told by Vitruvius is not found in Archimedes's own works. Because it is hard to measure the fraud in the crown so precisely by the overflow of water, many researchers regard the story as a legend.",
+    "How did he solve the crown problem? Researchers such as Galileo suggested that Archimedes may in fact have used a sensitive balance and a hydrostatic method. This is a supposition; it is undocumented.",
+    "How did he die? Ancient authors give different accounts. The story that he was killed by a Roman soldier while drawing diagrams is widespread; but the details vary from source to source."
+   ]
+  }
  },
  "el-cezeri-otomatlar-1206": {
   "baslik": "A Palace Run by Water: Al-Jazari's Ingenious Machines",
@@ -201,7 +213,19 @@
     ],
     "aciklama": "According to the text, the phrase is a figure of speech, not a historical title; however, the idea of machines moving by themselves in a pre-arranged sequence is counted among the ancestors of today's automation."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Al-Jazari worked at the Artuqid court and completed his book, written at the request of the ruler Nasir al-Din Mahmud, in AH 602 (1205–1206).",
+    "The book describes the construction of about fifty machines with drawings and measurements; the elephant clock, water clocks and water pumps are among them.",
+    "Donald R. Hill translated the book into English in 1974; some machines were rebuilt from the drawings and put into operation."
+   ],
+   "tartismali": [
+    "What do we know about his life? His years of birth and death are unknown; our information rests almost entirely on his own book.",
+    "“Father of robots”? This title is a modern label. His machines were not programmable robots in today's sense; but they were automata that moved in a pre-set sequence.",
+    "How much was his own invention? Hill called some of his mechanisms “the earliest known example”; however, other researchers point to older examples. Al-Jazari himself states openly that he drew on earlier masters, for example a recipe attributed to Archimedes."
+   ]
+  }
  },
  "hezarfen-ahmed-celebi-ucus-1632": {
   "baslik": "From Galata to Uskudar: The Wings of Hezarfen",
@@ -295,7 +319,19 @@
     ],
     "aciklama": "According to the text, the story appears in a section of the Seyahatname that lists the city's extraordinary people; Evliya's aim is not to document a scientific event but to show that Istanbul is full of talented people."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "That Hezarfen Ahmed Çelebi flew from the Galata Tower to Uskudar is told only by Evliya Çelebi; in the Seyahatname the event is linked to the reign of Murad IV.",
+    "Evliya Çelebi was born in 1611 and completed his Seyahatname in the 1680s. Murad IV was on the throne from 1623 to 1640.",
+    "“Hezarfen” is not a surname but a nickname meaning “one who knows a thousand sciences”."
+   ],
+   "tartismali": [
+    "Did the flight really happen? There is no other known contemporary source. Given the height of the tower, this distance would require a very high glide ratio; for this reason many researchers regard the account as exaggerated or legendary.",
+    "Date. The sources give no year; 1632 is a common estimate, but that the event took place in the 1630s rests on tradition.",
+    "Afterwards. Evliya says that Hezarfen was rewarded by the sultan and then exiled to Algiers. These details, too, are not confirmed by any other source."
+   ]
+  }
  },
  "fleming-penisilin-1928": {
   "baslik": "The Miracle on a Messy Bench: Fleming and Penicillin",
@@ -648,7 +684,19 @@
     ],
     "aciklama": "According to the text, Ibn Sina writes that the drug should be pure, tried on a single, simple disease, its effect seen again and again, and that an animal experiment should not by itself be considered sufficient for humans."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Ibn Sina was born in 980 at Afshana near Bukhara and died in 1037 at Hamadan.",
+    "Al-Qanun fi'l-Tibb (The Canon of Medicine) is a medical encyclopedia consisting of five books. The Latin translation made by Gerard of Cremona in Toledo in the 12th century carried the work to Europe.",
+    "The first printed edition of the Latin translation was made in Milan in 1473; the work was read in Europe for centuries."
+   ],
+   "tartismali": [
+    "When was it written? It is estimated that he began the Canon around 1012 at Gurgan and finished it around 1025. The year of completion is not known with certainty.",
+    "His early years. Most of what we know about his youth rests on the autobiography he told to his student al-Juzjani. Anecdotes such as reading the Metaphysics forty times cannot be verified by another source.",
+    "How great was his influence in Europe? It is said that the Canon was taught as a textbook at many European universities for centuries; but the extent and duration of this vary from place to place."
+   ]
+  }
  },
  "gutenberg-matbaa-1455": {
   "baslik": "Letters of Lead: Gutenberg and the 42-Line Bible",
@@ -874,7 +922,18 @@
     ],
     "aciklama": "According to the text, there are different interpretations stressing religious, political and personal reasons; these are not mutually exclusive, and the available sources are not enough to say with certainty which weighed most."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "With the permission of Murad III, Taqi al-Din built an observatory on the slopes of Tophane in 1577 and made observations with instruments of his own design.",
+    "The observatory was demolished on 22 January 1580 by order of the sultan.",
+    "The great comet of 1577 was observed both in Istanbul and in Europe, for example by Tycho Brahe."
+   ],
+   "tartismali": [
+    "Why was the observatory demolished? Reasons put forward include the interpretation of the comet, the loss of support after the killing of Sokollu Mehmed Pasha in October 1579, and a fatwa by the Shaykh al-Islam, Kadizade. The sources do not show which weighed most heavily.",
+    "Was the demolition hostility to science? Some historians regard the event as a sign of an attitude against science in the Ottoman Empire; others emphasise political rivalries. It cannot be said that there was a single cause."
+   ]
+  }
  },
  "curie-polonyum-radyum-1898": {
   "baslik": "Tubes Glowing in the Dark: The Curies and Radium",
@@ -984,7 +1043,19 @@
     ],
     "aciklama": "According to the text, the name was inspired by Marie's homeland, Poland; since there was no independent Poland on the map, the name was a longing for a homeland. The name derived from the Latin word for \"ray\" is radium."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Marie and Pierre Curie announced the discovery of polonium on 18 July 1898, and of radium, together with Gustave Bémont, on 26 December 1898.",
+    "In 1902 Marie Curie obtained about one decigram of pure radium chloride. In 1903 she received the Nobel Prize in Physics together with Pierre Curie and Becquerel, and in 1911 the Nobel Prize in Chemistry on her own.",
+    "Henri Becquerel was the first to notice radioactivity; Marie Curie made it measurable and tracked down new elements."
+   ],
+   "tartismali": [
+    "Marie's share in the 1903 Nobel Prize. According to the account based on the Nobel archives, Marie's name was initially not on the nominee list; it was added later. The details are told differently in the sources.",
+    "When was the discovery accepted? The 1898 announcements were based on measurements of radiation. Some chemists were cautious about regarding radium as a new element until it was isolated in pure form and its atomic weight measured; for this reason Marie Curie spent years trying to obtain pure radium.",
+    "Cause of death. Marie Curie died in 1934 of a blood disease; it is most likely linked to long-term exposure to radiation, but this cannot be proved with certainty."
+   ]
+  }
  },
  "wright-kardesler-kitty-hawk-1903": {
   "baslik": "Twelve Seconds: The Wright Brothers and Kitty Hawk",
@@ -1214,7 +1285,19 @@
     ],
     "aciklama": "According to the text, daytime reception reached only about 700 miles, while the greatest distances were covered at night; Marconi had not expected this."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Marconi reported that on 12 December 1901, at St. John's, Newfoundland, he heard the Morse letter “S” sent from Poldhu in Cornwall, England.",
+    "In February 1902, on the ship SS Philadelphia, signals coming from Poldhu were printed on paper with a Morse printer and signed by the captain and the first officer. The reception printed on paper reached about 1,550 miles, and the signals followed by ear up to 2,099 miles.",
+    "Marconi and Karl Ferdinand Braun shared the Nobel Prize in Physics in 1909."
+   ],
+   "tartismali": [
+    "Was the signal really received in December 1901? The reception was not recorded on paper; apart from Marconi, the only person who said he heard the signal was his assistant George Kemp. Some researchers suggest it could have been atmospheric noise or a harmonic frequency; the December 1901 reception was never proven with certainty.",
+    "The daytime problem. Medium waves generally reach long distances at night; yet the December 1901 reception was reported in daytime. Researchers such as John Belrose find this suspicious.",
+    "Who invented wireless telegraphy? Alongside Marconi, pioneers such as Lodge, Tesla and Popov are also named. In 1943 the US Supreme Court declared some of Marconi's patent claims invalid; priority for the invention also became a legally contested matter."
+   ]
+  }
  },
  "ilk-nobel-toreni-1901": {
   "baslik": "From a Secret Will to the First Prizes: The 1901 Nobel Ceremony",
@@ -1324,7 +1407,19 @@
     ],
     "aciklama": "According to the text, after the prize was not given to Tolstoy, 42 Swedish writers and artists, among them August Strindberg and Selma Lagerlöf, sent him an address of tribute."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Alfred Nobel signed his last will in Paris on 27 November 1895 and died in San Remo on 10 December 1896.",
+    "The first Nobel Prizes were awarded on 10 December 1901: the prizes in physics, chemistry, medicine and literature in Stockholm, and the Peace Prize in Kristiania (Oslo). The Physics Prize went to Wilhelm Röntgen.",
+    "It took years for the will to take effect; the Norwegian Parliament (Storting) agreed to take on the task on 26 April 1897, and King Oscar II approved the statutes of the Nobel Foundation on 29 June 1900."
+   ],
+   "tartismali": [
+    "Why is the Peace Prize in Norway? Nobel did not state the reason. Reasons such as Norway's role in the peace movement and the Swedish-Norwegian union are guessed at, but there is no definitive explanation.",
+    "Who should have received the Literature Prize? The choice of Sully Prudhomme in 1901 was criticised because Tolstoy was passed over. Some commentators say that Nobel's word “idealistic” was interpreted narrowly.",
+    "Family objection. The will surprised his family and led to objections; how strong the objections were is told differently in the sources."
+   ]
+  }
  },
  "baird-ilk-televizyon-gosterimi-1926": {
   "baslik": "From a Tea Chest to Soho: Baird and the First Television Demonstration",
@@ -1434,7 +1529,18 @@
     ],
     "aciklama": "According to the text, on 2 November 1936 the BBC alternated Baird's 240-line system with Marconi-EMI's 405-line electronic system; the one with more lines was Marconi-EMI. In February 1937 the BBC adopted only Marconi-EMI. The text does not state the BBC's reasons for this choice."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "On 26 January 1926, John Logie Baird, in his workshop at 22 Frith Street in London, showed members of the Royal Institution a remote image of a moving face.",
+    "Baird's system was mechanical; electronic systems eventually prevailed. The BBC broadcast the two systems alternately in 1936–37, and the last broadcast with Baird's system was made on 30 January 1937.",
+    "On 2 October 1925 Baird displayed on a screen an image with gradations of tone of a dummy's head, and then the face of William Taynton."
+   ],
+   "tartismali": [
+    "Who invented television? There is no single answer. Paul Nipkow developed the scanning disc, Baird mechanical television, and Philo Farnsworth and Vladimir Zworykin electronic systems; the word “first” changes according to what is meant.",
+    "Which was the first demonstration? Some sources count the 2 October 1925 experiment as the beginning, others the public demonstration of 26 January 1926. For the date of the demonstrations at Selfridges in March 1925, too, the sources give different days."
+   ]
+  }
  },
  "concorde-ilk-yolcu-ucusu-1976": {
   "baslik": "Two Concordes, One Countdown: Supersonic Travel Begins",
@@ -1544,6 +1650,18 @@
     ],
     "aciklama": "According to the text, 20 Concordes were built in all; 14 of them entered passenger service, seven with British Airways and seven with Air France."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Concordes of British Airways and Air France took off simultaneously on 21 January 1976 and flew the first scheduled supersonic passenger services: London–Bahrain and Paris–Dakar–Rio.",
+    "A total of 20 Concordes were built. On 25 July 2000 Air France 4590 crashed at Gonesse and 113 people died; British Airways flew its last scheduled flight on 24 October 2003.",
+    "Concorde flew at more than twice the speed of sound; on 7 February 1996 it flew from New York to London in 2 hours 52 minutes 59 seconds."
+   ],
+   "tartismali": [
+    "Who was “first”? The Soviet Tu-144 had begun mail and cargo flights in December 1975; its passenger services came in 1977. Whether Concorde was the first “scheduled passenger” aircraft depends on this definition.",
+    "Why only 20 aircraft? Bans on flying over many routes because of the sonic boom, high fuel and operating costs, and the oil crisis are counted together; which weighed most is debated.",
+    "Who was to blame for the 2000 crash? The official report points to a piece of metal that fell from a Continental aircraft. Continental did not accept this; a Paris court convicted the company in 2010, and on appeal in 2012 the criminal conviction was overturned."
+   ]
+  }
  }
 }

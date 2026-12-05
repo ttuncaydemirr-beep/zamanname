@@ -103,7 +103,19 @@
         ],
         "aciklama": "Laut Text ist das Gewicht der wenigen Wassermenge, die der Nagel verdrängt, geringer als sein eigenes Gewicht; das breitbauchige Schiff dagegen schwimmt, weil es eine sehr große Wassermenge verdrängt."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Archimedes lebte in Syrakus auf Sizilien und starb 212 v. Chr., als die Römer die Stadt einnahmen.",
+        "Den Auftrieb eingetauchter Körper erklärte er in seinem Werk „Über schwimmende Körper“. Der einzige bekannte griechische Text dieses Werks blieb in einem Pergament erhalten, das später mit Gebeten überschrieben wurde, dem Archimedes-Palimpsest.",
+        "Die Geschichte von der Krone schrieb der römische Architekt Vitruv, der etwa zweihundert Jahre nach Archimedes lebte."
+      ],
+      "tartismali": [
+        "Stimmt die Badewannengeschichte? Die von Vitruv erzählte Geschichte vom „Heureka!“ und vom nackten Lauf steht nicht in Archimedes' eigenen Werken. Da es schwer ist, den Betrug an der Krone anhand des überlaufenden Wassers so genau zu messen, halten viele Forscher die Geschichte für eine Legende.",
+        "Wie löste er die Kronenfrage? Forscher wie Galilei vermuteten, Archimedes könnte tatsächlich eine empfindliche Waage und ein hydrostatisches Verfahren benutzt haben. Das ist eine Vermutung; belegt ist sie nicht.",
+        "Wie starb er? Antike Autoren geben unterschiedliche Darstellungen. Weit verbreitet ist die Erzählung, er sei beim Zeichnen von einem römischen Soldaten getötet worden; die Einzelheiten unterscheiden sich jedoch von Quelle zu Quelle."
+      ]
+    }
   },
   "el-cezeri-otomatlar-1206": {
     "baslik": "Der Palast, den das Wasser antrieb: die klugen Maschinen des al-Dschazarī",
@@ -201,7 +213,19 @@
         ],
         "aciklama": "Laut Text ist diese Bezeichnung ein Vergleich und kein historischer Titel; doch die Idee, dass Maschinen sich in einer vorher festgelegten Abfolge von selbst bewegen, gilt als einer der Vorfahren der heutigen Automatisierung."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Al-Dschazarī arbeitete am Hof der Artukiden und vollendete sein Buch, das er auf Wunsch des Herrschers Nasir ad-Din Mahmud geschrieben hatte, im Hidschra-Jahr 602 (1205–1206).",
+        "In dem Buch wird der Bau von etwa fünfzig Maschinen mit Zeichnungen und Maßen beschrieben; zu ihnen gehören die Elefantenuhr, Wasseruhren und Wasserpumpen.",
+        "Donald R. Hill übersetzte das Buch 1974 ins Englische; einige Maschinen wurden nach den Zeichnungen nachgebaut und in Betrieb genommen."
+      ],
+      "tartismali": [
+        "Was wissen wir über sein Leben? Sein Geburts- und Todesjahr sind unbekannt; unsere Kenntnisse beruhen fast ausschließlich auf seinem eigenen Buch.",
+        "„Vater der Roboter“? Dieser Titel ist eine moderne Zuschreibung. Seine Maschinen waren keine programmierbaren Roboter im heutigen Sinn; es waren aber Automaten, die sich in einer voreingestellten Abfolge bewegten.",
+        "Wie viel war seine eigene Erfindung? Für einige seiner Vorrichtungen sprach Hill vom „frühesten bekannten Beispiel“; andere Forscher verweisen jedoch auf ältere Beispiele. Al-Dschazarī schreibt selbst ausdrücklich, dass er von früheren Meistern profitierte, etwa von einer Anleitung, die Archimedes zugeschrieben wird."
+      ]
+    }
   },
   "hezarfen-ahmed-celebi-ucus-1632": {
     "baslik": "Von Galata nach Üsküdar: Hezârfens Flügel",
@@ -295,7 +319,19 @@
         ],
         "aciklama": "Laut Text steht die Geschichte in einem Abschnitt des Seyahatname, in dem die außergewöhnlichen Menschen der Stadt aufgezählt werden; Evliyas Ziel ist nicht, ein wissenschaftliches Ereignis zu dokumentieren, sondern zu zeigen, dass Istanbul voller begabter Menschen ist."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Dass Hezârfen Ahmed Çelebi vom Galata-Turm nach Üsküdar flog, erzählt nur Evliya Çelebi; im Seyahatname wird das Ereignis der Zeit Murads IV. zugeordnet.",
+        "Evliya Çelebi wurde 1611 geboren und vollendete sein Seyahatname in den 1680er-Jahren. Murad IV. war von 1623 bis 1640 auf dem Thron.",
+        "„Hezârfen“ ist kein Familienname, sondern ein Beiname und bedeutet „der tausend Wissenschaften kennt“."
+      ],
+      "tartismali": [
+        "Fand der Flug wirklich statt? Es gibt keine andere bekannte zeitgenössische Quelle. Bei der Höhe des Turms würde diese Strecke ein sehr hohes Gleitverhältnis erfordern; deshalb halten viele Forscher die Erzählung für übertrieben oder für eine Legende.",
+        "Datum. In den Quellen wird kein Jahr genannt; 1632 ist eine verbreitete Schätzung, doch dass das Ereignis in den 1630er-Jahren stattfand, beruht auf Überlieferung.",
+        "Danach. Evliya erzählt, Hezârfen sei vom Sultan belohnt und dann nach Algerien verbannt worden. Auch diese Einzelheiten werden durch keine andere Quelle bestätigt."
+      ]
+    }
   },
   "fleming-penisilin-1928": {
     "baslik": "Das Wunder auf dem unordentlichen Tisch: Fleming und das Penicillin",
@@ -648,7 +684,19 @@
         ],
         "aciklama": "Laut Text schreibt Avicenna, das Arzneimittel müsse rein sein, an einer einzelnen, einfachen Krankheit erprobt werden, seine Wirkung müsse wiederholt zu beobachten sein, und ein Tierversuch dürfe für den Menschen nicht für sich allein als ausreichend gelten."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Ibn Sina wurde 980 in Afschana bei Buchara geboren und starb 1037 in Hamadan.",
+        "Der Kanon der Medizin (al-Qānūn fī ṭ-ṭibb) ist eine medizinische Enzyklopädie in fünf Büchern. Die lateinische Übersetzung, die Gerhard von Cremona im 12. Jahrhundert in Toledo anfertigte, brachte das Werk nach Europa.",
+        "Die erste gedruckte Ausgabe der lateinischen Übersetzung erschien 1473 in Mailand; das Werk wurde in Europa jahrhundertelang gelesen."
+      ],
+      "tartismali": [
+        "Wann wurde er geschrieben? Man schätzt, dass er den Kanon um 1012 in Gorgan begann und um 1025 beendete. Das Jahr der Vollendung ist nicht sicher bekannt.",
+        "Seine frühen Jahre. Das meiste, was wir über seine Jugend wissen, beruht auf der Autobiografie, die er seinem Schüler al-Dschuzdschani erzählte. Anekdoten wie die, er habe die Metaphysik vierzigmal gelesen, lassen sich durch keine andere Quelle bestätigen.",
+        "Wie groß war sein Einfluss in Europa? Es heißt, der Kanon sei an vielen europäischen Universitäten jahrhundertelang als Lehrbuch verwendet worden; Umfang und Dauer unterscheiden sich jedoch von Ort zu Ort."
+      ]
+    }
   },
   "gutenberg-matbaa-1455": {
     "baslik": "Buchstaben aus Blei: Gutenberg und die 42-zeilige Bibel",
@@ -874,7 +922,18 @@
         ],
         "aciklama": "Laut Text gibt es unterschiedliche Deutungen, die religiöse, politische und persönliche Gründe in den Vordergrund stellen; sie müssen einander nicht ausschließen, und die vorhandenen Quellen reichen nicht aus, um sicher zu sagen, welche schwerer wog."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Taqi ad-Din errichtete 1577 mit der Erlaubnis Murads III. auf den Höhen von Tophane eine Sternwarte und beobachtete mit selbst entworfenen Instrumenten.",
+        "Die Sternwarte wurde am 22. Januar 1580 auf Befehl des Sultans zerstört.",
+        "Der große Komet von 1577 wurde sowohl in Istanbul als auch in Europa beobachtet, zum Beispiel von Tycho Brahe."
+      ],
+      "tartismali": [
+        "Warum wurde die Sternwarte zerstört? Als Gründe werden die Deutung des Kometen, der Verlust der Unterstützung nach der Ermordung von Sokollu Mehmed Pascha im Oktober 1579 und ein Rechtsgutachten (Fetwa) des Scheichülislams Kadızade genannt. Die Quellen zeigen nicht, welcher Grund am schwersten wog.",
+        "War die Zerstörung ein Ausdruck von Wissenschaftsfeindlichkeit? Einige Historiker sehen in dem Ereignis ein Zeichen für eine wissenschaftsfeindliche Haltung im Osmanischen Reich; andere betonen die politischen Rivalitäten. Man kann nicht sagen, dass es nur einen einzigen Grund gab."
+      ]
+    }
   },
   "curie-polonyum-radyum-1898": {
     "baslik": "Röhrchen, die im Dunkeln leuchten: die Curies und das Radium",
@@ -984,7 +1043,19 @@
         ],
         "aciklama": "Laut Text wurde der Name in Anlehnung an Maries Heimat Polen vergeben; da es auf der Landkarte keinen unabhängigen polnischen Staat gab, war dieser Name eine Sehnsucht nach der Heimat. Der Name, der vom lateinischen Wort für „Strahl“ stammt, ist dagegen Radium."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Marie und Pierre Curie gaben am 18. Juli 1898 die Entdeckung des Poloniums und am 26. Dezember 1898 gemeinsam mit Gustave Bémont die des Radiums bekannt.",
+        "Marie Curie gewann 1902 etwa ein Dezigramm reines Radiumchlorid. 1903 erhielt sie gemeinsam mit Pierre Curie und Becquerel den Nobelpreis für Physik, 1911 allein den Nobelpreis für Chemie.",
+        "Die Radioaktivität bemerkte als Erster Henri Becquerel; Marie Curie machte sie messbar und spürte neue Elemente auf."
+      ],
+      "tartismali": [
+        "Maries Anteil am Nobelpreis 1903. Nach der Darstellung, die sich auf die Nobelarchive stützt, stand Maries Name zunächst nicht auf der Kandidatenliste; er wurde später hinzugefügt. Die Einzelheiten werden in den Quellen unterschiedlich erzählt.",
+        "Wann wurde die Entdeckung anerkannt? Die Mitteilungen von 1898 beruhten auf Messungen der Strahlung. Einige Chemiker waren zurückhaltend, Radium als neues Element anzuerkennen, solange es nicht rein abgetrennt und sein Atomgewicht gemessen war; deshalb versuchte Marie Curie jahrelang, reines Radium zu gewinnen.",
+        "Todesursache. Marie Curie starb 1934 an einer Blutkrankheit; sie hängt höchstwahrscheinlich mit der langjährigen Strahlenbelastung zusammen, lässt sich aber nicht mit Sicherheit beweisen."
+      ]
+    }
   },
   "wright-kardesler-kitty-hawk-1903": {
     "baslik": "Zwölf Sekunden: die Brüder Wright und Kitty Hawk",
@@ -1214,7 +1285,19 @@
         ],
         "aciklama": "Laut Text reichte der Empfang tagsüber nur etwa 700 Meilen weit, während die größten Entfernungen nachts überbrückt wurden; Marconi hatte das nicht erwartet."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Marconi gab an, am 12. Dezember 1901 in St. John's auf Neufundland den Morsebuchstaben „S“ gehört zu haben, der von Poldhu in Cornwall, England, gesendet wurde.",
+        "Im Februar 1902 wurden auf dem Schiff SS Philadelphia die aus Poldhu eintreffenden Zeichen mit einem Morseschreiber auf Papier gedruckt und vom Kapitän und vom Ersten Offizier unterzeichnet. Der auf Papier gedruckte Empfang reichte bis etwa 1.550 Meilen, die mit dem Ohr verfolgten Zeichen bis 2.099 Meilen.",
+        "Marconi und Karl Ferdinand Braun teilten sich 1909 den Nobelpreis für Physik."
+      ],
+      "tartismali": [
+        "Wurde das Signal im Dezember 1901 wirklich empfangen? Der Empfang wurde nicht auf Papier aufgezeichnet; außer Marconi sagte nur sein Assistent George Kemp, er habe das Zeichen gehört. Einige Forscher vermuten atmosphärisches Rauschen oder eine harmonische Frequenz; der Empfang vom Dezember 1901 wurde nie mit Sicherheit bewiesen.",
+        "Das Tagproblem. Mittelwellen erreichen große Entfernungen in der Regel nachts; der Empfang im Dezember 1901 wurde jedoch tagsüber gemeldet. Forscher wie John Belrose halten das für zweifelhaft.",
+        "Wer erfand die drahtlose Telegrafie? Neben Marconi werden auch Pioniere wie Lodge, Tesla und Popow genannt. Der Oberste Gerichtshof der USA erklärte 1943 einige von Marconis Patentansprüchen für ungültig; auch die Priorität der Erfindung wurde so zu einer rechtlich umstrittenen Frage."
+      ]
+    }
   },
   "ilk-nobel-toreni-1901": {
     "baslik": "Vom geheimen Testament zu den ersten Preisen: Die Nobelfeier von 1901",
@@ -1324,7 +1407,19 @@
         ],
         "aciklama": "Laut Text schickten 42 schwedische Schriftsteller und Künstler, darunter August Strindberg und Selma Lagerlöf, Tolstoi eine Huldigungsadresse, nachdem der Preis nicht an ihn gegangen war."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Alfred Nobel unterzeichnete sein letztes Testament am 27. November 1895 in Paris und starb am 10. Dezember 1896 in San Remo.",
+        "Die ersten Nobelpreise wurden am 10. Dezember 1901 verliehen: in Stockholm die Preise für Physik, Chemie, Medizin und Literatur, in Kristiania (Oslo) der Friedenspreis. Den Physikpreis erhielt Wilhelm Röntgen.",
+        "Bis das Testament wirksam wurde, vergingen Jahre; das norwegische Parlament (Storting) erklärte sich am 26. April 1897 bereit, die Aufgabe zu übernehmen, und König Oscar II. genehmigte die Satzung der Nobelstiftung am 29. Juni 1900."
+      ],
+      "tartismali": [
+        "Warum wird der Friedenspreis in Norwegen vergeben? Nobel nannte den Grund nicht. Gründe wie die Rolle Norwegens in der Friedensbewegung und die schwedisch-norwegische Union werden vermutet, eine sichere Erklärung gibt es aber nicht.",
+        "Wer hätte den Literaturpreis erhalten sollen? Die Wahl von Sully Prudhomme 1901 wurde kritisiert, weil Tolstoi übergangen wurde. Manche Deutungen besagen, Nobels Wort „idealistisch“ sei zu eng ausgelegt worden.",
+        "Einspruch der Familie. Das Testament überraschte seine Familie und führte zu Einsprüchen; wie stark die Einsprüche waren, wird in den Quellen unterschiedlich geschildert."
+      ]
+    }
   },
   "baird-ilk-televizyon-gosterimi-1926": {
     "baslik": "Von der Teekiste nach Soho: Baird und die erste Fernsehvorführung",
@@ -1434,7 +1529,18 @@
         ],
         "aciklama": "Laut Text setzte die BBC am 2. November 1936 Bairds 240-Zeilen-System und das elektronische 405-Zeilen-System von Marconi-EMI abwechselnd ein; mehr Zeilen hatte Marconi-EMI. Im Februar 1937 übernahm die BBC nur noch Marconi-EMI. Die Gründe der BBC für diese Wahl nennt der Text nicht ausdrücklich."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "John Logie Baird zeigte am 26. Januar 1926 in seiner Werkstatt in der Frith Street 22 in London Mitgliedern der Royal Institution das ferngesendete Bild eines bewegten Gesichts.",
+        "Bairds System war mechanisch; am Ende setzten sich elektronische Systeme durch. Die BBC sendete 1936–37 abwechselnd mit beiden Systemen, und die letzte Sendung mit Bairds System fand am 30. Januar 1937 statt.",
+        "Am 2. Oktober 1925 zeigte Baird auf einem Bildschirm ein Bild des Kopfes einer Puppe mit Tonabstufungen und danach das Gesicht von William Taynton."
+      ],
+      "tartismali": [
+        "Wer erfand das Fernsehen? Es gibt keine einzelne Antwort. Paul Nipkow entwickelte die Abtastscheibe, Baird das mechanische Fernsehen, Philo Farnsworth und Vladimir Zworykin die elektronischen Systeme; das Wort „erste“ ändert sich je nachdem, was gemeint ist.",
+        "Welche Vorführung war die erste? Einige Quellen sehen im Experiment vom 2. Oktober 1925 den Anfang, andere in der öffentlichen Vorführung vom 26. Januar 1926. Auch für das Datum der Vorführungen bei Selfridges im März 1925 geben die Quellen unterschiedliche Tage an."
+      ]
+    }
   },
   "concorde-ilk-yolcu-ucusu-1976": {
     "baslik": "Zwei Concorde, ein Countdown: Der Überschallflug beginnt",
@@ -1544,6 +1650,18 @@
         ],
         "aciklama": "Laut Text entstanden insgesamt 20 Concorde; 14 davon gingen in den Passagierdienst, je sieben zu British Airways und zu Air France."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Concordes von British Airways und Air France starteten am 21. Januar 1976 gleichzeitig und flogen die ersten planmäßigen Überschall-Passagierflüge: London–Bahrain und Paris–Dakar–Rio.",
+        "Insgesamt wurden 20 Concordes gebaut. Am 25. Juli 2000 stürzte Air France 4590 bei Gonesse ab, 113 Menschen kamen ums Leben; British Airways führte am 24. Oktober 2003 ihren letzten planmäßigen Flug durch.",
+        "Die Concorde flog mit mehr als doppelter Schallgeschwindigkeit; am 7. Februar 1996 flog sie in 2 Stunden 52 Minuten und 59 Sekunden von New York nach London."
+      ],
+      "tartismali": [
+        "Wer war der „Erste“? Die sowjetische Tu-144 hatte im Dezember 1975 Post- und Frachtflüge aufgenommen; Passagierflüge folgten 1977. Ob die Concorde das erste „planmäßige Passagierflugzeug“ war, hängt von dieser Definition ab.",
+        "Warum nur 20 Flugzeuge? Genannt werden zusammen Überflugverbote auf vielen Strecken wegen des Überschallknalls, hohe Treibstoff- und Betriebskosten und die Ölkrise; welcher Grund am schwersten wog, ist umstritten.",
+        "Wer war für den Absturz im Jahr 2000 verantwortlich? Der offizielle Bericht nennt als Ursache ein Metallteil, das von einem Flugzeug der Continental abgefallen war. Continental erkannte das nicht an; ein Pariser Gericht verurteilte das Unternehmen 2010, die Berufung hob die strafrechtliche Verurteilung 2012 auf."
+      ]
+    }
   }
 }

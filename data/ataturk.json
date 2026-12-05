@@ -75,7 +75,19 @@
         "Şevket Süreyya Aydemir, Tek Adam",
         "Lord Kinross, Atatürk: Bir Milletin Yeniden Doğuşu"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Mustafa, 1881'de Selanik'te Ali Rıza Efendi ile Zübeyde Hanım'ın oğlu olarak doğdu.",
+          "1893'te Selanik Askerî Rüştiyesi'ne, 1896'da Manastır Askerî İdadisi'ne girdi; 13 Mart 1899'da İstanbul'da Harbiye Mektebi'ne kaydoldu.",
+          "Selanik'teki doğum evi 10 Kasım 1953'te müze olarak açıldı."
+        ],
+        "tartismali": [
+          "Hangi gün doğdu? Gün ve ay kesin olarak bilinmez; kaynaklar yalnızca 1881 yılında birleşir. 19 Mayıs'ın sonradan doğum günü olarak benimsendiği aktarılır.",
+          "Babası ne zaman öldü? Ali Rıza Efendi'nin ölümü için kaynaklar 1888 ile 1890 arasında farklı yıllar verir.",
+          "\"Kemal\" adı nasıl verildi? En çok anlatılan rivayete göre matematik öğretmeni adaşı olduğu için ona bu ismi verdi. Bu anlatı sonraki aktarımlara dayanır ve ayrıntıları kaynaktan kaynağa değişir; kesin bilgi sayılmaz."
+        ]
+      }
     },
     {
       "id": "trablusgarp-derne-1911",
@@ -154,7 +166,19 @@
         "Atatürk Ansiklopedisi (ataturkansiklopedisi.gov.tr), “Ömer Naci” ve “Türk Kızılay Cemiyeti” maddeleri",
         "Askerî Tarih Belgeleri Dergisi, sayı 125-126 (Trablusgarp Savaşı belgeleri)"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "İtalya, 29 Eylül 1911'de Osmanlı Devleti'ne savaş ilan etti. Mustafa Kemal, Ekim 1911'de İstanbul'dan ayrılıp Mısır üzerinden Trablusgarp'a geçti.",
+          "22 Aralık 1911'de Tobruk yakınlarında İtalyanlara karşı çarpışmaya katıldı; 12 Mart 1912'de Derne Komutanlığı'na getirildi.",
+          "Uşi Antlaşması 18 Ekim 1912'de imzalandı ve Trablusgarp İtalya'ya bırakıldı. Mustafa Kemal 24 Ekim 1912'de bölgeden ayrıldı."
+        ],
+        "tartismali": [
+          "Yolculuğun ayrıntıları. Gazeteci kimliği, güzergâh ve tarihler büyük ölçüde yıllar sonra yazılan anılara dayanır; kaynaklarda küçük farklarla anlatılır.",
+          "Direnişin yükünü kim taşıdı? Osmanlı subayları örgütlenmeyi yürüttü, ama savaşın asıl yükünü yerel Libyalı savaşçılar ve Senusiler taşıdı. Başarıyı yalnızca tek bir komutana bağlamak, tarihçilere göre eksik bir bakıştır.",
+          "Yaralanma tarihi. Gözünden yaralanmasının günü kaynaklarda farklı verilir; tedavi süresi de anılara ve mektuplara göre değişir."
+        ]
+      }
     },
     {
       "id": "anafartalar-grup-komutani-1915",
@@ -233,7 +257,19 @@
         "Uluğ İğdemir, “Atatürk'ün Anafartalar Grubu Komutanlığından İstifasına Dair Bazı Belgeler”, Belleten, 1968",
         "Andrew Mango, Atatürk"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Mustafa Kemal, 8 Ağustos 1915 gecesi Anafartalar Grup Komutanlığı'na atandı; atamayı Beşinci Ordu Komutanı Mareşal Liman von Sanders yaptı.",
+          "9 Ağustos'ta Birinci Anafartalar Muharebesi yapıldı; 10 Ağustos'ta şafakta Conkbayırı'na taarruz edildi ve zirve geri alındı.",
+          "Ağustos taarruzu, İtilaf kuvvetlerinin Gelibolu'daki amacına ulaşmasını engelledi. Mustafa Kemal 10 Aralık 1915'te hastalığı nedeniyle yarımadadan ayrıldı."
+        ],
+        "tartismali": [
+          "Taarruz neden gecikti? Kaynaklar farklı anlatır: Bir anlatıma göre tümen komutanları birliklerin hazır olmadığını bildirdi, bir başkasına göre önceki grup komutanı Feyzi Bey taarruzun ertelenmesini önerdi. Bu yüzden Feyzi Bey'in görevden alınması tartışmalıdır.",
+          "Saat olayı. Göğsüne isabet eden şarapnel parçasının cebindeki saati parçaladığını Mustafa Kemal 1918'de Ruşen Eşref'e verdiği mülakatta kendisi anlatmıştır; saati sonra Liman von Sanders'e verdiğini de aynı yerde söyler. Olayın ayrıntıları büyük ölçüde bu anlatıma dayanır ve parçalanmış saatin bugün nerede olduğu bilinmiyor.",
+          "Kaç kayıp verildi? Ağustos çarpışmalarında iki taraf da binlerce asker kaybetti; kesin sayılar kaynaklara göre değişir."
+        ]
+      }
     },
     {
       "id": "erzurum-kongresi-1919",
@@ -304,7 +340,19 @@
         "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, “Erzurum Kongresi” maddesi",
         "Mehmet Kırzıoğlu, “Mustafa Kemal Paşa-Erzurum İlişkileri Üzerine Belgeler”, Atatürk Araştırma Merkezi Dergisi, 1991"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Mustafa Kemal 3 Temmuz 1919'da Erzurum'a geldi ve 8/9 Temmuz gecesi görevinden ve askerlikten istifa etti. Kongreye sivil delege olarak katıldı.",
+          "Kongre 23 Temmuz–7 Ağustos 1919 arasında toplandı; Mustafa Kemal oy çokluğuyla başkan seçildi.",
+          "Kabul edilen beyanname, vatanın bütünlüğünü ve millî iradenin egemenliğini ilke edindi, manda ve himayeyi reddetti. Kongre bir Heyet-i Temsiliye seçti."
+        ],
+        "tartismali": [
+          "Kaç delege vardı? Bir dökümde 56 delege geçer; başka çalışmalar 60'ı aşan sayılar verir. Kesin sayı bilinmiyor.",
+          "Kongrede kim neye itiraz etti? Bazı delegeler Mustafa Kemal'in başkanlığına ve Heyet-i Temsiliye'nin yetkilerine karşı çıkıp farklı bir program sundu. Kararlar uzun tartışmalar ve uzlaşmalarla şekillendi.",
+          "Karabekir'in karşılaması. Kâzım Karabekir'in Mustafa Kemal'i karargâh subaylarıyla karşılayıp emrinde olduğunu bildirdiği aktarılır; ayrıntılar anılara dayanır."
+        ]
+      }
     },
     {
       "id": "sivas-kongresi-1919",
@@ -383,7 +431,19 @@
         "Haluk Selvi, “Sivas Kongresi ve Damad Ferid Hükümeti'nin İstifası”, Atatürk Araştırma Merkezi Dergisi",
         "Andrew Mango, Atatürk"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Sivas Kongresi 4–11 Eylül 1919'da Sivas Sultanisi binasında toplandı; Mustafa Kemal başkan seçildi.",
+          "Kongre, bölgesel cemiyetleri tek çatıda birleştirdi ve Heyet-i Temsiliye bütün ülkeyi temsil eder hâle geldi. İstanbul hükümetiyle haberleşme 12 Eylül'de kesildi.",
+          "Elazığ Valisi Ali Galip'in kongreyi dağıtma girişimi ortaya çıktı. 22 Eylül'de General Harbord Sivas'ta Mustafa Kemal ile görüştü."
+        ],
+        "tartismali": [
+          "Kaç delege katıldı? Açılışta yirmi–yirmi beş delege vardı; sayı sonradan otuz sekize ulaştı. Kaynaklarda verilen sayılar 28 ile 48 arasında değişir.",
+          "Amerikan mandası ne kadar destek buldu? Kongrede bu konu uzun tartışıldı; mandayı savunanlar da karşı çıkanlar da vardı. Tartışma, ABD Senatosu'ndan inceleme heyeti istenmesi önerisiyle yatıştı ve kararlarda manda ve himaye reddedildi. Tartışmanın ayrıntıları çoğunlukla Nutuk'a ve tanık anılarına dayanır.",
+          "Kongre İttihatçı bir hareket miydi? Rakipleri öyle ima etti; delegeler İttihat ve Terakki'yi canlandırmayacaklarına yemin etti. Delegeler arasında eski İttihatçılar vardı; bu bağlantının ağırlığı tarihçiler arasında farklı değerlendirilir."
+        ]
+      }
     },
     {
       "id": "tbmm-acilisi-1920",
@@ -466,7 +526,19 @@
         "Atatürk Ansiklopedisi (ataturkansiklopedisi.gov.tr)",
         "Andrew Mango, Atatürk (1999)"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Türkiye Büyük Millet Meclisi, 23 Nisan 1920 Cuma günü Ankara'da açıldı. Meclis'i en yaşlı üye olarak Sinop Mebusu Şerif Bey açtı.",
+          "24 Nisan'da Mustafa Kemal Meclis Başkanı seçildi; 3 Mayıs 1920'de ilk İcra Vekilleri Heyeti kuruldu.",
+          "20 Ocak 1921 tarihli Teşkilât-ı Esasiye Kanunu'nun 1. maddesi egemenliği millete verdi."
+        ],
+        "tartismali": [
+          "Açılışta kaç mebus vardı? Sayı kaynaklarda genellikle 115 olarak verilir; bu sayı kesin değildir.",
+          "Birinci Meclis bir kurucu meclis miydi? Meclis olağanüstü yetkilerle toplandı, hem yasamayı hem yürütmeyi üstlendi ve 1921'de bir anayasa kabul etti. Hukuk tarihçileri onun bir kurucu meclis mi, yoksa olağanüstü yetkili bir yasama meclisi mi sayılması gerektiğini farklı değerlendirir.",
+          "Meclis neyi hedefliyordu? Açılış belgelerinde padişah ve halifenin kurtarılması da amaçlar arasında sayılır. Tarihçiler bunu dönemin siyasi dili mi, gerçek bir bağlılık mı diye tartışır; rejimin ne olacağı henüz belli değildi."
+        ]
+      }
     },
     {
       "id": "buyuk-taarruz-1922",
@@ -549,7 +621,19 @@
         "Atatürk Ansiklopedisi (ataturkansiklopedisi.gov.tr)",
         "Şevket Süreyya Aydemir, Tek Adam"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Büyük Taarruz, 26 Ağustos 1922'de Kocatepe'den yönetilerek başladı; 27 Ağustos'ta Afyonkarahisar geri alındı.",
+          "30 Ağustos'ta Başkomutan Meydan Muharebesi kazanıldı. 1 Eylül'de Mustafa Kemal'in \"Ordular! İlk hedefiniz Akdeniz'dir. İleri!\" emri verildi.",
+          "Türk ordusu 9 Eylül 1922'de İzmir'e girdi."
+        ],
+        "tartismali": [
+          "Kayıplar. Her iki tarafta da binlerce asker öldü ya da yaralandı; kayıp sayıları kaynaklarda farklı verilir.",
+          "Emir nerede yazıldı? 1 Eylül emrinin yazdırıldığı yer konusunda kaynaklar farklı yerler anar: Bir görüşe göre Uşak'ın Eşme ilçesindeki Takmak köyü, bir başkasına göre Kütahya'nın Dumlupınar yöresindeki Çalköy.",
+          "İzmir yangını. 13 Eylül 1922'de çıkan büyük yangının nasıl başladığı ve sorumluluğu bugün de tartışılır. Türk kaynakları çoğunlukla yangını Ermeni ve Rum unsurlara bağlar; bazı Batılı tanıklar ve yazarlar ise Türk askerlerini sorumlu tutar. Tarihçiler arasında ortak bir kanaat yoktur."
+        ]
+      }
     },
     {
       "id": "cumhuriyetin-ilani-1923",
@@ -632,7 +716,19 @@
         "Falih Rıfkı Atay, Çankaya",
         "Andrew Mango, Atatürk (1999)"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "29 Ekim 1923 akşamı Meclis anayasa değişikliğini kabul etti: Türkiye Devleti'nin yönetim biçimi cumhuriyet oldu ve Mustafa Kemal ilk cumhurbaşkanı seçildi.",
+          "Ankara, 13 Ekim 1923'te başkent ilan edilmişti; 27 Ekim'de Fethi Bey hükümeti istifa etti.",
+          "Halifelik 3 Mart 1924'te kaldırıldı; kadınlar 5 Aralık 1934'te milletvekili seçme ve seçilme hakkını kazandı."
+        ],
+        "tartismali": [
+          "Karar ne kadar önceden hazırlanmıştı? Falih Rıfkı Atay anılarında kararın daha önce olgunlaştığını anlatır. Rauf Bey gibi bazı silah arkadaşları ise kararın aceleyle alındığını söyledi.",
+          "Yemekteki söz. \"Yarın Cumhuriyet ilân edeceğiz\" cümlesi Mustafa Kemal'in Nutuk'taki kendi anlatımına dayanır. Yaygın \"Efendiler, yarın cumhuriyeti ilan edeceğiz\" biçimi Nutuk'taki cümlede geçmez; yemekte kimlerin bulunduğu da anlatımlarda küçük farklarla verilir.",
+          "Oylamaya neden az mebus katıldı? Cumhurbaşkanlığı oylamasına 158 mebus katıldı; Meclis'in üye sayısı bundan çok fazlaydı ve Rauf Bey gibi bazı önde gelen isimler Ankara dışındaydı. Bu durumun zamanlamayla ne ölçüde ilgili olduğu tarihçiler arasında farklı yorumlanır."
+        ]
+      }
     },
     {
       "id": "nutuk-1927",
@@ -715,7 +811,19 @@
         "Kâzım Karabekir, İstiklâl Harbimiz",
         "Andrew Mango, Atatürk (1999)"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Mustafa Kemal, 15–20 Ekim 1927'de Cumhuriyet Halk Fırkası'nın İkinci Büyük Kurultayı'nda Nutuk'u okudu. Konuşma 1919'dan 1927'ye uzanan dönemi anlatır ve toplam 36 saat 31 dakika sürdü.",
+          "Nutuk, \"Ey Türk gençliği\" diye başlayan hitabeyle sona erer. İlk baskının kapağında 1927 yazsa da basım 1928 yazına kadar sürdü; yeni harflerle ilk baskı 1934'te Devlet Matbaası'nda yapıldı.",
+          "Metne belgeler ve telgraf örnekleri de eklendi; böylece anlatılanların dayandığı metinler okuyucuya sunuldu."
+        ],
+        "tartismali": [
+          "Anlatı neden 19 Mayıs 1919'da başlıyor? Nutuk, olayları Samsun'a çıkışla başlatır. Bazı tarihçiler bu tercihin, daha önce kurulan yerel direniş örgütlerinin ve Müdafaa-i Hukuk cemiyetlerinin rolünü geri planda bıraktığını belirtir; başkaları bunu konuşmanın amacı ve kapsamıyla açıklar.",
+          "Nutuk tarafsız bir tarih mi? Tarihçiler onu hem değerli bir birincil kaynak hem de siyasi bir metin sayar. Kâzım Karabekir, Ali Fuat Cebesoy ve Rauf Orbay'ın anıları aynı olaylara farklı yorumlar getirir.",
+          "Sadeleştirilmiş baskılar. Özgün metin ile sadeleştirilmiş metinler arasındaki farklar zaman zaman tartışılır; ciddi inceleme için özgün metne dayanan baskılar tercih edilir."
+        ]
+      }
     },
     {
       "id": "son-yillar-1938",
@@ -795,7 +903,18 @@
         "Lord Kinross, Atatürk: Bir Milletin Yeniden Doğuşu",
         "Falih Rıfkı Atay, Çankaya"
       ],
-      "kategori": "ataturk"
+      "kategori": "ataturk",
+      "kesinlik": {
+        "kesin": [
+          "Meclis, 24 Kasım 1934'te 2587 sayılı kanunla Mustafa Kemal'e \"Atatürk\" soyadını verdi.",
+          "Atatürk, 10 Kasım 1938'de saat 09.05'te Dolmabahçe Sarayı'nda hayatını kaybetti. Hastalığına doktorlar karaciğer sirozu teşhisi koymuştu.",
+          "Naaşı 21 Kasım 1938'de Ankara Etnografya Müzesi'ndeki geçici kabre konuldu ve 10 Kasım 1953'te Anıtkabir'e taşındı."
+        ],
+        "tartismali": [
+          "Hastalığın seyri. Teşhisin tam zamanı ve doktorların anlatımları kaynaklara göre değişir; ayrıntıların bir kısmı tanık anılarına dayanır.",
+          "Hatay'ın katılışı. Hatay Devleti 2 Eylül 1938'de ilan edildi ve Haziran 1939'da Türkiye'ye katıldı. Süreçteki seçimlerin ve nüfus sayımının nasıl yapıldığı Türk, Fransız ve Suriye kaynaklarında farklı anlatılır; Suriye uzun süre bu katılışa itiraz etti."
+        ]
+      }
     }
   ]
 }
