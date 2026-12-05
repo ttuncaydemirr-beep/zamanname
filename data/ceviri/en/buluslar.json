@@ -1183,7 +1183,7 @@
  "marconi-atlantik-sinyali-1901": {
   "baslik": "Three Dots: Marconi and the Signal That Crossed the Ocean",
   "altBaslik": "On a windswept hill in Newfoundland, a wire carried aloft by a kite and three faint clicks from across the ocean: a moment still debated today.",
-  "ozet": "On 12 December 1901, Marconi reported hearing the Morse letter \"S\", sent from Cornwall, in Newfoundland. His only witness was his assistant and no printed record exists; but two months later a documented reception aboard a ship showed that the Atlantic could be crossed.",
+  "ozet": "On 12 December 1901, Marconi reported hearing the Morse letter \"S\", sent from Cornwall, in Newfoundland. The only other person who said he heard it was his assistant, and no printed record exists; but two months later a documented reception aboard a ship showed that the Atlantic could be crossed.",
   "yer": "St. John's (Signal Hill), Newfoundland, and Poldhu, Cornwall",
   "yilEtiketi": "12 December 1901",
   "bolumler": [
@@ -1201,11 +1201,11 @@
    },
    {
     "baslik": "Doubts and a Legal Obstacle",
-    "metin": "The announcement brought doubt along with applause, because there was no solid proof: the only person to hear the signal was Marconi's own assistant, the signal was weak, and there was no printed record. Some experts said that atmospheric noise, that is, lightning and electrical crackle in the air, could have resembled three dots. Another objection concerned timing: the medium waves Marconi used usually travel long distances at night, yet the signal was received in daytime. The Canadian researcher John Belrose argued in an analysis from 1995 that crossing this distance in daylight was highly unlikely. Some historians think Marconi's untuned receiver may have picked up a high-frequency harmonic. These are hypotheses; none of them has been conclusively proven.\n\nThere was also a legal problem. In Newfoundland, the telegraph monopoly belonged to the Anglo-American Telegraph Company under a 50-year contract, and it lasted until 1904. On 16 December the company's lawyer handed Marconi a letter stating that his work violated the contract and that the company would go to court if he continued. On 24 December Marconi left St. John's for Nova Scotia."
+    "metin": "The announcement brought doubt along with applause, because there was no solid proof: apart from Marconi, the only person who said he heard the signal was his assistant George Kemp (Percy Paget was there too, but there is no record that he heard it), the signal was weak, and there was no printed record. Some experts said that atmospheric noise, that is, lightning and electrical crackle in the air, could have resembled three dots. Another objection concerned timing: the medium waves Marconi used usually travel long distances at night, yet the signal was received in daytime. The Canadian researcher John Belrose argued in an analysis from 1995 that crossing this distance in daylight was highly unlikely. Some historians think Marconi's untuned receiver may have picked up a high-frequency harmonic. These are hypotheses; none of them has been conclusively proven.\n\nThere was also a legal problem. In Newfoundland, the telegraph monopoly belonged to the Anglo-American Telegraph Company under a 50-year contract, and it lasted until 1904. On 16 December the company's lawyer handed Marconi a letter stating that his work violated the contract and that the company would go to court if he continued. On 24 December Marconi left St. John's for Nova Scotia."
    },
    {
     "baslik": "Proof from the SS Philadelphia",
-    "metin": "Marconi supplied the real proof two months later. In February 1902 he sailed west from Cherbourg aboard the SS Philadelphia, and this time he had the signals from Poldhu printed on paper tape by a Morse inker. Captain A. R. Mills and other officers were aboard; Mills and the chief officer signed and certified the messages and signals that were printed. Receptions at 2,099 miles (about 3,400 kilometres) from Poldhu were also recorded.\n\nThe experiment held another surprise: in daylight, reception reached only about 700 miles, while the greatest distances were covered at night. Marconi had not expected this. The finding made the daytime reception of December 1901 all the more questionable. Marconi's own account was published in McClure's Magazine in April 1902. Even so, the experiment showed, in documented form, that the Atlantic really could be crossed. So there is an important difference between the doubtful moment of December 1901 and the signed records of February 1902."
+    "metin": "Marconi supplied the real proof two months later. In February 1902 he sailed west from Cherbourg aboard the SS Philadelphia, and this time he had the signals from Poldhu printed on paper tape by a Morse inker. Captain A. R. Mills and other officers were aboard; Mills and the chief officer signed and certified the messages and signals that were printed. The reception printed on paper reached about 1,550 miles (about 2,500 kilometres) from Poldhu; signals at 2,099 miles (about 3,400 kilometres) were heard by ear only.\n\nThe experiment held another surprise: in daylight, reception reached only about 700 miles, while the greatest distances were covered at night. Marconi had not expected this. The finding made the daytime reception of December 1901 all the more questionable. Marconi's own account was published in McClure's Magazine in April 1902. Even so, the experiment showed, in documented form, that the Atlantic really could be crossed. So there is an important difference between the doubtful moment of December 1901 and the signed records of February 1902."
    },
    {
     "baslik": "Legacy: Beyond the Horizon",
@@ -1232,7 +1232,7 @@
    },
    {
     "tarih": "22 February 1902",
-    "olay": "The SS Philadelphia leaves Cherbourg; in the following days documented reception from Poldhu is made at up to 2,099 miles."
+    "olay": "The SS Philadelphia leaves Cherbourg; in the following days printed reception from Poldhu reaches about 1,550 miles and signals heard by ear reach 2,099 miles."
    },
    {
     "tarih": "1902",
