@@ -106,7 +106,17 @@
         ],
         "aciklama": "Dem Text zufolge belegen Zehmischs Tagebuch und die Briefe zwangloses Kicken; Spiele mit Ergebnissen wie 3:2 bleiben Überlieferung, weil sie sich anhand der Aufzeichnungen der Gegenseite nicht bestätigen ließen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Im Dezember 1914 stellten an vielen Stellen der Westfront britische, deutsche, französische und belgische Soldaten ohne offiziellen Befehl das Feuer ein. Die Soldaten tauschten Geschenke aus und begruben die Toten; die Befehlshaber untersagten später solche Annäherungen.",
+        "Der Waffenstillstand fand nicht an der gesamten Front statt, und der Krieg dauerte noch vier Jahre. In den folgenden Jahren trafen die Befehlshaber Gegenmaßnahmen; ein so weit verbreiteter Waffenstillstand wie 1914 kam nie wieder vor."
+      ],
+      "tartismali": [
+        "Wurde ein Fußballspiel gespielt? Dass zwanglos mit einem Ball gespielt wurde, ist belegt; das Tagebuch des deutschen Leutnants Kurt Zehmisch schildert es. Ein regelrechtes Spiel mit festgehaltenem Ergebnis bleibt auf der Ebene der Überlieferung. Das häufig genannte Ergebnis von 3:2 beruht auf Erzählungen, die von der Gegenseite nicht bestätigt werden konnten.",
+        "Wie viele Soldaten beteiligten sich? Für die Zahl der Beteiligten wird am häufigsten eine Schätzung von etwa 100.000 genannt, doch es gibt keine genaue Aufzeichnung. Auch Dauer und Ausmaß des Waffenstillstands unterschieden sich je nach Einheit und Abschnitt; an manchen Orten wurde an jenem Tag weitergekämpft."
+      ]
+    }
   },
   "stalingrad-muharebesi-1942": {
     "baslik": "Die Zange an der Wolga",
@@ -216,7 +226,18 @@
         ],
         "aciklama": "Dem Text zufolge lag die Anforderung der 6. Armee bei über 700 Tonnen pro Tag; nach verschiedenen Berechnungen kamen im Durchschnitt tatsächlich nur etwa 100 Tonnen pro Tag an."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die deutsche 6. Armee erreichte am 23. August 1942 nördlich von Stalingrad die Wolga. Die sowjetische Operation Uranus vom 19. bis 23. November 1942 schloss die Armee ein.",
+        "Generalfeldmarschall Paulus ergab sich am 31. Januar 1943, die letzte deutsche Gruppe im Norden legte am 2. Februar die Waffen nieder. Etwa 91.000 Mann gerieten in Gefangenschaft, und nur sehr wenige von ihnen konnten nach Deutschland zurückkehren."
+      ],
+      "tartismali": [
+        "Wie viele Zivilisten starben beim Bombenangriff vom 23. August? Sowjetische Aufzeichnungen nennen für den 23. bis 26. August 955 Tote. Die von Historikern wie Antony Beevor genannte Schätzung liegt bei über 40.000. Richard Overy hält 40.000 dagegen für übertrieben. Die genaue Zahl ist nicht bekannt.",
+        "Wie hoch waren die Gesamtverluste? Für die sowjetischen Verluste übersteigt nach Krivosheevs Studie die Summe aus Gefallenen, Vermissten, Verwundeten und Kranken 1,1 Millionen. Für die Verluste der Achsenmächte schwanken die Zahlen je nachdem, welche Armeen und welcher Zeitraum gezählt werden, von einer halben Million bis über 800 Tausend.",
+        "Hätte der Kessel durchbrochen werden können? Hitler gab der 6. Armee keine Erlaubnis zum Ausbruch; Göring versprach Versorgung aus der Luft, doch das tatsächlich gelieferte Material blieb bei durchschnittlich etwa 100 Tonnen pro Tag. Das war rund ein Drittel der mindestens nötigen 300 Tonnen. Ob Paulus' Armee bei einem Ausbruchsversuch Erfolg gehabt hätte, wird bis heute diskutiert."
+      ]
+    }
   },
   "adana-gorusmesi-1943": {
     "baslik": "Der Waggon auf dem Nebengleis",
@@ -325,7 +346,17 @@
         ],
         "aciklama": "Dem Text zufolge war diese Entscheidung Voraussetzung für die Teilnahme an der Gründungskonferenz der im Entstehen begriffenen Vereinten Nationen; türkische Soldaten kämpften an keiner Front."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Churchill und İnönü trafen sich am 30. und 31. Januar 1943 im Bahnhof Yenice bei Adana in einem Eisenbahnwaggon. Churchill wollte, dass die Türkei auf Seiten der Alliierten in den Krieg eintritt; Großbritannien versprach Waffen und Material, die Türkei gab dagegen keine Zusage, zu einem bestimmten Zeitpunkt in den Krieg einzutreten.",
+        "Die Türkei brach am 2. August 1944 die diplomatischen Beziehungen zu Deutschland ab und erklärte am 23. Februar 1945 Deutschland und Japan den Krieg. Türkische Soldaten kämpften an keiner Front."
+      ],
+      "tartismali": [
+        "War es richtig, sich aus dem Krieg herauszuhalten? Manche Historiker halten es für kluge Diplomatie, die das Land vor der Zerstörung bewahrte. Andere verweisen auf die wirtschaftlichen Nöte der Kriegsjahre und den Vertrauensverlust bei den Verbündeten. Auch Churchill sagte im Mai 1944 im britischen Parlament, die Türkei habe die Gefahren übertrieben und sei übermäßig vorsichtig gewesen.",
+        "Was wäre geschehen, wenn die Türkei in den Krieg eingetreten wäre? Die türkische Delegation fürchtete, ein Kriegseintritt ohne moderne Waffen werde Thrakien und Istanbul einem deutschen Angriff aussetzen. Auch auf alliierter Seite, besonders unter amerikanischen Befehlshabern, gab es Zweifel, ob es wirklich nützlich wäre, die Türkei in den Krieg zu ziehen; das Ergebnis dieses „nie eingetretenen Szenarios“ bleibt offen für Diskussion."
+      ]
+    }
   },
   "pearl-harbor-baskini-1941": {
     "baslik": "Sonntagmorgen, 7:55 Uhr: Pearl Harbor",

@@ -311,7 +311,18 @@
     ],
     "aciklama": "According to the text, the Victoria returned with 18 survivors of the roughly 270 who set out. 55 was the crew of the deserting San Antonio; 49 were the Europeans at Mactan; 166 was the number who began the ocean crossing."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "A fleet of five ships, carrying about 270 men, set out from Sanlúcar de Barrameda on 20 September 1519. Magellan was killed on 27 April 1521 in a clash with Lapulapu's warriors on Mactan Island in the Philippines.",
+    "The ship Victoria, under Juan Sebastián Elcano, returned to Spain on 6 September 1522. Only 18 of the roughly 270 men were aboard; it was the first time the world had been circled by ship."
+   ],
+   "tartismali": [
+    "Who completed the circumnavigation? Magellan did not finish the voyage, but he had earlier travelled as far as Southeast Asia in Portuguese service. For that reason some writers say he had almost closed the circle through two separate journeys; this view is disputed, and most historians credit the completion of the voyage to Elcano and the crew of the Victoria.",
+    "How many fought at Mactan? The most detailed eyewitness is Antonio Pigafetta; he gives the number of Europeans as about 49 and writes that the other side was far more numerous. The figures rest on a single witness and are hard to verify.",
+    "There is no single figure for the crew at the start of the voyage. Because the records are incomplete, sources give numbers ranging from about 240 to 270; \"about 270\" is the most commonly cited estimate."
+   ]
+  }
  },
  "evliya-celebi-seyahatname-1640": {
   "baslik": "Not Intercession, but Travel",
@@ -419,7 +430,18 @@
     ],
     "aciklama": "According to the text and the chronology, in 1640 he made his first regular journey outside Istanbul, to Bursa. The journeys to Trabzon, Tabriz and Vienna came later."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "By his own account, Evliya Çelebi was born in Istanbul in 1611 and grew up in the circle of the palace during the reign of Murad IV. He gathered more than forty years of travels into the ten-volume Seyahatname (Book of Travels).",
+    "His 1640 trip to Bursa is regarded as his first regular journey outside Istanbul. In 1665 he went to Vienna with an Ottoman embassy and described the city in detail."
+   ],
+   "tartismali": [
+    "Where and when did he die? The date and place of his death are unknown. It is clear that he was still alive in the early 1680s; he is generally thought to have died around 1684, but whether in Egypt or in Istanbul is uncertain.",
+    "Is everything he wrote true? Evliya Çelebi sometimes exaggerates the size of a fortress or a population, and sometimes tells a tale as if it were fact. Researchers are also doubtful about his claim to have travelled to Denmark, the Netherlands and Brandenburg. For this reason the work is used by comparing it with other sources.",
+    "Can the dream account be verified? The opening dream and the \"Seyahat\" slip of the tongue rest solely on Evliya Çelebi's own telling and are not confirmed by any other source. It has been claimed that some volumes in Topkapı were written in his own hand, but this too is disputed among researchers."
+   ]
+  }
  },
  "guney-kutbu-yarisi-1911": {
   "baslik": "A Race in the White Silence",
@@ -528,7 +550,18 @@
     ],
     "aciklama": "According to the text, these fossils are among the evidence showing that Antarctica was once covered with forests and was joined to the other continents. The text also notes that Antarctica never had any native people."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Roald Amundsen and four companions reached the South Pole on 14 December 1911; they returned to their base alive on 25 January 1912. Robert Falcon Scott's party reached the pole on 17 January 1912 and found the Norwegian flag there.",
+    "Scott and his four companions died on the return journey. The tent of Scott, Wilson and Bowers was found by a search party on 12 November 1912; it lay about 11 miles from a large supply depot."
+   ],
+   "tartismali": [
+    "Who is to blame for Scott's death? Writers such as Roland Huntford sharply criticise Scott's planning (his preference for ponies and motor sledges, the fuel depots). Researchers such as Susan Solomon, on the other hand, argue that the unusual cold of March 1912 was decisive. The debate continues.",
+    "How did the final moments unfold? The account of Oates saying \"I am just going outside and may be some time\" rests solely on Scott's diary; there is no other witness. The date of Oates's death is also uncertain (16 or 17 March).",
+    "Was Amundsen's method fair? His keeping his plan secret until the last moment and his using some of the dogs as food for the journey were interpreted differently then and are today. Some regard it as clever planning; others criticise it on ethical grounds."
+   ]
+  }
  },
  "kasgarli-mahmud-dunya-haritasi-1072": {
   "baslik": "A World with Balasagun at Its Center",
@@ -634,7 +667,19 @@
     ],
     "aciklama": "According to the text, the book lover Ali Emiri Efendi found the copy in the years after the Second Constitution. Kilisli Rifat Bilge published the work; Besim Atalay translated it into Turkish, and Dankoff and Kelly into English."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "According to the note at the end of the work, Mahmud al-Kashgari began writing the Dīwān Lughāt at-Turk on 25 January 1072 and finished it on 12 February 1074. The work is a dictionary that explains Turkic words in Arabic, and it contains a circular world map.",
+    "The only known copy of the work was made in 1266. It is kept today in the Millet Library in Istanbul; the manuscript was found in the early 20th century by Ali Emîrî Efendi, and the first edition appeared between 1914 and 1917.",
+    "On the map, east is at the top, and Balasagun lies at the center."
+   ],
+   "tartismali": [
+    "What is Cabarka on the map? Some researchers interpret this island at the eastern edge as Japan, and count the map among the oldest to show Japan. This interpretation is disputed; there is no firm consensus.",
+    "To whom was the book presented? The work was most likely presented in 1077 to Abu'l-Qasim Abdullah. Whether this name belongs to Caliph al-Muqtadi bi-Amr Allah or to his son is disputed among researchers.",
+    "Mahmud's life is largely uncertain. His year of birth and the reason he came to Baghdad are unknown; most of what we know comes from his own work. Because of the differing dates in the work, some researchers take 1077 as the year of writing."
+   ]
+  }
  },
  "marco-polo-yolculugu-1271": {
   "baslik": "Twenty-Four Years from Venice to Khanbaliq",
@@ -866,7 +911,18 @@
     ],
     "aciklama": "The text explains that on the night of 24-25 December the Santa Maria ran onto a reef, and that Columbus had La Navidad built from the ship's timbers and left 39 men there."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Christopher Columbus set out from Palos with three ships on 3 August 1492 and reached an island in the Bahamas on 12 October 1492. According to the Taíno, the native name of this island, where he first landed, was Guanahani.",
+    "Columbus believed until his death that the lands he had reached were part of Asia. The lasting link between Europe and the Americas began with this voyage; the Taíno people, in the following years, suffered a huge population loss through forced labour and epidemics."
+   ],
+   "tartismali": [
+    "Exactly which island did Columbus land on? Which island in today's Bahamas the one named San Salvador actually is remains debated.",
+    "How large was the Taíno population, and what caused its collapse? Estimates for the population of Hispaniola in 1492 range from tens of thousands to a million, or even higher. Historians debate whether epidemic disease or forced labour and violence played the greater part in the collapse.",
+    "Who saw land first? The cry attributed to the lookout Rodrigo de Triana and Columbus's claim to have seen a light in the distance a few hours earlier led to a dispute over the reward. What the light was, and the identity of the lookout, are not certain in the sources."
+   ]
+  }
  },
  "seydi-ali-reis-miratul-memalik-1553": {
   "baslik": "The Captain Without a Ship",
@@ -971,7 +1027,18 @@
     ],
     "aciklama": "According to the text, Kitabu'l-Muhit is an important guide on seamanship in the Indian Ocean written in Turkish. The travel book describing the journey is Mir'at ul-Memalik, completed in 1557."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "In December 1553, Suleiman the Magnificent appointed Seydi Ali as captain of Egypt and charged him with bringing the ships at Basra to Suez. After crossing the Strait of Hormuz in 1554, Seydi Ali's fleet fought the Portuguese off the coast of Oman and was then driven by a storm to the Gujarat coast of India.",
+    "Seydi Ali abandoned his ships and returned to Istanbul overland; on the way he was a guest of the Mughal ruler Humayun in Delhi. He told of his experiences in the Mir'ât ül-Memâlik (Mirror of Countries), which he completed in 1557; he also wrote the seafaring manual Kitâb ül-Muhît (Book of the Ocean)."
+   ],
+   "tartismali": [
+    "Is the Mir'ât ül-Memâlik the first Turkish travel book? The work is regarded as one of the first travel books of Turkish literature; whether it is \"the first\" is disputed among literary historians.",
+    "What was the outcome of the clashes? The details and casualty figures of the clashes off Khor Fakkan and Muscat rest largely on Seydi Ali's own account and Ottoman sources; the figures vary from source to source. The detail that the storm lasted ten days also comes from his own account.",
+    "How original is the Kitâb ül-Muhît? Seydi Ali drew heavily on the books of Arab navigators such as Ibn Majid and Sulayman al-Mahri, combining them with his own observations and what he heard from sailors. It is not always possible to separate which information is compilation and which is his own observation."
+   ]
+  }
  },
  "everest-hillary-tenzing-1953": {
   "baslik": "Fifteen Minutes on Top of the World",

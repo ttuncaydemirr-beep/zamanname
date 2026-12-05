@@ -107,7 +107,17 @@
         ],
         "aciklama": "Laut Text bedeutet „nach Canossa gehen“ sich unterwerfen. Als der Papst Kardinal Hohenlohe als Botschafter nicht empfing, sagte Bismarck, Deutschland werde sich weder körperlich noch geistig unterwerfen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Der gebannte deutsche König Heinrich IV. ging im Januar 1077 zur Burg Canossa. Papst Gregor VII. hob am 28. Januar 1077 seinen Bann auf.",
+        "Die Lossprechung sicherte Heinrichs Thron nicht. Die deutschen Fürsten wählten am 15. März 1077 Rudolf von Rheinfelden zum Gegenkönig, und ein Bürgerkrieg begann. Der Investiturstreit zwischen Papsttum und Königtum endete erst 1122 mit dem Wormser Konkordat."
+      ],
+      "tartismali": [
+        "Wie viele Tage wartete Heinrich? Gregors Brief spricht von drei Tagen, Lampert dagegen schreibt, das Treffen habe am vierten Tag stattgefunden. Die meisten Einzelheiten wie Schnee, das Warten im Büßergewand und Kälte stammen ebenfalls aus diesen beiden parteiischen Quellen und können übertrieben sein.",
+        "War Canossa eine Demütigung oder eine List? Mancher Historiker hält Heinrichs Zug für politische Meisterschaft, weil der Aufstand der Fürsten seine religiöse Grundlage verlor. Andere sehen darin eine Demütigung. Johannes Fried dagegen vertritt die Ansicht, es habe sich um ein lange vorbereitetes Friedensabkommen gehandelt; diese Sicht hat sich nicht allgemein durchgesetzt."
+      ]
+    }
   },
   "kanun-i-esasi-1876": {
     "baslik": "Kanonendonner und eine Verfassung: Die Verkündung des Kanun-ı Esasi",
@@ -217,6 +227,17 @@
         ],
         "aciklama": "Laut Text ernannte der Sultan die Senatoren, und sie übten ihr Amt lebenslang aus; die Abgeordneten dagegen kamen durch zweistufige Wahlen ins Amt."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Das Kānûn-ı Esâsî (Kanun-ı Esasi, die osmanische Verfassung) wurde am 23. Dezember 1876 verkündet; es umfasste 119 Artikel. Die Meclis-i Umumî (Generalversammlung) wurde am 19. März 1877 eröffnet, und am 13. Februar 1878 vertagte Abdülhamid II. die Meclis-i Mebusan (Abgeordnetenkammer) auf unbestimmte Zeit.",
+        "Die Verfassung wurde nicht formell abgeschafft. Mit der Ausrufung der Zweiten Konstitutionellen Ära trat sie am 23. Juli 1908 wieder in Kraft; mit der Änderung von 1909 wurde das parlamentarische Regierungsmodell angenommen und die Verbannungsbefugnis in Artikel 113 gestrichen."
+      ],
+      "tartismali": [
+        "Wessen Idee war Artikel 113? Allgemein wird angenommen, dass er auf Wunsch des Sultans in den Text gelangte; Midhat Paschas Haltung wird je nach Darstellung unterschiedlich beschrieben. Eine Studie schreibt, er habe sich widersetzt, Hakan Erdem, er habe keinen Einspruch erhoben, während die TDV festhält, er habe schließlich nachgegeben.",
+        "Wie freiheitlich war die Verfassung? Die TDV zählt den Text zu den starren Verfassungen, weil er schwer zu ändern war. Hakan Erdem dagegen bezeichnet das System als „konstitutionellen Despotismus“, weil die Minister dem Sultan und nicht dem Parlament verantwortlich waren. Ob die Erste Konstitutionelle Ära eine echte verfassungsmäßige Ordnung oder ein begrenzter Versuch war, wird bis heute diskutiert.",
+        "Auch kleine Einzelheiten sind nicht sicher. Während die Große Nationalversammlung der Türkei (TBMM) die Verkündung auf den 24. Dezember legt, nennen die meisten Quellen den 23. Dezember; die Zahl von 101 Salutschüssen steht nur in einer Studie, die sich auf die ungarische Presse stützt. Auch die Wirklichkeit der Geisteskrankheit Murads V. ist in den Quellen umstritten."
+      ]
+    }
   }
 }

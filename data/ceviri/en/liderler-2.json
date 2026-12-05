@@ -103,7 +103,18 @@
     ],
     "aciklama": "According to the text, Leonel Sharp passed on the best-known text in a letter, and this letter was published in 1654, half a century after Elizabeth's death. What is certain is that Elizabeth addressed her soldiers that day."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Spanish fleet left Lisbon at the end of May 1588. The English fireship attack off Calais and then the Battle of Gravelines broke the fleet's formation; the wind drove the ships into the North Sea.",
+    "As the Spanish ships tried to return by sailing around Scotland and along the Irish coast, they suffered heavy losses in storms. The Anglo-Spanish war ended only with the Treaty of London in 1604; the defeat of the Armada did not end the war."
+   ],
+   "tartismali": [
+    "What did Elizabeth say at Tilbury? The known text appears in a letter of Leonel Sharp and was published only in 1654; that is, about 66 years after the speech, and more than half a century after Elizabeth's death. Some historians regard the text as largely genuine, others think it was edited later. What is certain is that Elizabeth went among the soldiers and addressed them.",
+    "How many ships did the Armada lose, and how many people died? The number of ships that returned is usually given in sources as between 60 and 70; the number of dead is not known precisely and is expressed in thousands. A significant share of the deaths came from disease, hunger and accidents.",
+    "What was the real cause of the defeat? Historians do not point to a single cause: the hitch in the plan to meet the army in Flanders, communication difficulties, the speed and guns of the English ships, and bad weather are counted together. Which weighed more is disputed."
+   ]
+  }
  },
  "lincoln-gettysburg-konusmasi-1863": {
   "baslik": "A Two-Minute Speech",
@@ -209,7 +220,18 @@
     ],
     "aciklama": "According to the text, five copies written in Lincoln's own hand survive, and because they show small differences, there is no single definitive text."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "On 19 November 1863, at the dedication ceremony of the Soldiers' National Cemetery at Gettysburg, Lincoln delivered his speech of about 270 words. The keynote speaker of the ceremony was Edward Everett, who spoke for about two hours.",
+    "The speech was given after the Battle of Gettysburg of 1–3 July 1863. Five handwritten copies in Lincoln's hand survive to this day, and they show small differences from one another."
+   ],
+   "tartismali": [
+    "Did he write the speech on the back of an envelope on the train? This very widespread story is not confirmed in the sources. According to historians, Lincoln began the speech in Washington and made the final touches at Gettysburg.",
+    "Which is the \"real\" text of the speech? There are differences in wording among the five handwritten copies, so there is no single definitive text. The text most used today is the final copy Lincoln prepared in 1864.",
+    "How was it received that day? Newspaper reactions were divided along political lines: those who supported Lincoln praised it, while his opponents criticised it harshly. The speech's fame today was formed in the years that followed, much more than by its effect at the time."
+   ]
+  }
  },
  "gandhi-tuz-yuruyusu-1930": {
   "baslik": "A Handful of Salt",
@@ -319,6 +341,17 @@
     ],
     "aciklama": "According to the text, Webb Miller's report was published in many of the world's newspapers and contributed to the campaign's recognition on an international scale."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Gandhi set out from the Sabarmati Ashram with 78 people on 12 March 1930. He walked the road of about 385 kilometres in 24 days and, on 6 April 1930 at Dandi, broke the salt law by taking salt from the shore.",
+    "Gandhi was arrested on the night of 4–5 May 1930. In March 1931 the Gandhi–Irwin Pact was signed; most of the prisoners were released, but major demands such as independence were not met."
+   ],
+   "tartismali": [
+    "What did the march achieve? India became independent in 1947, and the march did not bring independence immediately. Some historians regard it as the turning point that turned the independence movement into a mass movement, while others stress that its concrete political gain remained limited.",
+    "How many people were arrested? For the number arrested during the campaign, a figure of at least 60,000 is given; some estimates are higher. The exact number is not known.",
+    "Did everyone take part equally? Muslim participation in the campaign remained relatively limited, and the social unity Gandhi hoped for was not fully achieved. The reasons for this shortfall are debated among historians."
+   ]
+  }
  }
 }
