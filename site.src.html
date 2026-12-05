@@ -1049,8 +1049,12 @@ function motif(t,ink,sun,r){
   case "kosu":{let s="";for(let i=0;i<6;i++)s+=`<path d="M-20 ${380+i*14} Q400 ${300+i*10} 820 ${380+i*14}" stroke="${sun}" stroke-opacity=".35" fill="none" stroke-width="2"/>`;
     return s+`<g stroke="${I}" stroke-width="16" stroke-linecap="round" fill="none"><path d="M410 170 L380 260"/><path d="M380 260 L430 300 L420 350"/><path d="M380 260 L330 290 L300 270"/><path d="M405 190 L460 210 L480 180"/><path d="M405 190 L350 220 L330 250"/></g><circle cx="420" cy="140" r="22" fill="${I}"/>`}
   case "dag":{return `<path d="M60 390 L300 110 L420 260 L520 160 L760 390z" fill="${I}"/><path d="M300 110 L345 162 L320 152 L300 172 L278 150 L262 156z" fill="${sun}" opacity=".85"/><path d="M520 160 L556 202 L536 196 L520 210 L504 194 L488 198z" fill="${sun}" opacity=".7"/><path d="M300 110 L300 70 L330 80 L300 90" fill="${sun}" stroke="${I}" stroke-width="3"/>`}
-  case "sehir":{let s=`<g fill="${I}">`;let x=20;while(x<780){const w=40+r()*70,h=50+r()*90;s+=`<rect x="${x}" y="${380-h}" width="${w}" height="${h}"/>`;if(r()<.45)s+=`<path d="M${x} ${380-h} Q${x+w/2} ${380-h-w*.9} ${x+w} ${380-h}z"/>`;if(r()<.35){s+=`<rect x="${x+w+4}" y="${380-h-90}" width="9" height="${h+90}"/><path d="M${x+w+4} ${380-h-90} l4.5 -22 4.5 22z"/>`}x+=w+12}
-    s+=`<path d="M300 380 L300 230 Q400 120 500 230 L500 380z"/><rect x="396" y="130" width="8" height="20"/><circle cx="400" cy="126" r="7"/></g>`;
+  case "sehir":{let s=`<g fill="${I}">`;let x=20;while(x<780){const w=40+r()*70,h=50+r()*90,y=380-h;s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+      const c=r();if(c<.45)s+=`<path d="M${x-3} ${y} L${x+w/2} ${y-w*.42} L${x+w+3} ${y}z"/>`;else if(c<.7)s+=`<rect x="${x-3}" y="${y-6}" width="${w+6}" height="6"/>`;
+      if(r()<.5){const cx=x+w*(.2+r()*.55);s+=`<rect x="${cx}" y="${y-(c<.45?w*.42:0)-14}" width="7" height="${16+(c<.45?w*.3:0)}"/>`}x+=w+12}
+    /* orta: saat kulesi (dinî simge yok) */
+    s+=`<rect x="370" y="170" width="60" height="210"/><rect x="362" y="160" width="76" height="12"/><rect x="378" y="132" width="44" height="30"/><path d="M374 132 L400 104 L426 132z"/><rect x="398" y="92" width="4" height="14"/></g>`;
+    s+=`<circle cx="400" cy="205" r="18" fill="${sun}" opacity=".85"/><path d="M400 205 L400 193 M400 205 L409 209" stroke="${I}" stroke-width="2.5" stroke-linecap="round"/>`;
     for(let i=0;i<40;i++)s+=`<rect x="${30+r()*740}" y="${260+r()*110}" width="4" height="6" fill="${sun}" opacity=".6"/>`;return s}
   case "piramit":{let s=`<path d="M220 384 L400 150 L580 384z" fill="${I}"/><path d="M400 150 L580 384 L470 384z" fill="${sun}" opacity=".18"/><path d="M560 384 L660 250 L760 384z" fill="${I}"/><path d="M60 384 L140 280 L220 384z" fill="${I}" opacity=".85"/>`;
     for(let i=1;i<9;i++){const y=150+i*26,w=(y-150)*180/234;s+=`<line x1="${400-w}" y1="${y}" x2="${400+w}" y2="${y}" stroke="${sun}" stroke-opacity=".12" stroke-width="2"/>`}
