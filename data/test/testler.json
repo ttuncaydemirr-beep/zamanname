@@ -4688,5 +4688,40 @@
       "dogru": 0,
       "aciklama": "17 kadın milletvekili seçildi; 1936'da Çankırı'daki ara seçimde Hatice Özgener'in de seçilmesiyle sayı 18'e yükseldi."
     }
+  ],
+  "berlin-duvari-yikilisi-1989": [
+    {
+      "soru": "Doğu Almanya yönetimi 1961'de sınırı neden kapattı?",
+      "secenekler": [
+        "Batı Berlin'e saldırı hazırlığı yaptığı için",
+        "Doğu'dan Batı'ya süren, çoğu çalışma çağındaki kitlesel göçü durdurmak için",
+        "Müttefik güçlerin Berlin'i terk etmesi istendiği için",
+        "Batı Almanya ile ticareti sona erdirmek için"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre 1949-1961 arasında milyonlarca kişi, çoğunlukla çalışma çağında, Doğu Almanya'dan ayrılmıştı; duvar bu akışı durdurmak için kuruldu."
+    },
+    {
+      "soru": "Metne göre Schabowski'ye kuralın ne zaman yürürlüğe gireceği sorulduğunda ne dedi ve gerçek plan neydi?",
+      "secenekler": [
+        "\"Bir hafta sonra\" dedi; plan da buydu",
+        "\"Yarın sabah\" dedi; plan da buydu",
+        "\"Henüz karar verilmedi\" dedi; plan askıdaydı",
+        "\"Derhal, gecikmeksizin\" dedi; oysa plan ertesi gün yürürlüğe girmesiydi"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Schabowski \"sofort, unverzüglich\" yanıtını verdi; plana göre kural 10 Kasım'da başlayacaktı."
+    },
+    {
+      "soru": "Doğu Almanya'daki Pazartesi gösterileri ve Macaristan sınırının açılması 1989'da hangi sonucu doğurdu?",
+      "secenekler": [
+        "Duvarın hemen sökülmesine",
+        "Sovyet tanklarının Leipzig'e girmesine",
+        "Yönetimin üzerindeki baskının artmasına; Honecker'in yerine Krenz geçti",
+        "Almanya'nın aynı yıl birleşmesine"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Macaristan sınırından kaçışlar ve büyüyen Leipzig gösterileri yönetimi sıkıştırdı; güvenlik güçleri müdahale etmedi ve bu baskı altında Honecker 18 Ekim'de görevden ayrıldı, yerine Krenz geçti. Birleşme ise 3 Ekim 1990'da oldu."
+    }
   ]
 }
