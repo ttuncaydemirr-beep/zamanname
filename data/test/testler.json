@@ -4723,5 +4723,40 @@
       "dogru": 2,
       "aciklama": "Metne göre Macaristan sınırından kaçışlar ve büyüyen Leipzig gösterileri yönetimi sıkıştırdı; güvenlik güçleri müdahale etmedi ve bu baskı altında Honecker 18 Ekim'de görevden ayrıldı, yerine Krenz geçti. Birleşme ise 3 Ekim 1990'da oldu."
     }
+  ],
+  "bastille-baskini-1789": [
+    {
+      "soru": "Kalabalık Invalides'ten tüfek aldıktan sonra neden Bastille'e yöneldi?",
+      "secenekler": [
+        "Mahkûmları kurtarmak için",
+        "Kralın o gün orada olduğunu sandığı için",
+        "Barut orada, kalede saklıydı",
+        "Komutan görüşmeyi reddettiği için"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre tüfekler barutsuz işe yaramazdı; barut Invalides'te değil, 12 Temmuz'da 250 varil taşınan Bastille'deydi."
+    },
+    {
+      "soru": "Bastille'in alındığı gün kalede kaç mahkûm tutuluyordu?",
+      "secenekler": [
+        "Yedi",
+        "Yetmiş",
+        "Kırk iki",
+        "Yüz yirmi"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre kalede yalnızca yedi mahkûm vardı ve hepsi serbest bırakıldı."
+    },
+    {
+      "soru": "14 Temmuz neden Fransa'da ulusal bayram oldu?",
+      "secenekler": [
+        "Louis XVI'nın tahta çıkış günü olduğu için",
+        "Fransa-İngiltere savaşının o gün sona ermesi yüzünden",
+        "Maliye Bakanı Necker'in göreve döndüğü gün olduğu için",
+        "1789 ve 1790 olayları birlikte anıldığı için"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre 1880 tarihli yasa, 14 Temmuz'u hem Bastille'in alınışının hem de 1790'daki birlik bayramının anısı olarak ulusal bayram yaptı."
+    }
   ]
 }
