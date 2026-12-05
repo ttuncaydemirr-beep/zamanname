@@ -368,6 +368,11 @@ header.top{position:relative}
 .modes-row{display:flex;justify-content:flex-end;padding-top:14px}
 .modes .chip{padding:5px 12px;font-size:13.5px}
 .shelf-all{display:none}
+.more-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:220px;border:1.5px dashed color-mix(in srgb,var(--cc,var(--fg)) 45%,transparent);border-radius:14px;color:var(--cc,var(--fg));text-decoration:none;text-align:center;padding:18px;font-family:var(--f-label);letter-spacing:.06em}
+.more-card b{font-size:19px;font-weight:700}
+.more-card span{font-size:15px;text-transform:uppercase;font-weight:600}
+.more-card:hover{background:color-mix(in srgb,var(--cc,var(--fg)) 7%,transparent)}
+.rails .grid .more-card{flex:0 0 46%;min-height:auto}
 .shelf-head h2,.feature-head h2,.subshelf-head h3,.pick h3{overflow-wrap:anywhere;hyphens:auto;min-width:0}
 
 /* ===== İlk ekran kartları ===== */
