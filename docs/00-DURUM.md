@@ -86,3 +86,10 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - kontrol/ci/ceviri_ci.py'ye bilinen yanlış alarm eklendi (bastille "1789250": tarih + sayı birleşik okunuyor).
 - Ders: 5 saatlik kullanım sınırına takıldık (22:15–23:00, 5 ajan aynı anda). Bir partide en fazla ~4 ajanı aynı anda çalıştır; hikâyeleri sırayla değil, yazar+denetçi bitince çeviri+kapak paralel.
 - Sıradaki: kalan 4 hikâye (Mohaç, Rosetta, Süveyş, ENIAC) haftada 1–2; sonraki 10 kapak sahnesi; 5. Shorts (17 Aralık Wright Kardeşler); "Bugün tarihte" sayfaları AdSense onayından sonra.
+
+## 6 Aralık 2026 gece — sosyal medya değişikliği (bu sohbet)
+- v14.10 YAYINDA (Bastille + Apollo 13).
+- Metricool ücretsiz plan: ayda 20 gönderi (her ağ ayrı sayılır, ayın 1'inde sıfırlanır). Aralık hakkı 5 Aralık'ta bitti; kalan Aralık gönderileri/Story'leri "account limit" hatasıyla yayınlanmayacak. CEO kararı: ücretli plan YOK, vidIQ yayını YOK.
+- Shorts 2–4: CEO YouTube Studio'dan zamanladı (Mary Celeste 6 Ara, Nobel 10 Ara, Marconi 15 Ara — CEO tarihi 15'te bıraktı; açıklamalar "bugün" demeyecek şekilde düzeltildi). Instagram Reels'i CEO elle paylaşıyor (Mary Celeste 6 Ara 00:05 yayınlandı).
+- Ocak 2027'den itibaren: salı + cuma 19:30 kısa video (YouTube + Instagram = 18 hak), 2 hak özel günlere; Story ve günlük akış gönderileri bitti. Kural: insta dalı video/NASIL-VIDEO.md. 24 Aralık 19:13 bu sohbette Ocak takvimi hatırlatması kurulu.
+- Eski "Zamanname Instagram aylık plan" görevi (her ayın 22'si, günlük gönderi + 3 Story) CEO onayıyla KAPATILDI. Gereksiz e-posta yönlendirme hatırlatması silindi. Umami (7 Ara 19:12) ve iki Google başlığı hatırlatması (5 Oca 19:07, 19:20) bu sohbete taşındı.
