@@ -3563,6 +3563,80 @@ const OZEL_SAHNE={
   s+=`</g>`;
   return s;
 },
+"mohac-meydan-muharebesi-1526":(P,r)=>{
+  // Mohaç ovası, 29 Ağustos 1526 ikindisi: yağmur bulutlarının altında alçak güneş; sağda tepe eteğinde çadırlar ve dumanı tüten top hattı,
+  // solda hücuma kalkan ağır zırhlı süvarinin mızrak ormanı, önde çamura düşmüş miğfer. Sağ alt köşe yıl yazısı için boş: yalnız Csele bataklığının suyu.
+  const {s2,f1,f2,ink:I,sun,uid}=P, N=OZ_N, H=254;
+  let s=`<defs><radialGradient id="${uid}mg"><stop offset="0" stop-color="${sun}" stop-opacity=".75"/><stop offset=".35" stop-color="${sun}" stop-opacity=".24"/><stop offset="1" stop-color="${sun}" stop-opacity="0"/></radialGradient>`;
+  s+=`<linearGradient id="${uid}mo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${f1}"/><stop offset="1" stop-color="${f2}"/></linearGradient>`;
+  s+=`<linearGradient id="${uid}mb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${I}" stop-opacity=".9"/><stop offset="1" stop-color="${I}" stop-opacity="0"/></linearGradient>`;
+  s+=`<linearGradient id="${uid}ms" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s2}"/><stop offset="1" stop-color="${f2}"/></linearGradient></defs>`;
+  // kapalı gök: üstte koyu yağmur bulutu örtüsü, ufka yakın açıklık
+  s+=`<rect width="800" height="190" fill="url(#${uid}mb)"/><rect y="170" width="800" height="${H-170}" fill="${sun}" opacity=".13"/>`;
+  // alçak güneş (tepelerin üstünde, bulutların altında) + bulut aralığından süzülen ışık huzmeleri
+  s+=`<circle cx="566" cy="204" r="240" fill="url(#${uid}mg)"/><circle cx="566" cy="204" r="31" fill="${sun}" opacity=".95"/>`;
+  for(const [a,b,c,d] of [[470,150,250,300],[520,146,380,292],[610,146,700,250],[650,152,800,236]])s+=`<path d="M${a} ${b} L${a+26} ${b} L${c+70} ${d} L${c} ${d}z" fill="${sun}" opacity=".07"/>`;
+  // bulut kümeleri: koyu gövde + güneşe bakan alt kenarda ince ışık
+  const bulut=(cx,cy,w,op)=>{let g="";for(let i=0;i<7;i++){const t=i/6-.5,rx=w*(.2+r()*.14);
+    g+=`<ellipse cx="${N(cx+t*w)}" cy="${N(cy+(r()-.5)*14-Math.cos(t*3)*8)}" rx="${N(rx)}" ry="${N(rx*(.34+r()*.12))}" fill="${I}" opacity="${op}"/>`}
+    return g+`<rect x="${N(cx-w*.2)}" y="${N(cy+16)}" width="${N(w*.4)}" height="1.8" rx=".9" fill="${sun}" opacity=".14"/>`};
+  s+=bulut(120,66,260,.5)+bulut(400,52,300,.55)+bulut(690,70,260,.5)+bulut(250,116,230,.42)+bulut(560,122,250,.46)+bulut(60,150,170,.34)+bulut(760,138,150,.36);
+  // sol yanda sağanak (ince eğik çizgiler)
+  let yg="";for(let i=0;i<46;i++){const x=r()*400,y=120+r()*96,l=14+r()*14;yg+=`M${N(x)} ${N(y)}l${N(-l*.34)} ${N(l)}`}
+  s+=`<path d="${yg}" stroke="${sun}" stroke-opacity=".17" stroke-width="1.1" fill="none" stroke-linecap="round"/>`;
+  // uzak sırtlar + sağda Osmanlı ordusunun indiği teras
+  s+=`<path d="M0 ${H} L0 236 Q90 222 180 234 Q270 226 340 240 L420 ${H}z" fill="${f1}" opacity=".6"/>`;
+  s+=`<path d="M360 ${H} Q420 236 478 226 Q540 204 610 210 Q690 196 750 204 L800 198 L800 ${H}z" fill="${f2}"/><path d="M478 226 Q540 204 610 210 Q690 196 750 204 L800 198" fill="none" stroke="${sun}" stroke-opacity=".4" stroke-width="1.6"/>`;
+  // ova (çamurlu düzlük)
+  s+=`<rect y="${H}" width="800" height="${400-H}" fill="url(#${uid}mo)"/><rect y="${H}" width="800" height="16" fill="${sun}" opacity=".14"/><ellipse cx="130" cy="312" rx="320" ry="74" fill="url(#${uid}mg)" opacity=".42"/>`;
+  // yamaçta çadırlar (konik, sade)
+  for(const [x,y,k] of [[520,238,.8],[556,232,1],[604,236,.9],[640,228,1.15],[690,232,1],[728,224,1.2],[770,230,1.05],[584,246,.7],[668,246,.75],[748,244,.8]])
+    s+=`<path d="M${N(x-11*k)} ${y} L${x} ${N(y-17*k)} L${N(x+11*k)} ${y}z" fill="${sun}" opacity=".8"/><path d="M${x} ${N(y-17*k)} L${N(x+11*k)} ${y} L${N(x+3*k)} ${y}z" fill="${f1}" opacity=".55"/><path d="M${x} ${N(y-17*k)} v${N(-5*k)}" stroke="${I}" stroke-width="1.2"/>`;
+  // teras eteğinde piyade safı + tuğlu direkler ve düz flamalar
+  let mz="";for(let x=432;x<806;x+=5.2)mz+=`M${N(x+r()*2)} ${H-2}v${N(-9-r()*4)}`;
+  s+=`<rect x="426" y="${H-6}" width="380" height="9" fill="${I}"/><path d="${mz}" stroke="${I}" stroke-width="1.1" fill="none"/>`;
+  for(const [x,h] of [[470,30],[548,36],[626,32],[706,38],[772,34]])s+=`<rect x="${x}" y="${H-h}" width="1.8" height="${h}" fill="${I}"/><path d="M${x+1.8} ${H-h+1} l15 3 l-4 4 l4 4 l-15 2z" fill="${sun}" opacity=".9"/><path d="M${x+.9} ${H-h} q-4 6 -5 12" stroke="${I}" stroke-width="1.6" fill="none"/>`;
+  // top hattı: birbirine zincirli toplar (namlular sola), ateşlenenlerden yükselen duman
+  let tp=`<path d="M430 ${H+10} L800 ${H+10}" stroke="${I}" stroke-width="1" stroke-dasharray="3 3"/>`,dm="";
+  for(let i=0;i<14;i++){const x=436+i*27,y=H+9;
+    tp+=`<circle cx="${x}" cy="${y}" r="4.2" fill="${I}"/><circle cx="${x}" cy="${y}" r="1.6" fill="${f1}"/><path d="M${x+7} ${y-2} L${x-13} ${y-6.5}" stroke="${I}" stroke-width="3.4" stroke-linecap="round"/>`;
+    if(i%3!==1){const q=r();tp+=`<circle cx="${x-17}" cy="${N(y-7)}" r="${N(2+q*1.6)}" fill="${sun}"/>`;
+      for(let j=0;j<6;j++){const t=j/5;dm+=`<ellipse cx="${N(x-22-t*34-r()*8)}" cy="${N(y-9-t*(26+q*26)-r()*5)}" rx="${N(6+t*13)}" ry="${N(4.5+t*8)}" fill="${sun}" opacity="${(.34-t*.25).toFixed(2)}"/>`}}}
+  s+=dm+tp;
+  // Csele deresi ve bataklık: ufuktan öne doğru genişleyen durgun su (sağ alt yalnız su yüzeyi)
+  s+=`<path d="M352 ${H+3} Q376 272 352 286 Q300 312 286 348 Q280 376 300 400 L800 400 L800 296 Q640 300 520 290 Q430 282 392 268 Q372 260 362 ${H+3}z" fill="url(#${uid}ms)"/>`;
+  s+=`<path d="M352 ${H+3} Q376 272 352 286 Q300 312 286 348 Q280 376 300 400 L800 400 L800 296 Q640 300 520 290 Q430 282 392 268 Q372 260 362 ${H+3}z" fill="${sun}" opacity=".12"/>`;
+  s+=`<path d="M800 296 Q640 300 520 290 Q430 282 392 268" fill="none" stroke="${I}" stroke-opacity=".5" stroke-width="2"/>`;
+  // suda güneşin kırık yansıması
+  for(let i=0;i<12;i++){const t=i/11,w=(20+t*70)*(.6+r()*.5);s+=`<rect x="${N(566-w/2+(r()-.5)*26)}" y="${N(298+t*84)}" width="${N(w)}" height="${N(1.4+t*1.4)}" rx="1" fill="${sun}" opacity="${(.34-t*.16).toFixed(2)}"/>`}
+  // çamur izleri (yalnız sol yaka)
+  for(let i=0;i<16;i++){const x=r()*250,y=272+r()*100;s+=`<path d="M${N(x)} ${N(y)} l${N(14+r()*24)} 0" stroke="${I}" stroke-opacity=".16" stroke-width="1.6" stroke-linecap="round"/>`}
+
+  // --- ağır zırhlı süvari: (x,y)=zemin, k=ölçek, a=mızrağın öne yatma açısı ---
+  const sov=(x,y,k,a)=>{
+    let g=`<ellipse cx="${N(x)}" cy="${N(y+1)}" rx="${N(36*k)}" ry="${N(3.4*k)}" fill="${I}" opacity=".35"/><g transform="translate(${N(x)} ${N(y)}) scale(${k})">`;
+    g+=`<g transform="rotate(${a} 8 -50)"><line x1="8" y1="-22" x2="8" y2="-150" stroke="${I}" stroke-width="2.4"/><path d="M8 -158 l2.6 9 l-5.2 0z" fill="${I}"/><path d="M9 -146 L30 -143 L22 -139 L30 -134 L9 -132z" fill="${sun}" opacity=".92"/></g>`;
+    g+=`<g stroke="${I}" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M17 -26 L27 -15 L22 -3"/><path d="M10 -26 L14 -12 L7 -2"/><path d="M-19 -26 L-28 -13 L-36 -4"/><path d="M-12 -26 L-13 -12 L-22 -2"/><path d="M-27 -42 Q-45 -40 -48 -22" stroke-width="5.5"/></g>`;
+    g+=`<g fill="${I}"><ellipse cx="0" cy="-34" rx="25" ry="11.5"/><circle cx="-16" cy="-35" r="12.5"/><path d="M-28 -40 L-31 -17 L-20 -21 L-10 -16 L2 -21 L12 -16 L22 -21 L25 -40z"/><path d="M10 -43 L25 -65 Q30 -72 37 -67 L49 -57 L45 -50 L34 -55 L25 -30z"/><path d="M27 -68 l2 -8 l4 7z"/>`;
+    g+=`<path d="M-8 -43 L-5 -68 L9 -68 L10 -43z"/><circle cx="2.5" cy="-74" r="6.4"/><path d="M-4 -74 L9 -75 L10.5 -70 L4 -69z"/></g>`;
+    g+=`<path d="M-2 -79 Q-12 -90 -17 -79 Q-11 -82 -5 -76z" fill="${sun}" opacity=".9"/>`;
+    g+=`<path d="M3 -62 L9 -49" stroke="${I}" stroke-width="5.4" stroke-linecap="round"/><path d="M11 -64 L18 -58 L17 -46 L11 -40 L6 -47 L6 -58z" fill="${I}" stroke="${sun}" stroke-opacity=".6" stroke-width="1.4"/>`;
+    g+=`<path d="M-27 -41 L24 -41" stroke="${sun}" stroke-opacity=".45" stroke-width="1.8"/><path d="M27 -63 L44 -55" stroke="${sun}" stroke-opacity=".5" stroke-width="1.6"/>`;
+    return g+`</g>`};
+  // arka saflar: dik mızrak ormanı
+  let or="";for(let i=0;i<26;i++){const x=6+i*9.6+r()*4;or+=`M${N(x)} 292v${N(-44-r()*14)}`}
+  s+=`<path d="${or}" stroke="${I}" stroke-width="1.5" fill="none"/><path d="M0 284 L256 284 Q268 290 256 296 L0 296z" fill="${I}"/><path d="M4 281 L250 281" stroke="${I}" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 8.2"/>`;
+  for(const [x,y,k,a] of [[30,304,.4,6],[82,302,.4,10],[134,305,.42,8],[188,303,.42,14],[240,306,.44,20]])s+=sov(x,y,k,a);
+  for(const [x,y,k,a] of [[36,330,.6,12],[228,334,.66,36]])s+=sov(x,y,k,a);
+  // ön plan: koyu çamur sırtı + sazlar
+  s+=sov(128,366,.92,28);
+  s+=`<path d="M0 400 L0 380 Q70 372 150 380 Q200 384 232 400z" fill="${I}"/>`;
+  // çamura düşmüş miğfer ve kırık sancak direği (savaşın sonucu)
+  s+=`<g transform="translate(240 368) scale(.85)"><path d="M-30 6 L34 -12" stroke="${I}" stroke-width="3.2" stroke-linecap="round"/><path d="M34 -12 l6 -5 M34 -12 l7 1" stroke="${I}" stroke-width="1.6" stroke-linecap="round"/><path d="M-26 5 L-2 -2 Q-6 8 4 12 Q-8 12 -12 18 Q-18 12 -28 14z" fill="${sun}" opacity=".85"/>`;
+  s+=`<path d="M-2 4 Q-2 -16 16 -17 Q33 -16 34 3 L40 8 L20 6 L20 2 L4 4z" fill="${I}" stroke="${sun}" stroke-opacity=".75" stroke-width="1.5"/><path d="M15 -17 Q4 -30 -8 -22 Q2 -22 8 -14z" fill="${sun}" opacity=".85"/><path d="M22 -2 L32 -1" stroke="${sun}" stroke-opacity=".7" stroke-width="1.4"/></g>`;
+  for(let i=0;i<9;i++){const x=6+r()*150,y=394;s+=`<path d="M${N(x)} ${y} l-3 ${N(-22-r()*14)} M${N(x+4)} ${y} l2 ${N(-26-r()*14)}" stroke="${I}" stroke-width="1.7" stroke-linecap="round"/>`}
+  return s;
+},
 };
 function scene(h){
   if(NOSCENE)return "";
