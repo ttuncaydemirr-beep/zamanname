@@ -236,6 +236,7 @@ mark{background:color-mix(in srgb,var(--accent) 32%,transparent);color:inherit;b
 .rtools button:hover{border-color:var(--fg)}
 .rtools button.tts{display:inline-flex;align-items:center;gap:6px}
 .rtools button.tts[hidden]{display:none}
+@media(max-width:560px){.rtools #ttsAuto .tx{display:none}.rtools #ttsAuto{padding:0 11px}}
 @media(max-width:560px){.rtools #share .tx{display:none}.rtools #share{padding:0 11px}.reader-top{flex-wrap:wrap;row-gap:10px}.reader-top .back{white-space:nowrap}.rtools{flex-wrap:nowrap;margin-inline-start:auto}}
 .rtools button.tts.on{border-color:var(--cc,var(--fg));color:var(--cc,var(--fg))}
 .rtools button.tts svg{width:14px;height:14px;fill:currentColor}
@@ -1410,7 +1411,7 @@ function readerHtml(h,prev,next,ssr){
     if(k===2&&h.bolumler.length>=5&&adOk(h))s+=adSlot("in",ADS.inArticle);
     return s}).join("");
   return `<div style="${cc(h.kategori)}">
-   <div class="reader-top"><a class="back" id="back" href="${homeHref()}">${t("back")}</a><div class="rtools"><button type="button" class="tts" id="listen" data-bekle aria-hidden="true" tabindex="-1">${ICO_PLAY}${tt("listen")}</button><button type="button" class="tts" id="ttsStop" hidden aria-label="${tt("stop")}"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" rx="1.5"/></svg></button><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="save" class="tts" aria-pressed="false" aria-label="${t("saveAria")}"><svg viewBox="0 0 16 16"><path d="M4.5 2h7a1 1 0 0 1 1 1v11l-4.5-3-4.5 3V3a1 1 0 0 1 1-1z"/></svg><span class="tx">${t("save")}</span></button><button type="button" id="share" class="tts" aria-label="${t("share")}"><svg viewBox="0 0 16 16"><path d="M6.6 9.4a.75.75 0 0 1 0-1.06l2.8-2.8a.75.75 0 1 1 1.06 1.06l-2.8 2.8a.75.75 0 0 1-1.06 0zM4.9 12.6a2.4 2.4 0 0 1-1.7-4.1l1.6-1.6a.75.75 0 0 1 1.06 1.06L4.26 9.56a.9.9 0 0 0 1.27 1.27l1.6-1.6a.75.75 0 0 1 1.06 1.06l-1.6 1.6c-.47.47-1.08.71-1.7.71zm4.6-4.4a.75.75 0 0 1-.53-1.28l1.6-1.6a.9.9 0 0 0-1.27-1.27l-1.6 1.6A.75.75 0 1 1 6.64 4.6l1.6-1.6a2.4 2.4 0 0 1 3.4 3.4l-1.6 1.6a.75.75 0 0 1-.54.2z"/></svg><span class="tx">${t("share")}</span></button></div></div>
+   <div class="reader-top"><a class="back" id="back" href="${homeHref()}">${t("back")}</a><div class="rtools"><button type="button" class="tts" id="listen" data-bekle aria-hidden="true" tabindex="-1">${ICO_PLAY}${tt("listen")}</button><button type="button" class="tts" id="ttsStop" hidden aria-label="${tt("stop")}"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" rx="1.5"/></svg></button><button type="button" class="tts" id="ttsAuto" hidden aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M3 4h7.5L8.6 2.1 9.7 1 13.5 4.8 9.7 8.6 8.6 7.5 10.5 5.6H3zM13 12H5.5l1.9 1.9L6.3 15 2.5 11.2 6.3 7.4l1.1 1.1-1.9 1.9H13z"/></svg><span class="tx"></span></button><button type="button" id="fsDown" aria-label="${t("fsDown")}">A−</button><button type="button" id="fsUp" aria-label="${t("fsUp")}">A+</button><button type="button" id="save" class="tts" aria-pressed="false" aria-label="${t("saveAria")}"><svg viewBox="0 0 16 16"><path d="M4.5 2h7a1 1 0 0 1 1 1v11l-4.5-3-4.5 3V3a1 1 0 0 1 1-1z"/></svg><span class="tx">${t("save")}</span></button><button type="button" id="share" class="tts" aria-label="${t("share")}"><svg viewBox="0 0 16 16"><path d="M6.6 9.4a.75.75 0 0 1 0-1.06l2.8-2.8a.75.75 0 1 1 1.06 1.06l-2.8 2.8a.75.75 0 0 1-1.06 0zM4.9 12.6a2.4 2.4 0 0 1-1.7-4.1l1.6-1.6a.75.75 0 0 1 1.06 1.06L4.26 9.56a.9.9 0 0 0 1.27 1.27l1.6-1.6a.75.75 0 0 1 1.06 1.06l-1.6 1.6c-.47.47-1.08.71-1.7.71zm4.6-4.4a.75.75 0 0 1-.53-1.28l1.6-1.6a.9.9 0 0 0-1.27-1.27l-1.6 1.6A.75.75 0 1 1 6.64 4.6l1.6-1.6a2.4 2.4 0 0 1 3.4 3.4l-1.6 1.6a.75.75 0 0 1-.54.2z"/></svg><span class="tx">${t("share")}</span></button></div></div>
    <div class="r-hero">${scene(h)}<span class="big">${yearTxt(h.yil)}</span></div>
    <div class="r-head">${LANG!=="tr"&&h._lang==="tr"?`<p class="trnote">${t("trOnly")}</p>`:""}<span class="label">${esc(c.ad)} · ${esc(eraName(h.donem))}</span><h1 ${LA(h)}>${esc(h.baslik)}</h1>${h.altBaslik?`<p class="sub" ${LA(h)}>${esc(h.altBaslik)}</p>`:""}
      <div class="facts"><span class="label" ${LA(h)}>${esc(h.yilEtiketi||yearTxt(h.yil))}</span><span class="label" ${LA(h)}>${esc(h.yer)}</span><span class="label">${t("readMin",{n:mins(h)})}</span></div>${(h.bolumler||[]).length>=4?`<details class="toc"><summary class="label">${t("toc")}</summary><ol ${LA(h)}>${h.bolumler.map((b,k)=>`<li><a href="#b${k+1}">${esc(b.baslik)}</a></li>`).join("")}</ol></details>`:""}</div>
@@ -1472,15 +1473,15 @@ function goHome(){if(PATHS){if(location.pathname!==homeHref())history.pushState(
 let CUR=null,FS=store.get("zi-fs",1);
 function applyFs(){const a=document.querySelector("#reader article");if(a)a.style.setProperty("--rs",FS)}
 /* ---------- Sesli okuma (tarayıcının kendi sesi; dosya yok, ücretsiz) ---------- */
-const TTS_T={tr:{listen:"Dinle",pause:"Duraklat",cont:"Devam et",stop:"Durdur",noVoice:"Bu cihazda bu dil için ses bulunamadı."},
- en:{listen:"Listen",pause:"Pause",cont:"Resume",stop:"Stop",noVoice:"No voice for this language on this device."},
- de:{listen:"Anhören",pause:"Pause",cont:"Weiter",stop:"Stopp",noVoice:"Auf diesem Gerät gibt es keine Stimme für diese Sprache."},
- ar:{listen:"استمع",pause:"إيقاف مؤقت",cont:"متابعة",stop:"إيقاف",noVoice:"لا يتوفر صوت لهذه اللغة على هذا الجهاز."}};
+const TTS_T={tr:{listen:"Dinle",pause:"Duraklat",cont:"Devam et",stop:"Durdur",noVoice:"Bu cihazda bu dil için ses bulunamadı.",auto:"Otomatik geçiş",autoT:"Hikâye bitince başka bir hikâyeyle devam et",nextAnn:"Sıradaki hikâye:"},
+ en:{listen:"Listen",pause:"Pause",cont:"Resume",stop:"Stop",noVoice:"No voice for this language on this device.",auto:"Autoplay",autoT:"Continue with another story when this one ends",nextAnn:"Next story:"},
+ de:{listen:"Anhören",pause:"Pause",cont:"Weiter",stop:"Stopp",noVoice:"Auf diesem Gerät gibt es keine Stimme für diese Sprache.",auto:"Autoplay",autoT:"Nach dem Ende mit einer anderen Geschichte weitermachen",nextAnn:"Nächste Geschichte:"},
+ ar:{listen:"استمع",pause:"إيقاف مؤقت",cont:"متابعة",stop:"إيقاف",noVoice:"لا يتوفر صوت لهذه اللغة على هذا الجهاز.",auto:"تشغيل تلقائي",autoT:"المتابعة بحكاية أخرى عند انتهاء هذه الحكاية",nextAnn:"الحكاية التالية:"}};
 const tt=k=>(TTS_T[LANG]||TTS_T.tr)[k];
 const TTS_OK="speechSynthesis" in window&&"SpeechSynthesisUtterance" in window;
 const TTS_LANG={tr:"tr-TR",en:"en-GB",de:"de-DE",ar:"ar-SA"};
 const ICO_PLAY='<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg>',ICO_PAUSE='<svg viewBox="0 0 16 16"><rect x="3.5" y="2.5" width="3" height="11" rx="1"/><rect x="9.5" y="2.5" width="3" height="11" rx="1"/></svg>';
-let TTS={h:null,parts:[],i:0,state:"idle",gen:0};
+let TTS={h:null,parts:[],i:0,state:"idle",gen:0};let TTS_AUTO=store.get("zi-oto",true),TTS_GO=false;const TTS_DUYULAN=new Set();
 function ttsVoice(l){const vs=speechSynthesis.getVoices()||[],p=l.slice(0,2).toLowerCase();
   const m=vs.filter(v=>(v.lang||"").toLowerCase().replace("_","-").startsWith(p));if(!m.length)return null;
   const good=/natural|neural|premium|enhanced|google|online/i;return m.find(v=>good.test(v.name)&&v.lang.replace("_","-")===l)||m.find(v=>good.test(v.name))||m.find(v=>v.lang.replace("_","-")===l)||m[0]}
@@ -1491,9 +1492,9 @@ function ttsParts(h){const out=[],push=(sec,txt)=>{const ss=String(txt).replace(
   (h.bolumler||[]).forEach((b,k)=>{push(k,b.baslik+".");String(b.metin||"").split(/\n\n+/).forEach(pp=>push(k,pp))});return out}
 function ttsUi(){const b=$("#listen"),s=$("#ttsStop");if(!b)return;const st=TTS.state;
   b.innerHTML=(st==="playing"?ICO_PAUSE+tt("pause"):ICO_PLAY+(st==="paused"?tt("cont"):tt("listen")));b.classList.toggle("on",st!=="idle");
-  b.setAttribute("aria-pressed",st==="playing"?"true":"false");if(s)s.hidden=st==="idle";
+  b.setAttribute("aria-pressed",st==="playing"?"true":"false");if(s)s.hidden=st==="idle";const a=$("#ttsAuto");if(a){a.hidden=st==="idle";a.classList.toggle("on",!!TTS_AUTO);a.setAttribute("aria-pressed",TTS_AUTO?"true":"false");a.title=tt("autoT");a.querySelector(".tx").textContent=tt("auto")}
   document.querySelectorAll("#reader article section").forEach((el,k)=>el.classList.toggle("speaking",st!=="idle"&&TTS.parts[TTS.i]&&TTS.parts[TTS.i].sec===k))}
-function ttsSpeak(){const g=TTS.gen,p=TTS.parts[TTS.i];if(!p){ttsStop();return}
+function ttsSpeak(){const g=TTS.gen,p=TTS.parts[TTS.i];if(!p){if(TTS_AUTO&&TTS.state==="playing"&&ttsNext(g))return;ttsStop();return}
   const l=TTS_LANG[TTS.h._lang]||"tr-TR",u=new SpeechSynthesisUtterance(p.t),v=ttsVoice(l);u.lang=l;if(v)u.voice=v;u.rate=1;
   u.onend=()=>{if(g!==TTS.gen||TTS.state!=="playing")return;TTS.i++;ttsUi();
     const el=document.querySelectorAll("#reader article section")[TTS.parts[TTS.i]&&TTS.parts[TTS.i].sec];
@@ -1505,9 +1506,16 @@ function ttsSpeak(){const g=TTS.gen,p=TTS.parts[TTS.i];if(!p){ttsStop();return}
 function ttsToggle(){if(TTS.state==="playing"){TTS.gen++;TTS.state="paused";speechSynthesis.cancel();ttsUi();return}
   if(!ttsVoice(TTS_LANG[TTS.h._lang]||"tr-TR")&&speechSynthesis.getVoices().length){toast(tt("noVoice"));return}
   if(TTS.state==="idle")iz("dinle");TTS.gen++;TTS.state="playing";speechSynthesis.cancel();ttsSpeak()}
+// Hikâye bitince sıradakine geç: önce ilgili hikâyelerden bu dilde okunmamış/dinlenmemiş olan, yoksa bu dildeki herhangi biri
+function ttsSiradaki(h){const ok=o=>o.id!==h.id&&hasTr(o,LANG)&&!TTS_DUYULAN.has(o.id);
+  const r=related(h,8).map(x=>x.o);return r.find(o=>ok(o)&&!SEEN.has(o.id))||ALL.find(o=>ok(o)&&!SEEN.has(o.id))||r.find(ok)||ALL.find(ok)||null}
+function ttsNext(g){const h=TTS.h,n=ttsSiradaki(h);if(!n)return false;TTS_DUYULAN.add(h.id);markSeen(h.id);iz("dinle-devam");
+  const l=TTS_LANG[h._lang]||"tr-TR",u=new SpeechSynthesisUtterance(tt("nextAnn")+" "+n.baslik),v=ttsVoice(l);u.lang=l;if(v)u.voice=v;
+  const gec=()=>{if(g!==TTS.gen||TTS.state!=="playing")return;TTS_GO=true;go(hrefOf(n))};u.onend=gec;u.onerror=e=>{if(e.error!=="interrupted"&&e.error!=="canceled")gec()};
+  speechSynthesis.speak(u);return true}
 function ttsStop(){if(!TTS_OK)return;TTS.gen++;if(TTS.state!=="idle"){speechSynthesis.cancel()}TTS.state="idle";TTS.i=0;ttsUi()}
 function ttsBind(h){const b=$("#listen");if(!b)return;if(!TTS_OK){b.hidden=true;return}TTS={h,parts:ttsParts(h),i:0,state:"idle",gen:TTS.gen+1};
-  b.hidden=false;b.removeAttribute("data-bekle");b.removeAttribute("aria-hidden");b.removeAttribute("tabindex");b.onclick=ttsToggle;$("#ttsStop").onclick=ttsStop;ttsUi();
+  b.hidden=false;b.removeAttribute("data-bekle");b.removeAttribute("aria-hidden");b.removeAttribute("tabindex");b.onclick=ttsToggle;$("#ttsStop").onclick=ttsStop;const a=$("#ttsAuto");if(a)a.onclick=()=>{TTS_AUTO=!TTS_AUTO;store.set("zi-oto",TTS_AUTO);ttsUi()};ttsUi();if(TTS_GO){TTS_GO=false;setTimeout(()=>{if(TTS.h===h&&TTS.state==="idle")ttsToggle()},500)}
   try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
 if(TTS_OK)addEventListener("pagehide",()=>{try{speechSynthesis.cancel()}catch(e){}});
 /* ---------- Kendini sına ---------- */
