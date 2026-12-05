@@ -1,4 +1,4 @@
-# Zamanname — Durum ve devir notu (son güncelleme: 5 Aralık 2026)
+# Zamanname — Durum ve devir notu (son güncelleme: 5 Aralık 2026 gece)
 
 Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir kuralı için CLAUDE.md'ye bak.
 (Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
@@ -69,3 +69,12 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - CEO kuralı: her videoda aynı ses yok; ses hikâyenin yapısına göre seçilir, arka arkaya aynı ses olmaz (insta dalı video/NASIL-VIDEO.md).
 - YouTube kanal kapağı hazırlandı ve CEO yükledi (insta dalı video/youtube-kanal-kapagi.png; üretici video/araclar/kanal_kapagi.py).
 - ElevenLabs: ~3.600 kredi kaldı (Fındık kanalıyla ortak), yenileme 23 Aralık.
+
+## 5 Aralık 2026 gece (v14.8.4 → v14.9.1)
+- Kapak sahneleri: v14.8.4 Laika, Mary Celeste, Saraybosna; v14.8.5 Manchester, İbn Sina, El-Cezeri, Concorde, Marconi, İlk Nobel Töreni, Meclis'te On Yedi Kadın; v14.9 Berlin Duvarı. Toplam 41 hikâyede özel sahne (94 kaldı). Üretim: her sahne bir Fable 5.2 ajanına, ayrı git worktree'de (/home/claude/sahne-<ad>), ayrı portla; teslim /tmp/sahne/fn/<id>.js; önizleme araclar/sahne_onizle.py (çıktı: -hero.png sitedeki kırpım, -tam.png). Görev şablonu örneği: her ajana kurallar (palet, sağ alt boş, portre/dinî simge/yazı yok) + "dene ve bak" + dogrula.py.
+- v14.9 yeni hikâye: Berlin Duvarı'nın Yıkılışı (berlin-duvari-yikilisi-1989, savaslar; 4 dil, test, kesinlik, seoBaslik, özel kapak). Hat: Sonnet yazar → bağımsız Opus denetçi (42 iddia, 8 düzeltme) → 3 Sonnet çevirmen paralel. Toplam 135 hikâye. Not: araclar/ekle.py eski yolları kullanıyor (K=/home/claude/tarih, ceviri/<dil>/<kategori>.json); yeni hikâyeler elle eklendi: data/<kategori>.json + data/test/testler.json + data/_kaynak_url.json + data/ceviri/<dil>/hepsi.json.
+- v14.9.1 varsayılan "sehir" motifi kubbe/minare çiziyordu (dinî simge kuralına aykırı, Berlin/Londra/Lizbon'da yanlış): sivri çatı, baca ve saat kulesine çevrildi; 12 hikâye etkilendi.
+- Shorts/Reels: 3. video Nobel (10 Ara 19:30, Kemal sesi), 4. video Marconi (12 Ara 19:30, Çağlar sesi) zamanlandı. CEO kuralı: ses hikâyeye göre seçilir, arka arkaya aynı ses yok. ElevenLabs ~3.100 kredi kaldı (23 Aralık yenilenir, Fındık kanalıyla ortak).
+- AdSense: hesap düzeyi "politika onayı" ekranı geldi; CEO kutuyu işaretleyip yeniden gönderdi (5 Aralık ~20:00). Durum: "Siteniz reklam yayını için hazırlanıyor" — inceleme sürüyor. İnceleme süresince büyük yapı değişikliği yapma, kendi reklamlarına tıklama.
+- GitHub'da birleştirilmiş 26 eski dal duruyor; bu ortamdan dal silinemiyor (git push --delete bağlantı keser, gh api engelli). CEO isterse https://github.com/ttuncaydemirr-beep/zamanname/branches/all sayfasından siler.
+- Sıradaki öneriler: 6 yeni hikâye daha (Bastille, Apollo 13, Mohaç, Rosetta, Süveyş, ENIAC); sonraki 10 kapak sahnesi; 5. Shorts (17 Aralık Wright Kardeşler); "Bugün tarihte" gün sayfaları.
