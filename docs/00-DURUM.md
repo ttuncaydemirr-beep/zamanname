@@ -78,3 +78,11 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - AdSense: hesap düzeyi "politika onayı" ekranı geldi; CEO kutuyu işaretleyip yeniden gönderdi (5 Aralık ~20:00). Durum: "Siteniz reklam yayını için hazırlanıyor" — inceleme sürüyor. İnceleme süresince büyük yapı değişikliği yapma, kendi reklamlarına tıklama.
 - GitHub'da birleştirilmiş 26 eski dal duruyor; bu ortamdan dal silinemiyor (git push --delete bağlantı keser, gh api engelli). CEO isterse https://github.com/ttuncaydemirr-beep/zamanname/branches/all sayfasından siler.
 - Sıradaki öneriler: 6 yeni hikâye daha (Bastille, Apollo 13, Mohaç, Rosetta, Süveyş, ENIAC); sonraki 10 kapak sahnesi; 5. Shorts (17 Aralık Wright Kardeşler); "Bugün tarihte" gün sayfaları.
+
+## 5–6 Aralık 2026 gece (dal sohbet/hikaye-bastille-apollo13, önerilen sürüm v14.10)
+- 2 yeni hikâye: "Barutun Peşinde: Bastille'in Alınışı" (bastille-baskini-1789, savaslar) ve "Başarısız Olan En Başarılı Görev: Apollo 13" (apollo-13-1970, uzay). İkisi de 4 dilde, testli, kesinlik kutulu, seoBaslik'li, özel kapaklı. Toplam 137 hikâye, 43 özel sahne.
+- Hat: Sonnet yazar → bağımsız Opus denetçi (Bastille 58 iddia / 11 düzeltme; Apollo 13 52 iddia / 13 düzeltme) → 3 Sonnet çevirmen → Fable 5.2 kapak (ayrı worktree). Çalışma dosyaları /home/claude/yeni/ (geçici; DENETIM.md ve KAYNAKLAR.md orada).
+- Apollo 13'te Artemis II'nin 6 Nisan 2026'da rekoru geçtiği (406.771 km / 252.756 mil, AP) yazıyor. Jim Lovell Ağustos 2025'te öldü (metinde yaşıyor gibi geçmiyor).
+- kontrol/ci/ceviri_ci.py'ye bilinen yanlış alarm eklendi (bastille "1789250": tarih + sayı birleşik okunuyor).
+- Ders: 5 saatlik kullanım sınırına takıldık (22:15–23:00, 5 ajan aynı anda). Bir partide en fazla ~4 ajanı aynı anda çalıştır; hikâyeleri sırayla değil, yazar+denetçi bitince çeviri+kapak paralel.
+- Sıradaki: kalan 4 hikâye (Mohaç, Rosetta, Süveyş, ENIAC) haftada 1–2; sonraki 10 kapak sahnesi; 5. Shorts (17 Aralık Wright Kardeşler); "Bugün tarihte" sayfaları AdSense onayından sonra.
