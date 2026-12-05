@@ -4758,5 +4758,40 @@
       "dogru": 3,
       "aciklama": "Metne göre 1880 tarihli yasa, 14 Temmuz'u hem Bastille'in alınışının hem de 1790'daki birlik bayramının anısı olarak ulusal bayram yaptı."
     }
+  ],
+  "apollo-13-1970": [
+    {
+      "soru": "Oksijen tankı patladıktan sonra mürettebat neden Ay modülü Aquarius'a geçti?",
+      "secenekler": [
+        "Komuta modülünün yakıtı tamamen bitmişti ve Ay'a inişte kullanılacaktı",
+        "Ay modülü, komuta modülünden çok daha hızlı biçimde Dünya'ya dönebilirdi",
+        "Komuta modülünün elektrik ve oksijeni azalmıştı; Ay modülü yaşatabilirdi",
+        "Yerdeki ekip iki aracın hemen birbirinden ayrılmasını ve ayrı dönmesini istedi"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre tankın patlamasıyla komuta modülünün elektrik ve oksijen kaynakları hızla azaldı; Aquarius cankurtaran sandalı olarak kullanıldı."
+    },
+    {
+      "soru": "Kare filtreler Ay modülündeki yuvarlak filtrelerin yerine takılamayınca karbondioksit sorunu nasıl çözüldü?",
+      "secenekler": [
+        "Filtreler kesilerek yuvarlak hale getirildi ve yeniden kullanıldı",
+        "Mürettebat kabinin havasını dışarı verip yeniden doldurdu",
+        "Yedek filtreler yerden gönderilen küçük bir araçla getirildi",
+        "Mühendisler torba, bant ve hortumla bir düzenek tasarladı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre mühendisler araçtaki malzemelerle bir düzenek tasarladı, adımlar telsizden okundu ve karbondioksit seviyesi düştü."
+    },
+    {
+      "soru": "İnceleme kurulu, ikinci oksijen tankındaki patlamanın zincirleme nedenini neye bağladı?",
+      "secenekler": [
+        "Şalterler 28 volta göre yapılmıştı, testte 65 volt kullanıldı",
+        "Roketin fırlatma sırasında oksijen tankına çarpması ve tankı çatlatması",
+        "Mürettebatın fanları yanlış zamanda ve yanlış sırayla çalıştırması",
+        "Servis modülünün Ay yakınında küçük bir göktaşıyla çarpışması"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre şalterler 28 voltluk sistem için yapılmıştı; yerdeki testte 65 volt kullanıldı, şalterler zarar gördü, kısa devre tankın patlamasına yol açtı."
+    }
   ]
 }
