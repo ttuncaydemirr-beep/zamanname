@@ -26,3 +26,10 @@
 - araclar/render_*.py: ffmpeg ile sahne başına mp4 (zoompan), concat, numpy ile üretilmiş telifsiz müzik; 1080x1920, 30 fps, ~26 sn.
 - Video dosyası bu dala (insta/video/) yüklenir; Metricool'a raw.githubusercontent.com adresi verilir.
 - Seslendirmeli akış (3. video): metni sayıları yazıyla yaz ("bin dokuz yüz bir", "zamanname nokta com"); creative_generate_speech (generations_count 1, önce estimate_only) → mp3'ü indir → creative_transcribe_audio (eleven_scribe_v1, ücretsiz) ile kelime zamanları → alt yazı parçaları bu zamanlara göre; ses ffmpeg atempo ile hafif hızlandırılabilir (3. videoda 1.12). Araçlar: kare_03_nobel.py, render_03.py.
+
+## Yayın takvimi kuralı (CEO kararı, 5 Aralık 2026)
+- Metricool ücretsiz planı: ayda 20 gönderi (her ağ ayrı sayılır, ayın 1'inde sıfırlanır). Ücretli plana GEÇİLMEYECEK; vidIQ yayını da kullanılmayacak.
+- Ocak 2027'den itibaren: her SALI ve CUMA 19:30'da bir kısa video, YouTube Shorts + Instagram Reels (video başına 2 hak). Ocak: 1, 5, 8, 12, 15, 19, 22, 26, 29 → 9 video = 18 hak; kalan 2 hak özel günlerde tek Story/gönderi için.
+- Story serisi ve günlük akış gönderileri bitti. Az ama daha kaliteli video.
+- Seslendirme ElevenLabs'te Fındık kanalıyla ortak kredi; kredi yetmezse o video seslendirmesiz (yazı + müzik).
+- Aralık 2026: Metricool hakkı 5 Aralık'ta bitti; Shorts 2–4 (Mary Celeste 6 Ara, Nobel 10 Ara, Marconi 12 Ara) CEO tarafından YouTube Studio / Instagram'dan elle zamanlanıyor.
