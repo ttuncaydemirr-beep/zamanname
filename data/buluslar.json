@@ -920,7 +920,7 @@
       "yilEtiketi": "12 Aralık 1901",
       "donem": "Yakın Çağ",
       "yer": "St. John's (Signal Hill), Newfoundland ve Poldhu, Cornwall",
-      "ozet": "12 Aralık 1901'de Marconi, Cornwall'dan gönderilen Mors 'S' harfini Newfoundland'de duyduğunu bildirdi. Tek tanığı yardımcısıydı ve kâğıda basılmış bir kayıt yoktu; ama iki ay sonra gemide yapılan belgeli alım Atlantik'in aşılabileceğini gösterdi.",
+      "ozet": "12 Aralık 1901'de Marconi, Cornwall'dan gönderilen Mors 'S' harfini Newfoundland'de duyduğunu bildirdi. Marconi dışında duyduğunu söyleyen tek kişi yardımcısıydı ve kâğıda basılmış bir kayıt yoktu; ama iki ay sonra gemide yapılan belgeli alım Atlantik'in aşılabileceğini gösterdi.",
       "kategori": "buluslar",
       "sahne": "deniz",
       "bolumler": [
@@ -938,11 +938,11 @@
         },
         {
           "baslik": "Şüpheler ve Hukuki Engel",
-          "metin": "Duyuru alkışla birlikte şüphe de getirdi. Çünkü elde sağlam bir kanıt yoktu: İşareti duyan tek kişi Marconi'nin kendi yardımcısıydı, işaret zayıftı ve kâğıda basılmış bir kayıt bulunmuyordu. Bazı uzmanlar, atmosferik gürültünün, yani yıldırımın ve havadaki elektriksel çıtırtıların, üç noktaya benzemiş olabileceğini söyledi. Bir başka itiraz zamanlamayla ilgiliydi: Marconi'nin kullandığı orta dalgalar uzun mesafeye genellikle geceleri ulaşır, oysa işaret gündüz alınmıştı. Kanadalı araştırmacı John Belrose, 1995 tarihli bir çözümlemesinde gündüz bu mesafenin aşılmasının pek mümkün olmadığını savundu. Bazı tarihçiler ise Marconi'nin ayarsız alıcısının yüksek frekanslı bir harmoniği yakalamış olabileceğini düşünür. Bunlar birer varsayımdır; hiçbiri kesin olarak kanıtlanmış değildir.\n\nBir de hukuki sorun çıktı. Newfoundland'de telgraf işletme tekeli, 50 yıllık bir sözleşmeyle Anglo-American Telegraph Company'deydi ve bu tekel 1904'e kadar sürdü. Şirketin avukatı 16 Aralık'ta Marconi'ye bir mektup verip çalışmalarının sözleşmeyi ihlal ettiğini, sürdürürse mahkemeye gidileceğini bildirdi. Marconi 24 Aralık'ta St. John's'tan ayrılıp Nova Scotia'ya geçti."
+          "metin": "Duyuru alkışla birlikte şüphe de getirdi. Çünkü elde sağlam bir kanıt yoktu: Marconi dışında işareti duyduğunu söyleyen tek kişi yardımcısı George Kemp'ti (Percy Paget de oradaydı, ama işareti duyduğuna dair bir kayıt yok), işaret zayıftı ve kâğıda basılmış bir kayıt bulunmuyordu. Bazı uzmanlar, atmosferik gürültünün, yani yıldırımın ve havadaki elektriksel çıtırtıların, üç noktaya benzemiş olabileceğini söyledi. Bir başka itiraz zamanlamayla ilgiliydi: Marconi'nin kullandığı orta dalgalar uzun mesafeye genellikle geceleri ulaşır, oysa işaret gündüz alınmıştı. Kanadalı araştırmacı John Belrose, 1995 tarihli bir çözümlemesinde gündüz bu mesafenin aşılmasının pek mümkün olmadığını savundu. Bazı tarihçiler ise Marconi'nin ayarsız alıcısının yüksek frekanslı bir harmoniği yakalamış olabileceğini düşünür. Bunlar birer varsayımdır; hiçbiri kesin olarak kanıtlanmış değildir.\n\nBir de hukuki sorun çıktı. Newfoundland'de telgraf işletme tekeli, 50 yıllık bir sözleşmeyle Anglo-American Telegraph Company'deydi ve bu tekel 1904'e kadar sürdü. Şirketin avukatı 16 Aralık'ta Marconi'ye bir mektup verip çalışmalarının sözleşmeyi ihlal ettiğini, sürdürürse mahkemeye gidileceğini bildirdi. Marconi 24 Aralık'ta St. John's'tan ayrılıp Nova Scotia'ya geçti."
         },
         {
           "baslik": "Philadelphia'dan Gelen Kanıt",
-          "metin": "Marconi asıl kanıtı iki ay sonra getirdi. Şubat 1902'de SS Philadelphia gemisiyle Cherbourg'dan batıya yola çıktı ve bu kez Poldhu'dan gelen işaretleri bir Mors yazıcısıyla kâğıt şeride bastırdı. Gemide Kaptan A. R. Mills ve diğer subaylar vardı; Mills ile birinci zabit basılan mesajları ve işaretleri imzalayarak onayladı. Poldhu'dan 2.099 mil (yaklaşık 3.400 kilometre) uzaktaki alımlar da kayda geçti.\n\nDeneyin bir sürprizi daha vardı: Gündüz alım yalnızca yaklaşık 700 mile ulaşıyordu; en uzun mesafeler geceleri aşılıyordu. Marconi bunu beklemiyordu. Bu bulgu, Aralık 1901'deki alımın gündüz saatlerinde yapılmış olmasını daha da soru işaretli kıldı. Marconi'nin kendi anlatımı Nisan 1902'de McClure's Magazine'de yayımlandı. Yine de deney, Atlantik'in gerçekten aşılabildiğini belgeli biçimde gösterdi. Yani Aralık 1901'in şüpheli kalan anıyla Şubat 1902'nin imzalı kayıtları arasında önemli bir fark var."
+          "metin": "Marconi asıl kanıtı iki ay sonra getirdi. Şubat 1902'de SS Philadelphia gemisiyle Cherbourg'dan batıya yola çıktı ve bu kez Poldhu'dan gelen işaretleri bir Mors yazıcısıyla kâğıt şeride bastırdı. Gemide Kaptan A. R. Mills ve diğer subaylar vardı; Mills ile birinci zabit basılan mesajları ve işaretleri imzalayarak onayladı. Kâğıda basılan alım Poldhu'dan yaklaşık 1.550 mile (yaklaşık 2.500 kilometre) ulaştı; 2.099 mil (yaklaşık 3.400 kilometre) uzaktaki işaretler ise yalnızca kulakla duyuldu.\n\nDeneyin bir sürprizi daha vardı: Gündüz alım yalnızca yaklaşık 700 mile ulaşıyordu; en uzun mesafeler geceleri aşılıyordu. Marconi bunu beklemiyordu. Bu bulgu, Aralık 1901'deki alımın gündüz saatlerinde yapılmış olmasını daha da soru işaretli kıldı. Marconi'nin kendi anlatımı Nisan 1902'de McClure's Magazine'de yayımlandı. Yine de deney, Atlantik'in gerçekten aşılabildiğini belgeli biçimde gösterdi. Yani Aralık 1901'in şüpheli kalan anıyla Şubat 1902'nin imzalı kayıtları arasında önemli bir fark var."
         },
         {
           "baslik": "Miras: Ufkun Ötesi",
@@ -969,7 +969,7 @@
         },
         {
           "tarih": "22 Şubat 1902",
-          "olay": "SS Philadelphia Cherbourg'dan ayrılır; sonraki günlerde Poldhu'dan 2.099 mile kadar belgeli alım yapılır."
+          "olay": "SS Philadelphia Cherbourg'dan ayrılır; sonraki günlerde kâğıda basılan alım yaklaşık 1.550 mile, kulakla duyulan işaretler 2.099 mile ulaşır."
         },
         {
           "tarih": "1902",
