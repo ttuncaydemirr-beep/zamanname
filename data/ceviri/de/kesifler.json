@@ -102,7 +102,19 @@
         ],
         "aciklama": "Nach Xenophon erbrachen sich die Soldaten und konnten nicht mehr stehen, doch niemand starb; am nächsten Tag kamen sie langsam wieder zu sich und erholten sich in drei, vier Tagen. Dieser Honig ist heute als „Tollhonig“ bekannt."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Im Jahr 401 v. Chr. fiel Kyros der Jüngere in der Schlacht von Kunaxa. Die Anführer der griechischen Söldner (der Zehntausend) wurden in einer Falle des persischen Satrapen Tissaphernes getötet; neue Anführer, unter ihnen Xenophon, wurden gewählt, und das Heer marschierte nach Norden.",
+        "Beim Anblick des Schwarzen Meeres rief das Heer „Thalatta! Thalatta!“ (Das Meer! Das Meer!) und erreichte die griechische Kolonie Trapezunt (Trabzon). Dann zog es an der Küste entlang nach Westen und gelangte nach Byzantion.",
+        "Die Hauptquelle des Ereignisses ist Xenophons eigene Anabasis. Auch dass Soldaten, die bei Trabzon Honig aßen, vergiftet wurden und sich innerhalb weniger Tage erholten, ist von dort bekannt."
+      ],
+      "tartismali": [
+        "Von welchem Berg aus sahen sie das Meer? Xenophon nennt den Namen des Berges Theches. Dass es ein Gipfel südlich von Trabzon ist, steht fest, doch seine Lage ist unbekannt; Kandidaten wie der Madur Dağı und der Deveboynu Tepe wurden vorgeschlagen.",
+        "Wie verlässlich sind die Zahlen? Die Größe des Heeres und die Dauer der Reise beruhen weitgehend auf Xenophons Darstellung; auch „die Zehntausend“ ist ein runder Name. Bei der Zählung in Kerasus war die schwere Infanterie auf 8.600 geschrumpft. Die Notiz am Ende der Anabasis über 215 Tagesmärsche und ein Jahr und drei Monate wird für nachträglich hinzugefügt gehalten.",
+        "Wie groß war Xenophons Rolle? Da die einzige ausführliche Quelle zum Marsch Xenophon selbst ist, könnte er seinen eigenen Beitrag hervorgehoben haben. In der Antike deutete Plutarch, dass Xenophon diese Erzählung in einem anderen Werk „Themistogenes von Syrakus“ zuschrieb, als ein Pseudonym, das gewählt worden sei, um Selbstlob glaubwürdiger zu machen. In Diodors späterer Darstellung erscheint der Spartaner Cheirisophos als Oberbefehlshaber, Xenophons Name fällt gar nicht."
+      ]
+    }
   },
   "ibn-battuta-yolculugu-1325": {
     "baslik": "Mit einundzwanzig allein auf den Weg",
@@ -210,7 +222,19 @@
         ],
         "aciklama": "Dem Text zufolge sanken die Schiffe vor Kalikut, Ibn Battuta verlor alles, wagte nicht, nach Delhi zurückzukehren, und setzte seinen Weg nach Süden fort."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Ibn Battuta brach am 14. Juni 1325 in Tanger zur Pilgerfahrt auf. Nach Reisen, die von Nordafrika bis nach Indien und Westafrika reichten, kehrte er Anfang 1354 nach Marokko zurück.",
+        "Auf Wunsch des marokkanischen Sultans Abu Inan ließ er seine Erinnerungen vom Gelehrten Ibn Juzayy niederschreiben; das Werk namens Rihla wurde 1355 vollendet.",
+        "In Anatolien übernachtete er in Achi-Hospizen und beschrieb das in Fürstentümer geteilte Anatolien. 1348, zur Zeit des Schwarzen Todes, war er in Damaskus."
+      ],
+      "tartismali": [
+        "Bereiste er wirklich alles? Einige Historiker halten es für möglich, dass der China-Teil aus anderen Berichten zusammengestellt wurde. Auch seine Reise zur Stadt Bulgar in der Goldenen Horde gilt als zweifelhaft. Ibn Juzayy fügte an einigen Stellen außerdem Beschreibungen früherer Reisender in den Text ein.",
+        "In welcher Stadt war er wann? Es heißt, er sei 1331 oder 1332 nach Anatolien gekommen; das genaue Datum ist umstritten. Einige Daten im Buch passen nicht genau zueinander, daher ist die genaue Chronologie der Route unsicher.",
+        "Wie viele Kilometer legte er zurück? Geschätzt werden etwa 117.000 Kilometer; da ein Teil der Route unsicher ist, ist diese Zahl nicht gesichert."
+      ]
+    }
   },
   "macellan-elcano-dunya-turu-1519": {
     "baslik": "Achtzehn Mann um die Welt",

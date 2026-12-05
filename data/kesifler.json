@@ -77,7 +77,19 @@
         "Robin Lane Fox (ed.), The Long March: Xenophon and the Ten Thousand (2004)",
         "Encyclopaedia Britannica, “Anabasis” ve “Xenophon” maddeleri"
       ],
-      "kategori": "kesifler"
+      "kategori": "kesifler",
+      "kesinlik": {
+        "kesin": [
+          "MÖ 401'de Kunaksa Savaşı'nda Genç Kiros öldü. Yunan paralı askerlerin (Onbinler) komutanları Pers satrabı Tissafernes'in tuzağında öldürüldü; Ksenofon'un da aralarında olduğu yeni komutanlar seçildi ve ordu kuzeye yürüdü.",
+          "Ordu Karadeniz'i görünce “Thalatta! Thalatta!” (Deniz! Deniz!) diye bağırdı ve Yunan kolonisi Trapezus'a (Trabzon) ulaştı. Sonra kıyı boyunca batıya ilerleyip Byzantion'a vardı.",
+          "Olayın başlıca kaynağı, Ksenofon'un kendi yazdığı Anabasis'tir. Trabzon çevresinde balı yiyen askerlerin zehirlenip birkaç gün içinde toparlandığı da buradan bilinir."
+        ],
+        "tartismali": [
+          "Denizi gördükleri dağ neresi? Ksenofon dağın adını Theches olarak verir. Trabzon'un güneyinde bir zirve olduğu kesindir, ama yeri bilinmez; Madur Dağı ve Deveboynu Tepe gibi adaylar öne sürülür.",
+          "Rakamlar ne kadar güvenilir? Ordunun büyüklüğü ve yolculuğun süresi büyük ölçüde Ksenofon'un anlatımına dayanır; “Onbinler” de yuvarlak bir addır. Kerasus'taki sayımda ağır piyadeler 8.600'e inmişti. Anabasis'in sonundaki 215 konak ve bir yıl üç ay notunun sonradan eklendiği düşünülür.",
+          "Ksenofon'un rolü ne kadar büyüktü? Yürüyüşün ayrıntılı tek kaynağı Ksenofon'un kendisi olduğu için kendi katkısını öne çıkarmış olabileceği düşünülür. Antik çağda Plutarkhos, Ksenofon'un bu anlatıyı başka bir eserinde “Siraküzalı Themistogenes”e mal etmesini, kendini övmeyi daha inandırıcı kılmak için seçilmiş bir takma ad olarak yorumladı. Diodoros'un daha geç tarihli anlatısında ise başkomutan olarak Spartalı Kheirisofos öne çıkar, Ksenofon'un adı hiç geçmez."
+        ]
+      }
     },
     {
       "id": "ibn-battuta-yolculugu-1325",
@@ -158,7 +170,19 @@
         "Ross E. Dunn, The Adventures of Ibn Battuta (1986)",
         "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, “İbn Battûta” maddesi"
       ],
-      "kategori": "kesifler"
+      "kategori": "kesifler",
+      "kesinlik": {
+        "kesin": [
+          "İbn Battuta, 14 Haziran 1325'te hac için Tanca'dan yola çıktı. Kuzey Afrika'dan Hindistan ve Batı Afrika'ya uzanan yolculuklardan sonra 1354'ün başlarında Fas'a döndü.",
+          "Anılarını Fas Sultanı Ebu İnan'ın isteğiyle bilgin İbn Cüzey'e yazdırdı; Rıhle adlı eser 1355'te tamamlandı.",
+          "Anadolu'da Ahi zaviyelerinde konakladı ve beyliklere bölünmüş Anadolu'yu anlattı. 1348'de Kara Ölüm sırasında Şam'daydı."
+        ],
+        "tartismali": [
+          "Hepsini gerçekten gezdi mi? Bazı tarihçiler Çin bölümünün başka anlatılardan derlenmiş olabileceğini düşünür. Altın Orda'da Bulgar kentine yaptığı gezi de şüpheli görülür. İbn Cüzey de bazı yerlerde daha önceki gezginlerin betimlemelerini metne kattı.",
+          "Ne zaman hangi şehirdeydi? Anadolu'ya 1331 ya da 1332'de geldiği söylenir; kesin tarih tartışmalıdır. Kitaptaki tarihlerin bir kısmı birbiriyle tam tutmaz, bu yüzden güzergâhın kesin kronolojisi belirsizdir.",
+          "Kaç kilometre yol yaptı? Yaklaşık 117.000 kilometre tahmin edilir; güzergâhın bir kısmı belirsiz olduğu için bu rakam kesin değildir."
+        ]
+      }
     },
     {
       "id": "macellan-elcano-dunya-turu-1519",
