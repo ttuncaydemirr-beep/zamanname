@@ -9,11 +9,12 @@
 |---|---|---|---|---|
 | 1 | İstanbul Depremi 1509 | 4 Ara 2026 17:10 | video/shorts-01-istanbul-depremi-1509.mp4 | müzik, seslendirme yok |
 | 2 | Mary Celeste 1872 | 6 Ara 2026 19:30 (zamanlandı) | video/shorts-02-mary-celeste-1872.mp4 | müzik, seslendirme yok |
-| 3 | İlk Nobel Töreni 1901 (125. yıl) | önerilen 10 Ara 2026 19:30 — CEO onayı bekliyor | video/shorts-03-ilk-nobel-toreni-1901.mp4 | ElevenLabs seslendirme (Kemal - Tarih Belgeseli Anlatıcısı, ff8TgPbmPoaByayJxcra, eleven_multilingual_v2, 482 kredi) + müzik |
+| 3 | İlk Nobel Töreni 1901 (125. yıl) | 10 Ara 2026 19:30 (zamanlandı; YouTube Shorts + Instagram Reels) | video/shorts-03-ilk-nobel-toreni-1901.mp4 | ElevenLabs seslendirme (Kemal - Tarih Belgeseli Anlatıcısı, ff8TgPbmPoaByayJxcra, eleven_multilingual_v2, 482 kredi) + müzik |
 
 ## Kararlar (CEO onaylı)
 - Her video Tuncay'a önce önizleme olarak gösterilir; onaysız paylaşılmaz.
 - 5 Aralık 2026: **3. videodan itibaren seslendirmeli.** ElevenLabs (bağlı hesap) ile doğal Türkçe ses; hikâyenin en çarpıcı bölümünden 25–35 sn'lik anlatım; ekranda sesle eşzamanlı alt yazı; müzik sesin altında kısık.
+- 5 Aralık 2026 (CEO): **Her videoda aynı ses kullanılmaz; ses hikâyenin yapısına göre seçilir.** Örnek: gizem/gerilim → fısıltılı, gergin bir anlatıcı; savaş/destan → tok, ağır; bilim/buluş → canlı, merak uyandıran; uzay/teknoloji → genç, enerjik; anma/felaket → sakin, saygılı; kadın kahramanların hikâyesi → uygun kadın anlatıcı. creative_list_voices ile languages=[tr] süzüp hikâyeye uyanı seç; seçilen sesi ve nedenini tabloya yaz. Arka arkaya iki videoda aynı ses olmasın.
 - ElevenLabs kredisi Fındık'ın Masal Ormanı kanalıyla ortak (Creator planı, aylık 131.000 karakter; 5 Aralık'ta ~4.100 kaldı, yenileme ~23 Aralık). 30 sn anlatım ≈ 450–500 karakter. Üretmeden önce account_get_usage ile kalan krediyi kontrol et.
 - Her videoda hikâyeye özgü çizim (YouTube Temmuz 2026 "inauthentic content" kuralı: şablon görünümünden kaçın). Bilgiler hikâyenin "Kesin olan" kutusundan; tartışmalı şeyler kesin gibi söylenmez.
 - Sarı/altın ile lacivert/mavi asla yan yana değil. Gerçek kişi fotoğrafı yok.
