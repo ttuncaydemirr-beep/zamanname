@@ -107,7 +107,18 @@
         ],
         "aciklama": "Das Feuer ereignete sich am 27. Januar 1967, Apollo 7 startete am 11. Oktober 1968; der Abstand beträgt etwa 20 Monate."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 27. Januar 1967 brach auf dem Startkomplex 34 bei einer „Plugs-out“-Probe mit einer nicht betankten Rakete um 18.31 Uhr in der Kabine ein Feuer aus; Gus Grissom, Ed White und Roger Chaffee kamen ums Leben.",
+        "Die Kabine war mit reinem Sauerstoff unter einem Druck von 16,7 psia gefüllt; der nach innen öffnende Teil der dreiteiligen Luke ließ sich unter Druck nicht öffnen.",
+        "Die Apollo-204-Untersuchungskommission nannte einen elektrischen Lichtbogen als wahrscheinlichsten Auslöser und fand keinen Hinweis auf Sabotage; Luke und Materialien wurden neu gestaltet, und die bemannten Flüge begannen am 11. Oktober 1968 mit Apollo 7 von Neuem."
+      ],
+      "tartismali": [
+        "Woher kam der Funke genau? Die Kommission stellte in der linken Ausrüstungsbucht der Kabine, in der Nähe der Verkabelung des Umweltkontrollsystems, einen Lichtbogen fest; eine einzelne Zündquelle ließ sich jedoch nicht mit Sicherheit bestimmen. Das ist bis heute ungeklärt.",
+        "Wer trägt die Hauptverantwortung? Die Kommission hob die Bedingungen hervor, die das Feuer tödlich machten (reiner Sauerstoff, brennbare Materialien, nachlässige Verkabelung, unzureichende Fluchtmöglichkeit), sowie Mängel in der Programmführung. Wie die Verantwortung zwischen der NASA und dem Auftragnehmer aufzuteilen sei, darauf setzten Historiker und zeitgenössische Kommentatoren unterschiedliche Akzente."
+      ]
+    }
   },
   "mavi-mermer-fotografi-1972": {
     "baslik": "Die Blaue Murmel: Ein Porträt der Erde auf dem Weg zum Mond",
@@ -216,7 +227,19 @@
         ],
         "aciklama": "Laut Text waren die Bilder von 2012 aus Suomi-NPP-Daten zusammengesetzte Komposite, die Aufnahme von 1972 dagegen eine einzelne Belichtung mit einer in der Hand gehaltenen Kamera."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Aufnahme, die am 7. Dezember 1972 auf dem Weg von Apollo 17 zum Mond, etwa fünf Stunden nach dem Start, entstand (NASA-Archivnr. AS17-148-22727), zeigt die Erde vollständig beleuchtet; Afrika und die Antarktis sind auf dem Bild zu sehen.",
+        "Apollo 17 war der erste bemannte Flug der USA mit einem Start bei Nacht und die letzte bemannte Mondmission des Apollo-Programms; die Besatzung bestand aus Eugene Cernan, Ronald Evans und Harrison Schmitt.",
+        "Das Foto wurde mit einer in der Hand gehaltenen 70-Millimeter-Hasselblad aufgenommen."
+      ],
+      "tartismali": [
+        "Wer drückte auf den Auslöser? Die NASA schreibt das Bild offiziell der Besatzung zu. Schmitt erinnert sich, es selbst aufgenommen zu haben; laut dem früheren NASA-Archivar Mike Gentry sagten alle drei „Ich“, und die interne Prüfung der NASA konnte keine der Behauptungen bestätigen oder widerlegen. Die verbreitetste Vermutung ist Schmitt, doch es gibt kein eindeutiges Dokument.",
+        "Wurde das Foto gedreht? Nach zusammengetragenen Quellen war auf dem Rohbild der Südpol oben, und die veröffentlichte Fassung wurde um etwa 180 Grad gedreht. Dieses Detail steht nicht auf den Informationsseiten der NASA.",
+        "Ist die Behauptung vom „am meisten vervielfältigten Foto“ gesichert? Diese Bezeichnung beruht nicht auf einer eindeutigen Rangliste, sondern auf Einschätzungen von Personen wie Gentry. Auch die Uhrzeit der Aufnahme und die Entfernung zur Erde unterscheiden sich je nach Quelle."
+      ]
+    }
   },
   "gagarin-vostok-1-1961": {
     "baslik": "Poyekhali! Gagarins erster Raumflug",
@@ -326,7 +349,19 @@
         ],
         "aciklama": "Laut Text verlangte die FAI, dass der Pilot für einen gültigen Rekord im Fahrzeug landete; die Unterlagen wurden ohne Erwähnung des Ausschleuderns erstellt."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 12. April 1961 startete Juri Gagarin mit Wostok 1 von Baikonur und wurde der erste Mensch, der die Erde einmal umkreiste; der Flug dauerte nach den offiziellen Aufzeichnungen 108 Minuten.",
+        "Gagarin landete nicht in der Kapsel, sondern katapultierte sich in etwa 7 Kilometern Höhe aus und landete mit seinem eigenen Fallschirm; die Kapsel landete getrennt.",
+        "Am 27. März 1968 stürzte bei einem MiG-15UTI-Trainingsflug mit dem Fluglehrer Wladimir Serjogin das Flugzeug ab, und Gagarin starb im Alter von 34 Jahren."
+      ],
+      "tartismali": [
+        "Warum wurde die Katapultierung verschwiegen? Nach der für Flugzeugpiloten geltenden Regel der FAI musste der Pilot für die Anerkennung eines Rekords in seinem Fluggerät landen. Das Smithsonian schreibt, das Detail sei mit Titows Erklärung von 1961 bekannt geworden; andere Quellen schildern den Zeitpunkt anders. Die FAI definierte die Leistung später neu und erkannte die Rekorde an.",
+        "Warum sind die Einzelheiten des Fluges widersprüchlich? Der höchste Punkt der Umlaufbahn beträgt je nach Quelle 301 oder 327 Kilometer; die Landezeit weicht zwischen den Quellen um etwa 10 Minuten ab; auch die Namen der Frau, die Gagarin als Erste sah, und des Mädchens werden unterschiedlich geschrieben.",
+        "Was verursachte den Absturz von 1968? Die offizielle Untersuchung sagte, das Flugzeug sei beim Ausweichen vor einem Vogel oder einem Ballon außer Kontrolle geraten; Alexei Leonow gab 2013 an, eine dicht vorbeifliegende Su-15 habe das Flugzeug in den Sturzflug gebracht. Die genaue Ursache ist weiterhin umstritten."
+      ]
+    }
   },
   "laika-sputnik-2-1957": {
     "baslik": "Laika: Vom Straßenhund in die Umlaufbahn – ein Flug ohne Rückkehr",
@@ -436,7 +471,19 @@
         ],
         "aciklama": "Laut Text umrundeten Belka und Strelka die Erde mit Korabl-Sputnik 2 18 Mal und kehrten wohlbehalten zurück. Laikas Flug dagegen war von Anfang an ohne Rückkehr geplant."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Laika, die am 3. November 1957 mit Sputnik 2 in die Umlaufbahn gelangte, war das erste Tier, das die Erde umkreiste; der Satellit hatte kein Rückkehrsystem, der Flug war von Anfang an ohne Rückweg.",
+        "Sputnik 2 trat am 14. April 1958 in die Atmosphäre ein und verglühte.",
+        "Nach Laika gelangten am 19. August 1960 Belka und Strelka in die Umlaufbahn und kehrten wohlbehalten zur Erde zurück."
+      ],
+      "tartismali": [
+        "Wann starb Laika? Die Sowjets legten jahrelang wechselnde Darstellungen vor; im Oktober 2002 gab Dimitri Malaschenkow bekannt, sie sei wegen Stress und Überhitzung wenige Stunden nach dem Start gestorben. Quellen geben die Zeitspanne mit fünf bis sieben Stunden oder höchstens sieben Stunden an; die NASA sagt nur „einige Stunden“.",
+        "Warum erhitzte sich die Kabine? Ob der Verbleib des Satelliten an der Hauptstufe der Rakete eine Störung oder Absicht war, warum ein Teil der Wärmeisolierung verloren ging und welchen Einfluss die sonnenbeschienenen Abschnitte der Umlaufbahn hatten, wird je nach Quelle unterschiedlich dargestellt.",
+        "Gab es einen Plan, sie mit vergiftetem Futter einzuschläfern? Der Plan, der Hund solle einige Tage leben und dann ohne Leiden eingeschläfert werden, wird in den Quellen berichtet, doch seine Einzelheiten sind umstritten."
+      ]
+    }
   },
   "opportunity-mars-2004": {
     "baslik": "Opportunity: Eine Mission auf 90 Tage, eine Reise von 15 Jahren",
@@ -546,7 +593,19 @@
         ],
         "aciklama": "Laut Text war die Mission auf 90 Sol angelegt; Opportunity arbeitete etwa 15 Jahre, und die NASA beschreibt das als etwa das 60-Fache der geplanten Lebensdauer."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Opportunity landete am 25. Januar 2004 (Greenwich-Zeit) auf Airbags in der Meridiani Planum auf dem Mars; sie war für 90 Sol (etwa drei Monate) ausgelegt und arbeitete etwa 15 Jahre.",
+        "Der Rover fand Hinweise auf früheres flüssiges Wasser: Hämatitkügelchen („Heidelbeeren“), Sedimentgesteine, Gipsadern und Tonminerale. Seine gesamte Fahrstrecke betrug etwa 45 Kilometer.",
+        "Ihr letztes Signal kam während des großen Staubsturms am 10. Juni 2018; die NASA erklärte die Mission am 13. Februar 2019 für beendet."
+      ],
+      "tartismali": [
+        "War „Meine Batterie ist schwach, und es wird dunkel“ wirklich die letzte Nachricht? Nein. Dieser Satz war eine Deutung des KPCC-Reporters Jacob Margolis; der Rover sendete keine Worte, sondern Zahlenwerte. Übersetzungen aus dem Team ergeben eine schlichtere Bedeutung wie „unsere Energie ist aufgebraucht“. In den Quellen ist nicht belegt, dass der Rover diese Worte gesagt hat.",
+        "Warum verstummte Opportunity? Dass der Sturm die Sonnenenergie abschnitt, ist der naheliegende Grund; ob aber Staub die Paneele bedeckte oder ein nicht behebbarer Defekt vorlag, ließ sich nicht sicher bestimmen. Wenn nach dem Abklingen des Sturms 45 Tage lang keine Antwort kam, sollte ein dauerhafter Defekt angenommen werden; die NASA hörte dennoch etwa acht Monate weiter zu, in der Hoffnung, der Wind könnte die Paneele reinigen.",
+        "War der Landetag der 24. oder der 25. Januar? Nach Greenwich-Zeit war es der 25. Januar, im Kontrollzentrum in Kalifornien dagegen der Abend des 24. Januar; das Datum hängt von der Zeitzone ab."
+      ]
+    }
   },
   "pluton-kesfi-1930": {
     "baslik": "Blinkende Platten und der Name eines Schulmädchens: Die Entdeckung des Pluto",
@@ -656,7 +715,18 @@
         ],
         "aciklama": "Dem Text zufolge erfüllte Pluto von den Planetenkriterien das Umkreisen der Sonne und die annähernd runde Form, nicht aber das Freiräumen der Umgebung seiner Bahn."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Clyde Tombaugh entdeckte am 18. Februar 1930 am Lowell-Observatorium mit einem Blinkkomparator den Pluto; die Entdeckung wurde am 13. März 1930 bekannt gegeben.",
+        "Den Namen schlug die 11-jährige Venetia Burney in Oxford vor; die Mitarbeiter des Observatoriums stimmten zwischen Minerva, Cronus und Pluto ab, Pluto wurde gewählt, und der Name wurde am 1. Mai 1930 verkündet.",
+        "Am 24. August 2006 stufte die Internationale Astronomische Union mit der Resolution 6A (237 Ja-Stimmen, 157 Nein-Stimmen, 17 Enthaltungen) Pluto als Zwergplaneten ein; am 14. Juli 2015 flog New Horizons in etwa 12.500 Kilometern (etwa 7.800 Meilen) Entfernung an Pluto vorbei."
+      ],
+      "tartismali": [
+        "Ist Pluto ein Planet? Die Planetenkriterien der IAU (besonders die Bedingung, „die Umgebung der Bahn freigeräumt“ zu haben) werden von manchen Planetenforschern kritisiert, und die Entscheidung fiel durch die Abstimmung der Astronomen, die an der Generalversammlung in Prag teilnahmen. Die Debatte in der Wissenschaft ist nicht ganz beendet.",
+        "Bestätigte die Entdeckung Lowells Vorhersage? Pluto ist viel leichter als der Planet X, den Lowell suchte; seine Masse beträgt weniger als 0,25 Prozent der Erdmasse, und der Vorbeiflug von Voyager 2 im Jahr 1989 zeigte, dass die Masse des Neptun die Abweichungen erklärte. Deshalb wird die Entdeckung meist eher als Ergebnis von Tombaughs systematischer Himmelsdurchmusterung denn von Lowells Berechnung gesehen."
+      ]
+    }
   },
   "sputnik-1-1957": {
     "baslik": "Piep Piep: Sputnik 1 und der erste Klang des Raumfahrtzeitalters",
@@ -766,7 +836,19 @@
         ],
         "aciklama": "Laut Text schätzten die Ingenieure, dass die Batterien etwa zwei Wochen halten würden; das Signal dauerte 22 Tage. Die 92 Tage sind die Gesamtzeit, die der Satellit im All verbrachte."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Sputnik 1, am 4. Oktober 1957 (22.28 Uhr Moskauer Zeit) mit einer R-7-Rakete von Tjuratam gestartet, war der erste künstliche Satellit mit einem Durchmesser von 58 Zentimetern; er sendete etwa 22 Tage lang ein Funksignal.",
+        "Der Satellit war das Werk von Sergej Koroljows Team; Koroljows Name wurde damals vor der Öffentlichkeit geheim gehalten.",
+        "Der Start löste in den USA den „Sputnik-Schock“ aus; die NASA wurde 1958 gegründet."
+      ],
+      "tartismali": [
+        "Wie groß war der Sputnik-Schock? Öffentlichkeit und Politik in den USA reagierten heftig auf den Satelliten; Historiker diskutieren, wie viel von der Angst echt war und wie viel von Politik und Presse aufgebauscht wurde. Das eigentlich Verblüffende am Satelliten war die Kraft der Rakete, die ihn trug.",
+        "Warum hatte Koroljow es eilig? Koroljows Sorge, die USA könnten zuerst einen Satelliten starten, erscheint in den Quellen; der Historiker Asif Siddiqi merkt aber an, dass seine Information über einen Versuch in den USA falsch gewesen sein könnte.",
+        "Es gibt kleine zahlenmäßige Abweichungen: Das Smithsonian gibt den Durchmesser mit 58,3 Zentimetern an, die NASA mit 58 Zentimetern; auch die Sendedauer schwankt je nach Quelle zwischen 21 und 22 Tagen."
+      ]
+    }
   },
   "tereskova-vostok-6-1963": {
     "baslik": "Tschaika: Walentina Tereschkowas drei Tage",
@@ -876,7 +958,19 @@
         ],
         "aciklama": "Laut Text flog Swetlana Sawizkaja am 19. August 1982 mit Sojus T-7; das war 19 Jahre nach Tereschkowas Flug."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 16. Juni 1963 wurde Walentina Tereschkowa, die mit Wostok 6 ins All flog, die erste Frau im Weltraum; sie umkreiste die Erde in etwa 71 Stunden 48-mal.",
+        "Tereschkowa war keine Pilotin, sondern eine erfahrene Fallschirmspringerin; wie Gagarin katapultierte sie sich in etwa 7 Kilometern Höhe aus der Kapsel und landete mit dem Fallschirm.",
+        "Die zweite Frau, Switlana Sawizkaja, flog erst am 19. August 1982."
+      ],
+      "tartismali": [
+        "Gab es während des Fluges Probleme? Tereschkowa erzählte, das Lageprogramm des Raumschiffs habe die Umlaufbahn angehoben statt abgesenkt, und das sei korrigiert worden; RussianSpaceWeb dagegen verweist darauf, dass sie in ihrem Bordbuch schrieb, das Raumschiff habe um die Rollachse geschwankt. Die Schilderungen und das Bordbuch stimmen nicht ganz überein; da es jahrelang geheim gehalten wurde, ist das genaue Bild bis heute unklar.",
+        "Wer traf die Wahl, und wie gut verlief der Flug? Nach Angaben der NASA traf Chruschtschow die endgültige Wahl; RussianSpaceWeb hält das für zu stark vereinfacht. Die spätere Kritik mancher Zeitgenossen an Tereschkowa beruht auf anonymen und widersprüchlichen Schilderungen; in den Quellen ist sie nicht belegt.",
+        "Wo genau war der Landeort? Die Quellen beschreiben dieselbe Gegend, nahe der Grenze zwischen Kasachstan und dem Altai, unterschiedlich: RussianSpaceWeb nennt etwa 620 Kilometer nordöstlich von Karaganda, andere Quellen etwa 200 Kilometer westlich von Barnaul. Der genaue Punkt stimmt in den Quellen nicht überein."
+      ]
+    }
   },
   "voyager-altin-plak-1977": {
     "baslik": "Grüße von der Erde: Die Goldenen Schallplatten der Voyager-Sonden",
@@ -982,6 +1076,18 @@
         ],
         "aciklama": "Dem Text zufolge trat Voyager 1 am 25. August 2012 in den interstellaren Raum ein; Voyager 2 überschritt dieselbe Grenze am 5. November 2018."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Voyager 2 startete am 20. August, Voyager 1 am 5. September 1977; jede trägt eine 30 Zentimeter große vergoldete Kupferplatte, die ein Komitee unter dem Vorsitz von Carl Sagan zusammengestellt hat.",
+        "Die Platte enthält Grüße in 55 Sprachen, 115 Bilder, Naturgeräusche und etwa 90 Minuten Musik aus 27 Stücken.",
+        "Voyager 1 trat am 25. August 2012, Voyager 2 am 5. November 2018 in den interstellaren Raum ein."
+      ],
+      "tartismali": [
+        "Warum fehlt „Here Comes the Sun“ von den Beatles? Ann Druyan erzählt, EMI habe für die Lizenz eine hohe Gebühr verlangt, die vier Beatles hätten dagegen sofort zugestimmt. Timothy Ferris hat dagegen gesagt, der Song sei nie ernsthaft in Betracht gezogen worden. Die beiden Darstellungen passen nicht zusammen; welche stimmt, ist nicht bekannt.",
+        "Wie lange hält die Platte? Die Aussage „Millionen, ja Milliarden Jahre“ ist eine Schätzung, kein gemessener Wert. Ob jemand die Platte je finden wird, ist ebenfalls unbekannt.",
+        "Wann trat Voyager 1 in den interstellaren Raum ein? Das Datum 25. August 2012 beruht auf einer plötzlichen Änderung der Teilchendichte, und die Ergebnisse wurden 2013 bekannt gegeben; weil eines der Anzeichen des Übertritts (die Richtung des Magnetfelds) sich nicht wie erwartet änderte, waren manche Wissenschaftler zunächst zurückhaltend."
+      ]
+    }
   }
 }

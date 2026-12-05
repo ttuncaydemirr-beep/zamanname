@@ -107,7 +107,17 @@
         ],
         "aciklama": "According to the text, 'nach Canossa gehen' means to submit. When the pope refused to receive Cardinal Hohenlohe as envoy, Bismarck said that Germany would submit neither in body nor in spirit."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "The excommunicated German King Henry IV went to Canossa Castle in January 1077. Pope Gregory VII lifted his excommunication on 28 January 1077.",
+        "The pardon did not secure Henry's throne. On 15 March 1077 the German princes elected Rudolf of Rheinfelden as rival king, and a civil war began. The investiture conflict between the papacy and the monarchy ended only in 1122 with the Concordat of Worms."
+      ],
+      "tartismali": [
+        "How many days did Henry wait? Gregory's letter says three days, while Lampert writes that the meeting took place on the fourth day. Most details such as the snow, the barefoot wait and the cold also come from these two partisan sources and may be exaggerated.",
+        "Was Canossa a humiliation or a clever move? Some historians regard Henry's move as political mastery, because the princes' revolt lost its religious footing. Others see it as a humiliation. Johannes Fried, however, argues that it was a long-prepared peace agreement; this view has not gained general acceptance."
+      ]
+    }
   },
   "kanun-i-esasi-1876": {
     "baslik": "Cannon Fire and a Constitution: The Proclamation of the Kanun-ı Esasi",
@@ -217,6 +227,17 @@
         ],
         "aciklama": "According to the text, the sultan appointed the senators and they served for life, whereas deputies came through two-stage elections."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "The Kānûn-ı Esâsî (Kanun-ı Esasi, the Ottoman constitution) was proclaimed on 23 December 1876; it had 119 articles. The Meclis-i Umumî (General Assembly) opened on 19 March 1877, and on 13 February 1878 Abdulhamid II suspended the Meclis-i Mebusan (Chamber of Deputies) indefinitely.",
+        "The constitution was not formally abolished. It came back into force on 23 July 1908 with the proclamation of the Second Constitutional Era; with the 1909 amendment the parliamentary government model was adopted and the power of exile in Article 113 was removed."
+      ],
+      "tartismali": [
+        "Whose idea was Article 113? It is generally accepted that it entered the text at the sultan's wish; Midhat Pasha's stance varies by account. One study writes that he opposed it, Hakan Erdem that he did not object, while the TDV notes that he eventually gave way.",
+        "How liberal was the constitution? The TDV counts the text among rigid constitutions because it was hard to amend. Hakan Erdem, on the other hand, calls the system \"constitutional despotism\" because ministers were responsible to the sultan, not to parliament. Whether the First Constitutional Era was a genuine constitutional order or a limited experiment is still debated.",
+        "Small details are not certain either. While the Grand National Assembly (TBMM) puts the proclamation on 24 December, most sources say 23 December; the figure of 101 for the number of cannon shots appears only in a study based on the Hungarian press. The reality of Murad V's mental illness is also disputed in the sources."
+      ]
+    }
   }
 }

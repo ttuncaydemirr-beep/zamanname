@@ -107,6 +107,17 @@
         ],
         "aciklama": "According to the text, the Pacific Fleet's three aircraft carriers were away from the harbor; the oil tank farms, shipyard repair facilities and submarine base escaped the attack, and many of the sunken ships could be repaired."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "On the morning of 7 December 1941, aircraft launched from Japanese aircraft carriers struck the US Pacific Fleet at Pearl Harbor, Hawaii, in two waves; about 2,400 Americans died.",
+        "Shortly before the attack, the mobile radar at Opana detected a large cluster of aircraft approaching the island, but the warning was not acted on.",
+        "The next day, 8 December, Roosevelt addressed Congress and Congress approved a declaration of war; Germany declared war on the United States on 11 December."
+      ],
+      "tartismali": [
+        "Why was the radar warning ignored? Lieutenant Kermit Tyler said he took the blip for the B-17s expected from the mainland that morning. Later inquiries did not find him negligent; even so, his decision has been debated for decades. The time of the telephone call also varies between 7.06 and 7.15 depending on the source.",
+        "Did Washington know about the attack in advance? The claim that Roosevelt knew of the attack, or knowingly let it happen, has circulated for years. The great majority of historians do not regard it as supported by documents; they explain the event through failures of intelligence and coordination."
+      ]
+    }
   }
 }

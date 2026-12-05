@@ -107,7 +107,19 @@
         ],
         "aciklama": "Dieser Satz ist nicht der Ausspruch eines Einzelnen, sondern der erste Artikel des am 20. Januar 1921 angenommenen Verfassungsgesetzes; er besagt, dass die Souveränität ohne Vorbehalt und ohne Bedingung der Nation gehört."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Große Nationalversammlung der Türkei (TBMM) wurde am Freitag, dem 23. April 1920, in Ankara eröffnet. Als ältestes Mitglied eröffnete der Abgeordnete von Sinop, Şerif Bey, die Versammlung.",
+        "Am 24. April wurde Mustafa Kemal zum Präsidenten der Versammlung gewählt; am 3. Mai 1920 wurde der erste Ministerrat (İcra Vekilleri Heyeti) gebildet.",
+        "Artikel 1 des Verfassungsgesetzes (Teşkilât-ı Esasiye Kanunu) vom 20. Januar 1921 übertrug die Souveränität der Nation."
+      ],
+      "tartismali": [
+        "Wie viele Abgeordnete waren bei der Eröffnung anwesend? Die Zahl wird in den Quellen meist mit 115 angegeben; diese Zahl ist nicht gesichert.",
+        "War das Erste Parlament eine verfassunggebende Versammlung? Das Parlament trat mit außerordentlichen Befugnissen zusammen, übernahm Gesetzgebung und Exekutive zugleich und verabschiedete 1921 eine Verfassung. Rechtshistoriker beurteilen unterschiedlich, ob es als verfassunggebende Versammlung oder als Legislative mit außerordentlichen Befugnissen anzusehen ist.",
+        "Was strebte das Parlament an? In den Eröffnungsdokumenten wird auch die Rettung von Sultan und Kalif zu den Zielen gezählt. Historiker diskutieren, ob das die politische Sprache der Zeit war oder echte Loyalität; wie die Staatsform aussehen würde, war noch nicht entschieden."
+      ]
+    }
   },
   "buyuk-taarruz-1922": {
     "baslik": "Morgengrauen auf dem Kocatepe",
@@ -217,7 +229,19 @@
         ],
         "aciklama": "Laut Text wurde mit dem Waffenstillstand von Mudanya Ostthrakien ohne Kampf zurückgewonnen. Die Grenzen wurden in Lausanne festgelegt, die Südfront war bereits 1921 mit dem Vertrag von Ankara geregelt worden."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Große Offensive begann am 26. August 1922, vom Kocatepe aus geleitet; am 27. August wurde Afyonkarahisar zurückerobert.",
+        "Am 30. August wurde die Schlacht des Oberbefehlshabers (Başkomutan Meydan Muharebesi) gewonnen. Am 1. September erging Mustafa Kemals Befehl: „Armeen! Euer erstes Ziel ist das Mittelmeer. Vorwärts!“",
+        "Die türkische Armee zog am 9. September 1922 in Izmir ein."
+      ],
+      "tartismali": [
+        "Verluste. Auf beiden Seiten starben oder wurden Tausende Soldaten verwundet; die Verlustzahlen werden in den Quellen unterschiedlich angegeben.",
+        "Wo wurde der Befehl geschrieben? Zu dem Ort, an dem der Befehl vom 1. September diktiert wurde, nennen die Quellen unterschiedliche Orte: Nach der einen Ansicht das Dorf Takmak im Landkreis Eşme in Uşak, nach einer anderen Çalköy in der Gegend von Dumlupınar in Kütahya.",
+        "Der Brand von Izmir. Wie der große Brand, der am 13. September 1922 ausbrach, begann und wer dafür verantwortlich war, ist bis heute umstritten. Türkische Quellen führen den Brand meist auf armenische und griechische Kräfte zurück; einige westliche Zeugen und Autoren machen türkische Soldaten verantwortlich. Unter den Historikern gibt es keine gemeinsame Auffassung."
+      ]
+    }
   },
   "cumhuriyetin-ilani-1923": {
     "baslik": "Ein Abendessen in Çankaya",
@@ -327,7 +351,19 @@
         ],
         "aciklama": "Bei den Wahlen vom 8. Februar 1935 zogen 17 weibliche Abgeordnete ins Parlament ein; erst durch die Nachwahl 1936 stieg die Zahl auf 18."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am Abend des 29. Oktober 1923 nahm die Versammlung die Verfassungsänderung an: Die Staatsform des Türkischen Staates wurde die Republik, und Mustafa Kemal wurde zum ersten Staatspräsidenten gewählt.",
+        "Ankara war am 13. Oktober 1923 zur Hauptstadt erklärt worden; am 27. Oktober trat die Regierung von Fethi Bey zurück.",
+        "Das Kalifat wurde am 3. März 1924 abgeschafft; am 5. Dezember 1934 erhielten die Frauen das aktive und passive Wahlrecht für das Parlament."
+      ],
+      "tartismali": [
+        "Wie lange im Voraus war die Entscheidung vorbereitet? Falih Rıfkı Atay schildert in seinen Erinnerungen, dass die Entscheidung schon früher gereift war. Einige Weggefährten wie Rauf Bey sagten dagegen, die Entscheidung sei übereilt getroffen worden.",
+        "Der Satz beim Essen. Der Satz „Morgen werden wir die Republik ausrufen“ beruht auf Mustafa Kemals eigener Schilderung im Nutuk. Die verbreitete Form „Meine Herren, morgen werden wir die Republik ausrufen“ kommt im Satz des Nutuk nicht vor; auch wer beim Essen anwesend war, wird in den Schilderungen mit kleinen Abweichungen angegeben.",
+        "Warum nahmen so wenige Abgeordnete an der Abstimmung teil? An der Abstimmung über das Präsidentenamt nahmen 158 Abgeordnete teil; das Parlament hatte weit mehr Mitglieder, und einige prominente Namen wie Rauf Bey befanden sich außerhalb von Ankara. Inwieweit dies mit dem Zeitpunkt zusammenhing, deuten die Historiker unterschiedlich."
+      ]
+    }
   },
   "nutuk-1927": {
     "baslik": "Sechs Tage, sechsunddreißig Stunden",
@@ -437,7 +473,19 @@
         ],
         "aciklama": "Die Ansprache beginnt mit dem Satz: „Türkische Jugend! Deine erste Pflicht ist es, die türkische Unabhängigkeit und die türkische Republik für immer zu bewahren und zu verteidigen.“"
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Mustafa Kemal trug den Nutuk (Die Rede) vom 15. bis 20. Oktober 1927 auf dem Zweiten Großen Parteitag der Republikanischen Volkspartei (Cumhuriyet Halk Fırkası) vor. Die Rede behandelt die Zeit von 1919 bis 1927 und dauerte insgesamt 36 Stunden und 31 Minuten.",
+        "Der Nutuk endet mit der Ansprache, die mit „Türkische Jugend“ beginnt. Obwohl auf dem Umschlag der ersten Ausgabe 1927 steht, zog sich der Druck bis in den Sommer 1928 hin; die erste Ausgabe in den neuen Buchstaben wurde 1934 in der Staatsdruckerei (Devlet Matbaası) gedruckt.",
+        "Dem Text wurden auch Dokumente und Telegrammbeispiele beigefügt; so wurden dem Leser die Texte vorgelegt, auf denen die Erzählung beruht."
+      ],
+      "tartismali": [
+        "Warum beginnt die Erzählung am 19. Mai 1919? Der Nutuk lässt die Ereignisse mit der Landung in Samsun beginnen. Einige Historiker weisen darauf hin, dass diese Wahl die Rolle früher entstandener lokaler Widerstandsorganisationen und der Vereine zur Verteidigung der Rechte (Müdafaa-i Hukuk) in den Hintergrund rückt; andere erklären sie mit dem Zweck und dem Umfang der Rede.",
+        "Ist der Nutuk eine neutrale Geschichtsdarstellung? Historiker sehen in ihm sowohl eine wertvolle Primärquelle als auch einen politischen Text. Die Erinnerungen von Kâzım Karabekir, Ali Fuat Cebesoy und Rauf Orbay bringen zu denselben Ereignissen andere Deutungen.",
+        "Vereinfachte Ausgaben. Über die Unterschiede zwischen dem Originaltext und vereinfachten Fassungen wird gelegentlich gestritten; für ein ernsthaftes Studium werden Ausgaben bevorzugt, die auf dem Originaltext beruhen."
+      ]
+    }
   },
   "son-yillar-1938": {
     "baslik": "Das letzte Fenster zum Bosporus",
@@ -544,7 +592,18 @@
         ],
         "aciklama": "Der Leichnam wurde am 21. November 1938 im vorläufigen Grab im Ethnografischen Museum Ankara beigesetzt und blieb dort, bis er am 10. November 1953 in das Anıtkabir überführt wurde."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Am 24. November 1934 gab das Parlament Mustafa Kemal mit dem Gesetz Nr. 2587 den Familiennamen „Atatürk“.",
+        "Atatürk starb am 10. November 1938 um 09.05 Uhr im Dolmabahçe-Palast. Die Ärzte hatten bei seiner Krankheit eine Leberzirrhose diagnostiziert.",
+        "Sein Leichnam wurde am 21. November 1938 in der provisorischen Grabstätte im Ethnographischen Museum Ankara beigesetzt und am 10. November 1953 in das Anıtkabir überführt."
+      ],
+      "tartismali": [
+        "Der Verlauf der Krankheit. Der genaue Zeitpunkt der Diagnose und die Schilderungen der Ärzte unterscheiden sich je nach Quelle; ein Teil der Einzelheiten beruht auf Zeugenerinnerungen.",
+        "Der Anschluss Hatays. Der Staat Hatay wurde am 2. September 1938 ausgerufen und schloss sich im Juni 1939 der Türkei an. Wie die Wahlen und die Volkszählung in diesem Prozess durchgeführt wurden, wird in türkischen, französischen und syrischen Quellen unterschiedlich geschildert; Syrien widersprach diesem Anschluss lange."
+      ]
+    }
   },
   "selanikte-bir-cocuk-1881": {
     "baslik": "Das rosa Haus in der Islahhane-Straße",
@@ -647,7 +706,19 @@
         ],
         "aciklama": "Laut Text verließ Mustafa – nach seiner eigenen Schilderung – diese Schule, nachdem ihn ein Lehrer, den man Kaymak Hafız nannte, zu Unrecht geschlagen hatte."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Mustafa wurde 1881 in Thessaloniki als Sohn von Ali Rıza Efendi und Zübeyde Hanım geboren.",
+        "1893 trat er in die Militärische Mittelschule (Askerî Rüştiye) in Thessaloniki ein, 1896 in das Militärgymnasium (Askerî İdadi) in Monastir; am 13. März 1899 schrieb er sich in Istanbul an der Kriegsakademie (Harbiye) ein.",
+        "Das Geburtshaus in Thessaloniki wurde am 10. November 1953 als Museum eröffnet."
+      ],
+      "tartismali": [
+        "An welchem Tag wurde er geboren? Tag und Monat sind nicht sicher bekannt; die Quellen stimmen nur im Jahr 1881 überein. Es wird berichtet, dass der 19. Mai später als Geburtstag angenommen wurde.",
+        "Wann starb sein Vater? Für den Tod von Ali Rıza Efendi nennen die Quellen unterschiedliche Jahre zwischen 1888 und 1890.",
+        "Wie kam er zum Namen „Kemal“? Der Überlieferung zufolge, die am häufigsten erzählt wird, gab ihm sein Mathematiklehrer, der denselben Vornamen trug, diesen Namen. Diese Erzählung beruht auf späteren Überlieferungen, und ihre Einzelheiten unterscheiden sich von Quelle zu Quelle; als gesichertes Wissen gilt sie nicht."
+      ]
+    }
   },
   "trablusgarp-derne-1911": {
     "baslik": "Şerif, der Journalist, der die Wüste durchquerte",
@@ -753,7 +824,19 @@
         ],
         "aciklama": "Im Text wird erklärt, dass das Osmanische Reich nach Ausbruch des Balkankriegs erkannte, nicht an zwei Fronten zugleich kämpfen zu können, und am 18. Oktober 1912 in Ouchy Frieden schloss."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Italien erklärte dem Osmanischen Reich am 29. September 1911 den Krieg. Mustafa Kemal verließ im Oktober 1911 Istanbul und gelangte über Ägypten nach Tripolitanien.",
+        "Am 22. Dezember 1911 nahm er bei Tobruk an Gefechten gegen die Italiener teil; am 12. März 1912 wurde er zum Kommandanten von Derna ernannt.",
+        "Der Vertrag von Ouchy wurde am 18. Oktober 1912 unterzeichnet, und Tripolitanien fiel an Italien. Mustafa Kemal verließ die Region am 24. Oktober 1912."
+      ],
+      "tartismali": [
+        "Einzelheiten der Reise. Die Journalistenidentität, die Route und die Daten beruhen größtenteils auf Erinnerungen, die Jahre später aufgeschrieben wurden; in den Quellen werden sie mit kleinen Abweichungen erzählt.",
+        "Wer trug die Last des Widerstands? Osmanische Offiziere führten die Organisation, doch die Hauptlast des Krieges trugen die einheimischen libyschen Kämpfer und die Senussi. Den Erfolg allein einem einzigen Kommandeur zuzuschreiben, ist nach Ansicht der Historiker eine unvollständige Sicht.",
+        "Datum der Verwundung. Der Tag seiner Augenverletzung wird in den Quellen unterschiedlich angegeben; auch die Dauer der Behandlung unterscheidet sich je nach Erinnerungen und Briefen."
+      ]
+    }
   },
   "anafartalar-grup-komutani-1915": {
     "baslik": "Der Befehl kurz vor Mitternacht",
@@ -859,7 +942,19 @@
         ],
         "aciklama": "Laut Text stürmten die Soldaten, um den Feind nicht zu warnen, ohne zu schießen mit dem Bajonett vor; der Angriff begann im Morgengrauen gegen 04.30 Uhr."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In der Nacht zum 8. August 1915 wurde Mustafa Kemal zum Kommandeur der Anafartalar-Gruppe ernannt; die Ernennung nahm Marschall Liman von Sanders, der Befehlshaber der Fünften Armee, vor.",
+        "Am 9. August fand die Erste Schlacht von Anafartalar statt; am 10. August wurde im Morgengrauen der Conkbayırı (Chunuk Bair) angegriffen und der Gipfel zurückerobert.",
+        "Die August-Offensive verhinderte, dass die Entente-Streitkräfte ihr Ziel auf Gallipoli erreichten. Mustafa Kemal verließ die Halbinsel am 10. Dezember 1915 wegen einer Erkrankung."
+      ],
+      "tartismali": [
+        "Warum verzögerte sich der Angriff? Die Quellen erzählen es unterschiedlich: Nach einer Darstellung meldeten die Divisionskommandeure, die Truppen seien nicht bereit; nach einer anderen empfahl der frühere Gruppenkommandeur Feyzi Bey, den Angriff zu verschieben. Deshalb ist die Absetzung von Feyzi Bey umstritten.",
+        "Der Vorfall mit der Uhr. Dass ein Granatsplitter, der seine Brust traf, die Uhr in seiner Tasche zertrümmerte, hat Mustafa Kemal 1918 in einem Interview mit Ruşen Eşref selbst erzählt; dort sagt er auch, dass er die Uhr später Liman von Sanders gab. Die Einzelheiten des Vorfalls beruhen größtenteils auf dieser Schilderung, und wo sich die zertrümmerte Uhr heute befindet, ist nicht bekannt.",
+        "Wie hoch waren die Verluste? Bei den Kämpfen im August verloren beide Seiten Tausende Soldaten; die genauen Zahlen unterscheiden sich je nach Quelle."
+      ]
+    }
   },
   "erzurum-kongresi-1919": {
     "baslik": "Ein Delegierter ohne Rang",
@@ -957,7 +1052,19 @@
         ],
         "aciklama": "Laut Text enthielt die am 7. August angenommene Erklärung, dass Mandat und Protektorat nicht angenommen würden und die sofortige Einberufung des osmanischen Abgeordnetenhauses verlangt werde."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Mustafa Kemal traf am 3. Juli 1919 in Erzurum ein und trat in der Nacht zum 9. Juli (8./9. Juli) von seinem Amt und aus dem Militärdienst zurück. Am Kongress nahm er als ziviler Delegierter teil.",
+        "Der Kongress tagte vom 23. Juli bis zum 7. August 1919; Mustafa Kemal wurde mit Stimmenmehrheit zum Vorsitzenden gewählt.",
+        "Die verabschiedete Erklärung machte die Unversehrtheit des Vaterlandes und die Souveränität des Nationalwillens zum Grundsatz und lehnte Mandat und Protektorat ab. Der Kongress wählte ein Repräsentativkomitee (Heyet-i Temsiliye)."
+      ],
+      "tartismali": [
+        "Wie viele Delegierte waren anwesend? In einer Aufstellung sind 56 Delegierte genannt; andere Arbeiten nennen Zahlen über 60. Die genaue Zahl ist nicht bekannt.",
+        "Wer widersprach auf dem Kongress wem? Einige Delegierte wandten sich gegen den Vorsitz Mustafa Kemals und gegen die Befugnisse des Repräsentativkomitees und legten ein anderes Programm vor. Die Beschlüsse entstanden in langen Debatten und Kompromissen.",
+        "Karabekirs Empfang. Es wird berichtet, dass Kâzım Karabekir Mustafa Kemal mit den Offizieren seines Hauptquartiers empfing und erklärte, er stehe unter seinem Befehl; die Einzelheiten beruhen auf Erinnerungen."
+      ]
+    }
   },
   "sivas-kongresi-1919": {
     "baslik": "Der Kongress im Schulgebäude von Sivas",
@@ -1063,7 +1170,19 @@
         ],
         "aciklama": "Laut Text wurden alle nationalen Vereine in Anatolien und Rumelien unter dem Namen Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti (Verein zur Verteidigung der Rechte Anatoliens und Rumeliens) zusammengeschlossen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Der Kongress von Sivas tagte vom 4. bis 11. September 1919 im Gebäude des Sivas Sultanisi (Gymnasium); Mustafa Kemal wurde zum Vorsitzenden gewählt.",
+        "Der Kongress fasste die regionalen Vereine unter einem Dach zusammen, und das Repräsentativkomitee wurde zur Vertretung des ganzen Landes. Die Verbindung zur Istanbuler Regierung wurde am 12. September gekappt.",
+        "Ein Versuch des Gouverneurs von Elazığ, Ali Galip, den Kongress aufzulösen, kam ans Licht. Am 22. September traf General Harbord in Sivas mit Mustafa Kemal zusammen."
+      ],
+      "tartismali": [
+        "Wie viele Delegierte nahmen teil? Bei der Eröffnung waren es zwanzig bis fünfundzwanzig Delegierte; die Zahl stieg später auf achtunddreißig. Die in den Quellen genannten Zahlen schwanken zwischen 28 und 48.",
+        "Wie viel Unterstützung fand ein amerikanisches Mandat? Das Thema wurde auf dem Kongress lange diskutiert; es gab sowohl Befürworter als auch Gegner eines Mandats. Die Debatte beruhigte sich mit dem Vorschlag, vom US-Senat eine Untersuchungskommission anzufordern, und die Beschlüsse lehnten Mandat und Protektorat ab. Die Einzelheiten der Debatte beruhen größtenteils auf dem Nutuk und auf Zeugenerinnerungen.",
+        "War der Kongress eine unionistische Bewegung? Seine Gegner deuteten das an; die Delegierten schworen, das Komitee für Einheit und Fortschritt nicht wiederzubeleben. Unter den Delegierten gab es ehemalige Unionisten; das Gewicht dieser Verbindung beurteilen die Historiker unterschiedlich."
+      ]
+    }
   },
   "iskender-gordion-dugumu-mo333": {
     "baslik": "Ein Knoten in Gordion",
@@ -1524,7 +1643,18 @@
         ],
         "aciklama": "Laut Text trat Großbritannien am 4. August in den Krieg ein, nachdem das deutsche Heer in das neutrale Belgien einmarschiert war, um Frankreich zu erreichen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Erzherzog Franz Ferdinand und seine Frau Sophie starben am 28. Juni 1914 in Sarajevo durch die Schüsse von Gavrilo Princip. Am selben Morgen hatte eine von Nedeljko Čabrinović geworfene Bombe ihr Ziel verfehlt.",
+        "Auf das Attentat folgte die Julikrise. Österreich-Ungarn erklärte Serbien am 28. Juli den Krieg; als die Bündnisse griffen, waren bis zum 4. August die meisten europäischen Großmächte in den Krieg eingetreten."
+      ],
+      "tartismali": [
+        "Wusste die serbische Regierung von dem Plan? Die Waffen stammten von einigen Offizieren der Schwarzen Hand, einer Geheimorganisation innerhalb der serbischen Armee; an der Spitze der Organisation stand Oberst Dragutin Dimitrijević (Apis). Wie viel die Regierung wusste, ist unter Historikern bis heute umstritten.",
+        "Wer trägt die Verantwortung für den Krieg? Historiker wie Fritz Fischer legen die Hauptverantwortung auf Deutschland. Andere wie Christopher Clark betonen dagegen die gemeinsame Verantwortung der europäischen Staaten und die Vielschichtigkeit der Krise.",
+        "Aß Princip ein Sandwich? Diese weit verbreitete Erzählung findet sich weder in den Gerichtsprotokollen noch in den Zeugenaussagen; sie wird durch die Quellen nicht bestätigt und gilt als eine in den 2000er Jahren verbreitete Legende."
+      ]
+    }
   },
   "kannai-muharebesi-mo-216": {
     "baslik": "Legionen, die in den Halbmond marschierten",
@@ -1626,7 +1756,18 @@
         ],
         "aciklama": "Laut Text lautet die strategische Lehre von Cannae, dass eine einzelne Feldschlacht womöglich nicht ausreicht, um einen zum Widerstand entschlossenen Staat zu besiegen; Rom wendete mit seiner Entschlossenheit, weiterzukämpfen, das Ergebnis."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Schlacht von Cannae fand am 2. August 216 v. Chr. in Süditalien nahe dem Fluss Aufidus (Ofanto) statt. Hannibal schloss das zahlenmäßig stärkere römische Heer mit einer Aufstellung ein, deren Mitte zurückwich und deren Flügel umfassten; der Konsul Paullus fiel in der Schlacht.",
+        "Trotz der Niederlage ergab sich Rom nicht und bat nicht um Frieden. Am Ende wurde der Krieg nach Afrika getragen; Scipio besiegte Hannibal 202 v. Chr. bei Zama."
+      ],
+      "tartismali": [
+        "Wie viele waren es, wie viele starben? Für das römische Heer werden Zahlen zwischen 70.000 und 86.000, für Hannibals Heer zwischen 40.000 und 50.000 geschätzt. Für die römischen Toten werden Zahlen zwischen 48.000 und 70.000 genannt; Hannibals Verlust beträgt nach Polybios etwa 5.700, nach Livius 8.000.",
+        "Warum marschierte Hannibal nicht auf Rom? Livius schreibt, der Reiterführer Maharbal habe gesagt: „Du verstehst zu siegen, aber nicht, den Sieg zu nutzen“; ob dieser Satz tatsächlich gefallen ist, ist nicht bekannt. Als Grund für Hannibals Entscheidung werden das Fehlen von Belagerungsgerät und Roms starke Mauern angeführt.",
+        "War Varro schuld? Die antiken Quellen stellen den vorsichtigen Paullus dem angriffslustigen Varro gegenüber. Manche modernen Historiker meinen, dieses Bild sei nachträglich übertrieben worden, um die Schuld an der Niederlage einer einzigen Person aufzuladen."
+      ]
+    }
   },
   "talas-savasi-751": {
     "baslik": "Fünf Tage am Fluss Talas",
@@ -1649,7 +1790,7 @@
       },
       {
         "baslik": "Der fünfte Tag",
-        "metin": "Den Quellen zufolge konnte rund fünf Tage lang keines der beiden Heere die Oberhand gewinnen. Einzelheiten der Kämpfe sind nicht bekannt; bekannt ist nur, dass keine Seite die Reihen der anderen zu sprengen vermochte. In einer solchen Schlacht geben Geduld, Vorräte und die Treue der Truppen den Ausschlag.\n\nNach chinesischen Quellen wechselten am fünften Tag die Karluk-Einheiten die Seite und fielen dem Tang-Heer in den Rücken. Der Grund dafür ist umstritten. Einige muslimische Historiker wie der Autor adh-Dhahabi aus dem 13. Jahrhundert schreiben, die Karluken seien von Anfang an Verbündete der Abbasiden gewesen. Manche modernen Historiker meinen dagegen, die Karluken hätten auf den passenden Moment gewartet, um sich von der chinesischen Kontrolle zu befreien. Sicher ist, dass diese Entscheidung den Ausgang der Schlacht bestimmte.\n\nDas Tang-Heer geriet zwischen zwei Feuer und löste sich auf. Gao Xianzhi entkam, weil sein Stellvertreter Li Siye ihm den Rückzugsweg freikämpfte. Bei den Verlusten widersprechen sich die Quellen: Chinesische Quellen nennen 20.000 bis 30.000; arabische Autoren sprechen von 45.000–50.000 Toten und 20.000–25.000 Gefangenen. Einer der Gefangenen war ein chinesischer Beamter namens Du Huan. Du Huan lebte jahrelang in der islamischen Welt, kehrte 762 auf dem Seeweg nach China zurück und schrieb nieder, was er gesehen hatte. Von seinem Werk sind nur Bruchstücke erhalten, die in einem anderen Buch zitiert werden; darin ist von chinesischen Webern und Malern die Rede, die in der islamischen Welt arbeiteten."
+        "metin": "Den Quellen zufolge konnte rund fünf Tage lang keines der beiden Heere die Oberhand gewinnen. Einzelheiten der Kämpfe sind nicht bekannt; bekannt ist nur, dass keine Seite die Reihen der anderen zu sprengen vermochte. In einer solchen Schlacht geben Geduld, Vorräte und die Treue der Truppen den Ausschlag.\n\nNach chinesischen Quellen wechselten am fünften Tag die Karluk-Einheiten die Seite und fielen dem Tang-Heer in den Rücken. Der Grund dafür ist umstritten. Einige muslimische Historiker wie der Historiker adh-Dhahabi aus dem 14. Jahrhundert schreiben, die Karluken seien von Anfang an Verbündete der Abbasiden gewesen. Manche modernen Historiker meinen dagegen, die Karluken hätten auf den passenden Moment gewartet, um sich von der chinesischen Kontrolle zu befreien. Sicher ist, dass diese Entscheidung den Ausgang der Schlacht bestimmte.\n\nDas Tang-Heer geriet zwischen zwei Feuer und löste sich auf. Gao Xianzhi entkam, weil sein Stellvertreter Li Siye ihm den Rückzugsweg freikämpfte. Bei den Verlusten widersprechen sich die Quellen: Chinesische Quellen nennen 20.000 bis 30.000; arabische Autoren sprechen von 45.000–50.000 Toten und 20.000–25.000 Gefangenen. Einer der Gefangenen war ein chinesischer Beamter namens Du Huan. Du Huan lebte jahrelang in der islamischen Welt, kehrte 762 auf dem Seeweg nach China zurück und schrieb nieder, was er gesehen hatte. Von seinem Werk sind nur Bruchstücke erhalten, die in einem anderen Buch zitiert werden; darin ist von chinesischen Webern und Malern die Rede, die in der islamischen Welt arbeiteten."
       },
       {
         "baslik": "Eine Überlieferung: Die Reise des Papiers nach Westen",
@@ -1728,7 +1869,18 @@
         ],
         "aciklama": "Laut Text war der eigentliche Grund der 755 ausgebrochene An-Lushan-Aufstand; dieser Bürgerkrieg zwang die Tang, ihre Truppen im Westen zurückzurufen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Schlacht zwischen dem abbasidischen und dem Tang-Heer im Juli 751 nahe dem Fluss Talas endete mit einer Niederlage der Tang. Nach chinesischen Quellen entschied am fünften Tag der Seitenwechsel der Karluken-Truppen über den Ausgang der Schlacht.",
+        "Wegen des 755 beginnenden An-Lushan-Aufstands mussten die Tang ihre Truppen im Westen abziehen und verloren ihren Einfluss in Zentralasien. Der in Gefangenschaft geratene chinesische Beamte Du Huan kehrte 762 auf dem Seeweg nach China zurück und schrieb auf, was er gesehen hatte."
+      ],
+      "tartismali": [
+        "Wie viele kämpften, wie viele starben? Chinesische Quellen nennen für das Tang-Heer etwa 30.000, arabische Autoren 100.000 und mehr. Für die Verluste nennen chinesische Quellen 20.000–30.000; arabische Autoren sprechen von 45.000–50.000 Toten und 20.000–25.000 Gefangenen. Alle Zahlen sind umstritten.",
+        "Warum wechselten die Karluken die Seite? Einige muslimische Historiker schreiben, die Karluken seien von Anfang an Verbündete der Abbasiden gewesen. Einige moderne Historiker meinen dagegen, die Karluken hätten auf einen günstigen Moment gewartet, um sich von der chinesischen Kontrolle zu befreien.",
+        "Gelangte das Papier bei Talas in den Westen? Die Erzählung, gefangene Chinesen hätten in Samarkand die Papierherstellung begonnen, findet sich bei at-Tha'alibi, etwa zweieinhalb Jahrhunderte nach der Schlacht; in den Quellen aus der Nähe der Schlacht steht sie nicht. Papier wurde schon vor der Schlacht auf der Seidenstraße benutzt, deshalb wird die Geschichte durch die Quellen nicht bestätigt. Auch die allgemeine Bedeutung der Schlacht wird von Historikern unterschiedlich beurteilt."
+      ]
+    }
   },
   "ankara-savasi-1402": {
     "baslik": "Ein Juli ohne Wasser in der Çubuk-Ebene",
@@ -1834,7 +1986,18 @@
         ],
         "aciklama": "Laut Text kamen diese Soldaten aus Fürstentümern, die Bayezid seinem Reich einverleibt hatte; als sie ihre früheren Fürsten auf Timurs Seite sahen, gingen sie zu ihnen über. So wurde Bayezids rasches Einigungsstreben zu einer Schwäche in seinem eigenen Heer."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "In der Schlacht von Ankara besiegte Timur Bayezid den Blitz und nahm ihn gefangen. Als Datum der Schlacht gilt allgemein der 28. Juli 1402.",
+        "Bayezid starb am 8. März 1403 in Gefangenschaft in Akşehir. Im Osmanischen Interregnum wurde der Staat unter Bayezids Söhnen aufgeteilt; Mehmed Çelebi besiegte 1413 bei Çamurlu Musa Çelebi und einte den Staat wieder."
+      ],
+      "tartismali": [
+        "Wurde Bayezid in einen eisernen Käfig gesperrt? Diese weit verbreitete Geschichte steht in einigen Quellen, die in den Jahrzehnten nach dem Ereignis geschrieben wurden; die meisten Historiker halten sie für eine übertriebene Überlieferung. Manche meinen, das Wort „Käfig“ sei für ein vergittertes Transportmittel gebraucht worden; die Quellen bestätigen es nicht.",
+        "Wie groß waren die Heere? Die Quellen der Zeit nennen stark übertriebene Zahlen. Auch moderne Schätzungen unterscheiden sich; häufig genannt werden für das osmanische Heer 70.000–90.000 und für Timurs Heer 140.000–160.000 Mann.",
+        "An welchem Tag fand die Schlacht statt, und wie wurde das Wasser abgeschnitten? Einige Quellen nennen den 20. Juli als Datum. Ob Timur das Wasser des Çubuk-Bachs abgeschnitten hat und wie, wird in den Quellen ebenfalls unterschiedlich erzählt; auch das Schicksal von Mustafa Çelebi ist ungewiss."
+      ]
+    }
   },
   "preveze-deniz-savasi-1538": {
     "baslik": "Der Tag, an dem der Wind stillstand",
@@ -1940,7 +2103,18 @@
         ],
         "aciklama": "Laut Text schloss Venedig 1540 Frieden mit den Osmanen, gab einige Besitzungen auf der Peloponnes und in der Ägäis auf und zahlte eine hohe Kriegsentschädigung."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Seeschlacht von Preveza fand am 28. September 1538 zwischen der osmanischen Flotte unter Barbarossa Hayreddin Pascha und der Flotte der Heiligen Liga unter Andrea Doria statt. Die Flotte der Kreuzfahrer zog sich zurück; Venedig schloss 1540 Frieden mit den Osmanen.",
+        "Der Jahrestag des Sieges wird in der Türkei am 27. September als Tag der Seestreitkräfte gefeiert. Mit diesem Sieg war die osmanische Flotte lange Zeit die überlegene Macht im Mittelmeer."
+      ],
+      "tartismali": [
+        "Wie viele Schiffe waren es, und wie hoch waren die Verluste? Westliche Quellen nennen für die Flotte der Kreuzfahrer 130–150 Galeeren und 50–70 große Segelschiffe; türkische Quellen schreiben höhere Zahlen wie 168 Galeeren und 140 Galeonen. Für die Verluste der Kreuzfahrer nennen einige Quellen einige wenige Schiffe, türkische Quellen 128 Schiffe.",
+        "Warum griff Doria nicht mit voller Kraft an? Manche Darstellungen deuten es als vorsichtige Entscheidung trotz zahlenmäßiger Überlegenheit, andere als Interessenunterschied unter den Verbündeten. Dorias wirkliche Absicht ist nicht sicher bekannt.",
+        "Wie lange dauerte die osmanische Überlegenheit? Die meisten Darstellungen sagen, sie habe bis zur Niederlage bei Lepanto 1571 gedauert. Doch die osmanische Flotte wurde nach Lepanto in kurzer Zeit neu aufgebaut; wann und in welchem Maß die Überlegenheit endete, ist umstritten."
+      ]
+    }
   },
   "waterloo-muharebesi-1815": {
     "baslik": "Kanonen, die im Schlamm warteten",
@@ -2045,7 +2219,18 @@
         ],
         "aciklama": "Laut Text bildete die Infanterie, als Ney die Kavallerie in Wellen gegen das alliierte Zentrum schickte, Karrees mit nach außen gerichteten Bajonetten; die Kavallerie konnte diese Formation kaum sprengen, und die Karrees hielten stand."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Schlacht von Waterloo fand am 18. Juni 1815 in Belgien statt. Napoleon unterlag Wellingtons gemischter Armee und der am Nachmittag eintreffenden preußischen Armee Blüchers.",
+        "Napoleon dankte am 22. Juni 1815 zum zweiten Mal ab, ergab sich den Briten und wurde nach Sankt Helena verbannt. Dort starb er am 5. Mai 1821."
+      ],
+      "tartismali": [
+        "Machte Grouchy einen Fehler? Als Marschall Grouchy bei Wavre den Kanonendonner hörte, nahm er den Vorschlag von General Gérard, in Richtung des Schlachtfelds zu marschieren, nicht an und hielt an dem erhaltenen Befehl fest. Ob diese Entscheidung das Ergebnis geändert hat, wird seit zwei Jahrhunderten diskutiert.",
+        "War die Verzögerung entscheidend? Nach den meisten Quellen verschob Napoleon den Angriff, um das Abtrocknen des Bodens abzuwarten. Ob diese wenigen Stunden den Preußen beim rechtzeitigen Eintreffen halfen, ist umstritten.",
+        "Wo trafen sich Wellington und Blücher? Nach der überlieferten Darstellung in der Umgebung des Gasthofs La Belle Alliance. Ort und Einzelheiten dieser Begegnung unterscheiden sich von Darstellung zu Darstellung; in den Quellen sind sie nicht sicher."
+      ]
+    }
   },
   "sakarya-meydan-muharebesi-1921": {
     "baslik": "Keine Linie, sondern eine Fläche",
@@ -2150,7 +2335,18 @@
         ],
         "aciklama": "Laut Text waren die Verluste an Offizieren so hoch, dass die Schlacht in der türkischen Militärgeschichte auch „Offiziersschlacht“ genannt wird."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Schlacht am Sakarya fand zwischen dem 23. August und dem 13. September 1921 statt. Mit einem am 5. August 1921 erlassenen Gesetz übertrug die Große Nationalversammlung der Türkei (TBMM) Mustafa Kemal Pascha für drei Monate die Befugnisse des Oberbefehlshabers.",
+        "Das griechische Heer zog sich am 13. September westlich des Sakarya zurück. Am 19. September 1921 verlieh die Versammlung Mustafa Kemal den Titel Gazi und den Rang eines Marschalls."
+      ],
+      "tartismali": [
+        "Wie groß waren die Heere, wie hoch die Verluste? Nach der Atatürk-Enzyklopädie hatte das türkische Heer 101.727 Mann, das griechische Heer etwa 120.000 Mann und 3.780 Offiziere; einige Studien beziffern die griechische Stärke auf etwa 77.000. Laut derselben Quelle verlor die türkische Seite 5.713 Gefallene; auch für die griechischen Verluste kursieren unterschiedliche Zahlen.",
+        "Wann wurde das Prinzip der „sathı müdafaa“ (Verteidigung in der Fläche) angewandt? Dieses Prinzip, das Mustafa Kemal in der Nutuk (Große Rede) schildert, wurde nach der Atatürk-Enzyklopädie durch einen Befehl vom 26. August 1921 in die Praxis umgesetzt. Da die Nutuk 1927 verfasst wurde, beruht ein Teil der Einzelheiten auf einer nachträglichen Darstellung.",
+        "War der Rückzug im Juli die richtige Entscheidung? Die Entscheidung, sich östlich des Sakarya zurückzuziehen, führte in der Versammlung zu heftigen Debatten. Das Ergebnis war, dass sich die Armee sammelte, ohne zu zerfallen; die damaligen Kritikpunkte an der Entscheidung und ihre Begründungen werden von Historikern jedoch unterschiedlich gewichtet."
+      ]
+    }
   },
   "kore-turk-tugayi-kunuri-1950": {
     "baslik": "Eine Novembernacht bei Kunuri",
@@ -2252,7 +2448,18 @@
         ],
         "aciklama": "Laut Text ist ein Verzögerungsgefecht eine Form der Verteidigung, die weniger auf einen entscheidenden Sieg abzielt als darauf, den Vormarsch des Feindes zu verlangsamen und anderen Einheiten Zeit zu verschaffen."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Türkei beschloss am 25. Juli 1950, eine Brigade nach Korea zu entsenden. Die Brigade von etwa 5.000 Mann unter Brigadegeneral Tahsin Yazıcı erreichte im Oktober 1950 Busan.",
+        "Vom 26. bis 30. November 1950 führte die türkische Brigade während der großen chinesischen Offensive bei Wawon, Sinnim-ri und Kunuri ein Verzögerungsgefecht. Die Türkei wurde am 18. Februar 1952 Mitglied der NATO."
+      ],
+      "tartismali": [
+        "Welche Verluste erlitt die Brigade? Nach türkischen Quellen fielen bei den Kämpfen von Kunuri 218 Mann, 455 wurden verwundet, und von 94 Soldaten fehlte jede Nachricht. Der amerikanische Historiker Roy Appleman schreibt dagegen, die Brigade habe etwa ein Fünftel ihrer Stärke verloren.",
+        "Wie schlug sich die Brigade? Einige amerikanische Autoren wie Clay Blair beschreiben die Brigade als unerfahrene und schlecht geführte Einheit und behaupten, sie habe Anteil daran gehabt, dass die rechte Flanke nicht gehalten werden konnte. Andere wie Bevin Alexander verweisen auf die Wucht des chinesischen Angriffs und darauf, dass die Brigade durch ihren Kampf Zeit verschaffte.",
+        "Sicherte die Entsendung von Truppen nach Korea die NATO-Mitgliedschaft? Die meisten Historiker sagen, die Entscheidung habe zur Mitgliedschaft beigetragen, betonen aber, dass sie nicht der einzige Faktor war. Dass die Entscheidung gefasst wurde, ohne die Versammlung zu befassen, löste damals ebenfalls Streit aus: Die Opposition hielt sie für verfassungswidrig, die Regierung argumentierte dagegen, es handle sich nicht um eine Kriegserklärung."
+      ]
+    }
   },
   "termopylae-gecidi-mo-480": {
     "baslik": "Das enge Tor zwischen Berg und Meer",
@@ -2833,6 +3040,17 @@
         ],
         "aciklama": "Laut Text gingen am ersten Tag rund 156.000 Soldaten an Land."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Alliierte Streitkräfte landeten am 6. Juni 1944 an den Stränden Utah, Omaha, Gold, Juno und Sword in der Normandie. Oberbefehlshaber der Landung war General Eisenhower; die Operation hieß Overlord.",
+        "Die Alliierten führten eine Täuschungsoperation namens Fortitude durch, um die Deutschen glauben zu machen, die Hauptlandung werde im Pas-de-Calais erfolgen. Paris wurde am 25. August 1944 befreit; die Kapitulation Deutschlands trat am 8. Mai 1945 in Kraft."
+      ],
+      "tartismali": [
+        "Wie viele starben? Die Verluste der Alliierten am ersten Tag (Tote, Verwundete, Vermisste) werden mit mindestens 10.000 angegeben, davon sind 4.414 als Tote bestätigt. Die deutschen Verluste an Toten, Verwundeten, Vermissten und Gefangenen werden auf schätzungsweise 4.000 bis 9.000 beziffert. Die genauen Zahlen sind nicht bekannt.",
+        "Warum reagierten die Deutschen spät? Die Notwendigkeit der Genehmigung durch das Oberkommando für die Verlegung der Panzerreserven, die Verzögerung dieser Genehmigung und die Überzeugung vieler Befehlshaber, der eigentliche Angriff werde im Pas-de-Calais kommen, werden zusammen genannt. Wie stark jeder Faktor wirkte, ist unter Historikern umstritten.",
+        "Sind die geheimen Decknamen durchgesickert? Vor der Landung tauchten in Kreuzworträtseln des Daily Telegraph Wörter wie Utah, Omaha und Overlord auf. Der britische Geheimdienst verhörte Leonard Dawe, den Lehrer, der das Rätsel erstellt hatte, und befand ihn für unschuldig; der Vorfall wurde als Zufall erklärt. Jahre später erzählte ein früherer Schüler von ihm, er habe diese Wörter von Soldaten gehört und sie Dawe für das Rätsel vorgeschlagen."
+      ]
+    }
   }
 }

@@ -447,7 +447,18 @@
         "Max Hastings, Overlord: D-Day and the Battle for Normandy (1984)"
       ],
       "altBolum": "dunya-savaslari",
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Müttefik kuvvetleri 6 Haziran 1944’te Normandiya’daki Utah, Omaha, Gold, Juno ve Sword plajlarına çıktı. Çıkarmanın başkomutanı General Eisenhower’dı; harekâtın adı Overlord’du.",
+          "Müttefikler, asıl çıkarmanın Pas-de-Calais’ye yapılacağına Almanları inandırmak için Fortitude adlı bir aldatma harekâtı yürüttü. Paris 25 Ağustos 1944’te kurtarıldı; Almanya’nın teslimi 8 Mayıs 1945’te yürürlüğe girdi."
+        ],
+        "tartismali": [
+          "Kaç kişi öldü? Müttefiklerin ilk gündeki kaybının (ölü, yaralı, kayıp) en az 10.000 olduğu, bunların 4.414’ünün öldüğünün doğrulandığı belirtilir. Alman kaybı ise ölü, yaralı, kayıp ve esir olarak tahminen 4.000 ile 9.000 arasındadır. Kesin sayılar bilinmez.",
+          "Almanlar neden geç tepki verdi? Zırhlı yedeklerin hareketi için yüksek komutadan onay gerekmesi, bu onayın gecikmesi ve birçok komutanın asıl saldırının Pas-de-Calais’ye geleceğine inanması birlikte sayılır. Hangisinin ne kadar etkili olduğu tarihçiler arasında tartışılır.",
+          "Gizli kod adları sızdı mı? Çıkarmadan önce Daily Telegraph bulmacalarında Utah, Omaha ve Overlord gibi kelimeler çıktı. İngiliz istihbaratı bulmacayı hazırlayan öğretmen Leonard Dawe’ı sorguladı ve suçsuz buldu; olay tesadüf diye açıklandı. Yıllar sonra eski bir öğrencisi, bu kelimeleri askerlerden duyup bulmacaya kendisinin önerdiğini anlattı."
+        ]
+      }
     },
     {
       "id": "saraybosna-suikasti-1914",
@@ -531,7 +542,18 @@
         "Vladimir Dedijer, The Road to Sarajevo (1966)",
         "Encyclopaedia Britannica, “World War I” ve “Assassination of Archduke Franz Ferdinand” maddeleri"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Arşidük Franz Ferdinand ve eşi Sophie, 28 Haziran 1914’te Saraybosna’da Gavrilo Princip’in attığı kurşunlarla öldü. Aynı sabah Nedeljko Čabrinović’in attığı bomba hedefini ıskalamıştı.",
+          "Suikastın ardından Temmuz Krizi yaşandı. Avusturya-Macaristan 28 Temmuz’da Sırbistan’a savaş ilan etti; ittifakların devreye girmesiyle 4 Ağustos’a kadar büyük Avrupa devletlerinin çoğu savaşa girdi."
+        ],
+        "tartismali": [
+          "Sırbistan hükûmeti planı biliyor muydu? Silahlar, Sırp ordusundaki gizli örgüt Kara El’in bazı subaylarından geldi; örgütün başında Albay Dragutin Dimitrijević (Apis) vardı. Hükûmetin ne kadar haberdar olduğu tarihçiler arasında hâlâ tartışılır.",
+          "Savaştan kim sorumlu? Fritz Fischer gibi tarihçiler ağırlıklı sorumluluğu Almanya’ya yükler. Christopher Clark gibi başkaları ise Avrupa devletlerinin ortak sorumluluğunu ve krizin karmaşıklığını öne çıkarır.",
+          "Princip sandviç mi yiyordu? Bu çok yaygın anlatı mahkeme tutanaklarında da tanık ifadelerinde de geçmez; kaynaklarda doğrulanmaz ve 2000’li yıllarda yayılmış bir efsane olarak değerlendirilir."
+        ]
+      }
     },
     {
       "id": "noel-ateskesi-1914",
@@ -614,7 +636,17 @@
         "Terri Blom Crocker, The Christmas Truce: Myth, Memory, and the First World War (2015)",
         "Bruce Bairnsfather, Bullets & Billets (1916)"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Aralık 1914’te Batı Cephesi’nin birçok noktasında İngiliz, Alman, Fransız ve Belçikalı askerler resmî emir olmadan ateşi kesti. Askerler hediyeler değiş tokuş etti, ölüleri gömdü; komutanlar sonradan bu tür yakınlaşmayı yasakladı.",
+          "Ateşkes cephenin tamamında yaşanmadı ve savaş dört yıl daha sürdü. Sonraki yıllarda komutanlar önlem aldı; 1914’teki kadar yaygın bir ateşkes bir daha yaşanmadı."
+        ],
+        "tartismali": [
+          "Futbol maçı oynandı mı? Gelişigüzel top oynandığı belgelidir; Alman Teğmen Kurt Zehmisch’in günlüğü bunu anlatır. Skoru tutulmuş kurallı bir maç ise rivayet düzeyindedir. Sıkça anılan 3-2 skoru, karşı tarafça doğrulanamamış anlatılara dayanır.",
+          "Kaç asker katıldı? Katılımcı sayısı için en sık yaklaşık 100.000 tahmini verilir, ama kesin bir kayıt yoktur. Ateşkesin süresi ve yaygınlığı da birliğe ve bölgeye göre farklıydı; bazı yerlerde o gün çatışma sürdü."
+        ]
+      }
     },
     {
       "id": "stalingrad-muharebesi-1942",
@@ -698,7 +730,18 @@
         "G. F. Krivosheev (ed.), Soviet Casualties and Combat Losses in the Twentieth Century (1997)",
         "Joel S. A. Hayward, Stopped at Stalingrad: The Luftwaffe and Hitler's Defeat in the East (1998)"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Alman 6. Ordusu 23 Ağustos 1942’de Stalingrad’ın kuzeyinde Volga’ya ulaştı. Sovyetlerin 19–23 Kasım 1942’deki Uranüs Harekâtı orduyu kuşattı.",
+          "Mareşal Paulus 31 Ocak 1943’te teslim oldu, kuzeydeki son Alman grubu 2 Şubat’ta silah bıraktı. Yaklaşık 91.000 kişi esir alındı ve bunların çok azı Almanya’ya dönebildi."
+        ],
+        "tartismali": [
+          "23 Ağustos bombardımanında kaç sivil öldü? Sovyet kayıtları 23–26 Ağustos için 955 ölü bildirir. Antony Beevor gibi tarihçilerin aktardığı tahmin 40.000’in üzerindedir. Richard Overy ise 40.000’i abartılı bulur. Kesin sayı bilinmez.",
+          "Toplam kayıplar ne kadar? Sovyet kayıpları için Krivoşeyev’in çalışmasına göre ölü, kayıp, yaralı ve hasta toplamı 1,1 milyonu aşar. Mihver kayıpları için rakamlar, hangi ordular ve hangi dönem sayıldığına göre yarım milyondan 800 binin üzerine kadar değişir.",
+          "Çember yarılabilir miydi? Hitler 6. Ordu’ya çıkış izni vermedi; Göring havadan ikmal sözü verdi, ama ulaştırılabilen malzeme günde ortalama 100 ton dolayında kaldı. Bu, gereken en az 300 tonun yaklaşık üçte biriydi. Paulus’un ordusu çıkış denemesi yapsaydı başarılı olur muydu sorusu hâlâ tartışılır."
+        ]
+      }
     },
     {
       "id": "adana-gorusmesi-1943",
@@ -781,7 +824,17 @@
         "Alan Brooke (Lord Alanbrooke), War Diaries 1939-1945 (2001)",
         "Ayhan Aktar, Varlık Vergisi ve “Türkleştirme” Politikaları (2000)"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Churchill ve İnönü, 30–31 Ocak 1943’te Adana yakınındaki Yenice istasyonunda bir tren vagonunda görüştü. Churchill Türkiye’nin Müttefikler’in yanında savaşa girmesini istedi; İngiltere silah ve malzeme sözü verdi, Türkiye ise belirli bir tarihte savaşa gireceğine dair taahhüt vermedi.",
+          "Türkiye 2 Ağustos 1944’te Almanya ile diplomatik ilişkilerini kesti ve 23 Şubat 1945’te Almanya ile Japonya’ya savaş ilan etti. Türk askerleri hiçbir cephede savaşmadı."
+        ],
+        "tartismali": [
+          "Savaşın dışında kalmak doğru muydu? Kimi tarihçiler bunu ülkeyi yıkımdan koruyan akıllı bir diplomasi sayar. Kimileri ise savaş yıllarının ekonomik sıkıntılarına ve müttefiklerle yaşanan güven kaybına dikkat çeker. Churchill de Mayıs 1944’te İngiliz parlamentosunda Türkiye’nin tehlikeleri abarttığını ve aşırı temkinli davrandığını söyledi.",
+          "Türkiye savaşa girse ne olurdu? Türk heyeti modern silah olmadan savaşa girmenin Trakya ve İstanbul’u Alman saldırısına açacağından çekiniyordu. Müttefik tarafında da, özellikle Amerikalı komutanlar arasında, Türkiye’nin savaşa sokulmasının gerçekten yararlı olup olmayacağı konusunda kuşku vardı; bu “olmayan senaryonun” sonucu tartışmaya açıktır."
+        ]
+      }
     },
     {
       "id": "kannai-muharebesi-mo-216",
@@ -856,7 +909,18 @@
         "Adrian Goldsworthy, Cannae: Hannibal's Greatest Victory",
         "Encyclopaedia Britannica, “Battle of Cannae” maddesi"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Kannai Muharebesi 2 Ağustos MÖ 216’da Güney İtalya’da Aufidus (Ofanto) Irmağı yakınında yapıldı. Hannibal, daha kalabalık Roma ordusunu merkezi geri çekilen, kanatları saran bir düzenle kuşattı; konsül Paullus savaşta öldü.",
+          "Yenilgiye rağmen Roma teslim olmadı ve barış istemedi. Savaş sonunda Afrika’ya taşındı; Scipio, MÖ 202’de Zama’da Hannibal’ı yendi."
+        ],
+        "tartismali": [
+          "Kaç kişi vardı, kaç kişi öldü? Roma ordusu için 70.000 ile 86.000 arasında, Hannibal’ın ordusu için 40.000 ile 50.000 arasında tahminler yapılır. Roma ölüleri için 48.000 ile 70.000 arası rakamlar verilir; Hannibal’ın kaybı Polybios’a göre yaklaşık 5.700, Livius’a göre 8.000’dir.",
+          "Hannibal neden Roma’ya yürümedi? Livius, süvari komutanı Maharbal’ın “zaferi kullanmayı bilmiyorsun” dediğini yazar; bu söz gerçekten söylenmiş midir, bilinmez. Hannibal’ın kararının nedeninin kuşatma araçlarının yokluğu ve Roma’nın güçlü surları olduğu öne sürülür.",
+          "Suç Varro’nun muydu? Antik kaynaklar temkinli Paullus ile saldırgan Varro’yu karşı karşıya koyar. Bazı modern tarihçiler bu tablonun yenilginin suçunu tek kişiye yüklemek için sonradan abartıldığını düşünür."
+        ]
+      }
     },
     {
       "id": "talas-savasi-751",
@@ -883,7 +947,7 @@
         },
         {
           "baslik": "Beşinci gün",
-          "metin": "Kaynaklara göre iki ordu yaklaşık beş gün boyunca birbirine üstünlük sağlayamadı. Çarpışmaların ayrıntıları bilinmez; bilinen, hiçbir tarafın öbürünün saflarını dağıtamadığıdır. Böyle bir savaşta sabır, erzak ve birliklerin bağlılığı belirleyici olur.\n\nÇin kaynaklarına göre beşinci gün Karluk birlikleri taraf değiştirdi ve Tang ordusuna arkadan saldırdı. Bunun nedeni tartışmalıdır. 13. yüzyıl yazarı Zehebî gibi bazı Müslüman tarihçiler Karlukların baştan beri Abbasilerin müttefiki olduğunu yazar. Modern tarihçilerden bazıları ise Karlukların Çin denetiminden kurtulmak için uygun anı beklediğini düşünür. Kesin olan, bu kararın savaşın sonucunu belirlediğidir.\n\nTang ordusu iki ateş arasında kaldı ve dağıldı. Gao Xianzhi, yardımcısı Li Siye'nin geri çekilme yolunu açması sayesinde kurtuldu. Kayıplar konusunda kaynaklar birbirini tutmaz: Çin kaynakları kaybı 20.000 ile 30.000 arasında verir; Arap yazarlar ise 45.000-50.000 ölü ve 20.000-25.000 esirden söz eder. Esirlerden biri, Du Huan adlı bir Çinli memurdu. Du Huan yıllarca İslam dünyasında yaşadı, 762'de deniz yoluyla Çin'e döndü ve gördüklerini yazdı. Eserinden günümüze yalnızca başka bir kitapta aktarılan parçalar kaldı; bu parçalarda İslam dünyasında çalışan Çinli dokumacı ve ressamlardan söz edilir."
+          "metin": "Kaynaklara göre iki ordu yaklaşık beş gün boyunca birbirine üstünlük sağlayamadı. Çarpışmaların ayrıntıları bilinmez; bilinen, hiçbir tarafın öbürünün saflarını dağıtamadığıdır. Böyle bir savaşta sabır, erzak ve birliklerin bağlılığı belirleyici olur.\n\nÇin kaynaklarına göre beşinci gün Karluk birlikleri taraf değiştirdi ve Tang ordusuna arkadan saldırdı. Bunun nedeni tartışmalıdır. 14. yüzyıl tarihçisi Zehebî gibi bazı Müslüman tarihçiler Karlukların baştan beri Abbasilerin müttefiki olduğunu yazar. Modern tarihçilerden bazıları ise Karlukların Çin denetiminden kurtulmak için uygun anı beklediğini düşünür. Kesin olan, bu kararın savaşın sonucunu belirlediğidir.\n\nTang ordusu iki ateş arasında kaldı ve dağıldı. Gao Xianzhi, yardımcısı Li Siye'nin geri çekilme yolunu açması sayesinde kurtuldu. Kayıplar konusunda kaynaklar birbirini tutmaz: Çin kaynakları kaybı 20.000 ile 30.000 arasında verir; Arap yazarlar ise 45.000-50.000 ölü ve 20.000-25.000 esirden söz eder. Esirlerden biri, Du Huan adlı bir Çinli memurdu. Du Huan yıllarca İslam dünyasında yaşadı, 762'de deniz yoluyla Çin'e döndü ve gördüklerini yazdı. Eserinden günümüze yalnızca başka bir kitapta aktarılan parçalar kaldı; bu parçalarda İslam dünyasında çalışan Çinli dokumacı ve ressamlardan söz edilir."
         },
         {
           "baslik": "Bir rivayet: Kâğıdın batıya yolculuğu",
@@ -931,7 +995,18 @@
         "W. Barthold, Moğol İstilasına Kadar Türkistan",
         "TDV İslâm Ansiklopedisi, “Talas Savaşı” maddesi"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Abbasi ve Tang ordularının Temmuz 751’de Talas Irmağı yakınında yaptığı savaş Tang’ın yenilgisiyle bitti. Çin kaynaklarına göre savaşın sonucunu, beşinci gün Karluk birliklerinin taraf değiştirmesi belirledi.",
+          "Tang, 755’te başlayan An Lushan İsyanı yüzünden batıdaki birliklerini geri çekmek zorunda kaldı ve Orta Asya’daki etkisini yitirdi. Esir düşen Çinli memur Du Huan 762’de deniz yoluyla Çin’e döndü ve gördüklerini yazdı."
+        ],
+        "tartismali": [
+          "Kaç kişi savaştı, kaç kişi öldü? Çin kaynakları Tang ordusunu yaklaşık 30.000, Arap yazarlar 100.000 ve üzeri verir. Kayıplar için Çin kaynakları 20.000–30.000 der; Arap yazarlar ise 45.000–50.000 ölü ve 20.000–25.000 esirden söz eder. Rakamların hepsi tartışmalıdır.",
+          "Karluklar neden taraf değiştirdi? Bazı Müslüman tarihçiler Karlukların baştan beri Abbasilerin müttefiki olduğunu yazar. Bazı modern tarihçiler ise Karlukların Çin denetiminden kurtulmak için uygun anı beklediğini düşünür.",
+          "Kâğıt Talas’ta mı Batı’ya geçti? Esir Çinlilerin Semerkant’ta kâğıt yapımını başlattığı anlatısı savaştan yaklaşık iki buçuk yüzyıl sonra Seâlibî’de geçer; savaşa yakın kaynaklarda bulunmaz. Kâğıt İpek Yolu’nda savaştan önce de kullanılıyordu, bu yüzden hikâye kaynaklarda doğrulanmaz. Savaşın genel önemi de tarihçilerce farklı değerlendirilir."
+        ]
+      }
     },
     {
       "id": "ankara-savasi-1402",
@@ -1010,7 +1085,18 @@
         "TDV İslâm Ansiklopedisi, “Ankara Savaşı” ve “Bayezid I” maddeleri",
         "Colin Imber, The Ottoman Empire, 1300-1650: The Structure of Power"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Ankara Savaşı’nda Timur, Yıldırım Bayezid’i yendi ve esir aldı. Savaşın tarihi genellikle 28 Temmuz 1402 olarak kabul edilir.",
+          "Bayezid 8 Mart 1403’te Akşehir’de esaret altında öldü. Osmanlı devleti Fetret Devri’nde Bayezid’in oğulları arasında paylaşıldı; Mehmed Çelebi 1413’te Çamurlu’da Musa Çelebi’yi yenerek devleti yeniden birleştirdi."
+        ],
+        "tartismali": [
+          "Bayezid demir bir kafese mi kondu? Bu çok yaygın hikâye olaydan sonraki on yıllarda yazılan bazı kaynaklarda geçer; tarihçilerin çoğu onu abartılmış bir rivayet sayar. Bazıları “kafes” sözünün kafesli bir taşıma aracı için kullanıldığını düşünür; kaynaklarda doğrulanmaz.",
+          "Ordular ne kadardı? Dönemin kaynakları çok abartılı sayılar verir. Modern tahminler de farklıdır; sık anılan rakamlar Osmanlı ordusu için 70.000–90.000, Timur’un ordusu için 140.000–160.000 kişidir.",
+          "Savaş hangi gün oldu, su nasıl kesildi? Bazı kaynaklar tarih olarak 20 Temmuz’u verir. Timur’un Çubuk Çayı’nın suyunu kesip kesmediği ve nasıl kestiği de kaynaklarda farklı anlatılır; Mustafa Çelebi’nin akıbeti de belirsizdir."
+        ]
+      }
     },
     {
       "id": "preveze-deniz-savasi-1538",
@@ -1089,7 +1175,18 @@
         "İdris Bostan, Kürekli ve Yelkenli Osmanlı Gemileri",
         "TDV İslâm Ansiklopedisi, “Barbaros Hayreddin Paşa” ve “Preveze Deniz Muharebesi” maddeleri"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Preveze Deniz Savaşı 28 Eylül 1538’de, Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması ile Andrea Doria komutasındaki Kutsal İttifak donanması arasında yapıldı. Haçlı donanması geri çekildi; Venedik 1540’ta Osmanlı ile barış yaptı.",
+          "Zaferin yıl dönümü Türkiye’de 27 Eylül’de Deniz Kuvvetleri Günü olarak kutlanır. Bu zaferle Osmanlı donanması Akdeniz’de uzun süre üstün güç oldu."
+        ],
+        "tartismali": [
+          "Donanmalar kaç gemiydi, kayıplar neydi? Batılı kaynaklar Haçlı donanması için 130–150 kadırga ve 50–70 büyük yelkenli verir; Türk kaynakları 168 kadırga ve 140 kalyon gibi daha yüksek sayılar yazar. Haçlı kaybı için bazı kaynaklar birkaç gemi, Türk kaynakları 128 gemi söyler.",
+          "Doria neden tam saldırıya geçmedi? Kimi anlatılar bunu sayısal üstünlüğe rağmen yaptığı temkinli bir tercih, kimileri müttefikler arasındaki çıkar ayrılığı olarak yorumlar. Doria’nın gerçek niyeti kesin bilinmez.",
+          "Osmanlı üstünlüğü ne zamana kadar sürdü? Çoğu anlatı bu üstünlüğün 1571’deki İnebahtı yenilgisine kadar sürdüğünü söyler. Ama Osmanlı donanması İnebahtı’dan sonra kısa sürede yeniden kuruldu; üstünlüğün ne zaman ve ne ölçüde sona erdiği tartışılır."
+        ]
+      }
     },
     {
       "id": "waterloo-muharebesi-1815",
@@ -1167,7 +1264,18 @@
         "National Army Museum (Londra), “Battle of Waterloo” maddesi",
         "Encyclopaedia Britannica, “Battle of Waterloo” maddesi"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Waterloo Muharebesi 18 Haziran 1815’te Belçika’da yapıldı. Napolyon, Wellington’ın karma ordusuna ve öğleden sonra yetişen Blücher’in Prusya ordusuna yenildi.",
+          "Napolyon 22 Haziran 1815’te ikinci kez tahttan çekildi, İngilizlere teslim oldu ve Saint Helena’ya sürüldü. 5 Mayıs 1821’de orada öldü."
+        ],
+        "tartismali": [
+          "Grouchy yanlış mı yaptı? Mareşal Grouchy, Wavre’da top seslerini duyduğunda General Gérard’ın savaşın olduğu yere yürüme önerisini kabul etmedi ve aldığı emre bağlı kaldı. Bu kararın sonucu değiştirip değiştirmediği iki yüzyıldır tartışılır.",
+          "Gecikme belirleyici miydi? Kaynakların çoğuna göre Napolyon, zeminin kurumasını beklemek için saldırıyı geciktirdi. Bu birkaç saatin Prusyalıların yetişmesine yardım edip etmediği tartışmalıdır.",
+          "Wellington ve Blücher nerede buluştu? Geleneksel anlatıya göre La Belle Alliance hanı çevresinde. Bu buluşmanın yeri ve ayrıntıları, anlatıdan anlatıya değişir; kaynaklarda kesin değildir."
+        ]
+      }
     },
     {
       "id": "sakarya-meydan-muharebesi-1921",
@@ -1245,7 +1353,18 @@
         "Atatürk Ansiklopedisi, “Sakarya Meydan Muharebesi (23 Ağustos – 13 Eylül 1921)” maddesi",
         "Michael Llewellyn Smith, Ionian Vision: Greece in Asia Minor 1919–1922"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Sakarya Meydan Muharebesi 23 Ağustos–13 Eylül 1921 arasında yapıldı. TBMM, 5 Ağustos 1921’de çıkardığı kanunla Mustafa Kemal Paşa’ya üç ay süreyle Başkomutanlık yetkisi verdi.",
+          "Yunan ordusu 13 Eylül’de Sakarya’nın batısına çekildi. Meclis, 19 Eylül 1921’de Mustafa Kemal’e Gazi unvanını ve mareşallik rütbesini verdi."
+        ],
+        "tartismali": [
+          "Ordular ne kadardı, kaç kişi kaybetti? Atatürk Ansiklopedisi’ne göre Türk ordusunda 101.727 kişi, Yunan ordusunda yaklaşık 120.000 er ve 3.780 subay vardı; bazı çalışmalar Yunan mevcudunu yaklaşık 77.000 olarak verir. Aynı kaynağa göre Türk tarafı 5.713 şehit verdi; Yunan kayıpları için de farklı rakamlar dolaşır.",
+          "“Sathı müdafaa” ilkesi ne zaman uygulandı? Mustafa Kemal’in Nutuk’ta anlattığı bu ilke, Atatürk Ansiklopedisi’ne göre 26 Ağustos 1921 tarihli emirle uygulamaya konuldu. Nutuk 1927’de yazıldığı için ayrıntıların bir kısmı sonradan yapılan anlatıma dayanır.",
+          "Temmuz geri çekilişi doğru bir karar mıydı? Sakarya’nın doğusuna çekilme kararı Meclis’te sert tartışmalara yol açtı. Sonuç ordunun dağılmadan toparlanması oldu; ama kararın o günkü eleştirileri ve gerekçeleri tarihçiler tarafından farklı ağırlıklarla değerlendirilir."
+        ]
+      }
     },
     {
       "id": "kore-turk-tugayi-kunuri-1950",
@@ -1320,7 +1439,18 @@
         "Clay Blair, The Forgotten War: America in Korea 1950–1953",
         "Bevin Alexander, Korea: The First War We Lost"
       ],
-      "kategori": "savaslar"
+      "kategori": "savaslar",
+      "kesinlik": {
+        "kesin": [
+          "Türkiye, 25 Temmuz 1950’de Kore’ye bir tugay gönderme kararı aldı. Tuğgeneral Tahsin Yazıcı komutasındaki yaklaşık 5.000 kişilik tugay Ekim 1950’de Busan’a ulaştı.",
+          "26–30 Kasım 1950’de Türk Tugayı, Çin’in büyük taarruzu sırasında Wawon, Sinnim-ri ve Kunuri çevresinde geciktirme savaşı verdi. Türkiye 18 Şubat 1952’de NATO’ya üye oldu."
+        ],
+        "tartismali": [
+          "Tugay ne kadar kayıp verdi? Türk kaynaklarına göre Kunuri çarpışmalarında 218 şehit ve 455 yaralı verildi, 94 askerden haber alınamadı. Amerikalı tarihçi Roy Appleman ise tugayın mevcudunun yaklaşık beşte birini yitirdiğini yazar.",
+          "Tugay nasıl bir performans gösterdi? Clay Blair gibi bazı Amerikalı yazarlar tugayı deneyimsiz ve zayıf yönetilmiş bir birlik olarak anlatır ve sağ kanadın korunamamasında payı olduğunu öne sürer. Bevin Alexander gibi başkaları ise Çin saldırısının ağırlığına ve tugayın savaşarak zaman kazandırdığına dikkat çeker.",
+          "Kore’ye asker göndermek NATO üyeliğini sağladı mı? Tarihçilerin çoğu kararın üyelikte payı olduğunu söyler; ama bunun tek etken olmadığı vurgulanır. Kararın Meclis’e götürülmeden alınması da o dönemde tartışma yarattı: Muhalefet bunu anayasaya aykırı buldu, hükümet ise savaş ilanı olmadığını savundu."
+        ]
+      }
     },
     {
       "id": "pearl-harbor-baskini-1941",
@@ -1403,7 +1533,18 @@
         "Naval History and Heritage Command (history.navy.mil): Pearl Harbor Attack; Japanese Forces in the Pearl Harbor Attack",
         "National Archives: Joint Address to Congress Leading to a Declaration of War Against Japan (1941); Prologue blog: Crafting a Call to Arms",
         "The National WWII Museum: Kermit Tyler, A Call That Would Live in Infamy"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "7 Aralık 1941 sabahı Japon uçak gemilerinden kalkan uçaklar, Hawaii'deki Pearl Harbor'da ABD Pasifik Filosu'nu iki dalga hâlinde vurdu; yaklaşık 2.400 Amerikalı öldü.",
+          "Saldırıdan kısa süre önce Opana'daki seyyar radar adaya yaklaşan büyük bir uçak kümesi saptadı, ama uyarı işleme konmadı.",
+          "Ertesi gün, 8 Aralık'ta Roosevelt Kongre'ye konuştu ve Kongre savaş ilanını kabul etti; Almanya 11 Aralık'ta ABD'ye savaş ilan etti."
+        ],
+        "tartismali": [
+          "Radar uyarısı neden dikkate alınmadı? Teğmen Kermit Tyler izi, o sabah anakaradan gelmesi beklenen B-17'lere yorduğunu söyledi. Sonraki soruşturmalar onu ihmalkâr bulmadı; yine de kararı onlarca yıldır tartışılır. Telefon çağrısının saati de kaynaklara göre 7.06 ile 7.15 arasında değişir.",
+          "Washington saldırıyı önceden biliyor muydu? Roosevelt'in saldırıyı bildiği ya da bilerek göz yumduğu iddiası yıllardır dolaşır. Tarihçilerin büyük çoğunluğu bunu belgelerle desteklenmiş saymaz; olayı istihbarat ve koordinasyon zaaflarıyla açıklar."
+        ]
+      }
     }
   ]
 }

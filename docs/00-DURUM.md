@@ -47,3 +47,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - AdSense: "Hazırlanıyor". Onay gelince AB izin mesajı (docs/CEREZ_PLANI.md) + gizlilik sayfasının reklam bölümü güncellenecek.
 - Hatırlatmalar (2 Aralık sohbetinde yeniden kuruldu; sohbet değişirse yeniden kurulmalı): 7 Aralık 19:12 Umami verisi + ana sayfa reklamı kararı; 5 Ocak 19:07 Google başlıkları etkisi (Search Console karşılaştırması). Aylık Instagram planı görevi (her ayın 22'si) ayrıca çalışıyor.
 - Kullanım: haftalık sınır Cumartesi 13:00 (İstanbul) sıfırlanır.
+
+## 5 Aralık 2026 — kesinlik kutusu tamamlandı (dal sohbet/kesinlik-103, önerilen sürüm v14.6)
+- Kalan 103 hikâyeye "Kesin olan / Tartışmalı olan" kutusu eklendi; artık 133/133 hikâyede var, 4 dilde. Hat: Sonnet yazar → Opus doğruluk denetçisi (web doğrulamalı; toplam ~66 madde düzeltildi) → Sonnet çevirmen. Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
+- Aynı dalda iki metin düzeltmesi: Talas (Zehebî 14. yüzyıl), Kolomb bölüm başlığı "otuz altı gün" (4 dil).
+- Denetçilerin önerdiği, henüz YAPILMAMIŞ metin düzeltmeleri (CEO kararı bekliyor): Marconi (kâğıda basılan alım ~1.551 mil, 2.099 mil yalnız kulakla); Anafartalar saat olayı "Mustafa Kemal'in 1918'de Ruşen Eşref'e anlattığına göre" + Servet Bey ayrıntısı; TBMM "Yunus Nadi'ye göre 22 Nisan" anlatısı doğrulanamadı; Selanik kronolojisi babanın ölümü 1888–1890; Karun (1998'de 10 eser ele geçti, 2000'de 8 eser Paris'te görüldü; ceza 2009'da 12 yıl 11 ay, 2011'de 17 yıl 6 ay, Yargıtay onadı); Zigetvar (Zrínyi 7 Eylül'de öldü, kale çoğu kaynakta 7 Eylül); Takvim reformu ("1914 Paris kongresi" gerçekte 1912 Saat Konferansı olabilir); Jesse Owens yarda/metre rekor açıklaması (isteğe bağlı); Kaşgarlı ilk baskı 1915–1917 (isteğe bağlı).
+- Açık dal: sohbet/otomatik-dinle (Dinle bitince sıradaki hikâyeye otomatik geçiş; v14.5.4; "birleştir" bekliyor).

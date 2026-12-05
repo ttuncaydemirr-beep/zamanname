@@ -78,7 +78,19 @@
         "Reviel Netz ve William Noel, The Archimedes Codex (2007)",
         "Encyclopaedia Britannica, 'Archimedes' maddesi"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Arşimet, Sicilya'daki Siraküza'da yaşadı ve MÖ 212'de Romalılar kenti ele geçirirken öldü.",
+          "Suya batan cisimlerin kaldırma kuvvetini \"Yüzen Cisimler Üzerine\" adlı eserinde açıkladı. Bu eserin bilinen tek Yunanca metni, sonradan üzerine dua yazılmış bir parşömende, Arşimet Palimpsesti'nde saklı kaldı.",
+          "Taç hikâyesini, Arşimet'ten yaklaşık iki yüz yıl sonra yaşayan Romalı mimar Vitruvius yazdı."
+        ],
+        "tartismali": [
+          "Hamam hikâyesi doğru mu? Vitruvius'un anlattığı \"Heureka!\" ve çıplak koşma hikâyesi Arşimet'in kendi eserlerinde yoktur. Taçtaki hileyi suyun taşmasıyla bu kadar hassas ölçmek zor olduğu için, birçok araştırmacı hikâyeyi efsane sayar.",
+          "Taç sorusunu nasıl çözdü? Galileo gibi araştırmacılar, Arşimet'in aslında hassas bir terazi ve hidrostatik yöntem kullanmış olabileceğini öne sürdü. Bu bir varsayımdır; belgesi yoktur.",
+          "Nasıl öldü? Antik yazarlar farklı anlatımlar verir. Çizim yaptığı sırada bir Roma askeri tarafından öldürüldüğü anlatısı yaygındır; ama ayrıntılar kaynaktan kaynağa değişir."
+        ]
+      }
     },
     {
       "id": "el-cezeri-otomatlar-1206",
@@ -149,7 +161,19 @@
         "TDV İslâm Ansiklopedisi, 'Cezerî, İsmâil b. Rezzâz' maddesi",
         "Donald R. Hill, Islamic Science and Engineering (1993)"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "El-Cezeri, Artuklu sarayında çalıştı ve hükümdar Nâsırüddin Mahmud'un isteğiyle yazdığı kitabını Hicrî 602'de (1205–1206) tamamladı.",
+          "Kitapta elli kadar makinenin yapılışı çizim ve ölçüleriyle anlatılır; fil saati, su saatleri ve su pompaları bunların arasındadır.",
+          "Donald R. Hill kitabı 1974'te İngilizceye çevirdi; bazı makineler çizimlerden yeniden yapıldı ve çalıştırıldı."
+        ],
+        "tartismali": [
+          "Hayatı hakkında ne biliyoruz? Doğum ve ölüm yılı bilinmiyor; bilgilerimiz hemen hemen yalnızca kendi kitabına dayanır.",
+          "\"Robotların babası\" mı? Bu unvan modern bir yakıştırmadır. Makineleri bugünkü anlamda programlanabilir robotlar değildi; ama önceden ayarlanmış sırayla hareket eden otomatlardı.",
+          "Ne kadarı kendi buluşu? Bazı düzenekleri için Hill \"bilinen en erken örnek\" demiştir; ancak başka araştırmacılar daha eski örnekler gösterir. El-Cezeri de kendinden önceki ustalardan, örneğin Arşimet'e atfedilen bir tariften, yararlandığını açıkça yazar."
+        ]
+      }
     },
     {
       "id": "hezarfen-ahmed-celebi-ucus-1632",
@@ -216,7 +240,19 @@
         "TDV İslâm Ansiklopedisi, 'Hezarfen Ahmed Çelebi' maddesi",
         "Robert Dankoff, An Ottoman Mentality: The World of Evliya Çelebi (2004)"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Hezarfen Ahmed Çelebi'nin Galata Kulesi'nden Üsküdar'a uçtuğunu yalnızca Evliya Çelebi anlatır; olay Seyahatnâme'de IV. Murad dönemine bağlanır.",
+          "Evliya Çelebi 1611'de doğdu, Seyahatnâme'sini 1680'lerde tamamladı. IV. Murad 1623–1640 arasında tahtta kaldı.",
+          "\"Hezarfen\" bir soyadı değil, \"bin fen bilen\" anlamına gelen bir lakaptır."
+        ],
+        "tartismali": [
+          "Uçuş gerçekten oldu mu? Bilinen başka bir çağdaş kaynak yoktur. Kule yüksekliğine göre bu mesafe çok yüksek bir süzülme oranı gerektirir; bu yüzden birçok araştırmacı anlatıyı abartılı ya da efsane sayar.",
+          "Tarih. Kaynaklarda yıl verilmez; 1632 yaygın bir tahmindir ama olayın 1630'larda geçtiği rivayete dayanır.",
+          "Sonrası. Evliya, Hezarfen'in padişahça ödüllendirildiğini, sonra Cezayir'e sürüldüğünü anlatır. Bu ayrıntılar da başka bir kaynakla doğrulanmaz."
+        ]
+      }
     },
     {
       "id": "fleming-penisilin-1928",
@@ -488,7 +524,19 @@
         "Encyclopaedia Iranica, 'Avicenna' maddesi",
         "Nizâmî-i Arûzî, Çehar Makale"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "İbn-i Sînâ 980'de Buhara yakınlarındaki Afşana'da doğdu ve 1037'de Hemedan'da öldü.",
+          "el-Kânûn fi't-Tıb beş kitaptan oluşan bir tıp ansiklopedisidir. Gerard de Cremona'nın 12. yüzyılda Toledo'da yaptığı Latince çeviri, eseri Avrupa'ya taşıdı.",
+          "Latince çevirinin ilk basılı baskısı 1473'te Milano'da yapıldı; eser Avrupa'da yüzyıllarca okundu."
+        ],
+        "tartismali": [
+          "Ne zaman yazıldı? Kânûn'a Cürcân'da 1012 dolaylarında başladığı, 1025 civarında bitirdiği tahmin edilir. Tamamlanma yılı kesin olarak bilinmez.",
+          "Hayatının ilk yılları. Gençlik yıllarına dair bildiklerimizin çoğu öğrencisi Cüzcânî'ye anlattığı otobiyografiye dayanır. Metafiziği kırk kez okuduğu gibi anekdotlar başka bir kaynakla doğrulanamaz.",
+          "Avrupa'daki etkisi ne kadardı? Kânûn'un birçok Avrupa üniversitesinde yüzyıllarca ders kitabı olarak okutulduğu anlatılır; ama bunun kapsamı ve süresi yerden yere değişir."
+        ]
+      }
     },
     {
       "id": "gutenberg-matbaa-1455",
@@ -660,7 +708,18 @@
         "Aydın Sayılı, The Observatory in Islam and Its Place in the General History of the Observatory (1960)",
         "Helaine Selin (ed.), Encyclopaedia of the History of Science, Technology, and Medicine in Non-Western Cultures"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Takiyüddin, III. Murad'ın izniyle Tophane sırtlarında 1577'de bir rasathane kurdu ve kendi tasarladığı aletlerle gözlem yaptı.",
+          "Rasathane 22 Ocak 1580'de padişahın emriyle yıkıldı.",
+          "1577'nin büyük kuyruklu yıldızı hem İstanbul'da hem Avrupa'da, örneğin Tycho Brahe tarafından gözlendi."
+        ],
+        "tartismali": [
+          "Rasathane neden yıkıldı? Kuyruklu yıldız yorumu, Sokullu Mehmed Paşa'nın Ekim 1579'da öldürülmesiyle destek kaybı, Şeyhülislam Kadızâde'nin fetvası gibi nedenler öne sürülür. Kaynaklar hangisinin ağır bastığını göstermez.",
+          "Yıkım bilim karşıtlığı mıydı? Bazı tarihçiler olayı Osmanlı'da bilime karşı tutumun işareti sayar; başkaları siyasi çekişmeleri öne çıkarır. Tek bir neden bulunduğu söylenemez."
+        ]
+      }
     },
     {
       "id": "curie-polonyum-radyum-1898",
@@ -743,7 +802,19 @@
         "Susan Quinn, Marie Curie: A Life (1995)",
         "Nobel Prize Outreach, Pierre Curie Nobel konuşması (1905), nobelprize.org"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Marie ve Pierre Curie, 18 Temmuz 1898'de polonyumun, 26 Aralık 1898'de Gustave Bémont ile birlikte radyumun keşfini duyurdu.",
+          "Marie Curie 1902'de yaklaşık bir desigram saf radyum klorür elde etti. 1903'te Becquerel ve Curie çiftiyle birlikte Nobel Fizik Ödülü'nü, 1911'de tek başına Nobel Kimya Ödülü'nü aldı.",
+          "Radyoaktiviteyi ilk fark eden Henri Becquerel'di; Marie Curie onu ölçülebilir hâle getirdi ve yeni elementlerin izini sürdü."
+        ],
+        "tartismali": [
+          "1903 Nobel'inde Marie'nin payı. Nobel arşivlerine dayandırılan anlatıya göre aday listesinde başta Marie'nin adı yoktu; sonradan eklendi. Ayrıntılar kaynaklarda farklı anlatılır.",
+          "Keşif ne zaman kabul gördü? 1898 duyuruları ışıma ölçümlerine dayanıyordu. Bazı kimyacılar, element saf olarak ayrılıp atom ağırlığı ölçülene kadar radyumu yeni bir element saymakta temkinli davrandı; bu yüzden Marie Curie yıllarca saf radyum elde etmeye çalıştı.",
+          "Ölüm nedeni. Marie Curie 1934'te bir kan hastalığından öldü; büyük olasılıkla uzun süreli radyasyon etkisine bağlıdır, ama kesin olarak kanıtlanamaz."
+        ]
+      }
     },
     {
       "id": "wright-kardesler-kitty-hawk-1903",
@@ -919,7 +990,19 @@
         "The Canadian Encyclopedia: Guglielmo Marconi",
         "Nobel Prize in Physics 1909 (nobelprize.org)",
         "Museum of the History of Science, Oxford: Marconi exhibition, Atlantic crossing"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Marconi, 12 Aralık 1901'de Newfoundland'in St. John's kentinde, İngiltere'nin Cornwall bölgesindeki Poldhu'dan gönderilen Mors \"S\" harfini duyduğunu bildirdi.",
+          "Şubat 1902'de SS Philadelphia gemisinde Poldhu'dan gelen işaretler Mors yazıcısıyla kâğıda basıldı ve kaptan ile birinci zabit tarafından imzalandı. Kâğıda basılan alım yaklaşık 1.550 mile, kulakla izlenen işaretler 2.099 mile kadar ulaştı.",
+          "Marconi ve Karl Ferdinand Braun, 1909'da Nobel Fizik Ödülü'nü paylaştı."
+        ],
+        "tartismali": [
+          "Aralık 1901'de sinyal gerçekten alındı mı? Alım kâğıda kaydedilmedi; Marconi dışında işareti duyduğunu söyleyen tek kişi yardımcısı George Kemp'ti. Bazı araştırmacılar atmosferik gürültü ya da bir harmonik frekans olabileceğini öne sürer; Aralık 1901'in alımı hiçbir zaman kesin olarak kanıtlanmadı.",
+          "Gündüz sorunu. Orta dalgalar uzun mesafeye genellikle geceleri ulaşır; oysa Aralık 1901'deki alım gündüz bildirildi. John Belrose gibi araştırmacılar bunu şüpheli bulur.",
+          "Kablosuz telgrafı kim icat etti? Marconi'nin yanı sıra Lodge, Tesla ve Popov gibi öncüler de anılır. ABD Yüksek Mahkemesi 1943'te Marconi'nin bazı patent iddialarını geçersiz saydı; buluşun önceliği hukuken de tartışmalı bir konu oldu."
+        ]
+      }
     },
     {
       "id": "ilk-nobel-toreni-1901",
@@ -1002,7 +1085,19 @@
         "Encyclopaedia Britannica, \"Alfred Nobel\"",
         "Stortinget (Norveç Parlamentosu), \"Alfred Nobels testamente 1896\", stortinget.no"
       ],
-      "kategori": "buluslar"
+      "kategori": "buluslar",
+      "kesinlik": {
+        "kesin": [
+          "Alfred Nobel, son vasiyetini 27 Kasım 1895'te Paris'te imzaladı ve 10 Aralık 1896'da San Remo'da öldü.",
+          "İlk Nobel Ödülleri 10 Aralık 1901'de verildi: Stockholm'de fizik, kimya, tıp ve edebiyat ödülleri, Kristiania'da (Oslo) Barış Ödülü. Fizik Ödülü'nü Wilhelm Röntgen aldı.",
+          "Vasiyetin yürürlüğe girmesi yıllar sürdü; Norveç Parlamentosu 26 Nisan 1897'de görevi üstlenmeyi kabul etti, Nobel Vakfı'nın tüzüğünü 29 Haziran 1900'de Kral II. Oscar onayladı."
+        ],
+        "tartismali": [
+          "Barış Ödülü neden Norveç'te? Nobel nedenini yazmadı. Norveç'in barış hareketindeki rolü ve İsveç-Norveç birliği gibi gerekçeler tahmin edilir, ama kesin bir açıklama yoktur.",
+          "Edebiyat Ödülü kime gitmeliydi? 1901'de Sully Prudhomme'un seçilmesi, Tolstoy'un atlanması nedeniyle eleştirildi. Kimi yorumlar, Nobel'in \"idealist\" ifadesinin dar yorumlandığını söyler.",
+          "Aile itirazı. Vasiyet ailesini şaşırttı ve itirazlara yol açtı; itirazların ne kadar güçlü olduğu kaynaklara göre farklı anlatılır."
+        ]
+      }
     },
     {
       "id": "baird-ilk-televizyon-gosterimi-1926",
@@ -1085,7 +1180,18 @@
         "Science Museum Group Collection ve National Science and Media Museum blogu: Baird'in deney aygıtı, Stookie Bill, İngiliz televizyonunun zaman çizelgesi",
         "English Heritage: John Logie Baird mavi plaket sayfası (22 Frith Street)",
         "Encyclopaedia Britannica: John Logie Baird; Television technology (Electronic systems)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "John Logie Baird, 26 Ocak 1926'da Londra'da Frith Street 22'deki atölyesinde Royal Institution üyelerine hareketli bir yüzün uzaktan görüntüsünü gösterdi.",
+          "Baird'in sistemi mekanikti; elektronik sistemler sonunda ağır bastı. BBC 1936–37 arasında iki sistemi dönüşümlü yayınladı ve Baird sistemiyle son yayın 30 Ocak 1937'de yapıldı.",
+          "Baird, 2 Ekim 1925'te kukla başının tonlamalı görüntüsünü ve ardından William Taynton'un yüzünü ekranda gösterdi."
+        ],
+        "tartismali": [
+          "Televizyonu kim icat etti? Tek bir yanıt yok. Paul Nipkow tarama diskini, Baird mekanik televizyonu, Philo Farnsworth ve Vladimir Zworykin elektronik sistemleri geliştirdi; \"ilk\" sözü neyin kastedildiğine göre değişir.",
+          "İlk gösteri hangisi? Bazı kaynaklar 2 Ekim 1925 deneyini, bazıları 26 Ocak 1926'daki halk önünde gösteriyi başlangıç sayar. Mart 1925'teki Selfridges gösterilerinin tarihi için de kaynaklar farklı günler verir."
+        ]
+      }
     },
     {
       "id": "concorde-ilk-yolcu-ucusu-1976",
@@ -1168,7 +1274,19 @@
         "BAE Systems Heritage: BAC Concorde",
         "Smithsonian, Air & Space dergisi: Au Revoir, Concorde",
         "BEA (Fransız Kaza Soruşturma Bürosu): Final Report, Concorde F-BTSC, 25 Temmuz 2000"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "British Airways ve Air France'ın Concorde'ları 21 Ocak 1976'da aynı anda kalkarak ilk tarifeli süpersonik yolcu seferlerini yaptı: Londra–Bahreyn ve Paris–Dakar–Rio.",
+          "Concorde toplam 20 adet yapıldı. 25 Temmuz 2000'de Air France 4590 Gonesse'te düştü ve 113 kişi öldü; British Airways 24 Ekim 2003'te son tarifeli seferini yaptı.",
+          "Concorde ses hızının iki katından fazla hızla uçtu; 7 Şubat 1996'da New York'tan Londra'ya 2 saat 52 dakika 59 saniyede uçtu."
+        ],
+        "tartismali": [
+          "\"İlk\" kimdi? Sovyet Tu-144, Aralık 1975'te posta ve yük uçuşlarına başlamıştı; yolcu seferleri 1977'de oldu. Concorde'un ilk \"tarifeli yolcu\" olması bu tanıma bağlıdır.",
+          "Neden yalnızca 20 uçak? Ses patlaması yüzünden birçok güzergâhta uçma yasağı, yüksek yakıt ve işletme maliyeti ve petrol krizi birlikte sayılır; hangisinin ağır bastığı tartışılır.",
+          "2000 kazasının sorumlusu kim? Resmî rapor, bir Continental uçağından düşen metal parçayı neden gösterir. Continental bunu kabul etmedi; Paris mahkemesi 2010'da şirketi mahkûm etti, temyiz 2012'de cezai mahkûmiyeti kaldırdı."
+        ]
+      }
     }
   ]
 }

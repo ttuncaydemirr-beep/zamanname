@@ -162,7 +162,19 @@
         "Ekrem Akurgal, Hatti ve Hitit Uygarlıkları (1995)",
         "Encyclopaedia Britannica, “Battle of Kadesh” ve “Hattusili III” maddeleri"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Hitit Kralı III. Hattuşili ile Mısır Firavunu II. Ramses, yaklaşık MÖ 1259'da yazılı bir barış ve dayanışma antlaşması yaptı. Bu metin, bilinen en eski barış antlaşmalarından biri sayılır.",
+          "Antlaşmanın Akatça Hitit kopyası 1906'da Hattuşa'da (Boğazköy) bulundu. Mısır versiyonu ise hiyeroglifle Karnak Tapınağı'nın ve Ramesseum'un duvarlarına işlendi.",
+          "Antlaşmadan sonra iki saray arasındaki yazışmalar sürdü; yaklaşık MÖ 1245'te bir Hitit prensesi Ramses'le evlendi."
+        ],
+        "tartismali": [
+          "Kadeş'i kim kazandı? Ramses savaşı tapınak duvarlarında büyük bir zafer olarak gösterdi. Hitit kaynaklarına ve çoğu tarihçiye göre savaş kesin bir sonuç vermedi; Kadeş Hititlerin elinde kaldı.",
+          "Antlaşmanın tam yılı kesin değildir. Metin Ramses'in saltanatının 21. yılına tarihlenir, ama Mısır kronolojisi kaynaklara göre birkaç yıl kayabildiği için MÖ 1259 yalnızca bir yaklaşık tarihtir.",
+          "Gümüş tabletlerin kendisi günümüze ulaşmadı. Elimizde yalnızca kil tablet kopyaları ve duvar yazıtları var; gümüş levhalar hakkındaki bilgi bu metinlerin kendi anlatımına dayanır."
+        ]
+      }
     },
     {
       "id": "buyuk-piramit-yapimi-mo-2560",
@@ -424,7 +436,19 @@
         "Encyclopaedia Britannica, “Ephesus” maddesi",
         "UNESCO Dünya Mirası Merkezi, Efes kayıt dosyası (2015)"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Celsus Kütüphanesi, Roma'nın Asya eyaletinde valilik yapmış Tiberius Julius Celsus Polemaeanus'un anısına oğlu Aquila tarafından Efes'te yaptırıldı. Yapımı 2. yüzyılın başında, Celsus'un ölümünden sonra başladı.",
+          "Celsus'un lahdi, kütüphanenin zemini altındaki mezar odasında bulundu; yani yapı aynı zamanda bir mezar anıtıdır.",
+          "Avusturyalı arkeologlar kalıntıyı 1903–1904'te ortaya çıkardı. Cephe, 1970–1978 arasında yerinde bulunan özgün parçalarla yeniden ayağa kaldırıldı."
+        ],
+        "tartismali": [
+          "Kaç tomar barındırıyordu? Sık verilen 12.000 sayısı, nişlerin hacminden yapılan bir tahmindir; antik bir envanter yoktur. \"Antik dünyanın üçüncü büyük kütüphanesi\" sözü de modern bir yorumdur.",
+          "Yapı tam olarak ne zaman bitti? Celsus'un ölümü yaklaşık MS 114 olarak düşünülür ve kesin yıl bilinmez. Kütüphanenin tamamlanışı için araştırmacılar MS 117 ile 135 arasını önerir.",
+          "MS 262'de ne oldu? Kaynaklar yangını anar; bunun bir depremle ya da Got akınlarıyla bağlantılı olup olmadığı belirsizdir."
+        ]
+      }
     },
     {
       "id": "catalhoyuk-mo-7400",
@@ -504,7 +528,19 @@
         "Eren Yüncü ve diğerleri, “Female lineages and changing kinship patterns in Neolithic Çatalhöyük”, Science (2025)",
         "James Mellaart, Çatal Hüyük: A Neolithic Town in Anatolia (Thames & Hudson, 1967)"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Çatalhöyük, Konya Ovası'nda Neolitik dönemde bin yılı aşkın süre yaşanan bir yerleşimdir; yeni tarihlemeler yaklaşık MÖ 7100–5950 aralığını verir. Evlere damdan girilir, evler birbirine bitişik dizilirdi.",
+          "Ölüler çoğunlukla evlerin tabanına gömülürdü; duvarlarda resimler, boğa başları ve kabartmalar bulundu.",
+          "James Mellaart alanı 1958'de fark etti ve 1961–1965'te kazdı. Ian Hodder yönetiminde 1993–2017 arasında yeni kazılar yapıldı; alan 2012'de UNESCO Dünya Mirası Listesi'ne girdi."
+        ],
+        "tartismali": [
+          "Kaç kişi yaşadı? Uzun süre 2.800 ile 10.000 arasında sayılar anıldı. 2024'te Ian Kuijt ve Arkadiusz Marciniak, doruk dönemde yalnızca 600–800 kişinin yaşadığını öne sürdü. Konu hâlâ tartışılıyor.",
+          "Ana Tanrıça var mıydı? Mellaart, oturan kadın heykelciklerini bir Ana Tanrıça kültünün kanıtı saydı. Sonraki kazı ekibi bu yorumu fazla basit buldu; heykelciklerin ne işe yaradığı kesin değildir.",
+          "Evde birlikte gömülenler akraba mıydı? Eski DNA çalışmaları ev içi bağların her zaman basit bir aile ilişkisi olmadığını gösteriyor; toplumun nasıl örgütlendiği hâlâ tartışmalıdır."
+        ]
+      }
     },
     {
       "id": "uruk-yazinin-dogusu-mo-3200",
@@ -678,7 +714,19 @@
         "Marc Van De Mieroop, King Hammurabi of Babylon: A Biography (Blackwell, 2005)",
         "Louvre Müzesi, Hammurabi Kanunu dikilitaşı eser kaydı"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Hammurabi, Babil Kralı olarak kırk yılı aşkın bir süre hüküm sürdü. Yasaları, Akatça çivi yazısıyla bir bazalt dikilitaşa kazındı; modern araştırmacılar hükümleri 282'ye kadar numaralandırır.",
+          "Dikilitaş 1901–1902'de Fransız heyeti tarafından Suza'da (bugünkü İran) bulundu ve bugün Louvre Müzesi'nde sergileniyor. Suza'ya, Elam kralının sonradan getirdiği düşünülür.",
+          "Hammurabi Kanunları bilinen en eski yasa metni değildir; Ur-Nammu Kanunları daha eskidir. Cezalar kişinin toplumsal sınıfına göre değişir."
+        ],
+        "tartismali": [
+          "Yasalar gerçekten uygulandı mı? Dönemin mahkeme belgelerinde bu metne atıf yapılmaz. Birçok araştırmacı taşı, bir yasa kitabı olmaktan çok kralın adil bir hükümdar imajını yansıtan bir metin sayar; bu görüş kesin değildir.",
+          "Eksik hükümler. Taşın ön yüzünde yedi sütunluk yazı antik çağda bilerek silinmiş. Eksik kısımların bir bölümü başka tablet kopyalarından tamamlanabildiği için toplam hüküm sayısı modern numaralandırmaya dayanır.",
+          "Tarih kesin değildir. Hammurabi'nin saltanatı \"orta kronolojiye\" göre MÖ 1792–1750 arasındadır; \"kısa kronoloji\" tüm tarihleri yaklaşık 64 yıl daha geç alır."
+        ]
+      }
     },
     {
       "id": "lidya-ilk-sikke-mo-600",
@@ -758,7 +806,19 @@
         "Sardis Expedition (Harvard Art Museums / Cornell University) yayınları",
         "Andrew Ramage ve Paul Craddock, King Croesus' Gold: Excavations at Sardis and the History of Gold Refining (British Museum Press, 2000)"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Lidya, Batı Anadolu'da Sardes (Sart) merkezli bir krallıktı. MÖ 7. yüzyılın sonlarında burada ve çevresinde doğal altın-gümüş alaşımı elektrumdan damgalı sikkeler basıldı.",
+          "Kral Kroisos döneminde saf altın ve saf gümüş sikkelere geçildiği yaygın olarak kabul edilir. Efes'teki Artemis Tapınağı'nın temel dolgularında bulunan erken elektrum sikkeler, bu konudaki en önemli buluntulardandır.",
+          "Pers kralı Kyros, Sardes'i yaklaşık MÖ 547–546'da ele geçirdi ve Lidya krallığı sona erdi."
+        ],
+        "tartismali": [
+          "İlk sikkeyi kim bastı? Herodotos, altın ve gümüş sikke basan ilk halkın Lidyalılar olduğunu yazar. Ancak erken sikkeler Efes gibi Yunan kentlerinde de bulundu; ilk basımın Lidyalılara mı yoksa Batı Anadolu'daki Yunan kentlerine mi ait olduğu kesin değildir. Çin'de para ayrı bir yoldan gelişti.",
+          "Tam tarih belli değil. Erken elektrum sikkeler için kaynaklar yaklaşık MÖ 650 ile 600 arasını verir; araştırmacılar buluntuların tarihleme yöntemlerini hâlâ tartışır.",
+          "Kroisos'un sikkeleri kimin eseri? Saf altın ve gümüş sikkeleri Kroisos'a bağlayan görüş yaygındır. Bazı araştırmacılar bu sikkelerin tarihini daha geç, Pers dönemine çeker. 2002'de Sardes'te, Pers fethinin yıkım tabakasında bulunan örnekler Kroisos görüşünü güçlendirdi, ama tartışma tamamen kapanmış değildir."
+        ]
+      }
     },
     {
       "id": "terrakota-ordusu-mo-210",
@@ -837,7 +897,19 @@
         "Jane Portal (ed.), The First Emperor: China's Terracotta Army (British Museum Press, 2007)",
         "UNESCO Dünya Mirası Merkezi, Mausoleum of the First Qin Emperor kayıt dosyası (1987)"
       ],
-      "kategori": "antik"
+      "kategori": "antik",
+      "kesinlik": {
+        "kesin": [
+          "Qin Shi Huang, MÖ 221'de Çin'i ilk kez birleştirdi ve \"İlk İmparator\" unvanını aldı; MÖ 210'da öldü ve Lintong yakınlarında gömüldü.",
+          "Terrakota ordusu, 29 Mart 1974'te kuyu kazan köylüler tarafından bulundu. Çukurlarda gerçek boyutlu pişmiş toprak askerler, atlar, savaş arabaları ve gerçek bronz silahlar çıktı.",
+          "Askerler başlangıçta boyalıydı; boyalar havayla temas edince hızla döküldü. Mezar kompleksi 1987'de UNESCO Dünya Mirası Listesi'ne girdi."
+        ],
+        "tartismali": [
+          "Kaç figür var? \"8.000'i aşkın asker\" bir tahmindir; çukurların yalnızca bir bölümü kazılmıştır ve kesin sayı bilinmiyor.",
+          "Ordu neden yapıldı? Yaygın yorum, imparatoru öbür dünyada koruması içindir. Ancak Sima Qian mezarı ayrıntılı anlatırken orduyu hiç anmaz; amaç, yazılı bir kaynaktan değil arkeolojik yoruma dayanır.",
+          "Ana mezar nasıl? Sima Qian'a göre mezar odasında cıvadan nehirler vardı. Tepenin toprağındaki yüksek cıva değerleri bu anlatıyı destekliyor gibi görünür; ama ana mezar açılmadı ve içeriği doğrulanmadı."
+        ]
+      }
     }
   ]
 }

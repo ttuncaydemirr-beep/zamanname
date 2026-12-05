@@ -74,7 +74,19 @@
         "Strabon, Geographika, XII-XIII. kitaplar",
         "Encyclopaedia Britannica, \"Sardis\" maddesi"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "MS 17'de Batı Anadolu'da, Sardes başta olmak üzere en az on iki kenti yıkan büyük bir deprem oldu. Olayı Tacitus, Yaşlı Plinius ve Strabon kaydeder.",
+          "Tacitus'a göre İmparator Tiberius, Sardes'e on milyon sestertius yardım verdi ve zarar gören kentleri beş yıl vergiden bağışladı. Yardımı yönetmesi için Senato, Marcus Ateius'u bölgeye gönderdi.",
+          "Tiberius adına Roma'da dikilen anıtın bir kopyasının kaidesi İtalya'daki Pozzuoli'de bulunmuştur. MS 30 dolaylarına tarihlenen kaidede yardım alan on dört kenti simgeleyen kabartmalar vardır."
+        ],
+        "tartismali": [
+          "Kaç kişi öldü? Antik kaynaklar bir can kaybı sayısı vermez; kesin rakam bilinmiyor.",
+          "Deprem nerede ve ne kadar büyüktü? O çağda sismograf yoktu, elimizde yalnızca yazılı anlatımlar ve yıkım izleri var. Merkezin Sardes, Magnesia ya da Efes yakınlarında olabileceği öne sürülür; büyüklük için güvenilir bir tahmin yoktur ve bu konuda bir uzlaşma bulunmaz.",
+          "Yıkılan kentlerin listesi tam mı? Tacitus on iki kent sayar; Efes ve Kibyra gibi kentler zarar görenlerin listesine sonradan eklendi. Bu yüzden “on iki şehir” sayısı, hangi kaynağa bakıldığına göre değişir."
+        ]
+      }
     },
     {
       "id": "istanbul-depremi-kiyamet-i-sugra-1509",
@@ -243,7 +255,19 @@
         "Álvaro S. Pereira, \"The Opportunity of a Disaster: The Economic Impact of the 1755 Lisbon Earthquake\", Journal of Economic History (2009)",
         "Encyclopaedia Britannica, \"Lisbon earthquake of 1755\" maddesi"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "Deprem 1 Kasım 1755'te, Azizler Günü sabahı saat 09.40 sularında Lizbon'u vurdu. Ardından bir tsunami geldi ve yangınlar günlerce sürdü.",
+          "Kriz yönetimini Carvalho e Melo, yani sonradan Pombal Markisi unvanını alacak bakan üstlendi. Kilise bölgelerine gönderdiği deprem anketinin cevapları bugün Portekiz Ulusal Arşivi'nde saklanıyor.",
+          "Aşağı şehir (Baixa), geniş ve düz caddelerle ve ahşap iskeletli yapılarla yeniden kuruldu. Voltaire 1756'da felaketi “Lizbon Felaketi Üzerine Şiir”iyle sorguladı."
+        ],
+        "tartismali": [
+          "Kaç kişi öldü? Tarihçi Álvaro Pereira yalnızca Lizbon için 30.000 ile 40.000 arasında bir sayı verir. Toplam kayıp için çoğu kaynak 40.000 ile 50.000 aralığını anar, eski bazı tahminler daha yüksektir; dönemin anlatımları belirsiz olduğu için kesin sayı bilinmiyor.",
+          "Deprem ne kadar büyüktü? Aletli kayıt olmadığından bilim insanları büyüklüğü 7,7 ile 9 arasında tahmin ediyor; aradaki fark çok büyüktür.",
+          "Pombal krala “Ölüleri gömün, yaşayanlara bakın” dedi mi? Bu söz rivayettir; çağdaş belgelerde doğrulanmaz ve bazı tarihçiler sözün ona sonradan mal edildiğini düşünür. Kesin olan, felaketten hemen sonra hızlı yardım ve düzen kararları alındığıdır."
+        ]
+      }
     },
     {
       "id": "titanik-batisi-1912",
@@ -420,7 +444,18 @@
         "UNSCEAR 2008 Raporu, Ek D: Çernobil kazasının sağlık etkileri",
         "Serhii Plokhy, Chernobyl: History of a Tragedy (2018)"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "Kaza 26 Nisan 1986'da saat 01.23'te, 4 numaralı reaktörde bir güvenlik testi sırasında başladı. Pripyat, kazadan yaklaşık 36 saat sonra, 27 Nisan'da boşaltıldı.",
+          "Patlamalarda iki santral çalışanı hayatını kaybetti. Akut radyasyon hastalığı görülen 134 kişiden 28'i sonraki üç ay içinde öldü.",
+          "Sovyet yönetimi kazayı ilk günlerde açıklamadı. 28 Nisan'da İsveç'teki Forsmark santralinde radyasyon ölçülünce kaza kabul edildi."
+        ],
+        "tartismali": [
+          "Toplam kaç kişi öldü, ölecek? Radyasyonun etkileri yıllar sonra çıkar ve başka nedenlerden ayırmak zordur. BM kuruluşlarının 2005 değerlendirmesi, en çok etkilenen nüfuslarda radyasyon kaynaklı ölümlerin sonunda 4.000 civarına ulaşabileceğini öngörür. Avrupa'nın tamamını hesaba katan bazı çalışmalar 16.000 civarında, bazı bağımsız çalışmalar ise çok daha yüksek tahminler verir.",
+          "Kusur kimde? Uluslararası Atom Enerjisi Ajansı'na bağlı Uluslararası Nükleer Güvenlik Danışma Grubu'nun (INSAG) 1986 tarihli ilk raporu ağırlıkla operatör hatalarını öne çıkardı. 1992'deki gözden geçirilmiş rapor (INSAG-7) ise asıl nedeni reaktör tasarımındaki kusurlarda gördü ve operatörlere yöneltilen bazı suçlamaların yanlış bilgiye dayandığını kabul etti. Bugün kaza, tasarım zaafı, test koşulları ve zayıf güvenlik kültürünün birleşimi olarak görülür."
+        ]
+      }
     },
     {
       "id": "justinianus-vebasi-542",
@@ -503,7 +538,18 @@
         "Kyle Harper, The Fate of Rome: Climate, Disease, and the End of an Empire (2017)",
         "Lee Mordechai ve diğerleri, \"The Justinianic Plague: An inconsequential pandemic?\", PNAS (2019)"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "Salgının ilk kaydı 541'de Mısır'daki Pelusion limanından gelir; hastalık 542 baharında Konstantinopolis'e ulaştı. En ayrıntılı tanıklar Prokopios ile Efesli Yuhanna'dır.",
+          "Almanya'daki 6. yüzyıl mezarlarından alınan iskeletlerin dişlerinde Yersinia pestis bakterisinin DNA'sı bulundu. 2013 ve 2014'te yayımlanan bu çalışmalar, hastalığın gerçekten veba olduğunu gösterdi.",
+          "İmparator Justinianus 544'te çıkardığı 122. Novella ile salgından sonra yükselen fiyat ve ücretlerin salgın öncesi düzeye çekilmesini emretti."
+        ],
+        "tartismali": [
+          "Konstantinopolis'te kaç kişi öldü? Prokopios en ağır günlerde günde 5.000, zaman zaman 10.000 ölümden söz eder. Modern tarihçilerin çoğu bu rakamları bir tanığın dehşetini yansıtan, muhtemelen abartılı sayılar sayar; bazıları günde 5.000'e kadar ölümü olası görür. Şehir nüfusunun kaybı için tahminler yüzde 20 ile 40 arasında değişir.",
+          "Tüm salgın kaç can aldı? 541'den 750'li yıllara uzanan dalgaların toplam kaybı için bazı tarihçiler 15 ile 100 milyon arasında sayılar verir. Lee Mordechai ve arkadaşları 2019'da bu büyük sayıların kanıtla desteklenmediğini, etkinin yerden yere çok değiştiğini savundu."
+        ]
+      }
     },
     {
       "id": "buyuk-londra-yangini-1666",
@@ -586,7 +632,18 @@
         "Neil Hanson, The Dreadful Judgement: The True Story of the Great Fire of London (2001)",
         "Encyclopaedia Britannica, \"Great Fire of London\" maddesi"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "Yangın 2 Eylül 1666 gece yarısından sonra, Pudding Lane'deki fırıncı Thomas Farriner'ın evinde çıktı ve 6 Eylül'e kadar sürdü. Surlarla çevrili eski kentin yaklaşık beşte dördünü yok etti.",
+          "Samuel Pepys yangını günlüğünde gün gün anlattı. Kral II. Charles ile kardeşi James yangınla mücadeleye doğrudan katıldı.",
+          "1667 tarihli Yeniden İnşa Yasası yeni evlerin tuğla ya da taştan yapılmasını zorunlu kıldı. Yangının başladığı yere yakın dikilen Anıt (The Monument) 1671-1677 arasında inşa edildi."
+        ],
+        "tartismali": [
+          "Kaç kişi öldü? Resmî kayıtlarda yalnızca 6 ölüm vardır; bazı kaynaklar 6 ile 16 arasında bir sayı verir. Neil Hanson yoksulların ve kayıt dışı yaşayanların ölümlerinin belgelenmemiş olabileceğini, gerçek kaybın yüzlerce, hatta binlerce olabileceğini savunur. Adrian Tinniswood gibi tarihçiler ise yangının doğrudan öldürdüğü kişi sayısının düşük kaldığını, ama sonraki haftalarda evsizler arasında kayda geçmemiş ölümler olmasının muhtemel olduğunu düşünür.",
+          "Yangını kim çıkardı? Parlamentonun incelemesi yangının bir kaza olduğu sonucuna vardı. Fransız saatçi Robert Hubert yangını kendisinin çıkardığını itiraf edip 28 Eylül 1666'da idam edildi; ama sonradan yangın başladığında Londra'da bile olmadığı anlaşıldı. Yabancıların kundakçılığı iddiaları kanıtlanmadı."
+        ]
+      }
     },
     {
       "id": "tambora-patlamasi-yazsiz-yil-1815",
@@ -662,7 +719,18 @@
         "William K. Klingaman ve Nicholas P. Klingaman, The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History (2013)",
         "Encyclopaedia Britannica, \"Mount Tambora\" maddesi"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "Tambora, Sumbava Adası'nda 5 Nisan 1815'te patlamaya başladı; en şiddetli evre 10 Nisan akşamı yaşandı. Dağın yüksekliği tahminen 4.300 metreden 2.850 metre dolayına indi ve patlama VEI 7 olarak sınıflandırılır.",
+          "1816'da Kuzey Amerika'nın kuzeydoğusunda haziranda kar yağdı; Avrupa'da soğuk ve yağışlı bir yaz hasadı bozdu, İsviçre ve Güney Almanya'da kıtlık yaşandı.",
+          "Grönland ve Antarktika buzullarından alınan buz örneklerinde 1815 patlamasına ait kükürt izleri bulunmuştur."
+        ],
+        "tartismali": [
+          "Kaç kişi öldü? Patlamanın doğrudan etkisiyle 10.000 ile 12.000 kişinin öldüğü tahmin edilir. Açlık ve salgınlarla birlikte toplam kayıp için Clive Oppenheimer'ın 2003'teki değerlendirmesi en az 71.000 der, daha eski bazı tahminler 92.000'e çıkar. Bali ve Doğu Cava'daki kayıplar tam bilinmediği için gerçek sayı daha yüksek olabilir.",
+          "1816'daki soğuğun tek sorumlusu Tambora mıydı? Bilim insanlarının çoğu ana nedeni Tambora'da görür; bu bağ ancak 20. yüzyılın başında kuruldu. Ama 1810'lar zaten soğuk başlamıştı: Buz örnekleri, yeri hâlâ bilinmeyen büyük bir patlamanın 1808 sonu ya da 1809'da gerçekleştiğini gösterir ve onun etkisi de hesaba katılır. Güneş etkinliğinin düşük olduğu Dalton Minimumu'nun (yaklaşık 1790-1830) katkısı ise tartışmalıdır; zamanların örtüşmesi tek başına bir neden-sonuç kanıtı sayılmaz."
+        ]
+      }
     },
     {
       "id": "tunguska-olayi-1908",
@@ -741,7 +809,19 @@
         "Surendra Verma, The Tunguska Fireball: Solving One of the Great Mysteries of the 20th Century (2005)",
         "Christopher F. Chyba, Paul J. Thomas ve Kevin J. Zahnle, \"The 1908 Tunguska explosion: atmospheric disruption of a stony asteroid\", Nature (1993)"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "30 Haziran 1908 sabahı, yaklaşık 07.15'te, Sibirya'da Podkamennaya Tunguska Nehri yakınında dev bir patlama oldu. Yaklaşık 2.150 kilometrekarelik alanda tahminen 80 milyon ağaç devrildi.",
+          "Alanda yere çarpmış bir cisim ya da büyük bir krater bulunmadı. Bilim insanlarının büyük çoğunluğu, bir gök cisminin yerden 5 ile 10 kilometre yükseklikte havada patladığı görüşündedir.",
+          "Leonid Kulik 1927'de patlama alanına ulaşan ilk bilimsel ekibi yönetti. Birleşmiş Milletler 2016'da 30 Haziran'ı Uluslararası Asteroit Günü ilan etti."
+        ],
+        "tartismali": [
+          "Patlayan şey neydi? Çoğu bilim insanı 50-60 metre çapında bir göktaşı ya da kuyruklu yıldız parçası olduğunu düşünür; hangisi olduğu kesin değildir. Kara delik ya da antimadde gibi önerilerin bilimsel dayanağı yoktur.",
+          "Patlama ne kadar güçlüydü? Tahminler 3 ile 50 megaton TNT arasında değişir; sık başvurulan hesaplar 10-15 megaton civarındadır.",
+          "Can kaybı var mıydı? Bazı Evenki tanıklıkları en fazla üç kişinin ölmüş olabileceğini aktarır; bu ölümler hiçbir zaman kesin olarak doğrulanmadı."
+        ]
+      }
     },
     {
       "id": "erzincan-depremi-1939",
@@ -817,7 +897,19 @@
         "Encyclopaedia Britannica, \"Erzincan\" maddesi",
         "USGS (ABD Jeoloji Araştırmaları Kurumu) deprem kataloğu, 1939 Erzincan depremi kaydı"
       ],
-      "kategori": "felaketler"
+      "kategori": "felaketler",
+      "kesinlik": {
+        "kesin": [
+          "27 Aralık 1939'da gece 01.57'de Kuzey Anadolu Fayı üzerinde 7,8 büyüklüğünde bir deprem oldu. Fay, Erzincan'dan batıya doğru yaklaşık 350-360 kilometre boyunca yüzeye kadar kırıldı.",
+          "İsmet İnönü 31 Aralık'ta Erzincan'a ulaştı. Karlı yollarda demiryoluyla yardım gönderildi; şehir eski yerinden birkaç kilometre kuzeyde yeniden kuruldu.",
+          "Deprem sonrası 1944'te 4623 sayılı kanun çıkarıldı, 1945'te Türkiye'nin ilk resmî deprem bölgeleri haritası hazırlandı."
+        ],
+        "tartismali": [
+          "Kaç kişi öldü? İlk raporlar yaklaşık 8.000, ertesi gün 20.000 ölümden söz ediyordu. Bugün resmî kayıtlar ve uluslararası kataloglar 32.700 ile 32.968 arasında bir sayı verir; en sık anılan sayı 32.968'dir. Kaynağa göre küçük farklar görülür.",
+          "Kaç bina yıkıldı? Kaynaklara göre 116.000'i aşkın bina yıkıldı ya da ağır hasar gördü; hasar sınıflandırması kaynaktan kaynağa değiştiği için bu rakam yaklaşık kabul edilmelidir.",
+          "Hikâyedeki bazı ayrıntılar ölçümlere değil, anlatımlara dayanır: sarsıntının yaklaşık bir dakika sürdüğü ve sıcaklığın günler içinde eksi 30 dereceye indiği kaynaklarda “aktarılır”."
+        ]
+      }
     }
   ]
 }

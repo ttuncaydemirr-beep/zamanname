@@ -341,7 +341,19 @@
         ],
         "aciklama": "Der Text hält fest, dass die nach der Belohnung des Brenau College aufgetauchten 47 Steine laut einer Untersuchung von 1941 gefälscht sind und bis heute so eingeschätzt werden."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Im Jahr 1587 ließ sich unter der Statthalterschaft von John White eine Gruppe von etwa 115 Engländern auf Roanoke Island nieder. Am 18. August 1587 wurde Virginia Dare geboren.",
+        "Wegen des Krieges mit der Spanischen Armada konnte White erst 1590 zurückkehren. Die Siedlung war leer; an einem Pfosten stand „CROATOAN“, doch das Kreuz, das als Notzeichen vereinbart war, fehlte.",
+        "Croatoan war der Name einer nahen Insel und eines dort lebenden einheimischen Volkes, das den Kolonisten freundlich gesinnt war. Ein schriftliches Dokument, das das Schicksal der Kolonisten zeigt, wurde nicht gefunden."
+      ],
+      "tartismali": [
+        "Was geschah mit den Kolonisten? Die wichtigsten Ansichten sind: Sie gingen nach Croatoan und gingen unter den einheimischen Völkern auf; sie zogen in das im Landesinneren gelegene Gebiet „Site X“; sie zerstreuten sich wegen der Dürre von 1587–1589; sie wurden angegriffen oder kamen auf See um. Dass die in Hatteras und in Site X gefundenen Gegenstände europäischer Herkunft den Kolonisten gehörten, ist nicht bewiesen; keine Ansicht hat sich durchgesetzt.",
+        "Sind die Lumbee Nachkommen der Kolonisten? Dies wurde im 19. Jahrhundert behauptet. DNA-Untersuchungen laufen, aber es gibt kein sicheres Ergebnis, da keine eindeutig identifizierten Überreste von Kolonisten zum Vergleich vorliegen.",
+        "Sind die Dare-Steine echt? Die 47 Steine, die 1939–1940 auftauchten, gelten als Fälschungen. Beim ersten Stein sind die meisten Experten skeptisch, doch er ließ sich weder als echt noch als gefälscht beweisen. Die Erzählung, sie seien „spurlos verschwunden“, ist übertrieben; auch übernatürliche Erklärungen haben keine historische Grundlage."
+      ]
+    }
   },
   "tutankamon-laneti-1922": {
     "baslik": "Der Fluch des Pharao wurde in den Zeitungen geboren",
@@ -448,7 +460,19 @@
         ],
         "aciklama": "Laut Text findet sich eine solche Inschrift weder in Carters ausführlichen Aufzeichnungen noch unter den Fundstücken aus dem Grab. Die übrigen Antworten werden im Text als bekannte Tatsachen genannt."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Howard Carter fand die erste Stufe des Grabes am 4. November 1922. Die versiegelte Grabkammer wurde am 16. Februar 1923 geöffnet.",
+        "Lord Carnarvon starb am 5. April 1923 in Kairo. Todesursache war eine Infektion, die damit begann, dass beim Rasieren ein Mückenstich aufgeschnitten wurde, gefolgt von Blutvergiftung und Lungenentzündung.",
+        "Carter starb 1939 im Alter von 64 Jahren an Lymphdrüsenkrebs. Carnarvons Tochter Lady Evelyn, die bei der Öffnung des Grabes dabei war, lebte bis 1980."
+      ],
+      "tartismali": [
+        "Gibt es einen Fluch? Mark Nelsons 2002 im British Medical Journal veröffentlichte Studie untersuchte 44 Westler, die sich damals in Ägypten aufhielten. Zwischen der Lebensdauer der 25 Personen, die bei der Öffnung des Grabes anwesend waren, und der Lebensdauer der nicht Anwesenden zeigte sich kein bedeutsamer Unterschied; es gibt keinen Beleg für die Existenz eines Fluchs.",
+        "Haben Schimmelsporen sie getötet? Es wurde vermutet, Schimmelsporen in verschlossenen Gräbern könnten Atemwegserkrankungen auslösen. Ein Zusammenhang mit Carnarvons Tod wurde jedoch nicht bewiesen; seine Todesursache ist ohnehin bekannt.",
+        "Gab es im Grab eine Fluchinschrift? Eine Inschrift der Art „Den, der den Frieden des Pharao stört, wird der Tod mit seinen Schwingen treffen“ findet sich weder in Carters Aufzeichnungen noch auf Fundstücken aus dem Grab; in den Quellen ist sie nicht belegt. Die Erzählungen, beim Tod Carnarvons seien die Lichter Kairos ausgegangen und sein Hund habe geheult, beruhen auf unzuverlässigen Zeitungsberichten."
+      ]
+    }
   },
   "romanovlar-anastasia-1918": {
     "baslik": "Die DNA fand Anastasia",
@@ -555,7 +579,18 @@
         ],
         "aciklama": "Der Text hält fest, dass die Ergebnisse von 2009 bestätigten, dass die Überreste im zweiten Grab Alexei und einer Schwester gehörten und dass damit alle sieben Mitglieder der Familie gefunden waren. Woher der Befehl kam, ist dagegen weiterhin umstritten."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Zar Nikolaus II., seine Frau Alexandra, ihre fünf Kinder und vier Bedienstete wurden in der Nacht vom 16. auf den 17. Juli 1918 im Keller des Ipatjew-Hauses in Jekaterinburg getötet.",
+        "Die DNA-Analyse der 1991 geborgenen Überreste, 1994 veröffentlicht, identifizierte den Zaren, die Zarin und drei ihrer Töchter. Die Überreste im zweiten Grab, das 2007 gefunden wurde, erwiesen sich laut den 2009 veröffentlichten Ergebnissen als die von Alexei und einer der Töchter.",
+        "Anna Andersons DNA stimmte laut den 1995 veröffentlichten Ergebnissen nicht mit den Romanows überein; sie passte zu einem Verwandten der Familie Schanzkowska."
+      ],
+      "tartismali": [
+        "Wer befahl den Mord? Ob die Entscheidung vom örtlichen Uralsowjet oder aus Moskau kam, ist unter Historikern weiterhin umstritten; ein schriftlicher Befehl wurde nicht gefunden.",
+        "War die junge Frau im zweiten Grab Maria oder Anastasia? Die DNA verbindet beide mit der Familie, kann die beiden Schwestern aber nicht voneinander unterscheiden; russische und amerikanische Experten vertraten unterschiedliche Ansichten. Wer es auch war: Dass kein Romanow-Kind jene Nacht überlebte, ist nicht umstritten."
+      ]
+    }
   },
   "antikythera-mekanizmasi-mo-100": {
     "baslik": "Zahnräder vom Meeresgrund",
@@ -776,7 +811,19 @@
         ],
         "aciklama": "Der Text hält fest, dass Marci dieses Gerücht von Rafael Mnishovsky gehört hat, dass es sich um eine Überlieferung und nicht um ein Dokument handelt und dass sich in Rudolfs Rechnungen kein entsprechender Eintrag fand. Der Brief selbst liegt noch heute im Buch."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Das Manuskript wird heute in der Beinecke Rare Book and Manuscript Library der Yale University unter der Signatur MS 408 aufbewahrt. Wilfrid Voynich kaufte es 1912; der Buchhändler Hans P. Kraus schenkte es 1969.",
+        "Die 2009 an der University of Arizona durchgeführte Radiokarbondatierung zeigte, dass das Pergament zwischen 1404 und 1438 hergestellt wurde.",
+        "Die älteste bekannte Erwähnung des Buches ist der Brief des Prager Alchemisten Georg Baresch von 1639. Jan Marek Marci schickte das Buch 1665 oder 1666 mit einem Brief an Kircher."
+      ],
+      "tartismali": [
+        "Was ist das für ein Text? Es gibt drei Hauptansichten: eine unbekannte oder verlorene Sprache, ein verschlüsselter Text oder ein sinnloser Text, der nur wie Sprache aussieht. Die Worthäufigkeit folgt dem Zipfschen Gesetz, doch die Buchstabenfolgen sind repetitiver als in natürlichen Sprachen. Gordon Rugg stützte 2004 die „Schwindel“-These, indem er zeigte, dass sich ein ähnlich aussehender Text erzeugen lässt; das ist kein Beweis, sondern eine Möglichkeit. Keine Lösung konnte den gesamten Text schlüssig lesen.",
+        "Gehörte das Buch Rudolf II. und Roger Bacon? Marcis Brief gibt dies als Gerücht wieder, das er von einem Bekannten gehört hatte; in Rudolfs Rechnungen fand sich kein entsprechender Verkaufsvermerk. Auch das Radiokarbondatum weist auf mehr als ein Jahrhundert nach Bacon. Die Echtheit der verblassten Unterschrift Horcicky auf der ersten Seite ist ebenfalls umstritten.",
+        "Meldungen, es sei „endlich entschlüsselt“, wurden nicht bestätigt. Newbolds Bacon-Behauptung von 1921 wurde 1931 widerlegt; die „Ur-Romanisch“-Lösung von 2019 wurde von Experten rasch kritisiert. Behauptungen über Außerirdische oder eine andere Welt sind völlig haltlos; auch der Entstehungsort ist weiterhin unbekannt."
+      ]
+    }
   },
   "zigetvar-kanuni-turbesi-1566": {
     "baslik": "Das Grabmal unter den Weinbergen",
@@ -881,7 +928,19 @@
         ],
         "aciklama": "Laut Text gaben die Ungarn diesem Ort den vom Wort „türbe“ abgeleiteten Namen Turbék; der Ortsname lebte auch nach der Zerstörung des Bauwerks jahrhundertelang fort."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Süleyman der Prächtige starb im September 1566 während der Belagerung von Szigetvár in seinem Zelt; als Todesdatum nennen die Quellen den 6. oder 7. September. Großwesir Sokollu Mehmed Pascha hielt den Tod geheim; Prinz Selim bestieg am 24. September 1566 in Istanbul den Thron.",
+        "Der Leichnam des Sultans wurde nach Istanbul gebracht und in der Türbe an der Süleymaniye-Moschee beigesetzt. Selim II. ließ auch an der Stelle, an der sein Vater starb, eine Türbe errichten; der Bau wurde in den 1570er Jahren fertiggestellt.",
+        "Die Habsburger eroberten Szigetvár 1689 zurück, und die Türbe wurde Anfang der 1690er Jahre zerstört. Das Team um Norbert Pap von der Universität Pécs gab im Dezember 2015 bekannt, bei dem in den Weinbergen von Turbék-Zsibót gefundenen osmanischen Bauwerk handle es sich höchstwahrscheinlich um diese Türbe."
+      ],
+      "tartismali": [
+        "Ist das gefundene Bauwerk wirklich die Türbe? Die Befunde (quadratischer Grundriss, ähnliche Verzierungen wie an der Türbe in Istanbul, eine Anordnung, die mit einer Zeichnung von 1664 übereinstimmt) legen es nahe, doch es gibt keine Inschrift, die es direkt beweist. Die Forscher selbst formulierten das Ergebnis vorsichtig.",
+        "Ist das Herz dort begraben? Die Überlieferung, die inneren Organe seien nahe Szigetvár beigesetzt worden, beruht auf zeitgenössischen Quellen und ist weithin anerkannt; welche Organe begraben wurden, ist aber nicht sicher. Aus den Grabungen wurden keine solchen Überreste gemeldet. Erzählungen von einem Herzen in einem goldenen Gefäß oder die Behauptung, die Türbe liege unter der Kirche, wurden durch keinen Befund bestätigt.",
+        "Wie lange blieb der Tod geheim? Die Dauer der Geheimhaltung wird in den Quellen mit 42 bis 48 Tagen angegeben. Auch das Datum von Selims Thronbesteigung weicht in einigen Quellen um einige Tage ab."
+      ]
+    }
   },
   "mary-celeste-1872": {
     "baslik": "Ein Deck ohne Menschen",
@@ -987,7 +1046,19 @@
         ],
         "aciklama": "Der Text schildert, dass trotz des Verdachts des Generalstaatsanwalts kein Beweis für ein Verbrechen gefunden wurde und die Berger nach einer über drei Monate dauernden Untersuchung ein Sechstel des Versicherungswertes erhielten."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die Mary Celeste verließ New York am 7. November 1872 in Richtung Genua. Ihre Ladung bestand aus 1.701 Fässern Industriealkohol; an Bord waren Kapitän Briggs, seine Frau, ihre zweijährige Tochter und sieben Seeleute.",
+        "Die Dei Gratia fand das Schiff am 4.–5. Dezember 1872 im Atlantik zwischen den Azoren und Portugal ohne Besatzung. Das Beiboot, die Navigationsinstrumente und die Schiffspapiere außer dem Logbuch fehlten; Lebensmittel, Trinkwasser und die Habe der Seeleute waren an Ort und Stelle.",
+        "Das Seegericht in Gibraltar fand keinen Hinweis auf ein Verbrechen. Den Bergern wurde etwa ein Sechstel des Werts von Schiff und Ladung als Bergelohn zugesprochen."
+      ],
+      "tartismali": [
+        "Warum verließen sie das Schiff? Nach Ansicht vieler Historiker ist die wahrscheinlichste Erklärung, dass Briggs das Schiff in Gefahr glaubte und alle ins Beiboot holte; man vermutet, dass sich das Beiboot später vom Schiff losgerissen haben könnte. Über die Ursache gehen die Meinungen auseinander: Angst vor einer Explosion durch Alkoholdämpfe (ein Experiment von 2006 zeigte, dass dies möglich war, ist aber kein Beweis) oder eine Fehlentscheidung wegen Problemen mit Pumpe und Chronometer. Nichts davon wurde bewiesen; Piraten- oder Meuterei-Theorien sind schwach.",
+        "Standen heißer Tee auf dem Tisch und ein halb gegessenes Frühstück? Diese Einzelheiten kommen in den amtlichen Aussagen nicht vor; sie verbreiteten sich weitgehend durch eine fiktive Erzählung, die Arthur Conan Doyle 1884 anonym veröffentlichte. Auch Behauptungen über ein Meeresungeheuer und das Bermuda-Dreieck sind haltlos.",
+        "Spielte die Besatzung der Dei Gratia ein falsches Spiel? Der Staatsanwalt in Gibraltar hegte diesen Verdacht, doch es wurden keine Beweise gefunden. Es wird behauptet, Briggs und der Kapitän der Dei Gratia, Morehouse, hätten sich gekannt; es gibt keinen Beleg dafür, dass beide gemeinsam einen Plan ausheckten."
+      ]
+    }
   },
   "karun-hazinesi-1966": {
     "baslik": "Die lange Reise des geflügelten Seepferdchens",
@@ -1093,7 +1164,19 @@
         ],
         "aciklama": "Der Text schildert, dass sich aufgrund eines Hinweises 2006 herausstellte, dass die Brosche in der Vitrine eine Fälschung war. Das Original wurde 2012 in der deutschen Stadt Hagen gefunden und 2013 zurückgegeben. Das Fluchgerücht ist dagegen Volksglaube."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Die lydischen Grabhügel um das Dorf Güre in Uşak wurden von Mitte bis Ende der 1960er Jahre durch Raubgrabungen geplündert. Den größten Teil der Fundstücke kaufte das Metropolitan Museum of Art in New York in der zweiten Hälfte der 1960er Jahre.",
+        "Die Türkei verklagte das Museum 1987 in New York. Der Prozess endete 1993 mit einem Vergleich, und die Sammlung von 363 Stücken kehrte in die Türkei zurück.",
+        "Das Glanzstück der Sammlung, die Brosche mit dem geflügelten Seepferdchen, wurde höchstwahrscheinlich 2005 im Museum Uşak gegen eine Fälschung ausgetauscht. Das Stück wurde im November 2012 im deutschen Hagen sichergestellt und kehrte im März 2013 in die Türkei zurück."
+      ],
+      "tartismali": [
+        "Gehört der Schatz Krösus? Der Name führt in die Irre: Es gibt keinen Beleg, dass die Fundstücke Krösus (Karun) selbst gehörten. Die Gräber gehören der lydischen Elite; einige Stücke datieren in die Zeit vor Krösus, ins 7. Jahrhundert v. Chr.",
+        "Wie viele Stücke wurden geplündert? Die Gesamtzahl ist nicht genau bekannt. 1998 wurden zehn weitere Stücke aus Raubgrabungen sichergestellt; im Jahr 2000 wurden in einer Privatgalerie in Paris acht goldene Stücke gesehen, die man dem Schatz zurechnet. Einige Stücke befinden sich vermutlich noch in Sammlungen im Ausland. Auch zu den Zeitpunkten der Raubgrabungen und den Beteiligten machen die Quellen unterschiedliche Angaben; 1965–1968 ist der verbreitet genannte Zeitraum.",
+        "Aus welchem Grabhügel stammt die Brosche, und ist der Schatz verflucht? In der türkischen Presse heißt es meist, die Brosche stamme aus Aktepe, doch das ist nicht sicher. Das Gerücht, der Schatz sei verflucht, ist Volksglaube; es gibt keinen Beleg dafür."
+      ]
+    }
   },
   "agatha-christie-kayboluyor-1926": {
     "baslik": "Agatha Christie verschwindet",
@@ -1203,7 +1286,19 @@
         ],
         "aciklama": "Der Text stellt zwei Sichtweisen ausgewogen dar: einen Fugue-Zustand bzw. Gedächtnisverlust und eine bewusste Handlung. Auch hundert Jahre später ist die Episode nicht abschließend geklärt, und auch Christies Interview von 1928 hat die Debatte nicht beendet."
       }
-    ]
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Agatha Christie verließ ihr Haus in Sunningdale am Abend des 3. Dezember 1926 mit dem Auto. Ihr Wagen wurde am nächsten Morgen verlassen an einem Hang bei Newlands Corner in Surrey gefunden.",
+        "Am 14. Dezember 1926 wurde sie im Swan Hydropathic Hotel in Harrogate gefunden, wo sie unter dem Namen „Teresa Neele“ eingetragen war. Ihr Mann Archie sagte den Zeitungen, sie habe an Gedächtnisverlust gelitten.",
+        "1928 ließ sie sich von Archie scheiden; 1930 heiratete sie den Archäologen Max Mallowan."
+      ],
+      "tartismali": [
+        "Warum verschwand sie? Eine endgültige Antwort gibt es nicht. Andrew Norman vertritt einen durch ein Trauma ausgelösten „Fugue“-Zustand (vorübergehender Verlust von Identität und Gedächtnis); Lucy Worsley sieht eine Phase schwerer seelischer Erkrankung. Eine andere Ansicht hält es für eine bewusste Handlung, um Archie zu bestrafen; Edgar Wallace nannte es damals „geistige Vergeltung“. Laura Thompson verbindet einen echten Zusammenbruch mit der Gedächtnisverlust-Geschichte als Tarnung. Die Behauptung eines Werbegags beruht auf keinem Beleg. Christie erwähnte diese Tage in ihrer Autobiographie nicht.",
+        "Wie groß war die Suche? Die Presse sprach von Tausenden Freiwilligen, rund tausend Polizisten und Flugzeugen. Nach einem Brief der Polizei von Surrey vom 9. Februar 1927 waren die Zahlen stark übertrieben: Die Zahl der an den Suchen beteiligten Polizisten ging in die Dutzende, und die Kosten betrugen etwa 25 Pfund.",
+        "Wie verbrachte sie die Zeit im Hotel? Jared Cade schildert, sie habe einen Schal gekauft, sich massieren lassen und getanzt; Laura Thompson erhebt gegen dieses Buch ernste Einwände. Wie sie vom Fundort des Wagens nach Harrogate kam, ist ebenfalls nicht vollständig belegt."
+      ]
+    }
   },
   "dyatlov-gecidi-1959": {
     "baslik": "Djatlow-Pass: Neun Wanderer, die ihr Zelt von innen aufschnitten",

@@ -341,7 +341,19 @@
     ],
     "aciklama": "The text states that the 47 stones that appeared after Brenau College's reward were shown by a 1941 investigation to be fakes, and are regarded as such today."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "In 1587 a group of about 115 English settlers under the governorship of John White settled on Roanoke Island. Virginia Dare was born on 18 August 1587.",
+    "Because of the war with the Spanish Armada, White could return only in 1590. The settlement was empty; a post bore the word “CROATOAN,” but the cross that was the agreed distress signal was missing.",
+    "Croatoan was the name of a nearby island and of a native people who lived there and were friendly with the colonists. No written document showing the fate of the colonists has been found."
+   ],
+   "tartismali": [
+    "What happened to the colonists? The main views are these: they went to Croatoan and merged with the native peoples; they moved to the inland “Site X” area; they dispersed because of the drought of 1587-1589; they were attacked or lost at sea. It has not been proven that the European-made goods found at Hatteras and at Site X belonged to the colonists; no view has been settled.",
+    "Are the Lumbee people descendants of the colonists? This was suggested in the 19th century. DNA research continues, but there is no conclusive result because there are no definitively identified colonist remains to compare.",
+    "Are the Dare Stones genuine? The 47 stones that appeared in 1939-1940 are regarded as fakes. As for the first stone, most experts are doubtful, but it could be proven neither genuine nor fake. The story that they “vanished without a trace” is exaggerated; supernatural explanations also have no historical basis."
+   ]
+  }
  },
  "tutankamon-laneti-1922": {
   "baslik": "The Pharaoh's Curse Was Born in the Newspapers",
@@ -448,7 +460,19 @@
     ],
     "aciklama": "According to the text, no such inscription exists in Carter's detailed records or among the objects taken from the tomb. The other options are given in the text as known facts."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Howard Carter found the first step of the tomb on 4 November 1922. The sealed burial chamber was opened on 16 February 1923.",
+    "Lord Carnarvon died in Cairo on 5 April 1923. The cause of death was an infection that began when a mosquito bite was nicked while shaving, followed by blood poisoning and pneumonia.",
+    "Carter died of lymphatic cancer in 1939 at the age of 64. Carnarvon's daughter Lady Evelyn, who was present when the tomb was opened, lived until 1980."
+   ],
+   "tartismali": [
+    "Is there a curse? Mark Nelson's study, published in the British Medical Journal in 2002, examined 44 Westerners who were in Egypt at the time. No significant difference emerged between the lifespans of the 25 people present when the tomb was opened and those of the people who were not; there is no evidence supporting the existence of a curse.",
+    "Did mould spores kill them? It has been suggested that mould spores in sealed tombs could cause respiratory illness. But a link to Carnarvon's death was never proven; the cause of his death is already known.",
+    "Was there a curse inscription in the tomb? An inscription of the kind “Death will slay with his wings whoever disturbs the pharaoh's peace” appears neither in Carter's records nor on any object from the tomb; it is not confirmed in the sources. The stories that the lights of Cairo went out and his dog howled when Carnarvon died rest on unreliable newspaper reports."
+   ]
+  }
  },
  "romanovlar-anastasia-1918": {
   "baslik": "DNA Found Anastasia",
@@ -555,7 +579,18 @@
     ],
     "aciklama": "The text states that the 2009 results confirmed that the remains in the second grave belonged to Alexei and one sister, and that all seven members of the family had been found. Where the order came from is still disputed."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Tsar Nicholas II, his wife Alexandra, their five children and four attendants were killed in the basement of the Ipatiev House in Yekaterinburg on the night of 16-17 July 1918.",
+    "DNA analysis of the remains recovered in 1991, published in 1994, identified the tsar, the tsarina and three of their daughters. The remains in the second grave, found in 2007, were shown by results published in 2009 to belong to Alexei and one of the daughters.",
+    "According to results published in 1995, Anna Anderson's DNA did not match the Romanovs; it matched a relative of the Schanzkowska family."
+   ],
+   "tartismali": [
+    "Who ordered the murder? Historians still debate whether the decision came from the local Ural Soviet or from Moscow; no written order has been found.",
+    "Was the young woman in the second grave Maria or Anastasia? DNA links both to the family but cannot tell the two sisters apart; Russian and American experts have defended different views. Whichever it was, it is not in dispute that no Romanov child survived that night."
+   ]
+  }
  },
  "antikythera-mekanizmasi-mo-100": {
   "baslik": "Gears from the Sea Floor",
@@ -776,7 +811,19 @@
     ],
     "aciklama": "The text states that Marci heard this rumour from Rafael Mnishovsky, that it is hearsay rather than a document, and that no corresponding entry has been found in Rudolf's accounts. The letter itself still lies inside the book."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The manuscript is kept today at Yale University's Beinecke Rare Book and Manuscript Library as MS 408. Wilfrid Voynich bought it in 1912; the bookseller Hans P. Kraus donated it in 1969.",
+    "Radiocarbon dating carried out at the University of Arizona in 2009 showed that the parchment was prepared between 1404 and 1438.",
+    "The earliest known mention of the book is a letter of 1639 from the Prague alchemist Georg Baresch. In 1665 or 1666 Jan Marek Marci sent the book to Kircher with a letter."
+   ],
+   "tartismali": [
+    "What is the text? There are three main views: an unknown or lost language, an enciphered text, or a meaningless text that merely looks like language. Word frequency follows Zipf's law, but letter sequences are more repetitive than in natural languages. In 2004 Gordon Rugg supported the “hoax” view by showing that a text with a similar appearance could be generated; this is not proof, only a possibility. No solution has been able to read the whole text consistently.",
+    "Did the book belong to Rudolf II and Roger Bacon? Marci's letter reports this as hearsay he had heard from an acquaintance; no corresponding sale record has been found in Rudolf's accounts. The radiocarbon date also points to more than a century after Bacon. The authenticity of the faded Horcicky signature on the first page is also disputed.",
+    "Reports that it has “finally been solved” have not been verified. Newbold's 1921 Bacon claim was refuted in 1931; the 2019 “proto-Romance language” solution was quickly criticized by experts. Claims about aliens or another world are completely baseless; the place where it was written is also still unknown."
+   ]
+  }
  },
  "zigetvar-kanuni-turbesi-1566": {
   "baslik": "The Tomb Beneath the Vineyards",
@@ -881,7 +928,19 @@
     ],
     "aciklama": "According to the text, the Hungarians gave the place the name Turbék, derived from the word “türbe”; the place name survived for centuries even after the building was demolished."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Suleiman the Magnificent died in his tent during the siege of Szigetvár in September 1566; the sources give the date of death as 6 or 7 September. Grand Vizier Sokollu Mehmed Pasha concealed the death; Prince Selim ascended the throne in Istanbul on 24 September 1566.",
+    "The sultan's body was taken to Istanbul and buried in the tomb at the Süleymaniye. Selim II also had a tomb built at the place where his father died; the structure was completed in the 1570s.",
+    "The Habsburgs recaptured Szigetvár in 1689, and the tomb was demolished in the early 1690s. In December 2015 the team of Norbert Pap of the University of Pécs announced that an Ottoman structure found in the Turbék-Zsibót vineyards was most likely this tomb."
+   ],
+   "tartismali": [
+    "Is the structure that was found really the tomb? The findings (a square plan, decoration similar to that of the tomb in Istanbul, a layout matching a drawing of 1664) suggest so, but there is no inscription that proves it directly. The researchers themselves expressed the result cautiously.",
+    "Is the heart buried there? The tradition that the internal organs were buried near Szigetvár rests on contemporary sources and is widely accepted; but which organs were buried is not certain. No such remains have been reported from the excavations. Stories of a heart in a golden vessel, or the claim that the tomb lay beneath the church, have not been confirmed by any finding.",
+    "How long did the death stay secret? The length of the secrecy is given in the sources as between 42 and 48 days. The date of Selim's accession also differs by a few days in some sources."
+   ]
+  }
  },
  "mary-celeste-1872": {
   "baslik": "A Deck with No One on It",
@@ -987,7 +1046,19 @@
     ],
     "aciklama": "The text relates that, despite the Attorney General's suspicions, no evidence of a crime was found, and after an inquiry lasting more than three months the salvors were paid one sixth of the insured value."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Mary Celeste left New York for Genoa on 7 November 1872. Her cargo was 1,701 barrels of industrial alcohol; on board were Captain Briggs, his wife, their two-year-old daughter and seven sailors.",
+    "On 4-5 December 1872 the Dei Gratia found the ship without a crew in the Atlantic, between the Azores and Portugal. The lifeboat, the navigation instruments and the ship's papers other than the logbook were missing; the food, drinking water and the sailors' belongings were in place.",
+    "The admiralty court at Gibraltar found no evidence of a crime. The salvors were awarded about one-sixth of the value of the ship and cargo."
+   ],
+   "tartismali": [
+    "Why did they abandon her? According to many historians, the most likely explanation is that Briggs thought the ship was in danger and put everyone into the lifeboat; it is thought that the lifeboat may later have broken away from the ship. Opinions differ on the cause: fear of an explosion from alcohol fumes (a 2006 experiment showed this was possible, but it is not proof), or a wrong decision because of problems with the pump and the chronometer. None has been proven; pirate or mutiny theories are weak.",
+    "Were there hot tea on the table and a half-finished breakfast? These details do not appear in the official testimony; they spread largely from a fictional story that Arthur Conan Doyle published anonymously in 1884. Claims about a sea monster and the Bermuda Triangle are also baseless.",
+    "Did the Dei Gratia crew play a trick? The prosecutor at Gibraltar suspected this, but no evidence was found. It is claimed that Briggs and the Dei Gratia's captain, Morehouse, knew each other; there is no evidence that the two arranged a scheme together."
+   ]
+  }
  },
  "karun-hazinesi-1966": {
   "baslik": "The Long Journey of the Winged Seahorse",
@@ -1093,7 +1164,19 @@
     ],
     "aciklama": "The text relates that after a tip-off in 2006 the brooch in the display case was discovered to be a fake. The original was found in Hagen, Germany, in 2012 and returned in 2013. The curse rumour is folk belief."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "The Lydian tumuli around the village of Güre in Uşak were looted by illicit excavations from the mid to late 1960s. The Metropolitan Museum of Art in New York bought most of the artefacts in the second half of the 1960s.",
+    "Turkey sued the museum in New York in 1987. The case ended in a settlement in 1993, and the collection of 363 pieces returned to Turkey.",
+    "The collection's showpiece, the winged seahorse brooch, was most likely swapped for a fake at the Uşak Museum in 2005. The piece was recovered in Hagen, Germany, in November 2012 and returned to Turkey in March 2013."
+   ],
+   "tartismali": [
+    "Does the treasure belong to Croesus? The name is misleading: there is no evidence that the artefacts belonged to Croesus (Karun) himself. The tombs belong to the Lydian elite; some of the artefacts date to before Croesus, to the 7th century BC.",
+    "How many artefacts were plundered? The total number is not exactly known. In 1998 ten more pieces from illicit excavation were recovered; in 2000 eight gold objects thought to belong to the treasure were seen in a private gallery in Paris. Some pieces are thought still to be in collections abroad. The sources also give differing information about the dates of the illicit digs and who took part; 1965-1968 is the widely given date.",
+    "Which tumulus did the brooch come from, and is the treasure cursed? In the Turkish press the brooch is mostly said to have come from Aktepe, but this is not certain. The rumour that the treasure is cursed is folk belief; there is no evidence for it."
+   ]
+  }
  },
  "agatha-christie-kayboluyor-1926": {
   "baslik": "Agatha Christie Vanishes",
@@ -1203,7 +1286,19 @@
     ],
     "aciklama": "The text sets out two views in balance: a fugue state or memory loss, and a deliberate act. A hundred years on, the episode has still not been conclusively explained, and Christie's 1928 Daily Mail interview did not settle the debate either."
    }
-  ]
+  ],
+  "kesinlik": {
+   "kesin": [
+    "Agatha Christie left her home in Sunningdale by car on the evening of 3 December 1926. Her car was found abandoned the next morning on a slope at Newlands Corner in Surrey.",
+    "On 14 December 1926 she was found registered under the name “Teresa Neele” at the Swan Hydropathic Hotel in Harrogate. Her husband Archie told the newspapers that she had suffered memory loss.",
+    "She divorced Archie in 1928; in 1930 she married the archaeologist Max Mallowan."
+   ],
+   "tartismali": [
+    "Why did she disappear? There is no definitive answer. Andrew Norman argues for a trauma-induced “fugue” (temporary loss of identity and memory); Lucy Worsley sees a period of severe mental disturbance. Another view holds that it was a deliberate act to punish Archie; Edgar Wallace called it “mental retaliation” in those days. Laura Thompson combines a real breakdown with the amnesia story as a cover. The claim of a publicity stunt is not based on evidence. Christie did not mention these days in her autobiography.",
+    "How big was the search? The press spoke of thousands of volunteers, about a thousand police officers and aircraft. According to a letter from the Surrey Police dated 9 February 1927, the figures were greatly exaggerated: the number of police taking part in the searches was counted in dozens and the cost was about 25 pounds.",
+    "How did she spend her time at the hotel? Jared Cade describes her buying a shawl, having massages and dancing; Laura Thompson raises serious objections to this book. How she got from the place where the car was found to Harrogate is also not fully documented."
+   ]
+  }
  },
  "dyatlov-gecidi-1959": {
   "baslik": "Dyatlov Pass: Nine Hikers Who Cut Their Way Out of the Tent",

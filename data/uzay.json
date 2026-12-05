@@ -82,7 +82,18 @@
         "NASA: Chariots for Apollo ve Apollo 204 'NASA Response to Findings' belgeleri (NASA History Office)",
         "NASA Kennedy Space Center: 'Apollo 1 Crew Honored in New Tribute Exhibit' ve '55 Years Ago: The Apollo 1 Fire and Its Aftermath'",
         "Smithsonian National Air and Space Museum: Apollo 1"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "27 Ocak 1967'de 34 numaralı rampada, yakıtsız bir roketle yapılan “plugs-out” provası sırasında 18.31'de kabinde yangın çıktı; Gus Grissom, Ed White ve Roger Chaffee hayatını kaybetti.",
+          "Kabin 16,7 psia basınçlı saf oksijenle doluydu; üç parçalı kapağın içeriye açılan parçası, basınç varken açılamazdı.",
+          "Apollo 204 İnceleme Kurulu en olası başlatıcı olarak bir elektrik arkını gösterdi, sabotaj kanıtı bulmadı; kapak ve malzemeler yeniden tasarlandı ve insanlı uçuşlar Apollo 7 ile 11 Ekim 1968'de yeniden başladı."
+        ],
+        "tartismali": [
+          "Kıvılcım tam olarak nereden çıktı? Kurul, kabinin sol ekipman bölmesinde çevre kontrol sisteminin kablolarının yakınında bir ark saptadı; ama tek bir ateşleme kaynağı kesin olarak belirlenemedi. Bu bugün de belirsizdir.",
+          "Asıl sorumluluk kimde? Kurul, yangını ölümcül yapan koşulları (saf oksijen, yanıcı malzemeler, özensiz kablolama, yetersiz kaçış) ve program yönetimindeki eksikleri öne çıkardı. Sorumluluğun NASA ile yüklenici firma arasında nasıl paylaşıldığı konusunda tarihçiler ve dönemin yorumcuları farklı vurgular yapmıştır."
+        ]
+      }
     },
     {
       "id": "mavi-mermer-fotografi-1972",
@@ -164,7 +175,19 @@
         "NASA Earth Observatory: An EPIC New View of Earth (2015)",
         "Outside: The Mystery Behind Who Took the Blue Marble Photo (Erin Berger, 6 Aralık 2017)",
         "NASA: 50 Years Ago: Apollo 17 Lights Up the Night Sky on its Way to the Moon"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "7 Aralık 1972'de Apollo 17'nin Ay yolunda, fırlatmadan yaklaşık beş saat sonra çekilen kare (NASA arşiv no. AS17-148-22727), Dünya'yı bütünüyle aydınlık hâliyle gösterir; Afrika ve Antarktika karede görünür.",
+          "Apollo 17, ABD'nin gece fırlatılan ilk insanlı uçuşuydu ve Apollo programının son insanlı Ay göreviydi; mürettebat Eugene Cernan, Ronald Evans ve Harrison Schmitt'ti.",
+          "Fotoğraf, elde tutulan 70 milimetrelik bir Hasselblad ile çekildi."
+        ],
+        "tartismali": [
+          "Deklanşöre kim bastı? NASA kareyi resmen mürettebata atfeder. Schmitt kendisinin çektiğini hatırlar; eski NASA arşivcisi Mike Gentry'ye göre üçü de “Ben” demiştir ve NASA'nın iç incelemesi hiçbir iddiayı doğrulayamadı ya da çürütemedi. En yaygın tahmin Schmitt'tir, ama kesin belge yoktur.",
+          "Fotoğraf ters mi çevrildi? Derleme kaynaklara göre ham karede Güney Kutbu yukarıdaydı ve yayımlanan sürüm yaklaşık 180 derece çevrildi. Bu ayrıntı NASA'nın tanıtım sayfalarında yer almaz.",
+          "“En çok çoğaltılan fotoğraf” iddiası kesin mi? Bu tanım kesin bir sıralamaya değil, Gentry gibi kişilerin değerlendirmelerine dayanır. Çekim anının saati ve Dünya'dan uzaklık da kaynaklara göre değişir."
+        ]
+      }
     },
     {
       "id": "gagarin-vostok-1-1961",
@@ -247,7 +270,19 @@
         "NASA: 60 Years Ago, Soviets Select Their First Cosmonauts",
         "Smithsonian National Air and Space Museum: Why Yuri Gagarin Remains the First Man in Space; Smithsonian Magazine: How Yuri Gagarin Was Picked to Be First in Space",
         "Britannica: Yuri Gagarin; BBC Sky at Night Magazine: Yuri Gagarin, the first human in space; Anatoly Zak, RussianSpaceWeb: Vostok-1"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "12 Nisan 1961'de Yuri Gagarin, Vostok 1 ile Baykonur'dan kalkıp Dünya'nın çevresinde bir tur atan ilk insan oldu; uçuş resmî kayıtlarda 108 dakika sürdü.",
+          "Gagarin yere kapsülün içinde değil, yaklaşık 7 kilometre yükseklikte fırlayıp kendi paraşütüyle indi; kapsül ayrı indi.",
+          "27 Mart 1968'de eğitmen Vladimir Seryogin'le çıktığı bir MiG-15UTI eğitim uçuşunda uçak düştü ve Gagarin 34 yaşında öldü."
+        ],
+        "tartismali": [
+          "Fırlama ayrıntısı neden saklandı? Uçak pilotları için geçerli FAI kuralına göre rekorun sayılması için pilotun aracının içinde inmesi gerekiyordu. Smithsonian, ayrıntının Titov'un 1961'deki açıklamasıyla ortaya çıktığını yazar; başka kaynaklar zamanlamayı farklı anlatır. FAI sonradan başarıyı yeniden tanımlayıp rekorları geçerli saydı.",
+          "Uçuşun ayrıntıları neden tutarsız? Yörüngenin en yüksek noktası kaynaklara göre 301 ya da 327 kilometredir; iniş saati kaynaklar arasında yaklaşık 10 dakika ayrışır; Gagarin'i ilk gören kadın ve kızın adları da farklı yazılır.",
+          "1968'deki kaza neden oldu? Resmî soruşturma, uçağın bir kuş ya da balondan kaçınırken kontrolden çıktığını söyledi; Alexei Leonov 2013'te yakından geçen bir Su-15'in uçağı dalışa soktuğunu belirtti. Kesin neden hâlâ tartışılır."
+        ]
+      }
     },
     {
       "id": "laika-sputnik-2-1957",
@@ -330,7 +365,19 @@
         "Britannica: Laika",
         "Smithsonian Air & Space Magazine: Laika Declassified",
         "Radio Free Europe/Radio Liberty: Laika ve Sputnik 2 üzerine yazılar (rferl.org)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "3 Kasım 1957'de Sputnik 2 ile yörüngeye çıkan Laika, Dünya çevresinde dönen ilk hayvandı; uydunun geri dönüş sistemi yoktu, uçuş baştan tek yönlüydü.",
+          "Sputnik 2, 14 Nisan 1958'de atmosfere girip yandı.",
+          "Laika'dan sonra 19 Ağustos 1960'ta Belka ve Strelka yörüngeye çıktı ve sağ salim Dünya'ya döndü."
+        ],
+        "tartismali": [
+          "Laika ne zaman öldü? Sovyetler yıllarca değişen anlatımlar sundu; Ekim 2002'de Dimitri Malashenkov, stres ve aşırı ısınma yüzünden uçuştan birkaç saat sonra öldüğünü açıkladı. Kaynaklar süreyi beş-yedi saat ya da en fazla yedi saat verir; NASA da yalnızca “birkaç saat” der.",
+          "Kabin neden ısındı? Uydunun roketin ana kademesine bağlı kalmasının bir arıza mı yoksa tasarım gereği mi olduğu, ısı yalıtımının bir kısmının kaybolmasının nedeni ve yörüngenin güneşli bölümlerinin etkisi kaynaklara göre değişir.",
+          "Zehirli yemekle uyutma planı vardı mı? Köpeğin birkaç gün yaşayıp acı çekmeden uyutulacağı plan kaynaklarda aktarılır, ama ayrıntıları tartışmalıdır."
+        ]
+      }
     },
     {
       "id": "opportunity-mars-2004",
@@ -413,7 +460,19 @@
         "NASA Mars Exploration / NASA Science: Opportunity (Mars Exploration Rover B) görev sayfası ve 'Six Things to Know About NASA's Opportunity Mars Rover'",
         "Smithsonian National Air and Space Museum: Spirit and Opportunity: 10 Years Roving Across Mars",
         "Britannica: Opportunity (Mars rover)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Opportunity, 25 Ocak 2004'te (Greenwich saatiyle) Mars'ta Meridiani Planum'a hava yastıklarıyla indi; 90 sol (yaklaşık üç ay) için tasarlandı, yaklaşık 15 yıl çalıştı.",
+          "Araç geçmişte sıvı suyun varlığına dair kanıtlar buldu: hematit küreler (“yaban mersinleri”), tortul kayaçlar, jips damarları ve kil mineralleri. Toplam sürüşü yaklaşık 45 kilometre oldu.",
+          "Son sinyali 10 Haziran 2018'deki büyük toz fırtınası sırasında geldi; NASA görevi 13 Şubat 2019'da tamamlandı ilan etti."
+        ],
+        "tartismali": [
+          "“Pilim zayıf ve hava kararıyor” gerçekten son mesajı mıydı? Hayır. Bu cümle KPCC muhabiri Jacob Margolis'in bir yorumuydu; araç kelime değil sayısal veri gönderdi. Ekipten gelen çeviriler “enerjimiz kalmadı” gibi daha yalın bir anlam verir. Kaynaklarda aracın bu sözleri söylediği doğrulanmaz.",
+          "Opportunity neden sustu? Fırtınanın güneş enerjisini kesmesi öne çıkan nedendir; ama tozun panelleri örtmesi mi yoksa kurtulunamayan bir arıza mı olduğu kesin belirlenemedi. Fırtına dindikten sonra 45 gün yanıt gelmezse kalıcı bir arıza varsayılacaktı; NASA yine de rüzgârın panelleri temizleyebileceği umuduyla yaklaşık sekiz ay dinlemeyi sürdürdü.",
+          "İniş günü 24 mü, 25 Ocak mı? Greenwich saatine göre 25 Ocak, Kaliforniya'daki kontrol merkezinde ise 24 Ocak akşamıydı; tarih saat dilimine göre değişir."
+        ]
+      }
     },
     {
       "id": "pluton-kesfi-1930",
@@ -496,7 +555,18 @@
         "Lowell Observatory Archives: Pluto sergisi (The Discovery, Public Reaction)",
         "Uluslararası Astronomi Birliği (IAU): 2006 Genel Kurul basın bildirileri (iau0602, iau0603) ve 2017 yüzey adları bildirisi (iau1704)",
         "Johns Hopkins APL / NASA New Horizons: Tombaugh'un külleri; Smithsonian Magazine: How Pluto Got Its Name"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Clyde Tombaugh, Lowell Gözlemevi'nde göz kırpma karşılaştırıcısıyla 18 Şubat 1930'da Plüton'u buldu; keşif 13 Mart 1930'da duyuruldu.",
+          "Adı, Oxford'da 11 yaşındaki Venetia Burney önerdi; gözlemevi kadrosu Minerva, Cronus ve Pluto arasında oylama yaptı, Pluto seçildi ve ad 1 Mayıs 1930'da ilan edildi.",
+          "24 Ağustos 2006'da Uluslararası Astronomi Birliği, 6A kararıyla (237 evet, 157 hayır, 17 çekimser) Plüton'u cüce gezegen saydı; New Horizons 14 Temmuz 2015'te Plüton'un yaklaşık 12.500 kilometre (yaklaşık 7.800 mil) yakınından geçti."
+        ],
+        "tartismali": [
+          "Plüton bir gezegen mi? IAU'nun gezegen ölçütleri (özellikle “yörüngesini temizlemiş olmak” şartı) bazı gezegen bilimcilerince eleştirilir ve karar, Prag'daki genel kurula katılan gökbilimcilerin oyuyla alındı. Bilim camiasında tartışma tümüyle bitmiş değildir.",
+          "Keşif Lowell'in tahminini doğruladı mı? Plüton, Lowell'in aradığı Gezegen X'ten çok daha hafiftir; kütlesi Dünya'nın yüzde 0,25'inden azdır ve 1989'daki Voyager 2 geçişi, Neptün'ün kütlesinin sapmaları açıkladığını gösterdi. Bu yüzden keşif çoğu zaman Lowell'in hesabından çok Tombaugh'un sistematik taramasının sonucu olarak görülür."
+        ]
+      }
     },
     {
       "id": "sputnik-1-1957",
@@ -579,7 +649,19 @@
         "Roger D. Launius, \"NASA's Origins & the Dawn of the Space Age\", NASA Monographs in Aerospace History No. 10 (1998)",
         "Smithsonian National Air and Space Museum, \"Sputnik and the Space Age at 60\" (2017)",
         "Anatoly Zak, RussianSpaceWeb.com, Sputnik mission and pre-flight pages"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "4 Ekim 1957'de (Moskova saatiyle 22.28) Tyuratam'dan R-7 roketiyle fırlatılan Sputnik 1, 58 santimetre çapında ilk yapay uyduydu; yaklaşık 22 gün radyo sinyali verdi.",
+          "Uydu, Sergey Korolyov'un ekibinin işiydi; Korolyov'un adı o dönemde kamuoyundan gizli tutuldu.",
+          "Fırlatma ABD'de “Sputnik şoku”nu başlattı; NASA 1958'de kuruldu."
+        ],
+        "tartismali": [
+          "Sputnik şoku ne kadar büyüktü? ABD'de kamuoyu ve siyaset uyduya büyük bir tepki gösterdi; tarihçiler korkunun ne kadarının gerçek, ne kadarının siyaset ve basın tarafından büyütüldüğünü tartışır. Uydunun asıl çarpıcı yanı, onu taşıyan füzenin gücüydü.",
+          "Korolyov neden acele etti? Korolyov'un ABD'nin önce uydu atacağı kaygısı kaynaklarda geçer; ama tarihçi Asif Siddiqi, onun ABD'deki bir denemeyle ilgili bilgisinin hatalı olmuş olabileceğini not eder.",
+          "Küçük sayısal ayrışmalar var: Smithsonian çapı 58,3 santimetre olarak verir, NASA 58 santimetre; sinyal süresi de kaynaklara göre 21-22 gün arasında değişir."
+        ]
+      }
     },
     {
       "id": "tereskova-vostok-6-1963",
@@ -662,7 +744,19 @@
         "NASA: Valentina Tereshkova and Sally Ride - Women Space Pioneers; Britannica: Valentina Tereshkova, Svetlana Savitskaya",
         "Smithsonian Air & Space Magazine: Valentina Tereshkova's Journal Sheds New Light on Her Historic Spaceflight",
         "BBC Sky at Night Magazine: Valentina Tereshkova; Anatoly Zak, RussianSpaceWeb: Vostok-6"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "16 Haziran 1963'te Vostok 6 ile uzaya çıkan Valentina Tereşkova ilk kadın uzay yolcusu oldu; yaklaşık 71 saatte Dünya'nın çevresini 48 kez dolandı.",
+          "Tereşkova pilot değil, deneyimli bir paraşütçüydü; Gagarin gibi yaklaşık 7 kilometrede kapsülden fırlayıp paraşütle indi.",
+          "İkinci kadın, Svetlana Savitskaya, ancak 19 Ağustos 1982'de uçtu."
+        ],
+        "tartismali": [
+          "Uçuş sırasında sorun yaşandı mı? Tereşkova, aracın yönelim programının yörüngeyi alçaltmak yerine yükselttiğini, bunun düzeltildiğini anlattı; RussianSpaceWeb ise günlüğünde aracın yatış ekseninde yalpaladığı yazdığını belirtir. Anlatımlar ve günlük tam örtüşmez; yıllarca gizli tutulduğu için kesin tablo bugün de net değildir.",
+          "Seçimi kim yaptı, uçuş ne kadar iyi geçti? NASA'ya göre son seçimi Hruşçov yaptı; RussianSpaceWeb bunu aşırı basitleştirilmiş sayar. Bazı çağdaşların sonradan Tereşkova'yı eleştirmesi anonim ve çelişkili anlatımlara dayanır; kaynaklarda doğrulanmaz.",
+          "İniş yeri tam olarak neresi? Kaynaklar aynı bölgeyi, Kazakistan–Altay sınırı yakınını farklı tarif eder: RussianSpaceWeb Karaganda'nın yaklaşık 620 kilometre kuzeydoğusunu, başka kaynaklar Barnaul'un yaklaşık 200 kilometre batısını yazar. Kesin nokta kaynaklarda örtüşmez."
+        ]
+      }
     },
     {
       "id": "voyager-altin-plak-1977",
@@ -741,7 +835,19 @@
         "Smithsonian Magazine: What Is on Voyager's Golden Record? (2012) ve Smithsonian Sidedoor: Space Jams",
         "Kongre Kütüphanesi (Library of Congress) Folklife Today: Alan Lomax and the Voyager Golden Records",
         "The American Presidency Project: Voyager Spacecraft Statement by the President (29 Temmuz 1977); National Geographic: The Golden Records"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Voyager 2 20 Ağustos, Voyager 1 5 Eylül 1977'de fırlatıldı; her biri, Carl Sagan başkanlığındaki bir komitenin hazırladığı 30 santimetrelik altın kaplamalı bakır bir plak taşıyor.",
+          "Plakta 55 dilde selam, 115 görüntü, doğa sesleri ve 27 parçadan oluşan yaklaşık 90 dakikalık müzik var.",
+          "Voyager 1 25 Ağustos 2012'de, Voyager 2 5 Kasım 2018'de yıldızlararası uzaya geçti."
+        ],
+        "tartismali": [
+          "Beatles'ın “Here Comes the Sun” şarkısı neden yok? Ann Druyan, EMI'nin lisans için yüksek ücret istediğini, dört Beatle'ın ise hemen kabul ettiğini anlatır. Timothy Ferris ise şarkının hiç ciddi biçimde düşünülmediğini söylemiştir. İki anlatı bağdaşmıyor; hangisinin doğru olduğu bilinmiyor.",
+          "Plak ne kadar dayanır? “Milyonlarca, hatta milyarlarca yıl” sözü bir tahmindir, ölçülmüş bir değer değildir. Plağı birinin bulup bulmayacağı da bilinmez.",
+          "Voyager 1 ne zaman yıldızlararası uzaya geçti? 25 Ağustos 2012 tarihi parçacık yoğunluğundaki ani değişime dayanır ve bulgular 2013'te duyuruldu; geçişin belirtilerinden biri (manyetik alan yönü) beklendiği gibi değişmediği için başlangıçta bazı bilim insanları temkinliydi."
+        ]
+      }
     }
   ]
 }

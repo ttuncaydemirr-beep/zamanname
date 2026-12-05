@@ -446,7 +446,18 @@
         "Nelson Mandela Foundation arşivi",
         "Encyclopaedia Britannica, “Nelson Mandela” maddesi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Nelson Mandela, 11 Şubat 1990’da Victor Verster Hapishanesi’nden serbest bırakıldı; yaklaşık yirmi yedi yıl hapis yatmıştı. Serbest kalışından dokuz gün önce Devlet Başkanı F. W. de Klerk, ANC’nin yasağının kaldırıldığını açıklamıştı.",
+          "27 Nisan 1994’te Güney Afrika’da ırk ayrımı olmaksızın ilk genel seçim yapıldı ve Mandela 10 Mayıs 1994’te ilk siyah cumhurbaşkanı olarak yemin etti. Mandela ve de Klerk 1993’te Nobel Barış Ödülü’nü paylaştı."
+        ],
+        "tartismali": [
+          "Serbest bırakılmasını ne sağladı? Tarihçiler uluslararası yaptırımların, ülke içindeki direnişin, ekonomik baskının ve Soğuk Savaş’ın sona ermesinin payını farklı ağırlıklarla değerlendirir. Tek bir neden gösterilmez.",
+          "Silahlı mücadelenin yeri nedir? Mandela 1961’de ANC’nin silahlı kanadı Umkhonto we Sizwe’nin kurulmasında rol aldı. Apartheid rejimi ve bazı ülkeler onu uzun yıllar “terörist” saydı; bugün ise çoğu kişi bu adımı barışçıl yolların kapandığı bir dönemde atılmış mecburi bir adım olarak görür, bazıları ise şiddet kullanımını eleştirmeye devam eder.",
+          "1990–1994 arasındaki şiddetin sorumlusu kimdi? Müzakereler sürerken binlerce kişi öldü. ANC, şiddetin arkasında gizli bir “üçüncü güç” olduğunu öne sürdü. Hakikat ve Uzlaşma Komisyonu merkezden yönetilen bir “üçüncü güç” için az kanıt buldu; ama güvenlik güçlerinden bazı kişilerin, kimi zaman sağcı gruplar ve Inkatha’nın bazı kesimleriyle birlikte şiddeti körüklediğini tespit etti. Sorumluluğun nasıl paylaşılacağı hâlâ tartışılır."
+        ]
+      }
     },
     {
       "id": "mete-han-hun-birligi-mo209",
@@ -526,7 +537,18 @@
         "Nicola Di Cosmo, Ancient China and Its Enemies (2002)",
         "Bahaeddin Ögel, Büyük Hun İmparatorluğu Tarihi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Mete (Çin kaynaklarında Modu), babası Teoman’ın yerine MÖ 209 dolayında Hun hükümdarı oldu. Doğuda Donghu’ları, batıda Yuezhi’leri yenerek bozkırda geniş bir siyasi birlik kurdu.",
+          "MÖ 200’de Han hanedanının kurucusu İmparator Gaozu, Baideng yakınlarında Hun atlıları tarafından kuşatıldı. Bunun ardından iki taraf arasında “heqin” denen düzen kuruldu; Han sarayı Hunlara hediye ve gelin gönderiyordu. Mete MÖ 174’te öldü."
+        ],
+        "tartismali": [
+          "Islıklı ok hikâyesi gerçek mi? Mete’nin gençliğine dair bilgilerin neredeyse tamamı Sima Qian’ın Shiji’sine dayanır; Sima Qian olaydan bir asırdan fazla sonra yazdı. Mete’nin babasının yerine şiddetle geçtiği genel kabul görür, ama adım adım ilerleyen “sadakat sınavı” sahneleri tarihçilerce temkinle okunur.",
+          "Askerî düzen kime ait? Ordunun onlu, yüzlü, binli birimlere ayrılması sıkça Mete’ye atfedilir; ne kadarının doğrudan ona ait olduğu tartışmalıdır. Han kaynaklarındaki asker sayıları da modern tarihçilerce abartılı bulunur.",
+          "Hunlar kimdi? Hunların hangi dili konuştuğu ve sonraki Türk ve Moğol halklarıyla bağı bilim dünyasında tartışılır; kesin bir uzlaşma yoktur."
+        ]
+      }
     },
     {
       "id": "bilge-kagan-orhun-yazitlari-732",
@@ -609,7 +631,18 @@
         "Christopher I. Beckwith, Empires of the Silk Road (2009)",
         "Encyclopaedia Britannica, \"Orkhon inscriptions\" maddesi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Kül Tigin Yazıtı 732’de, Bilge Kağan Yazıtı 735’te tamamlandı. İkisi de bugünkü Moğolistan’daki Orhun Vadisi’nde bulunur; Kül Tigin Yazıtı’nın bir yüzü Çincedir, diğer yüzlerinde Göktürk harfleriyle Türkçe metin yer alır.",
+          "Yazıtların alfabesini Danimarkalı dil bilimci Vilhelm Thomsen çözdü ve bunu 15 Aralık 1893’te duyurdu. Türkçe metni, hanedan üyesi Yollığ Tigin’in yazdığı yazıtın kendisinde belirtilir."
+        ],
+        "tartismali": [
+          "Ünlü cümle nasıl çevrilir? “Üze teŋri basmasar...” ile başlayan cümleyi Muharrem Ergin ve Talât Tekin farklı aktarır. “Türk bodun, ertiŋ, ökün” sözü de Ergin’de “titre ve kendine dön”, Tekin’de ise halkı pişmanlığa çağıran bir anlamdadır. Bazı kelimelerin anlamı hâlâ tartışılır.",
+          "Bilge Kağan nasıl öldü? Kaynaklar onun 734’te bir beyi tarafından zehirlendiğini aktarır. Zehirlemenin ayrıntıları ve arkasında kimin olduğu kesin olarak bilinmez.",
+          "Yazıtlar tarafsız bir tarih midir? Metinler hükümdarın kendi bakış açısından yazdırdığı birinci ağızdan öğüttür. Çin kaynakları ve komşu boylar aynı olaylara farklı bakar; tarihçiler bu yüzden yazıtları onlarla birlikte değerlendirir."
+        ]
+      }
     },
     {
       "id": "elizabeth-ispanyol-armadasi-1588",
@@ -688,7 +721,18 @@
         "Janet M. Green, \"'I My Self': Queen Elizabeth I's Oration at Tilbury Camp\", The Sixteenth Century Journal (1997)",
         "Encyclopaedia Britannica, \"Spanish Armada\" maddesi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "İspanyol donanması 1588 Mayıs’ının sonunda Lizbon’dan çıktı. Calais açıklarında İngiliz yangın gemileri saldırısı ve ardından Gravelines Muharebesi donanmanın düzenini bozdu; rüzgâr gemileri Kuzey Denizi’ne sürükledi.",
+          "İspanyol gemileri İskoçya’yı dolaşıp İrlanda kıyılarından dönmeye çalışırken fırtınalarda büyük kayıp verdi. İngiliz–İspanyol savaşı ancak 1604’teki Londra Antlaşması ile sona erdi; Armada’nın yenilgisi savaşı bitirmedi."
+        ],
+        "tartismali": [
+          "Elizabeth Tilbury’de ne söyledi? Bilinen metin, Leonel Sharp’ın mektubunda geçer ve ancak 1654’te yayımlandı; yani konuşmadan yaklaşık 66 yıl, Elizabeth’in ölümünden yarım yüzyıldan fazla bir süre sonra. Bazı tarihçiler metni büyük ölçüde gerçek sayar, bazıları sonradan düzenlendiğini düşünür. Kesin olan, Elizabeth’in askerlerin arasına girip seslendiğidir.",
+          "Armada kaç gemi kaybetti, kaç kişi öldü? Geri dönen gemi sayısı kaynaklarda genellikle 60–70 arasında verilir; ölenlerin sayısı kesin bilinmez ve binlerle ifade edilir. Ölümlerin önemli kısmı hastalık, açlık ve kazalardandı.",
+          "Yenilginin asıl nedeni nedir? Tarihçiler tek bir neden göstermez: Flandre’deki ordunun buluşma planındaki aksama, iletişim güçlükleri, İngiliz gemilerinin hızı ve topları ile kötü hava birlikte sayılır. Hangisinin daha ağır bastığı tartışmalıdır."
+        ]
+      }
     },
     {
       "id": "lincoln-gettysburg-konusmasi-1863",
@@ -767,7 +811,18 @@
         "Encyclopaedia Britannica, \"Gettysburg Address\" maddesi",
         "Library of Congress, \"The Gettysburg Address\" çevrimiçi sergisi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Lincoln, 19 Kasım 1863’te Gettysburg’daki Askerler Ulusal Mezarlığı’nın açılış töreninde yaklaşık 270 kelimelik konuşmasını yaptı. Törenin ana konuşmacısı Edward Everett’ti ve yaklaşık iki saat konuştu.",
+          "Konuşma, 1–3 Temmuz 1863’teki Gettysburg Muharebesi’nin ardından yapıldı. Lincoln’ün el yazısıyla beş kopyası günümüze ulaşmıştır ve bu kopyalar birbirinden küçük farklar gösterir."
+        ],
+        "tartismali": [
+          "Konuşmayı trende zarfın arkasına mı yazdı? Bu çok yaygın anlatı kaynaklarda doğrulanmaz. Tarihçilere göre Lincoln konuşmaya Washington’da başladı ve Gettysburg’da son düzeltmeleri yaptı.",
+          "Konuşmanın “gerçek” metni hangisi? Beş el yazması kopya arasında kelime farkları vardır, bu yüzden tek bir kesin metin yoktur. Bugün en çok kullanılan metin, Lincoln’ün 1864’te hazırladığı son kopyadır.",
+          "O gün nasıl karşılandı? Gazete tepkileri siyasi görüşe göre bölündü: Lincoln’ü destekleyenler övdü, karşıtları ise sert eleştirdi. Konuşmanın bugünkü ünü, o günkü etkisinden çok sonraki yıllarda oluşmuştur."
+        ]
+      }
     },
     {
       "id": "gandhi-tuz-yuruyusu-1930",
@@ -850,7 +905,18 @@
         "Ramachandra Guha, Gandhi: The Years That Changed the World, 1914–1948 (2018)",
         "Encyclopaedia Britannica, \"Salt March\" maddesi"
       ],
-      "kategori": "liderler"
+      "kategori": "liderler",
+      "kesinlik": {
+        "kesin": [
+          "Gandhi, 12 Mart 1930’da Sabarmati Aşramı’ndan 78 kişiyle yola çıktı. Yaklaşık 385 kilometrelik yolu 24 günde yürüdü ve 6 Nisan 1930’da Dandi’de kıyıdan tuz alarak tuz yasasını çiğnedi.",
+          "Gandhi 4–5 Mayıs 1930 gecesi tutuklandı. Mart 1931’de Gandhi–Irwin Antlaşması imzalandı; tutukluların çoğu serbest bırakıldı, ama bağımsızlık gibi büyük talepler karşılanmadı."
+        ],
+        "tartismali": [
+          "Yürüyüş ne işe yaradı? Hindistan 1947’de bağımsız oldu ve yürüyüş bağımsızlığı hemen getirmedi. Kimi tarihçiler onu bağımsızlık hareketini kitleselleştiren dönüm noktası sayar, kimileri ise somut siyasi kazancının sınırlı kaldığını vurgular.",
+          "Kaç kişi tutuklandı? Kampanya boyunca tutuklananların sayısı için en az 60.000 rakamı verilir; bazı tahminler daha yüksektir. Kesin sayı bilinmez.",
+          "Herkes eşit katıldı mı? Kampanyada Müslümanların katılımı görece sınırlı kaldı ve Gandhi’nin umduğu toplumsal birlik tam sağlanamadı. Bu eksikliğin nedenleri tarihçiler arasında tartışılır."
+        ]
+      }
     },
     {
       "id": "canossa-yolu-1077",
@@ -933,7 +999,17 @@
         "Neue Deutsche Biographie (Deutsche Biographie): Heinrich IV. (Salier) ve Mathilde von Tuszien maddeleri",
         "Gregorius VII'nin Alman prenslerine mektubu, 28 Ocak 1077 (Register IV, 12; Yale Avalon Project'teki İngilizce çeviri)",
         "Ernst-Dieter Hehl, Gregor VII. und Heinrich IV. in Canossa 1077: Paenitentia – absolutio – honor (MGH Studien und Texte 66, 2019)"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Aforoz edilmiş Alman Kralı IV. Heinrich, Ocak 1077’de Canossa Kalesi’ne gitti. Papa VII. Gregorius, 28 Ocak 1077’de onun aforozunu kaldırdı.",
+          "Af, Heinrich’in tahtını güvenceye almadı. Alman prensleri 15 Mart 1077’de Rudolf von Rheinfelden’i karşı kral seçti ve iç savaş başladı. Papalık ile krallık arasındaki yatırım çatışması ancak 1122’de Worms Konkordatosu ile sona erdi."
+        ],
+        "tartismali": [
+          "Heinrich kaç gün bekledi? Gregorius’un mektubu üç gün der; Lampert ise görüşmenin dördüncü gün yapıldığını yazar. Kar, yalın ayak bekleyiş ve soğuk gibi ayrıntıların büyük kısmı da bu iki taraflı kaynaklardan gelir ve abartılı olabilir.",
+          "Canossa bir aşağılanma mıydı, kurnazlık mı? Kimi tarihçi Heinrich’in hamlesini siyasi bir ustalık sayar, çünkü prenslerin isyanı dinsel dayanağını yitirdi. Kimileri bunu aşağılanma olarak görür. Johannes Fried ise uzun hazırlanmış bir barış anlaşması olduğunu savunur; bu görüş genel kabul görmemiştir."
+        ]
+      }
     },
     {
       "id": "kanun-i-esasi-1876",
@@ -1016,7 +1092,18 @@
         "TBMM: 1876 Kanun-ı Esasi metni ve genel bilgiler (tbmm.gov.tr)",
         "Küre Ansiklopedi: İstanbul Konferansı",
         "Ferdi Çiftçioğlu, \"Kânûn-ı Esâsî'yi Macar Basınından Okumak\", Vakanüvis 9/2 (2024), s. 1096-1128 (DergiPark); Hakan Erdem (Karar) ve Erhan Afyoncu'nun (Sabah) Birinci Meşrutiyet üzerine yazıları gazete köşe yazılarıdır, akademik yayın değildir"
-      ]
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Kānûn-ı Esâsî, 23 Aralık 1876’da ilan edildi; 119 maddeydi. Meclis-i Umumî 19 Mart 1877’de açıldı, II. Abdülhamid 13 Şubat 1878’de Meclis-i Mebusan’ı süresiz tatil etti.",
+          "Anayasa resmen kaldırılmadı. II. Meşrutiyet’in ilanıyla 23 Temmuz 1908’de yeniden yürürlüğe girdi; 1909 değişikliğiyle parlamenter hükûmet modeli benimsendi ve 113. maddedeki sürgün yetkisi kaldırıldı."
+        ],
+        "tartismali": [
+          "113. madde kimin fikriydi? Maddeye padişahın isteğiyle girdiği genel kabul görür; Mithat Paşa’nın tutumu ise anlatılara göre değişir. Bir çalışma onun karşı çıktığını, Hakan Erdem itiraz etmediğini yazar; TDV ise sonunda taviz verdiğini belirtir.",
+          "Anayasa ne kadar özgürlükçüydü? TDV, değiştirilmesi zor olduğu için metni katı anayasalar arasında sayar. Hakan Erdem ise bakanlar meclise değil padişaha karşı sorumlu olduğu için sistemi “anayasal despotizm” diye niteler. Birinci Meşrutiyet’in gerçek bir anayasal düzen mi, sınırlı bir deneme mi olduğu hâlâ tartışılır.",
+          "Küçük ayrıntılar da kesin değildir. TBMM ilanı 24 Aralık’a koyarken çoğu kaynak 23 Aralık der; top atışı sayısı için 101 rakamı yalnızca Macar basınına dayanan bir çalışmada geçer. V. Murad’ın akıl hastalığının gerçekliği de kaynaklarda tartışmalıdır."
+        ]
+      }
     }
   ]
 }
