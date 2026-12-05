@@ -9,6 +9,7 @@
 |---|---|---|---|---|
 | 1 | İstanbul Depremi 1509 | 4 Ara 2026 17:10 | video/shorts-01-istanbul-depremi-1509.mp4 | müzik, seslendirme yok |
 | 2 | Mary Celeste 1872 | 6 Ara 2026 19:30 (zamanlandı) | video/shorts-02-mary-celeste-1872.mp4 | müzik, seslendirme yok |
+| 3 | İlk Nobel Töreni 1901 (125. yıl) | önerilen 10 Ara 2026 19:30 — CEO onayı bekliyor | video/shorts-03-ilk-nobel-toreni-1901.mp4 | ElevenLabs seslendirme (Kemal - Tarih Belgeseli Anlatıcısı, ff8TgPbmPoaByayJxcra, eleven_multilingual_v2, 482 kredi) + müzik |
 
 ## Kararlar (CEO onaylı)
 - Her video Tuncay'a önce önizleme olarak gösterilir; onaysız paylaşılmaz.
@@ -22,3 +23,4 @@
 - araclar/kare_*.py: Playwright ile katman PNG'leri (arka plan SVG + yazı katmanları + kapanış kartı; yazı tipleri sitedeki Literata/Barlow Condensed).
 - araclar/render_*.py: ffmpeg ile sahne başına mp4 (zoompan), concat, numpy ile üretilmiş telifsiz müzik; 1080x1920, 30 fps, ~26 sn.
 - Video dosyası bu dala (insta/video/) yüklenir; Metricool'a raw.githubusercontent.com adresi verilir.
+- Seslendirmeli akış (3. video): metni sayıları yazıyla yaz ("bin dokuz yüz bir", "zamanname nokta com"); creative_generate_speech (generations_count 1, önce estimate_only) → mp3'ü indir → creative_transcribe_audio (eleven_scribe_v1, ücretsiz) ile kelime zamanları → alt yazı parçaları bu zamanlara göre; ses ffmpeg atempo ile hafif hızlandırılabilir (3. videoda 1.12). Araçlar: kare_03_nobel.py, render_03.py.
