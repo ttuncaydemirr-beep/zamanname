@@ -4793,5 +4793,40 @@
       "dogru": 0,
       "aciklama": "Metne göre şalterler 28 voltluk sistem için yapılmıştı; yerdeki testte 65 volt kullanıldı, şalterler zarar gördü, kısa devre tankın patlamasına yol açtı."
     }
+  ],
+  "mohac-meydan-muharebesi-1526": [
+    {
+      "soru": "Kanuni Drava Nehri'ni geçerken Tomori'nin görevi neydi ve bu görev neden sonuçsuz kaldı?",
+      "secenekler": [
+        "Köprüyü yıkacaktı; takviye alamayınca geri çekildi",
+        "Osmanlı gemilerini batıracaktı; fırtına çıktığı için vazgeçti",
+        "Belgrad'ı savunacaktı; kale daha önce teslim olmuştu",
+        "Budin yolunu kapatacaktı; kral onu geri çağırdı"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre Tomori, gemilerle kurulan köprüyü yıkmakla görevliydi; takviye alamayınca geri çekildi ve Osmanlı ordusu Macaristan'ın içine girdi."
+    },
+    {
+      "soru": "Mohaç'ta Macar sol kanadındaki Perényi'nin süvari saldırısı neden başarısız oldu?",
+      "secenekler": [
+        "Köylü askerler ilk saldırıda cepheden kaçtı",
+        "Kral savaşın ortasında geri çekilme emri verdi",
+        "Tüfek ateşine tutuldu, arkasında piyade yoktu",
+        "Szapolyai'nın askerleri son anda cepheyi terk etti"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Perényi'nin ağır süvarisi yeniçerilerin yoğun tüfek ateşiyle karşılaştı ve arkasından piyade gelmediği için saldırısı başarısız oldu."
+    },
+    {
+      "soru": "Mohaç'tan sonra Macar tahtı için hangi iki aday ortaya çıktı?",
+      "secenekler": [
+        "Tomori ile şansölye Brodarics",
+        "Szapolyai ile Arşidük Ferdinand",
+        "Ferdinand ile şansölye Brodarics",
+        "Kanuni ile Erdel Voyvodası Szapolyai"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre bir soylu grubu Szapolyai'yı kral seçti; Ferdinand ise Habsburg-Jagello aile anlaşmasına dayanarak hak iddia etti ve 1527'de taç giydi."
+    }
   ]
 }
