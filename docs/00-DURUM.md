@@ -1,4 +1,4 @@
-# Zamanname — Durum ve devir notu (son güncelleme: 5 Aralık 2026 gece)
+# Zamanname — Durum ve devir notu (son güncelleme: 6 Aralık 2026 gece)
 
 Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir kuralı için CLAUDE.md'ye bak.
 (Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
@@ -93,3 +93,10 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Shorts 2–4: CEO YouTube Studio'dan zamanladı (Mary Celeste 6 Ara, Nobel 10 Ara, Marconi 15 Ara — CEO tarihi 15'te bıraktı; açıklamalar "bugün" demeyecek şekilde düzeltildi). Instagram Reels'i CEO elle paylaşıyor (Mary Celeste 6 Ara 00:05 yayınlandı).
 - Ocak 2027'den itibaren: salı + cuma 19:30 kısa video (YouTube + Instagram = 18 hak), 2 hak özel günlere; Story ve günlük akış gönderileri bitti. Kural: insta dalı video/NASIL-VIDEO.md. 24 Aralık 19:13 bu sohbette Ocak takvimi hatırlatması kurulu.
 - Eski "Zamanname Instagram aylık plan" görevi (her ayın 22'si, günlük gönderi + 3 Story) CEO onayıyla KAPATILDI. Gereksiz e-posta yönlendirme hatırlatması silindi. Umami (7 Ara 19:12) ve iki Google başlığı hatırlatması (5 Oca 19:07, 19:20) bu sohbete taşındı.
+
+## 6 Aralık 2026 gece — yeni sohbet (v14.11)
+- Hatırlatmalar bu sohbete taşındı, eski sohbettekiler silindi: 7 Ara 19:12 Umami + ana sayfa reklamı; 24 Ara 19:13 Ocak video takvimi; 5 Oca 19:07 Google başlık ölçümü; 5 Oca 19:20 yabancı dil seoBaslik önerisi.
+- v14.11 yeni hikâye: "Bataklıkta Biten İki Saat" (mohac-meydan-muharebesi-1526, savaslar; 4 dil, test, kesinlik, seoBaslik, 8 kaynak bağlantısı, özel kapak). Hat: Sonnet yazar → bağımsız Opus denetçi (64 iddia, 14 düzeltme) → 3 Sonnet çevirmen → Fable kapak. Toplam 138 hikâye, 44 özel sahne. Çalışma dosyaları /home/claude/yeni/mohac/ (geçici).
+- dogrula.py: telefon ana sayfa yükseklik sınırı 11800 → 12000 px (138 hikâyede 360 px'te 11825 px ölçüldü).
+- Ortak görev şablonları (geçici, /home/claude/yeni/): SAHNE_GOREV.md (Fable kapak ajanı kuralları; dogrula.py'den önce sunucu başlatılmalı), CEVIRI_GOREV.md (tek hikâye çevirisi).
+- Sıradaki: sonraki 10 kapak sahnesi (dal sohbet/sahne-10b; Pearl Harbor ve Çernobil hazır), kalan 3 hikâye (Rosetta, Süveyş, ENIAC).
