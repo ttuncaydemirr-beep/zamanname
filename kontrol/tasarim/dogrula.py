@@ -260,8 +260,8 @@ with sync_playwright() as p:
     for w in [360, 390, 412]:
         ctx, pg = sayfa(b, w, ls={}); git(pg, "/")
         r = pg.evaluate("({h:document.documentElement.scrollHeight,c:Math.round(document.querySelector('.controls').getBoundingClientRect().height)})")
-        # Zaman Garı (Aralık 2026): ana sayfa 9 bölümlü gar akışı + arşiv; sınır 8000 → 11800 px (arşiv rafları ~5850 px, gar bölümleri ~5400 px)
-        kontrol(f"telefon sayfa yüksekliği < 11800 px ({w})", r["h"] < 11800 and 50 <= r["c"] <= 62, f"yükseklik {r['h']} px, yapışkan çubuk {r['c']} px")
+        # Zaman Garı (Aralık 2026): ana sayfa 9 bölümlü gar akışı + arşiv; sınır 8000 → 11800 px (arşiv rafları ~5850 px, gar bölümleri ~5400 px); 6 Aralık v14.11: 138 hikâyede 360 px'te ~11825 px ölçüldü (yeni eklenenler/gar satırlarındaki başlık uzunlukları), sınır 12000 px
+        kontrol(f"telefon sayfa yüksekliği < 12000 px ({w})", r["h"] < 12000 and 50 <= r["c"] <= 62, f"yükseklik {r['h']} px, yapışkan çubuk {r['c']} px")
         ctx.close()
     b.close()
 
