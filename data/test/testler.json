@@ -4653,5 +4653,40 @@
       "dogru": 3,
       "aciklama": "Metne göre Voyager 1, 25 Ağustos 2012'de yıldızlararası uzaya geçti; Voyager 2 aynı sınırı 5 Kasım 2018'de aştı."
     }
+  ],
+  "kadinlara-secme-secilme-hakki-1934": [
+    {
+      "soru": "Haziran 1923'te kurulmak istenen Kadınlar Halk Fırkası'na neden izin verilmedi?",
+      "secenekler": [
+        "Kurucuları arasında hiç İstanbullu yoktu",
+        "1909 tarihli seçim kanunu kadınlara seçme hakkı tanımıyordu",
+        "Kurtuluş Savaşı henüz bitmemişti",
+        "Meclis bütün yeni partileri kapatmıştı"
+      ],
+      "dogru": 1,
+      "aciklama": "Başvuru, kadınlara seçme hakkı tanımayan 1909 tarihli seçim kanunu gerekçe gösterilerek reddedildi; kadınlar da partiyi Türk Kadınlar Birliği adlı bir derneğe dönüştürdü."
+    },
+    {
+      "soru": "Kadınlar milletvekili seçme hakkını kazanmadan önce hangi adımlar atılmıştı?",
+      "secenekler": [
+        "Yalnızca köy muhtarlığı seçimleri kadınlara açılmıştı",
+        "Kadınlar 1924 Anayasası ile her seçimde oy kullanabiliyordu",
+        "Önce belediye seçimlerinde (1930), sonra köy seçimlerinde (1933) seçme ve seçilme hakkı tanınmıştı",
+        "Kadınlar önce senato seçimlerinde oy kullanmıştı"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre hak basamak basamak geldi: 1930'da Belediye Kanunu, 1933'te Köy Kanunu'ndaki değişiklik kadınlara yerel düzeyde seçme ve seçilme hakkı verdi."
+    },
+    {
+      "soru": "8 Şubat 1935 seçimlerinde kaç kadın milletvekili seçildi ve sayı daha sonra nasıl değişti?",
+      "secenekler": [
+        "17 kadın seçildi, 1936'daki ara seçimle sayı 18'e çıktı",
+        "18 kadın seçildi, sayı sonra 17'ye düştü",
+        "15 kadın seçildi, 1936'daki ara seçimle sayı 17'ye çıktı",
+        "17 kadın seçildi, sayı dönem sonuna kadar değişmedi"
+      ],
+      "dogru": 0,
+      "aciklama": "17 kadın milletvekili seçildi; 1936'da Çankırı'daki ara seçimde Hatice Özgener'in de seçilmesiyle sayı 18'e yükseldi."
+    }
   ]
 }
