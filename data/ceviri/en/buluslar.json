@@ -1,6 +1,7 @@
 {
  "arsimet-kaldirma-kuvveti-mo-250": {
   "baslik": "A Cry from the Bathhouse: Archimedes and the Secret of Water",
+  "seoBaslik": "Archimedes' Principle c. 250 BC: A Cry from the Bathhouse",
   "altBaslik": "A king's crown, a mathematician's stubbornness, and an \"I've found it!\" story that has been told for centuries.",
   "ozet": "Archimedes, the greatest mathematician of the ancient world, worked out why objects immersed in water seem to grow lighter. The tale of him running naked from the bathhouse may be a legend, but the principle he discovered still keeps ships afloat today.",
   "yer": "Syracuse (Syrakusai), Sicily",
@@ -230,6 +231,7 @@
  },
  "hezarfen-ahmed-celebi-ucus-1632": {
   "baslik": "From Galata to Uskudar: The Wings of Hezarfen",
+  "seoBaslik": "Hezarfen Ahmed Çelebi 1630s: From Galata to Üsküdar",
   "altBaslik": "The story of the man who glided across the Bosphorus, handed down to us from a traveler's pen.",
   "ozet": "According to Evliya Celebi, Hezarfen Ahmed Celebi leapt from the Galata Tower on wings of his own making, crossed the Bosphorus and landed in Uskudar. Evliya is the only source to tell of the event; the story is therefore not a document but a powerful legend.",
   "yer": "Istanbul, Ottoman Empire",
@@ -582,6 +584,7 @@
  },
  "ibn-sina-kanun-1025": {
   "baslik": "The Book Read Forty Times: Ibn Sina and al-Qanun",
+  "seoBaslik": "Canon of Medicine c. 1025: The Book Read Forty Times",
   "altBaslik": "The determination of a young physician from Bukhara became a medical book that was taught for six centuries.",
   "ozet": "Ibn Sina (Avicenna) gathered scattered medical knowledge into an orderly encyclopedia in five books. After it was translated into Latin, al-Qanun fi'l-Tibb (The Canon of Medicine) stayed in the hands of physicians in Europe too for centuries.",
   "yer": "Gurgan (Jurjan), Hamadan and Isfahan, Iran",
@@ -821,6 +824,7 @@
  },
  "takiyuddin-istanbul-rasathanesi-1577": {
   "baslik": "The Man Who Measured the Sky on the Heights of Tophane: Taqi al-Din",
+  "seoBaslik": "Taqi al-Din's Observatory 1577: Measuring the Sky in Tophane",
   "altBaslik": "One of the most advanced observatories of its age was built in Istanbul and torn down three years later. Why it was destroyed is still debated.",
   "ozet": "Taqi al-Din, the chief astronomer (müneccimbaşı), built an observatory on the heights of Tophane with the permission of Murad III and measured the sky with instruments of his own design. The observatory was demolished on 22 January 1580 by the sultan's order; historians offer different interpretations of the reason.",
   "yer": "Tophane, Istanbul",
@@ -938,6 +942,7 @@
  },
  "curie-polonyum-radyum-1898": {
   "baslik": "Tubes Glowing in the Dark: The Curies and Radium",
+  "seoBaslik": "Discovery of Radium 1898: Tubes Glowing in the Dark",
   "altBaslik": "Marie and Pierre Curie found two new elements in a mining waste and gave a name to invisible rays.",
   "ozet": "Measuring the strange rays given off by uranium, Marie Curie noticed that some ores were far more active than expected. Together with Pierre Curie she announced polonium and radium in 1898; to prove it, they spent years processing tons of ore.",
   "yer": "Paris, France",
@@ -1183,6 +1188,7 @@
  },
  "marconi-atlantik-sinyali-1901": {
   "baslik": "Three Dots: Marconi and the Signal That Crossed the Ocean",
+  "seoBaslik": "Marconi's Transatlantic Signal 1901: Three Dots",
   "altBaslik": "On a windswept hill in Newfoundland, a wire carried aloft by a kite and three faint clicks from across the ocean: a moment still debated today.",
   "ozet": "On 12 December 1901, Marconi reported hearing the Morse letter \"S\", sent from Cornwall, in Newfoundland. The only other person who said he heard it was his assistant, and no printed record exists; but two months later a documented reception aboard a ship showed that the Atlantic could be crossed.",
   "yer": "St. John's (Signal Hill), Newfoundland, and Poldhu, Cornwall",
@@ -1302,6 +1308,7 @@
  },
  "ilk-nobel-toreni-1901": {
   "baslik": "From a Secret Will to the First Prizes: The 1901 Nobel Ceremony",
+  "seoBaslik": "First Nobel Prize Ceremony 1901: From a Secret Will",
   "altBaslik": "A decision the inventor of dynamite shared with no one became reality five years after his death, in Stockholm and Kristiania.",
   "ozet": "Alfred Nobel's will surprised his family, drew legal objections, and took years to put into effect. On 10 December 1901, in Stockholm and Kristiania, the first Nobel Prizes finally found their recipients.",
   "yer": "Stockholm, Sweden, and Kristiania (present-day Oslo), Norway",
@@ -1424,6 +1431,7 @@
  },
  "baird-ilk-televizyon-gosterimi-1926": {
   "baslik": "From a Tea Chest to Soho: Baird and the First Television Demonstration",
+  "seoBaslik": "Baird's First Television Demonstration 1926",
   "altBaslik": "A disc cut from a hatbox, a ventriloquist's dummy head and forty guests: this is how television was first shown to the world.",
   "ozet": "On 26 January 1926, John Logie Baird showed members of the Royal Institution a moving face transmitted across a room in his workshop at Frith Street in London. His mechanical system was eventually beaten by electronic television, but the question \"who invented television?\" has no single answer.",
   "yer": "22 Frith Street, Soho, London, England (earlier, Hastings)",
@@ -1545,6 +1553,7 @@
  },
  "concorde-ilk-yolcu-ucusu-1976": {
   "baslik": "Two Concordes, One Countdown: Supersonic Travel Begins",
+  "seoBaslik": "Concorde First Commercial Flights 1976: Supersonic Travel",
   "altBaslik": "From London to Bahrain, from Paris to Rio: on 21 January 1976 two aircraft set off together after a 30-second countdown; the story behind them was woven from a treaty, a letter “e” and a great commercial disappointment.",
   "ozet": "On 21 January 1976, British Airways (London–Bahrain) and Air France (Paris–Dakar–Rio de Janeiro) Concordes took off at the same moment, flying the first scheduled supersonic passenger services. Yet because of the sonic boom, noise and cost, only 20 aircraft were built.",
   "yer": "London (Heathrow) and Paris, United Kingdom and France",

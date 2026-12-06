@@ -120,6 +120,7 @@
  },
  "kirkpinar-yagli-gures-1361": {
   "baslik": "The Legend of the Forty Springs",
+  "seoBaslik": "Kırkpınar Oil Wrestling 14th Century: The Forty Springs",
   "altBaslik": "Said to have been born of a wrestling match among the akıncı raiders who crossed into Rumelia, Kırkpınar has grown into a tradition of more than six hundred years.",
   "ozet": "According to legend, Kırkpınar began with a wrestling match among forty akıncı (Ottoman light cavalry raiders) who crossed into Rumelia, and it is regarded today as one of the oldest continuously held sporting events in the world. Every summer in Edirne's Sarayiçi, wrestlers smeared in olive oil step into the arena.",
   "yer": "Edirne and Samona (today in Greece), Thrace",
@@ -237,6 +238,7 @@
  },
  "floransa-kusatmasinda-calcio-1530": {
   "baslik": "A Match Under Siege",
+  "seoBaslik": "Calcio Fiorentino 1530: A Match Under Siege",
   "altBaslik": "Defying the armies at its gates, Florence played ball in its square.",
   "ozet": "While the imperial army besieged Florence, the city's people staged a game of \"calcio\" in the Piazza Santa Croce. This act of defiance became the legend of a rough street football that is still played today.",
   "yer": "Piazza Santa Croce, Florence, Italy",
@@ -350,6 +352,7 @@
  },
  "jesse-owens-berlin-1936": {
   "baslik": "Four Golds in Berlin",
+  "seoBaslik": "Jesse Owens 1936 Berlin Olympics: Four Golds",
   "altBaslik": "At Games that had become a stage for Nazi Germany's propaganda, a farmer's son from Alabama ran into history.",
   "ozet": "At the 1936 Berlin Olympics, where Hitler wanted to show the world Nazi ideology, the African American athlete Jesse Owens won four gold medals in six days. But when he returned home, the discrimination awaiting him had not changed.",
   "yer": "Olympic Stadium, Berlin, Germany",
@@ -589,6 +592,7 @@
  },
  "nika-ayaklanmasi-hipodrom-532": {
   "baslik": "\"Nika!\" Rising from the Hippodrome",
+  "seoBaslik": "Nika Riots 532: \"Nika!\" Rising from the Hippodrome",
   "altBaslik": "A city divided by its passion for chariot racing came within a week of unseating its emperor.",
   "ozet": "In Constantinople, the Blues and the Greens, the supporter factions of chariot racing, united for the first time in January 532 and rose against Emperor Justinian. The week-long revolt burned a large part of the city and ended with the deaths of tens of thousands of people in the Hippodrome.",
   "yer": "The Hippodrome of Constantinople, today's Sultanahmet Square, Istanbul",
@@ -707,6 +711,7 @@
  },
  "okmeydani-menzil-taslari-1835": {
   "baslik": "The Stones That Bear the Wind's Name",
+  "seoBaslik": "Okmeydanı Menzil Stones 1835: Stones Named for the Wind",
   "altBaslik": "On the ridges of Okmeydanı every record was carved into a stone; those stones still show where the arrow fell.",
   "ozet": "Okmeydanı (\"Arrow Field\"), which Mehmed the Conqueror set aside for archers after the conquest, became for centuries the center of distance archery. Every record shot was documented by a stone set up where the arrow fell; Mahmud II's shots in 1835 belong to the last brilliant period of this tradition.",
   "yer": "Okmeydanı, Beyoğlu, Istanbul",
@@ -826,6 +831,7 @@
  },
  "spyridon-louis-atina-maratonu-1896": {
   "baslik": "The Water Carrier from Marousi",
+  "seoBaslik": "Spyridon Louis 1896 Marathon: Water Carrier from Marousi",
   "altBaslik": "In the last great event of the first modern Olympics, a young man who carried water to Athens became the hero of an entire country.",
   "ozet": "At the 1896 Athens Olympics, the first Olympic marathon was run from the town of Marathon to Athens, a distance of about 40 kilometers. The Greek Spyridon Louis won the race in 2 hours 58 minutes 50 seconds and gave the host country the most beloved victory of the Games.",
   "yer": "From Marathon to the Panathenaic Stadium, Athens, Greece",
@@ -944,6 +950,7 @@
  },
  "abebe-bikila-roma-maratonu-1960": {
   "baslik": "Bare Feet on the Appian Way",
+  "seoBaslik": "Abebe Bikila 1960: Bare Feet on the Appian Way",
   "altBaslik": "On Rome's ancient roads, by torchlight, an Ethiopian soldier wrote Africa's first great gold into Olympic history.",
   "ozet": "The marathon at the 1960 Rome Olympics was won by the Ethiopian Abebe Bikila, running without shoes, in a world best time of 2:15:16.2. The finish line stood beneath the Arch of Constantine; the victory marked the beginning of a new era for African sport.",
   "yer": "Rome, Italy",
@@ -1062,6 +1069,7 @@
  },
  "londra-1948-turk-guresciler": {
   "baslik": "Six Golds in London",
+  "seoBaslik": "1948 London Olympics: Six Wrestling Golds for Turkey",
   "altBaslik": "In a city binding up the wounds of war, Turkish wrestlers returned from the mat with six Olympic titles.",
   "ozet": "At the 1948 London Games, the first Olympics after the Second World War, Turkey won 6 gold, 4 silver and 2 bronze medals. 11 of the 12 medals came from wrestling, and Turkey finished seventh in the medal table.",
   "yer": "London, United Kingdom",

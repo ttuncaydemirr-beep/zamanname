@@ -243,6 +243,7 @@
   },
   "kisisel-bilgisayar-ucluusu-1977": {
     "baslik": "Plug In and Use: The Three Computers of 1977",
+    "seoBaslik": "Apple II, PET and TRS-80 1977: Plug In and Use",
     "altBaslik": "Within a few months of one year, the Apple II, the Commodore PET and the TRS-80 presented the idea of a ready-made computer in three different ways.",
     "ozet": "In 1977 the Commodore PET (shown at CES in January), the Apple II (introduced at the West Coast Computer Faire in April) and the TRS-80 (announced on 3 August) brought the idea of a ready-made computer, not a kit, to the market. According to some sources, BYTE magazine later called this trio the \"Trinity\"; it is remembered among the machines that took computing beyond hobbyists.",
     "yer": "San Francisco, Chicago and Fort Worth, USA",
@@ -362,6 +363,7 @@
   },
   "kasparov-deep-blue-1997": {
     "baslik": "Nineteen Moves: Kasparov, Deep Blue and the One-Hour Final Game",
+    "seoBaslik": "Deep Blue vs. Kasparov 1997: Nineteen Moves, One Hour",
     "altBaslik": "The last game of a six-game match in New York lasted about an hour; but one move in the second game of that match was discussed for years.",
     "ozet": "On 11 May 1997 Garry Kasparov resigned the sixth and final game after 19 moves, and IBM's Deep Blue won the match 3.5-2.5. For the first time, a computer had beaten a reigning world champion in a match under tournament conditions; Kasparov's suspicion of cheating is still remembered today.",
     "yer": "Equitable Center, New York, USA",
@@ -483,6 +485,7 @@
   },
   "ilk-web-sitesi-cern-1991": {
     "baslik": "This Machine Is a Server: The First Website and the Web's Opening to Everyone",
+    "seoBaslik": "First Website at CERN 1991: This Machine Is a Server",
     "altBaslik": "A \"vague but exciting\" proposal about information getting lost at CERN, a NeXT computer, and software that in 1993 was released for everyone to use.",
     "ozet": "Tim Berners-Lee's March 1989 proposal at CERN became the first browser and server by the end of 1990 and, on 6 August 1991, an announcement on internet newsgroups. On 30 April 1993 CERN gave up its rights to the software and opened the Web to everyone.",
     "yer": "CERN, Geneva (Meyrin), Switzerland",
@@ -608,6 +611,7 @@
   },
   "nokia-snake-1998": {
     "baslik": "The Snake in Your Pocket: Nokia and Snake",
+    "seoBaslik": "Nokia Snake 1998: The Snake in Your Pocket",
     "altBaslik": "A grey 84 × 48 pixel screen, a few keys and an idea inherited from 1976: the game that reached hundreds of millions of phones.",
     "ozet": "Snake, which Taneli Armanto created for the Nokia 6110, reached phones in 1998. Rooted in the 1976 arcade game Blockade, this simple game became one of the best-known starting points of mobile gaming.",
     "yer": "Nokia, Finland",
@@ -858,6 +862,7 @@
   },
   "attention-is-all-you-need-2017": {
     "baslik": "Attention Is All You Need: The Birth of the Transformer",
+    "seoBaslik": "Attention Is All You Need 2017: The Birth of the Transformer",
     "altBaslik": "Eight names marked with an asterisk, a title borrowed from a Beatles song, and a new idea that stopped reading words one at a time.",
     "ozet": "On 12 June 2017, eight researchers at Google published a paper describing the Transformer, an architecture for machine translation built on a single mechanism, \"attention\". Its title nods to a Beatles song, and the fifteen-page paper became the foundation of most of today's large language models.",
     "yer": "Google Brain and Google Research, USA; presented in Long Beach, California",

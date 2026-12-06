@@ -1,6 +1,7 @@
 {
   "apollo-1-yangini-1967": {
     "baslik": "A Rehearsal Evening: Apollo 1 and the Lesson Learned",
+    "seoBaslik": "Apollo 1 Fire 1967: A Rehearsal Evening and Its Lesson",
     "altBaslik": "The loss at Launch Complex 34 on 27 January 1967 changed the Apollo programme from top to bottom, and the names of three astronauts were written into its memory.",
     "ozet": "During a pad rehearsal on 27 January 1967, Gus Grissom, Ed White and Roger Chaffee lost their lives. NASA's review board could not pinpoint the ignition source but called the test conditions \"extremely hazardous\"; the hatch, the materials and the cabin atmosphere were redesigned, and crewed flights resumed about 20 months later with Apollo 7.",
     "yer": "Cape Kennedy (Florida, USA), Launch Complex 34",
@@ -122,6 +123,7 @@
   },
   "mavi-mermer-fotografi-1972": {
     "baslik": "The Blue Marble: A Portrait of Earth Taken on the Way to the Moon",
+    "seoBaslik": "Blue Marble 1972: A Portrait of Earth on the Way to the Moon",
     "altBaslik": "A frame shot through a window about five hours after Apollo 17 set out for the Moon became one of the best-known photographs in history; yet who pressed the shutter is still not certain.",
     "ozet": "On 7 December 1972 the Apollo 17 crew photographed the Earth fully lit on their way to the Moon. Who took the picture known as the \"Blue Marble\" is still not certain today.",
     "yer": "On the way to the Moon, about 29,000 km from Earth (Apollo 17 spacecraft)",
@@ -243,6 +245,7 @@
   },
   "gagarin-vostok-1-1961": {
     "baslik": "Poyekhali! Gagarin's First Spaceflight",
+    "seoBaslik": "Yuri Gagarin's Vostok 1 Flight 1961: Poyekhali!",
     "altBaslik": "A small sphere lifting off from Baikonur, a single orbit of the Earth, and a man who came down on a separate parachute: the first human spaceflight and the detail that went untold for so long.",
     "ozet": "On 12 April 1961 Yuri Gagarin became the first human to circle the Earth in Vostok 1; the flight lasted 108 minutes in the official record. Gagarin did not land inside the capsule but ejected and came down under his own parachute, a detail that went untold for a long time because of record-keeping rules.",
     "yer": "Baikonur and the Saratov region, Soviet Union",
@@ -365,6 +368,7 @@
   },
   "laika-sputnik-2-1957": {
     "baslik": "Laika: From the Street to Orbit, a Flight with No Return",
+    "seoBaslik": "Laika the Space Dog 1957: From the Street to Orbit",
     "altBaslik": "A dog picked from the streets of Moscow, a satellite built in a few weeks, and a truth that came out more than forty years later.",
     "ozet": "Laika, launched into orbit aboard Sputnik 2 on 3 November 1957, was the first animal to orbit the Earth. The flight was designed with no return; that she died a few hours into the flight was disclosed only in 2002.",
     "yer": "Soviet launch site (in present-day Kazakhstan) and Earth orbit",
@@ -487,6 +491,7 @@
   },
   "opportunity-mars-2004": {
     "baslik": "Opportunity: A 90-Day Mission, a 15-Year Journey",
+    "seoBaslik": "Opportunity Rover 2004: A 90-Day Mission, 15 Years",
     "altBaslik": "The story of a Mars rover that began with a hole-in-one, fell silent in a dust storm and drove about 45 kilometres.",
     "ozet": "Opportunity landed on airbags at Meridiani Planum on Mars on 25 January 2004 (Greenwich time). Designed for a 90-day mission, the rover worked for about 15 years; it fell silent in the dust storm of June 2018, and NASA declared the mission complete on 13 February 2019.",
     "yer": "Meridiani Planum (Eagle Crater), Mars",
@@ -609,6 +614,7 @@
   },
   "pluton-kesfi-1930": {
     "baslik": "Blinking Plates and a Schoolgirl's Name: The Discovery of Pluto",
+    "seoBaslik": "Discovery of Pluto 1930: The Blinking Plates",
     "altBaslik": "On 18 February 1930 a farm boy found the ninth planet at Flagstaff; a few weeks later its name was born at an Oxford breakfast table, from an 11-year-old girl.",
     "ozet": "At Lowell Observatory, Clyde Tombaugh used a blink comparator to find the 'Planet X' that Percival Lowell had searched for; the discovery was announced on 13 March 1930. The name was suggested by 11-year-old Venetia Burney of Oxford. Pluto was classed as a dwarf planet in 2006 and was seen up close for the first time by New Horizons in 2015.",
     "yer": "Flagstaff (Arizona, USA) and Oxford (England)",
@@ -730,6 +736,7 @@
   },
   "sputnik-1-1957": {
     "baslik": "Beep Beep: Sputnik 1 and the First Sound of the Space Age",
+    "seoBaslik": "Sputnik 1 (1957): The First Sound of the Space Age",
     "altBaslik": "A polished metal sphere, four antennas and short clicks on the radio: an 83.6-kilogram satellite changed how the world looked at the sky.",
     "ozet": "On 4 October 1957 the Soviet Union put a 58-centimetre sphere, built by Sergey Korolev's team, into orbit on an R-7 rocket. Sputnik 1 transmitted for only 22 days, but it set off the \"Sputnik shock\" in the United States and opened the road to the founding of NASA.",
     "yer": "Tyuratam (Baikonur) Cosmodrome, Soviet Union; Earth orbit",
@@ -852,6 +859,7 @@
   },
   "tereskova-vostok-6-1963": {
     "baslik": "Chaika: Valentina Tereshkova's Three Days",
+    "seoBaslik": "Valentina Tereshkova 1963: Chaika's Three Days",
     "altBaslik": "A textile-mill worker, a parachute club and the first woman in orbit under the call sign \"Seagull\": the story of a brilliant achievement and the accounts that disagree about it.",
     "ozet": "On 16 June 1963 Valentina Tereshkova became the first woman in space in Vostok 6, circling the Earth 48 times in about 71 hours. The second woman flew only in 1982. Sources disagree about the difficulties of the flight.",
     "yer": "Baikonur and the Kazakhstan–Altai border region, Soviet Union",
@@ -974,6 +982,7 @@
   },
   "voyager-altin-plak-1977": {
     "baslik": "Greetings from Earth: The Voyager Golden Records",
+    "seoBaslik": "Voyager Golden Records 1977: Greetings from Earth",
     "altBaslik": "In 1977 two spacecraft were fitted with a record each; on it were greetings in 55 languages, 115 images and about 90 minutes of music.",
     "ozet": "Voyager 2 was launched on 20 August and Voyager 1 on 5 September 1977; both carry a gold-plated copper record prepared by a committee chaired by Carl Sagan. It holds greetings in 55 languages, 115 images, natural sounds and 90 minutes of music; Voyager 1 crossed into interstellar space in 2012.",
     "yer": "Cape Canaveral (Florida, USA) and interstellar space",
