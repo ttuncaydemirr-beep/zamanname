@@ -4828,5 +4828,40 @@
       "dogru": 1,
       "aciklama": "Metne göre bir soylu grubu Szapolyai'yı kral seçti; Ferdinand ise Habsburg-Jagello aile anlaşmasına dayanarak hak iddia etti ve 1527'de taç giydi."
     }
+  ],
+  "rosetta-tasi-1799": [
+    {
+      "soru": "Taşın üzerinde hangi üç yazı bulunur ve bunlardan hangisi bilginlerin işe başlamasını sağladı?",
+      "secenekler": [
+        "Hiyeroglif, demotik ve Yunanca; okunabilen Yunanca bölüm",
+        "Hiyeroglif, Latince ve Fenike; okunabilen Latince bölüm",
+        "Demotik, Yunanca ve Aramice; okunabilen Aramice bölüm",
+        "Hiyeroglif, demotik ve Kıptice; okunabilen Kıptice bölüm"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre taşta hiyeroglif, demotik ve Eski Yunanca yazılar var; Yunanca okunabiliyordu ve son satırları kararnamenin üç yazıyla yazılmasını emrettiği için bilginler öbür iki yazıyı onunla karşılaştırabildi."
+    },
+    {
+      "soru": "Taş neden Fransızların elinden çıkıp İngiltere'ye gitti?",
+      "secenekler": [
+        "Fransa taşı British Museum'a satmıştı",
+        "Fransız ordusu 1801'de teslim oldu ve kapitülasyon şartları eski eserlerin galiplere verilmesini içeriyordu",
+        "Mısır yönetimi taşı İngilizlere armağan etti",
+        "Napolyon taşı kendi isteğiyle İngiltere'ye gönderdi"
+      ],
+      "dogru": 1,
+      "aciklama": "Metinde Fransız ordusunun 1801'de İskenderiye'de teslim olduğu ve kapitülasyon şartlarının eski eserlerin galiplere verilmesini de içerdiği yazılıdır."
+    },
+    {
+      "soru": "Metne göre Champollion çözümünü hangi yıl ve hangi mektupla duyurdu?",
+      "secenekler": [
+        "1799'da, Menou'ya yazdığı mektupla",
+        "1814'te, Young'a yazdığı mektupla",
+        "1824'te, Weston'a yazdığı mektupla",
+        "1822'de, Dacier'ye yazdığı Lettre à M. Dacier ile"
+      ],
+      "dogru": 3,
+      "aciklama": "Champollion sonuçlarını Bon-Joseph Dacier'ye yazdığı Lettre à M. Dacier'de topladı; mektup 27 Eylül 1822'de Académie'de tanıtıldı."
+    }
   ]
 }
