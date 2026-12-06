@@ -4262,6 +4262,159 @@ const OZEL_SAHNE={
   s+=`<path d="M258 304 l3 -8" stroke="${I}" stroke-width="1.4" stroke-linecap="round"/>`;
   return s;
 },
+"rosetta-tasi-1799":(P,r)=>{
+  /* Reşid, Temmuz 1799 akşamı: eski kale duvarının dibinden çıkan kara granodiyorit taş. Üst köşeleri kırık yüzünde üç yazı bandı
+     (üstte soyut resim-işaretler ve iki halka, ortada akıcı el yazısı çizgileri, altta düzenli çentikler). Fener ışığı taşı alttan aydınlatır;
+     parlayan halkadan kopan işaretler göğe doğru süzülüp sadeleşir (taş "dilini geri verir"). Arkada Nil, hurmalar, kale ve yelkenliler.
+     Başlık ~2.3:1 kırpılır, "1799" sağ altta x≈320'den başlar: sağ alt yalnız düz nehir suyu. Portre, simge, okunur yazı yok. */
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P,N=OZ_N,U=234,YER=366;
+  const YUZ="M0 96 L13 72 L31 60 L50 31 L77 23 L103 5 L128 0 L151 15 L167 41 L185 53 L196 80 L196 238 L181 262 L161 288 L0 288z";
+  let s=`<defs><radialGradient id="${uid}rg"><stop offset="0" stop-color="${sun}" stop-opacity=".8"/><stop offset=".3" stop-color="${sun}" stop-opacity=".26"/><stop offset="1" stop-color="${sun}" stop-opacity="0"/></radialGradient>`;
+  s+=`<radialGradient id="${uid}rf"><stop offset="0" stop-color="${sun}" stop-opacity=".55"/><stop offset=".45" stop-color="${sun}" stop-opacity=".16"/><stop offset="1" stop-color="${sun}" stop-opacity="0"/></radialGradient>`;
+  s+=`<linearGradient id="${uid}rs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${f1}"/><stop offset="1" stop-color="${f2}"/></linearGradient>`;
+  s+=`<linearGradient id="${uid}rh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sun}" stop-opacity="0"/><stop offset="1" stop-color="${sun}" stop-opacity=".3"/></linearGradient>`;
+  s+=`<linearGradient id="${uid}rt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${f2}"/><stop offset=".55" stop-color="${I}"/><stop offset="1" stop-color="${f2}"/></linearGradient>`;
+  s+=`<linearGradient id="${uid}ry" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${sun}" stop-opacity=".5"/><stop offset="1" stop-color="${sun}" stop-opacity=".18"/></linearGradient>`;
+  s+=`<clipPath id="${uid}rc"><path d="${YUZ}"/></clipPath></defs>`;
+
+  // --- akşam göğü: ufka doğru açılan pus, alçak güneş ---
+  s+=`<rect y="96" width="800" height="${U-96}" fill="url(#${uid}rh)"/>`;
+  s+=`<circle cx="492" cy="212" r="210" fill="url(#${uid}rg)"/><circle cx="492" cy="212" r="27" fill="${sun}" opacity=".95"/>`;
+  for(const [x,y,w] of [[380,150,150],[560,128,190],[640,176,120],[330,186,90]])s+=`<rect x="${x}" y="${y}" width="${w}" height="2.2" rx="1.1" fill="${sun}" opacity=".16"/><rect x="${x+w*.2}" y="${y+5}" width="${w*.5}" height="1.4" rx=".7" fill="${sun}" opacity=".1"/>`;
+  // göçmen kuş dizisi
+  for(let i=0;i<7;i++){const x=640+i*17,y=92+Math.abs(i-2)*7+r()*3;s+=`<path d="M${N(x-5)} ${N(y-2)} Q${N(x-2)} ${N(y-4)} ${N(x)} ${N(y)} Q${N(x+2)} ${N(y-4)} ${N(x+5)} ${N(y-2)}" stroke="${I}" stroke-opacity=".7" stroke-width="1.3" fill="none" stroke-linecap="round"/>`}
+
+  // --- Nil ---
+  s+=`<rect y="${U}" width="800" height="${384-U}" fill="url(#${uid}rs)"/><rect y="${U}" width="800" height="26" fill="${sun}" opacity=".14"/>`;
+  for(let i=0;i<9;i++){const y=U+5+i*3.6,w=(70-i*4)*(.6+r()*.5);s+=`<rect x="${N(492-w/2+(r()-.5)*8)}" y="${N(y)}" width="${N(w)}" height="1.5" rx=".7" fill="${sun}" opacity="${(.62-i*.062).toFixed(2)}"/>`}
+  for(let i=0;i<10;i++){const x=300+r()*480,y=U+6+r()*26;s+=`<rect x="${N(x)}" y="${N(y)}" width="${N(16+r()*34)}" height="1" fill="${sun}" opacity="${(.1+r()*.12).toFixed(2)}"/>`}
+
+  // --- karşı kıyı: Reşid'in düz damlı evleri, hurmalıklar, kale ---
+  s+=`<path d="M250 ${U+2} Q330 ${U-8} 430 ${U-5} Q520 ${U-3} 580 ${U-6} Q700 ${U-11} 800 ${U-5} L800 ${U+3} L250 ${U+3}z" fill="${I}"/>`;
+  for(let x=300;x<446;){const w=9+r()*13,h=6+r()*13;s+=`<rect x="${N(x)}" y="${N(U-4-h)}" width="${N(w)}" height="${N(h+2)}" fill="${I}"/>`;if(h>10&&r()<.7)s+=`<rect x="${N(x+2+r()*(w-5))}" y="${N(U-h)}" width="1.6" height="2.6" fill="${sun}" opacity=".8"/>`;x+=w+r()*4}
+  s+=ozHurma(318,U-4,34,I,5)+ozHurma(362,U-6,44,I,-6)+ozHurma(374,U-5,28,I,4)+ozHurma(438,U-4,38,I,7)+ozHurma(566,U-5,36,I,-5)+ozHurma(748,U-7,46,I,-8)+ozHurma(766,U-6,30,I,5)+ozHurma(790,U-5,38,I,-3);
+  // kale: alçak sur, köşe tabyaları, orta kule, flama
+  s+=`<path d="M596 ${U-4} L600 ${U-25} L618 ${U-25} L620 ${U-19} L706 ${U-19} L708 ${U-25} L726 ${U-25} L730 ${U-4}z" fill="${I}"/><rect x="646" y="${U-37}" width="34" height="20" fill="${I}"/>`;
+  for(let x=624;x<704;x+=10)s+=`<rect x="${x}" y="${U-22}" width="5" height="3.4" fill="${I}"/>`;
+  for(let x=647;x<680;x+=8)s+=`<rect x="${x}" y="${U-40}" width="4.6" height="3.4" fill="${I}"/>`;
+  s+=`<rect x="662.2" y="${U-66}" width="1.6" height="30" fill="${I}"/><path d="M664 ${U-66} l17 3.4 l-5 3 l5 3 l-17 1.6z" fill="${sun}" opacity=".85"/>`;
+  s+=`<path d="M655 ${U-4} L655 ${U-13} Q660 ${U-18} 665 ${U-13} L665 ${U-4}z" fill="${sun}" opacity=".5"/><rect x="606" y="${U-17}" width="2" height="4" fill="${sun}" opacity=".6"/><rect x="716" y="${U-17}" width="2" height="4" fill="${sun}" opacity=".6"/>`;
+  s+=`<path d="M600 ${U-25} L618 ${U-25} M646 ${U-37} L680 ${U-37} M708 ${U-25} L726 ${U-25}" stroke="${sun}" stroke-opacity=".35" stroke-width="1"/>`;
+
+  // --- Nil yelkenlileri (üçgen yelken) ---
+  const yelkenli=(x,y,k,d)=>`<g transform="translate(${x} ${y}) scale(${N(k*d)} ${k})"><path d="M-22 0 Q-25 -5 -28 -7 L-14 -4 L18 -4 L27 -9 Q25 2 16 4 L-14 4 Q-20 3 -22 0z" fill="${I}"/><path d="M2 -4 L4 -34" stroke="${I}" stroke-width="1.8"/><path d="M-20 -8 L22 -52 Q20 -24 9 -8z" fill="${sun}" opacity=".86"/><path d="M-20 -8 L22 -52" stroke="${I}" stroke-width="1.6"/><path d="M-4 -10 Q8 -24 18 -40" stroke="${I}" stroke-opacity=".25" stroke-width="1" fill="none"/><rect x="-24" y="5" width="50" height="1.6" rx=".8" fill="${sun}" opacity=".3"/></g>`;
+  s+=yelkenli(388,256,.9,1)+yelkenli(726,246,.55,-1);
+
+  // --- ön kıyı (solda): kazı alanı ---
+  const KIYI=`M0 296 Q110 282 226 298 Q296 308 328 340 Q346 362 350 384`;
+  s+=`<path d="${KIYI} L0 384z" fill="${f2}"/><path d="${KIYI} L0 384z" fill="${I}" opacity=".42"/><path d="${KIYI}" fill="none" stroke="${sun}" stroke-opacity=".3" stroke-width="1.6"/>`;
+  // eski duvar kalıntısı: iri kesme taşlar
+  let duvar="";
+  [[-6,214,50,36],[44,222,40,28],[-10,250,38,34],[28,250,44,34],[72,258,30,26],[-4,284,46,32],[42,284,48,32],[-12,316,40,30],[28,316,42,30],[70,316,34,30],[-6,346,52,26],[46,346,50,26]].forEach(([x,y,w,h])=>{
+    const e=(r()-.5)*3;duvar+=`<path d="M${x} ${N(y+e)} L${x+w} ${N(y-e)} L${x+w} ${y+h} L${x} ${y+h}z" fill="${f2}" stroke="${I}" stroke-width="2.2"/><path d="M${x+2} ${N(y+e+1.6)} L${x+w-2} ${N(y-e+1.6)}" stroke="${sun}" stroke-opacity=".28" stroke-width="1.2"/>`});
+  s+=duvar+`<path d="M0 206 L46 212 L50 222 L84 226 L86 256 L102 260 L104 384 L0 384z" fill="${I}" opacity=".3"/>`;
+  // --- taşın arkasındaki ışık ---
+  s+=`<circle cx="176" cy="226" r="210" fill="url(#${uid}rf)" opacity=".7"/>`;
+  s+=`<ellipse cx="196" cy="${YER+3}" rx="150" ry="9" fill="${I}" opacity=".55"/>`;
+
+  // --- TAŞ ---
+  s+=`<g transform="translate(112 78) rotate(-3 98 288)">`;
+  // kalınlık: sağ yan ve kırık üst yüzeyler (batan güneşle aydınlık)
+  s+=`<path d="${YUZ}" transform="translate(19 -9)" fill="${f1}"/><path d="${YUZ}" transform="translate(19 -9)" fill="url(#${uid}ry)"/>`;
+  s+=`<path d="M196 80 L215 71 M185 53 L204 44 M167 41 L186 32 M151 15 L170 6 M128 0 L147 -9 M103 5 L122 -4 M77 23 L96 14 M50 31 L69 22 M31 60 L50 51 M13 72 L32 63 M196 238 L215 229 M181 262 L200 253 M161 288 L180 279" stroke="${I}" stroke-opacity=".5" stroke-width="1.2"/>`;
+  s+=`<path d="${YUZ}" transform="translate(19 -9)" fill="none" stroke="${I}" stroke-width="1.6" stroke-linejoin="round"/>`;
+  // ön yüz
+  s+=`<path d="${YUZ}" fill="url(#${uid}rt)"/><g clip-path="url(#${uid}rc)">`;
+  s+=`<circle cx="-70" cy="280" r="250" fill="url(#${uid}rf)" opacity=".8"/>`;
+  // granodiyorit benekleri + açık damar
+  let ben="";for(let i=0;i<150;i++)ben+=`<circle cx="${N(r()*196)}" cy="${N(r()*288)}" r="${N(.4+r()*.8)}" fill="${i%3?sun:I}" opacity="${(i%3?.07+r()*.12:.5).toFixed(2)}"/>`;
+  s+=ben+`<path d="M-4 150 Q40 118 70 60 Q84 34 100 0" stroke="${sun}" stroke-opacity=".09" stroke-width="7" fill="none"/>`;
+
+  // 1) üst bant: soyut resim-işaretler
+  let dolu="",cizgi="",halka="";
+  const isaret=(x,y,q,tip)=>{const h=q/2;
+    switch(tip){
+      case 0:return [``,`M${N(x-h*.6)} ${N(y)} a${N(h*.6)} ${N(h*.6)} 0 1 0 ${N(h*1.2)} 0 a${N(h*.6)} ${N(h*.6)} 0 1 0 ${N(-h*1.2)} 0`];
+      case 1:return [`M${N(x-h*.8)} ${N(y+h*.4)} A${N(h*.8)} ${N(h*.8)} 0 0 1 ${N(x+h*.8)} ${N(y+h*.4)}z`,``];
+      case 2:return [`M${N(x-1)} ${N(y-h)} h2 v${N(q)} h-2z`,``];
+      case 3:return [``,`M${N(x-h)} ${N(y+1)} l${N(h*.33)} -3 l${N(h*.33)} 3 l${N(h*.33)} -3 l${N(h*.33)} 3 l${N(h*.33)} -3 l${N(h*.33)} 3`];
+      case 4:return [`M${N(x)} ${N(y-h*.8)} L${N(x+h*.7)} ${N(y+h*.7)} L${N(x-h*.7)} ${N(y+h*.7)}z`,``];
+      case 5:return [``,`M${N(x-h*.6)} ${N(y-h*.6)} h${N(h*1.2)} v${N(h*1.2)} h${N(-h*1.2)}z`];
+      case 6:return [``,`M${N(x-h*.8)} ${N(y-h*.5)} Q${N(x)} ${N(y+h*1.3)} ${N(x+h*.8)} ${N(y-h*.5)}`];
+      case 7:return [`M${N(x-h*.9)} ${N(y)} Q${N(x-h*.2)} ${N(y-h*1.1)} ${N(x+h*.5)} ${N(y-h*.5)} L${N(x+h)} ${N(y-h*.7)} L${N(x+h*.6)} ${N(y-h*.1)} Q${N(x+h*.2)} ${N(y+h*.5)} ${N(x-h*.9)} ${N(y)}z`,`M${N(x-h*.1)} ${N(y+h*.2)} v${N(h*.8)} M${N(x+h*.3)} ${N(y+h*.1)} v${N(h*.9)}`];
+      case 8:return [`M${N(x-h*.8)} ${N(y-h*.6)} h${N(h*1.6)} v1.6 h${N(-h*1.6)}z M${N(x-h*.8)} ${N(y+h*.3)} h${N(h*1.6)} v1.6 h${N(-h*1.6)}z`,``];
+      case 9:return [`M${N(x-1.3)} ${N(y-h*.5)} a1.3 1.3 0 1 0 2.6 0 a1.3 1.3 0 1 0 -2.6 0 M${N(x-1.3)} ${N(y+h*.5)} a1.3 1.3 0 1 0 2.6 0 a1.3 1.3 0 1 0 -2.6 0`,``];
+      case 10:return [``,`M${N(x-h*.5)} ${N(y+h)} V${N(y-h*.4)} Q${N(x-h*.5)} ${N(y-h)} ${N(x+h*.5)} ${N(y-h)}`];
+      default:return [``,`M${N(x-h*.8)} ${N(y+h*.7)} L${N(x)} ${N(y-h*.8)} L${N(x+h*.8)} ${N(y+h*.7)}`];
+    }};
+  for(let row=0;row<8;row++){const y=10+row*12.2;
+    for(let x=9;x<192;){const q=8.4,tip=Math.floor(r()*12),[a,b]=isaret(x+4,y,q,tip);dolu+=a+" ";cizgi+=b+" ";x+=q+2.4+r()*1.6}
+    cizgi+=`M4 ${N(y+6.1)} H194 `}
+  s+=`<path d="${dolu.trim()}" fill="${sun}" opacity=".78"/><path d="${cizgi.trim()}" stroke="${sun}" stroke-opacity=".7" stroke-width="1.1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`;
+  // iki halka (kral adını çevreleyen oval çerçeve): biri fenerle parlıyor
+  const halkaCiz=(x,y,w,par)=>{let g=`<rect x="${x-2}" y="${y-6.4}" width="${w+4}" height="12.8" fill="${I}"/>`;
+    g+=`<rect x="${x}" y="${y-5.4}" width="${w}" height="10.8" rx="5.4" fill="${par?sun:"none"}" fill-opacity=".16" stroke="${sun}" stroke-width="${par?1.8:1.2}" stroke-opacity="${par?1:.75}"/><path d="M${x+w+1.4} ${y-5.6} v11.2" stroke="${sun}" stroke-width="${par?1.8:1.2}" stroke-opacity="${par?1:.75}"/>`;
+    let a="",b="";for(let k=0;k<Math.floor(w/9.5);k++){const [p,q2]=isaret(x+7.5+k*9.2,y,6.6,[7,1,5,3,9,0][k%6]);a+=p+" ";b+=q2+" "}
+    return g+`<path d="${a.trim()}" fill="${sun}" opacity="${par?1:.8}"/><path d="${b.trim()}" stroke="${sun}" stroke-opacity="${par?1:.8}" stroke-width="1.1" fill="none"/>`};
+  s+=halkaCiz(108,58.8,58,true)+halkaCiz(30,83.2,48,false);
+
+  // 2) orta bant: akıcı el yazısı çizgileri
+  let el="";
+  for(let row=0;row<12;row++){const y=109+row*7.1;let x=6+r()*4;
+    while(x<190){let d=`M${N(x)} ${N(y)}`;const n=2+Math.floor(r()*4);
+      for(let k=0;k<n;k++){const w=2.6+r()*3.4,q=r();
+        if(q<.3)d+=` q${N(w*.5)} ${N(-2.6-r()*1.6)} ${N(w)} 0`;
+        else if(q<.55)d+=` q${N(w*.4)} ${N(2.4+r())} ${N(w)} ${N(-.6)}`;
+        else if(q<.72)d+=` c${N(w*.2)} -4.4 ${N(w*1.1)} -3.6 ${N(w*.5)} -.6 q${N(w*.2)} 1.6 ${N(w*.6)} .6`;
+        else if(q<.86)d+=` l${N(w*.3)} ${N(-3.4)} l${N(w*.5)} ${N(3.6)}`;
+        else d+=` q${N(w)} .8 ${N(w*.6)} 3.2`;
+        x+=w}
+      el+=d+" ";x+=2.2+r()*3.4}}
+  s+=`<path d="${el.trim()}" stroke="${sun}" stroke-opacity=".62" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+  // 3) alt bant: düzenli, harf benzeri çentikler
+  let cen="";
+  for(let row=0;row<14;row++){const y=199+row*6.1;
+    for(let x=6.5;x<191;x+=3.5){const q=r();
+      if(q<.1){x+=1.2;continue}
+      if(q<.36)cen+=`M${N(x)} ${N(y-1.7)} v3.4 `;
+      else if(q<.5)cen+=`M${N(x-.9)} ${N(y+1.7)} l1.8 -3.4 `;
+      else if(q<.64)cen+=`M${N(x-.9)} ${N(y-1.7)} l1.8 3.4 `;
+      else if(q<.74)cen+=`M${N(x)} ${N(y-.2)} v1.9 `;
+      else if(q<.83)cen+=`M${N(x-1.1)} ${N(y)} h2.2 `;
+      else if(q<.92)cen+=`M${N(x+.9)} ${N(y-1.7)} l-1.8 1.7 l1.8 1.7 `;
+      else cen+=`M${N(x)} ${N(y-1.3)} v.5 M${N(x)} ${N(y+.9)} v.5 `}}
+  s+=`<path d="${cen.trim()}" stroke="${sun}" stroke-opacity=".6" stroke-width=".95" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+  // bant araları, aşınma ve kırık kenar kopukları
+  s+=`<rect x="0" y="101" width="196" height="3.4" fill="${I}" opacity=".85"/><rect x="0" y="191.6" width="196" height="3.4" fill="${I}" opacity=".85"/>`;
+  for(const [x,y,a,b,o] of [[4,150,10,22,.8],[192,128,8,26,.8],[176,274,26,16,.9],[70,286,30,6,.8],[150,196,16,5,.7],[20,236,12,7,.6],[96,170,14,5,.5],[58,26,12,8,.9],[170,48,9,10,.9],[8,98,12,9,.85]])s+=`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${I}" opacity="${o}"/>`;
+  s+=`<path d="M196 150 L170 162 L152 158 L120 176" stroke="${I}" stroke-width="1.6" fill="none" opacity=".8"/>`;
+  s+=`</g>`;
+  // yüzün kenarı: koyu pah + ışık alan kırık hat
+  s+=`<path d="${YUZ}" fill="none" stroke="${I}" stroke-width="5" stroke-linejoin="round"/>`;
+  s+=`<path d="M13 72 L31 60 L50 31 L77 23 L103 5 L128 0 L151 15 L167 41 L185 53 L196 80 L196 238" fill="none" stroke="${sun}" stroke-opacity=".6" stroke-width="1.5" stroke-linejoin="round"/>`;
+  s+=`</g>`;
+
+  // taşın dibindeki molozlar
+  for(const [x,y,w,h] of [[96,358,22,12],[286,356,24,13],[306,362,14,8],[156,362,16,8]])s+=`<path d="M${x} ${y+h} L${x+2} ${y+3} L${x+w*.5} ${y} L${x+w-2} ${y+4} L${x+w} ${y+h}z" fill="${f2}" stroke="${I}" stroke-width="1.6"/><path d="M${x+3} ${y+3.6} L${x+w*.5} ${y+1.4}" stroke="${sun}" stroke-opacity=".4" stroke-width="1"/>`;
+
+  // --- fener ---
+  const FX=66,FY=YER+4;
+  s+=`<circle cx="${FX}" cy="${FY-24}" r="120" fill="url(#${uid}rf)"/>`;
+  s+=`<rect x="${FX-13}" y="${FY-5}" width="26" height="5" rx="1.4" fill="${I}"/><rect x="${FX-10}" y="${FY-38}" width="20" height="33" fill="${sun}" fill-opacity=".22" stroke="${I}" stroke-width="2.4"/><path d="M${FX} ${FY-38} v33" stroke="${I}" stroke-width="1.2" opacity=".7"/>`;
+  s+=`<path d="M${FX} ${FY-9} Q${FX-5.4} ${FY-17} ${FX} ${FY-29} Q${FX+5.4} ${FY-17} ${FX} ${FY-9}z" fill="${sun}"/><circle cx="${FX}" cy="${FY-16}" r="9" fill="${sun}" opacity=".35"/>`;
+  s+=`<path d="M${FX-13} ${FY-38} L${FX-6} ${FY-47} L${FX+6} ${FY-47} L${FX+13} ${FY-38}z" fill="${I}"/><path d="M${FX-6} ${FY-47} Q${FX} ${FY-62} ${FX+6} ${FY-47}" stroke="${I}" stroke-width="2" fill="none"/>`;
+
+  // --- halkadan kopup göğe süzülen işaretler: resim-işaret → el yazısı → sade çentik ---
+  let ua="",ub="";
+  const ucus=[[268,140,8,7,.98],[290,126,9,1,.95],[314,132,9,3,.92],[338,112,10,5,.88],[364,118,10,0,.84],[390,100,11,6,.8],[416,108,10,10,.74],[444,90,11,4,.68],[472,98,10,8,.62],[500,82,11,2,.56],[528,90,10,11,.5],[556,76,11,2,.44],[584,84,10,11,.38],[612,72,11,2,.32]];
+  ucus.forEach(([x,y,q,tip,o])=>{const [a,b]=isaret(x,y+(r()-.5)*4,q,tip);
+    if(a)ua+=`<path d="${a}" fill="${sun}" opacity="${o}"/>`;if(b)ub+=`<path d="${b}" stroke="${sun}" stroke-opacity="${o}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`});
+  s+=`<circle cx="246" cy="146" r="30" fill="url(#${uid}rf)"/>`;
+  s+=ua+ub;
+  for(let i=0;i<22;i++){const t=r(),x=250+t*380+(r()-.5)*20,y=146-t*74+(r()-.5)*30;s+=`<circle cx="${N(x)}" cy="${N(y)}" r="${N(.6+r()*1.1)}" fill="${sun}" opacity="${(.2+r()*.5).toFixed(2)}"/>`}
+  return s;
+},
 };
 function scene(h){
   if(NOSCENE)return "";
