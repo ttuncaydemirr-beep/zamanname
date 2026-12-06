@@ -120,6 +120,7 @@
   },
   "arpanet-ilk-mesaj-lo-1969": {
     "baslik": "Lo: Why the Internet's First Message Broke Off Halfway",
+    "seoBaslik": "ARPANET First Message 1969: Why It Stopped at \"Lo\"",
     "altBaslik": "On the evening of 29 October 1969, in a room at UCLA, the system crashed while someone was typing \"LOGIN\"; the first two letters sent across the network were \"lo\".",
     "ozet": "On 29 October 1969, UCLA student programmer Charley Kline tried to type \"LOGIN\" over the ARPANET into a computer at the Stanford Research Institute; the system crashed, so only \"LO\" arrived. About an hour later the connection was made in full.",
     "yer": "UCLA, Los Angeles, and SRI, Menlo Park, California, USA",

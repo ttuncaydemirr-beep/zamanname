@@ -1,0 +1,194 @@
+{
+ "aciklama": "6 Aralık 2026 deneme: Search Console 29 Kas-4 Ara verisinde ilk 15'te (>=5 gösterim) çıkan, seoBaslik'i olmayan 21 yabancı dil sayfasına dile özel Google başlığı (v14.14). 'gosterim' ve 'sira' değişiklik ÖNCESİ değerlerdir; 5 Ocak'ta karşılaştır.",
+ "sayfalar": [
+  {
+   "dil": "de",
+   "id": "agatha-christie-kayboluyor-1926",
+   "gosterim": 13,
+   "sira": 11.7,
+   "baslik": "Agatha Christie verschwindet",
+   "yilEtiketi": "3.-14. Dezember 1926",
+   "yeniSeoBaslik": "Agatha Christies Verschwinden 1926: Amnesie oder Plan?"
+  },
+  {
+   "dil": "de",
+   "id": "kore-turk-tugayi-kunuri-1950",
+   "gosterim": 12,
+   "sira": 7.9,
+   "baslik": "Eine Novembernacht bei Kunuri",
+   "yilEtiketi": "26.–30. November 1950",
+   "yeniSeoBaslik": "Kunuri 1950: Eine Novembernacht der Türkischen Brigade"
+  },
+  {
+   "dil": "de",
+   "id": "romanovlar-anastasia-1918",
+   "gosterim": 11,
+   "sira": 7.4,
+   "baslik": "Die DNA fand Anastasia",
+   "yilEtiketi": "Nacht vom 16. auf den 17. Juli 1918",
+   "yeniSeoBaslik": "Ermordung der Zarenfamilie 1918: Die DNA fand Anastasia"
+  },
+  {
+   "dil": "ar",
+   "id": "concorde-ilk-yolcu-ucusu-1976",
+   "gosterim": 11,
+   "sira": 9.7,
+   "baslik": "كونكورد اثنتان وعدٌّ تنازلي واحد: بداية السفر بسرعة تفوق الصوت",
+   "yilEtiketi": "21 يناير 1976",
+   "yeniSeoBaslik": "الكونكورد 1976: بداية السفر بسرعة تفوق الصوت"
+  },
+  {
+   "dil": "ar",
+   "id": "voynich-el-yazmasi-1420",
+   "gosterim": 10,
+   "sira": 6.8,
+   "baslik": "الكتاب الذي لم يستطع أحد قراءته",
+   "yilEtiketi": "الرقّ: 1404-1438 (بحسب التأريخ بالكربون)؛ وقوعها في يد فوينيتش: 1912",
+   "yeniSeoBaslik": "مخطوطة فوينيتش: الكتاب الذي لم يستطع أحد قراءته"
+  },
+  {
+   "dil": "en",
+   "id": "arpanet-ilk-mesaj-lo-1969",
+   "gosterim": 9,
+   "sira": 7.8,
+   "baslik": "Lo: Why the Internet's First Message Broke Off Halfway",
+   "yilEtiketi": "29 October 1969",
+   "yeniSeoBaslik": "ARPANET First Message 1969: Why It Stopped at \"Lo\""
+  },
+  {
+   "dil": "en",
+   "id": "el-cezeri-otomatlar-1206",
+   "gosterim": 9,
+   "sira": 10.1,
+   "baslik": "A Palace Run by Water: Al-Jazari's Ingenious Machines",
+   "yilEtiketi": "AH 602 (1205-1206)",
+   "yeniSeoBaslik": "Al-Jazari 1206: A Palace Run by Water"
+  },
+  {
+   "dil": "en",
+   "id": "olympia-ilk-olimpiyat-mo776",
+   "gosterim": 9,
+   "sira": 13.9,
+   "baslik": "The First Race at Olympia",
+   "yilEtiketi": "776 BC (traditional date)",
+   "yeniSeoBaslik": "Ancient Olympic Games 776 BC: The First Race at Olympia"
+  },
+  {
+   "dil": "ar",
+   "id": "arpanet-ilk-mesaj-lo-1969",
+   "gosterim": 8,
+   "sira": 9.0,
+   "baslik": "Lo: لماذا انقطعت أول رسالة في تاريخ الإنترنت في منتصفها؟",
+   "yilEtiketi": "29 أكتوبر 1969",
+   "yeniSeoBaslik": "أربانت 1969: لماذا انقطعت أول رسالة في منتصفها؟"
+  },
+  {
+   "dil": "de",
+   "id": "saraybosna-suikasti-1914",
+   "gosterim": 8,
+   "sira": 14.9,
+   "baslik": "Das Auto an der falschen Ecke",
+   "yilEtiketi": "28. Juni 1914",
+   "yeniSeoBaslik": "Attentat von Sarajevo 1914: Das Auto an der falschen Ecke"
+  },
+  {
+   "dil": "ar",
+   "id": "ilk-nobel-toreni-1901",
+   "gosterim": 7,
+   "sira": 8.3,
+   "baslik": "من وصيةٍ سرّية إلى الجوائز الأولى: حفل نوبل عام 1901",
+   "yilEtiketi": "10 ديسمبر 1901",
+   "yeniSeoBaslik": "جائزة نوبل 1901: من وصيةٍ سرّية إلى الجوائز الأولى"
+  },
+  {
+   "dil": "ar",
+   "id": "terrakota-ordusu-mo-210",
+   "gosterim": 7,
+   "sira": 9.1,
+   "baslik": "الجيش تحت الأرض: تشين شي هوانغ وجنود التيراكوتا",
+   "yilEtiketi": "210 ق.م (وفاة الإمبراطور)؛ والاكتشاف في 29 مارس 1974",
+   "yeniSeoBaslik": "جيش التيراكوتا 210 ق.م: الجيش تحت الأرض وتشين شي هوانغ"
+  },
+  {
+   "dil": "de",
+   "id": "kirkpinar-yagli-gures-1361",
+   "gosterim": 7,
+   "sira": 11.1,
+   "baslik": "Die Legende der vierzig Quellen",
+   "yilEtiketi": "14. Jahrhundert (der Überlieferung nach 1360er-Jahre)",
+   "yeniSeoBaslik": "Kırkpınar-Ölringen (14. Jh.): Legende der vierzig Quellen"
+  },
+  {
+   "dil": "de",
+   "id": "ibn-battuta-yolculugu-1325",
+   "gosterim": 7,
+   "sira": 12.9,
+   "baslik": "Mit einundzwanzig allein auf den Weg",
+   "yilEtiketi": "14. Juni 1325",
+   "yeniSeoBaslik": "Ibn Battuta 1325: Mit einundzwanzig allein auf den Weg"
+  },
+  {
+   "dil": "de",
+   "id": "anafartalar-grup-komutani-1915",
+   "gosterim": 6,
+   "sira": 6.7,
+   "baslik": "Der Befehl kurz vor Mitternacht",
+   "yilEtiketi": "8.–10. August 1915",
+   "yeniSeoBaslik": "Anafartalar 1915: Der Befehl kurz vor Mitternacht"
+  },
+  {
+   "dil": "en",
+   "id": "manchester-fabrika-iscisinin-gunu-1830",
+   "gosterim": 6,
+   "sira": 8.8,
+   "baslik": "The Factory Bell Rings in Cottonopolis",
+   "yilEtiketi": "c. 1830-1835",
+   "yeniSeoBaslik": "Manchester Cotton Mills 1830s: The Factory Bell Rings"
+  },
+  {
+   "dil": "de",
+   "id": "gagarin-vostok-1-1961",
+   "gosterim": 5,
+   "sira": 8.4,
+   "baslik": "Poyekhali! Gagarins erster Raumflug",
+   "yilEtiketi": "12. April 1961",
+   "yeniSeoBaslik": "Juri Gagarin 1961: Poyekhali! Der erste Raumflug"
+  },
+  {
+   "dil": "de",
+   "id": "nelson-mandela-ozgurluk-1990",
+   "gosterim": 5,
+   "sira": 9.8,
+   "baslik": "Der Mann, der aus dem Gefängnistor trat",
+   "yilEtiketi": "11. Februar 1990",
+   "yeniSeoBaslik": "Nelson Mandela 1990: Der Mann, der aus dem Gefängnistor trat"
+  },
+  {
+   "dil": "en",
+   "id": "londranin-buyuk-kokusu-1858",
+   "gosterim": 5,
+   "sira": 9.8,
+   "baslik": "Parliament Woke Up When the River Began to Stink",
+   "yilEtiketi": "June-August 1858",
+   "yeniSeoBaslik": "Great Stink 1858: Parliament Woke Up as the River Stank"
+  },
+  {
+   "dil": "en",
+   "id": "seydi-ali-reis-miratul-memalik-1553",
+   "gosterim": 5,
+   "sira": 10.4,
+   "baslik": "The Captain Without a Ship",
+   "yilEtiketi": "1553-1557",
+   "yeniSeoBaslik": "Seydi Ali Reis 1553: The Captain Without a Ship"
+  },
+  {
+   "dil": "en",
+   "id": "hammurabi-kanunlari-mo-1754",
+   "gosterim": 5,
+   "sira": 14.4,
+   "baslik": "Justice Carved in Stone: The Code of Hammurabi",
+   "yilEtiketi": "c. 1754 BC",
+   "yeniSeoBaslik": "Code of Hammurabi 1754 BC: Justice Carved in Stone"
+  }
+ ]
+}
