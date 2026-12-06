@@ -190,5 +190,41 @@
    "yilEtiketi": "c. 1754 BC",
    "yeniSeoBaslik": "Code of Hammurabi 1754 BC: Justice Carved in Stone"
   }
- ]
+ ],
+ "ek_de5": {
+  "tarih": "6 Aralık 2026 (v14.15)",
+  "aciklama": "En çok gösterim alan, seoBaslik'i olmayan 5 Almanca sayfa (sıra 20-36, değişiklik öncesi değerler).",
+  "sayfalar": [
+   {
+    "id": "ibn-sina-kanun-1025",
+    "gosterim": 11,
+    "sira": 29.3,
+    "yeniSeoBaslik": "Avicenna (Ibn Sina) 1025: Der Kanon der Medizin"
+   },
+   {
+    "id": "manchester-fabrika-iscisinin-gunu-1830",
+    "gosterim": 10,
+    "sira": 28.1,
+    "yeniSeoBaslik": "Industrialisierung in Manchester um 1830: Die Fabrikglocke"
+   },
+   {
+    "id": "canossa-yolu-1077",
+    "gosterim": 8,
+    "sira": 27.4,
+    "yeniSeoBaslik": "Gang nach Canossa 1077: Drei Tage vor dem Burgtor"
+   },
+   {
+    "id": "olympia-ilk-olimpiyat-mo776",
+    "gosterim": 8,
+    "sira": 35.5,
+    "yeniSeoBaslik": "Erste Olympische Spiele 776 v. Chr.: Der Beginn in Olympia"
+   },
+   {
+    "id": "elizabeth-ispanyol-armadasi-1588",
+    "gosterim": 7,
+    "sira": 20.4,
+    "yeniSeoBaslik": "Spanische Armada 1588: Ein Halbmond im Kanal"
+   }
+  ]
+ }
 }
