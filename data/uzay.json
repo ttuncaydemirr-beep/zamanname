@@ -4,6 +4,7 @@
     {
       "id": "apollo-1-yangini-1967",
       "baslik": "Bir Prova Akşamı: Apollo 1 ve Öğrenilen Ders",
+      "seoBaslik": "Apollo 1 Yangını 1967: Bir Prova Akşamı",
       "altBaslik": "27 Ocak 1967'de Fırlatma Rampası 34'te yaşanan kayıp, Apollo programını baştan sona değiştirdi ve üç astronotun adı programın hafızasına kazındı.",
       "yil": 1967,
       "yilEtiketi": "27 Ocak 1967",
@@ -98,6 +99,7 @@
     {
       "id": "mavi-mermer-fotografi-1972",
       "baslik": "Mavi Mermer: Ay Yolunda Çekilen Bir Dünya Portresi",
+      "seoBaslik": "Mavi Mermer Fotoğrafı 1972: Ay Yolunda Dünya Portresi",
       "altBaslik": "Apollo 17 Ay'a doğru yola çıktıktan yaklaşık beş saat sonra bir pencereden çekilen kare, tarihin en çok bilinen fotoğraflarından biri oldu; ama deklanşöre kimin bastığı hâlâ kesin değil.",
       "yil": 1972,
       "yilEtiketi": "7 Aralık 1972",
@@ -192,6 +194,7 @@
     {
       "id": "gagarin-vostok-1-1961",
       "baslik": "Poyekhali! Gagarin'in İlk Uzay Uçuşu",
+      "seoBaslik": "Gagarin'in Uzay Uçuşu 1961: Poyekhali!",
       "altBaslik": "Baykonur'dan kalkan küçük bir küre, Dünya çevresinde tek bir tur ve yere ayrı bir paraşütle inen adam: insanlığın ilk uzay uçuşu ve uzun süre anlatılmayan ayrıntısı.",
       "yil": 1961,
       "yilEtiketi": "12 Nisan 1961",
@@ -287,6 +290,7 @@
     {
       "id": "laika-sputnik-2-1957",
       "baslik": "Laika: Sokaktan Yörüngeye, Dönüşü Olmayan Bir Uçuş",
+      "seoBaslik": "Laika 1957: Sokaktan Yörüngeye Bir Uçuş",
       "altBaslik": "Moskova sokaklarından seçilen bir köpek, birkaç haftada hazırlanan bir uydu ve kırk yıldan fazla sonra açıklanan gerçek.",
       "yil": 1957,
       "yilEtiketi": "3 Kasım 1957",
@@ -382,6 +386,7 @@
     {
       "id": "opportunity-mars-2004",
       "baslik": "Opportunity: Doksan Günlük Görev, On Beş Yıllık Yolculuk",
+      "seoBaslik": "Opportunity Mars Aracı 2004: Doksan Günlük Görev",
       "altBaslik": "Hole-in-one ile başlayan, bir toz fırtınasında susan ve yaklaşık 45 kilometre yol yapan bir Mars aracının hikâyesi.",
       "yil": 2004,
       "yilEtiketi": "25 Ocak 2004",
@@ -477,6 +482,7 @@
     {
       "id": "pluton-kesfi-1930",
       "baslik": "Göz Kırpan Plaklar ve Bir Okul Çocuğunun Önerdiği Ad: Plüton'un Keşfi",
+      "seoBaslik": "Plüton'un Keşfi 1930: Göz Kırpan Plaklar",
       "altBaslik": "18 Şubat 1930'da Flagstaff'ta bir çiftçi çocuğu dokuzuncu gezegeni buldu; adı birkaç hafta sonra Oxford'da 11 yaşındaki bir kızın kahvaltı sofrasında doğdu.",
       "yil": 1930,
       "yilEtiketi": "18 Şubat 1930",
@@ -571,6 +577,7 @@
     {
       "id": "sputnik-1-1957",
       "baslik": "Bip Bip: Sputnik 1 ve Uzay Çağının İlk Sesi",
+      "seoBaslik": "Sputnik 1 (1957): Uzay Çağının İlk Sesi",
       "altBaslik": "Parlak bir metal küre, dört anten ve radyoda duyulan kısa tıkırtılar: 83,6 kilogramlık bir uydu dünyanın gökyüzüne bakışını değiştirdi.",
       "yil": 1957,
       "yilEtiketi": "4 Ekim 1957",
@@ -666,6 +673,7 @@
     {
       "id": "tereskova-vostok-6-1963",
       "baslik": "Çayka: Valentina Tereşkova'nın Üç Günü",
+      "seoBaslik": "Valentina Tereşkova 1963: Çayka'nın Üç Günü",
       "altBaslik": "Bir dokuma fabrikası işçisi, bir paraşüt kulübü ve \"Martı\" çağrı adıyla yörüngeye çıkan ilk kadın: parlak bir başarı ile çelişen anlatımların hikâyesi.",
       "yil": 1963,
       "yilEtiketi": "16-19 Haziran 1963",
@@ -761,6 +769,7 @@
     {
       "id": "voyager-altin-plak-1977",
       "baslik": "Dünya'dan Selam: Voyager'ların Altın Plağı",
+      "seoBaslik": "Voyager Altın Plak 1977: Dünya'dan Selam",
       "altBaslik": "1977'de iki uzay aracına birer plak iliştirildi; içinde 55 dilde selam, 115 görüntü ve yaklaşık 90 dakikalık müzik vardı.",
       "yil": 1977,
       "yilEtiketi": "20 Ağustos ve 5 Eylül 1977",

@@ -4,6 +4,7 @@
     {
       "id": "lidya-depremi-ms-17",
       "baslik": "Bir Gecede Yıkılan On İki Şehir",
+      "seoBaslik": "Sardes Depremi MS 17: Bir Gecede Yıkılan On İki Şehir",
       "altBaslik": "Anadolu'yu sarsan antik bir deprem, Roma'yı tarihin bilinen ilk büyük afet yardımlarından birine yöneltti.",
       "yil": 17,
       "yilEtiketi": "MS 17, bir gece",
@@ -184,6 +185,7 @@
     {
       "id": "lizbon-depremi-1755",
       "baslik": "Azizler Günü'nde Sarsılan Başkent",
+      "seoBaslik": "Lizbon Depremi 1755: Azizler Günü'nde Sarsılan Başkent",
       "altBaslik": "1755 Lizbon depremi bir şehri yıktı; ardından gelen kararlar depreme dayanıklı şehirciliğin ilk örneklerinden birini doğurdu.",
       "yil": 1755,
       "yilEtiketi": "1 Kasım 1755",
@@ -369,6 +371,7 @@
     {
       "id": "cernobil-nukleer-kazasi-1986",
       "baslik": "Gece Yarısı Ateşlenen Reaktör",
+      "seoBaslik": "Çernobil Faciası 1986: Gece Yarısı Ateşlenen Reaktör",
       "altBaslik": "Çernobil kazası, nükleer güvenliğin yalnızca makineyle değil, açıklık ve güvenlik kültürüyle sağlanabileceğini gösterdi.",
       "yil": 1986,
       "yilEtiketi": "26 Nisan 1986",
@@ -460,6 +463,7 @@
     {
       "id": "justinianus-vebasi-542",
       "baslik": "Limandan Gelen Görünmez Yolcu",
+      "seoBaslik": "Justinianus Vebası 542: Limandan Gelen Görünmez Yolcu",
       "altBaslik": "541–542 salgını Konstantinopolis'i sarstı; şehir ölülerini onurlandırmak, yaşayanları doyurmak ve ayakta kalmak için zor kararlar aldı.",
       "yil": 542,
       "yilEtiketi": "541–542 (Konstantinopolis'te 542 baharı ve yazı)",
@@ -554,6 +558,7 @@
     {
       "id": "buyuk-londra-yangini-1666",
       "baslik": "Pudding Lane'de Sönmeyen Fırın",
+      "seoBaslik": "Büyük Londra Yangını 1666: Sönmeyen Fırın",
       "altBaslik": "1666'da dört gün süren yangın Londra'nın kalbini yaktı; şehir taştan, tuğladan ve yeni kurallarla yeniden kuruldu.",
       "yil": 1666,
       "yilEtiketi": "2–6 Eylül 1666",
@@ -648,6 +653,7 @@
     {
       "id": "tambora-patlamasi-yazsiz-yil-1815",
       "baslik": "Gökyüzünü Örten Dağ ve Yazı Gelmeyen Yıl",
+      "seoBaslik": "Tambora Patlaması 1815: Yazı Gelmeyen Yıl",
       "altBaslik": "1815'te Endonezya'da patlayan Tambora, binlerce kilometre ötede bir yazı soğuttu ve dünyaya iklimin birbirine bağlı olduğunu öğretti.",
       "yil": 1815,
       "yilEtiketi": "5–11 Nisan 1815 ve 1816",
@@ -735,6 +741,7 @@
     {
       "id": "tunguska-olayi-1908",
       "baslik": "Sibirya'nın Üzerinde Bölünen Gökyüzü",
+      "seoBaslik": "Tunguska Olayı 1908: Sibirya'nın Üzerinde Bölünen Gökyüzü",
       "altBaslik": "1908'de Tunguska ormanlarının üzerinde patlayan bir gök cismi milyonlarca ağacı devirdi ve insanlığa gezegen savunmasının önemini öğretti.",
       "yil": 1908,
       "yilEtiketi": "30 Haziran 1908, sabah",
@@ -826,6 +833,7 @@
     {
       "id": "erzincan-depremi-1939",
       "baslik": "Kar Altındaki Şehir: Erzincan, 1939",
+      "seoBaslik": "Erzincan Depremi 1939: Kar Altındaki Şehir",
       "altBaslik": "Bir kış gecesi yaşanan deprem Erzincan'ı yıktı; ülkenin dört bir yanından uzanan eller ve sonra alınan kararlar Türkiye'nin depremle yaşama yolunu değiştirdi.",
       "yil": 1939,
       "yilEtiketi": "27 Aralık 1939, gece 01.57",

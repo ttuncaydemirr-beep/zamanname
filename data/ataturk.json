@@ -4,6 +4,7 @@
     {
       "id": "selanikte-bir-cocuk-1881",
       "baslik": "Islahhane Caddesi'ndeki Pembe Ev",
+      "seoBaslik": "Atatürk'ün Çocukluğu 1881–1899: Pembe Ev",
       "altBaslik": "Selanik'te büyüyen Mustafa, iki okul arasındaki bir aile tartışmasından askerî okulun sıralarına uzanan yolda kendi kararını vermeyi öğrenir.",
       "yil": 1881,
       "yilEtiketi": "1881–1899",
@@ -92,6 +93,7 @@
     {
       "id": "trablusgarp-derne-1911",
       "baslik": "Çölü Aşan Gazeteci Şerif",
+      "seoBaslik": "Trablusgarp Savaşı 1911: Çölü Aşan Gazeteci Şerif",
       "altBaslik": "İtalya'nın Trablusgarp'a saldırısı üzerine genç subaylar gizlice Mısır'dan geçer ve yerel halkla birlikte bir savunma örgütler.",
       "yil": 1911,
       "yilEtiketi": "Ekim 1911 – Ekim 1912",
@@ -183,6 +185,7 @@
     {
       "id": "anafartalar-grup-komutani-1915",
       "baslik": "Gece Yarısına Doğru Gelen Emir",
+      "seoBaslik": "Anafartalar Grup Komutanlığı 1915: Gece Gelen Emir",
       "altBaslik": "Ağustos 1915'te Gelibolu'da cephe çökmek üzereyken bir albaya altı tümenlik bir sorumluluk verilir; ardından gelen iki gün, savaşın seyrini değiştirir.",
       "yil": 1915,
       "yilEtiketi": "8–10 Ağustos 1915",
@@ -274,6 +277,7 @@
     {
       "id": "erzurum-kongresi-1919",
       "baslik": "Rütbesiz Bir Delege",
+      "seoBaslik": "Erzurum Kongresi 1919: Rütbesiz Bir Delege",
       "altBaslik": "Askerlikten istifa eden Mustafa Kemal, Erzurum'da tartışmalı bir başkanlık seçiminin ardından ilk ilkeleri delegelerle birlikte yazar.",
       "yil": 1919,
       "yilEtiketi": "23 Temmuz – 7 Ağustos 1919",
@@ -357,6 +361,7 @@
     {
       "id": "sivas-kongresi-1919",
       "baslik": "Sivas'ta Okul Binasındaki Kongre",
+      "seoBaslik": "Sivas Kongresi 1919: Okul Binasındaki Kongre",
       "altBaslik": "Bir yanda kongreyi dağıtma planları, öbür yanda Amerikan mandası tartışması: Sivas'ta bir hafta, bütün ülke adına konuşan bir kurulu doğurur.",
       "yil": 1919,
       "yilEtiketi": "4–11 Eylül 1919",
@@ -448,6 +453,7 @@
     {
       "id": "tbmm-acilisi-1920",
       "baslik": "Hacı Bayram'dan Meclis'e Bir Cuma",
+      "seoBaslik": "TBMM'nin Açılışı 1920: Hacı Bayram'dan Meclis'e",
       "altBaslik": "İstanbul'un işgalinden beş hafta sonra Ankara'da, yarım kalmış bir kulüp binasında yeni bir meclis toplanır.",
       "yil": 1920,
       "yilEtiketi": "23 Nisan 1920",
@@ -542,6 +548,7 @@
     {
       "id": "buyuk-taarruz-1922",
       "baslik": "Kocatepe'de Şafak Sökerken",
+      "seoBaslik": "Büyük Taarruz 1922: Kocatepe'de Şafak Sökerken",
       "altBaslik": "Bir yıl süren sessiz hazırlığın ardından, 26 Ağustos 1922 sabahı topçu ateşiyle Büyük Taarruz başlar.",
       "yil": 1922,
       "yilEtiketi": "26 Ağustos – 9 Eylül 1922",
@@ -637,6 +644,7 @@
     {
       "id": "cumhuriyetin-ilani-1923",
       "baslik": "Çankaya'da Bir Akşam Yemeği",
+      "seoBaslik": "Cumhuriyet'in İlanı 1923: Çankaya'da Bir Akşam Yemeği",
       "altBaslik": "Bir hükümet bunalımının ortasında söylenen tek cümle, ertesi gün Meclis'te bir anayasa maddesine dönüşür.",
       "yil": 1923,
       "yilEtiketi": "29 Ekim 1923",
@@ -732,6 +740,7 @@
     {
       "id": "nutuk-1927",
       "baslik": "Altı Gün, Otuz Altı Saat",
+      "seoBaslik": "Nutuk 1927: Altı Gün, Otuz Altı Saat",
       "altBaslik": "Mustafa Kemal, 1919'dan 1927'ye uzanan yılları bir kurultay salonunda kendi ağzından anlatır.",
       "yil": 1927,
       "yilEtiketi": "15–20 Ekim 1927",
@@ -920,6 +929,7 @@
     {
       "id": "son-yillar-1938",
       "baslik": "Boğaz'a Bakan Son Pencere",
+      "seoBaslik": "Atatürk'ün Son Yılları 1934–1938: Boğaz'a Bakan Pencere",
       "altBaslik": "Bir soyadı, bir sınır meselesi ve Dolmabahçe'de geçen son sonbahar.",
       "yil": 1938,
       "yilEtiketi": "1934 – 10 Kasım 1938",

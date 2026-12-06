@@ -96,6 +96,7 @@
     {
       "id": "arpanet-ilk-mesaj-lo-1969",
       "baslik": "Lo: İnternetin İlk Mesajı Neden Yarım Kaldı?",
+      "seoBaslik": "ARPANET'in İlk Mesajı 1969: Yarım Kalan Lo",
       "altBaslik": "29 Ekim 1969 akşamı UCLA'daki bir odada \"LOGIN\" yazılmaya çalışılırken sistem çöktü; ağa giden ilk iki harf \"lo\" oldu.",
       "yil": 1969,
       "yilEtiketi": "29 Ekim 1969",
@@ -191,6 +192,7 @@
     {
       "id": "kisisel-bilgisayar-ucluusu-1977",
       "baslik": "Prize Takıp Kullanmak: 1977'nin Üç Bilgisayarı",
+      "seoBaslik": "Kişisel Bilgisayar Devrimi 1977: Prize Takılan Üç Makine",
       "altBaslik": "Apple II, Commodore PET ve TRS-80, aynı yılın birkaç ayı içinde hazır bilgisayar fikrini üç ayrı yoldan sundu.",
       "yil": 1977,
       "yilEtiketi": "Ocak–Ağustos 1977",
@@ -283,6 +285,7 @@
     {
       "id": "kasparov-deep-blue-1997",
       "baslik": "On Dokuz Hamle: Kasparov, Deep Blue ve Bir Saatlik Son Oyun",
+      "seoBaslik": "Kasparov ve Deep Blue 1997: On Dokuz Hamlelik Son Oyun",
       "altBaslik": "New York'ta altı oyunluk bir maçın son oyunu bir saat sürdü; ama o maçın ikinci oyunundaki bir hamle yıllarca konuşuldu.",
       "yil": 1997,
       "yilEtiketi": "11 Mayıs 1997",
@@ -377,6 +380,7 @@
     {
       "id": "ilk-web-sitesi-cern-1991",
       "baslik": "Bu Makine Bir Sunucudur: Web'in İlk Sitesi ve Herkese Açılışı",
+      "seoBaslik": "İlk Web Sitesi 1991: Bu Makine Bir Sunucudur",
       "altBaslik": "CERN'de kaybolan bilgiler için yazılmış \"belirsiz ama heyecan verici\" bir öneri, bir NeXT bilgisayarı ve 1993'te herkesin kullanımına bırakılan bir yazılım.",
       "yil": 1991,
       "yilEtiketi": "6 Ağustos 1991",
@@ -475,6 +479,7 @@
     {
       "id": "nokia-snake-1998",
       "baslik": "Cebin İçindeki Yılan: Nokia ve Snake",
+      "seoBaslik": "Nokia Snake 1998: Cebin İçindeki Yılan",
       "altBaslik": "84 × 48 piksellik gri bir ekran, birkaç tuş ve 1976'dan miras bir fikir: yüz milyonlarca telefona giren oyun.",
       "yil": 1998,
       "yilEtiketi": "1998 (Nokia 6110)",
@@ -671,6 +676,7 @@
     {
       "id": "attention-is-all-you-need-2017",
       "baslik": "Dikkat, İhtiyacınız Olan Tek Şey: Transformer'ın Doğuşu",
+      "seoBaslik": "Attention Is All You Need 2017: Transformer'ın Doğuşu",
       "altBaslik": "Yıldız işaretli sekiz isim, bir Beatles şarkısından ödünç alınmış başlık ve kelimeleri sırayla okumayı bırakan yeni bir fikir.",
       "yil": 2017,
       "yilEtiketi": "12 Haziran 2017",

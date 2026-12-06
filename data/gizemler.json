@@ -184,6 +184,7 @@
     {
       "id": "kayip-roanoke-kolonisi-1590",
       "baslik": "Bir Direğe Kazınmış Tek Kelime",
+      "seoBaslik": "Kayıp Roanoke Kolonisi 1590: Direğe Kazınmış Tek Kelime",
       "altBaslik": "Yüzden fazla insan bir adada kayboldu; geride yalnızca “CROATOAN” yazısı kaldı.",
       "yil": 1590,
       "yilEtiketi": "18 Ağustos 1590",
@@ -279,6 +280,7 @@
     {
       "id": "tutankamon-laneti-1922",
       "baslik": "Firavunun Laneti Gazetelerde Doğdu",
+      "seoBaslik": "Tutankamon'un Laneti 1922: Gazetelerde Doğan Efsane",
       "altBaslik": "Tutankamon'un mezarı tarihin en büyük arkeolojik keşiflerinden biriydi; “lanet” ise bir manşet hikâyesi.",
       "yil": 1922,
       "yilEtiketi": "4 Kasım 1922",
@@ -371,6 +373,7 @@
     {
       "id": "romanovlar-anastasia-1918",
       "baslik": "Anastasia'yı DNA Buldu",
+      "seoBaslik": "Romanov Ailesinin İnfazı 1918: Anastasia'yı DNA Buldu",
       "altBaslik": "Son Rus çarının ailesi 1918'de öldürüldü; kızının kurtulduğu söylentisini çözmek için genetik bilimi gerekti.",
       "yil": 1918,
       "yilEtiketi": "16-17 Temmuz 1918 gecesi",
@@ -554,6 +557,7 @@
     {
       "id": "voynich-el-yazmasi-1420",
       "baslik": "Kimsenin Okuyamadığı Kitap",
+      "seoBaslik": "Voynich El Yazması (15. Yüzyıl): Okunamayan Kitap",
       "altBaslik": "Altı yüzyıllık bir el yazması, bilinmeyen bir alfabe ve hâlâ çözülemeyen bir metin.",
       "yil": 1420,
       "yilEtiketi": "Parşömen: 1404-1438 (karbon tarihlemesi); Voynich'in eline geçişi: 1912",
@@ -641,6 +645,7 @@
     {
       "id": "zigetvar-kanuni-turbesi-1566",
       "baslik": "Bağların Altındaki Türbe",
+      "seoBaslik": "Kanuni'nin Zigetvar Türbesi 1566: Bağların Altında",
       "altBaslik": "Kanuni Sultan Süleyman'ın Zigetvar'da kalan izi dört yüzyıl kayıp kaldı; bir araştırma ekibi onu nasıl aradı?",
       "yil": 1566,
       "yilEtiketi": "Eylül 1566 (türbenin aranması ve kazılar: 2013-2016)",
@@ -731,6 +736,7 @@
     {
       "id": "mary-celeste-1872",
       "baslik": "Kimsenin Olmadığı Güverte",
+      "seoBaslik": "Mary Celeste 1872: Kimsenin Olmadığı Güverte",
       "altBaslik": "1872'de Atlantik'te sürüklenen bir gemi bulundu: Yükü yerindeydi, içindeki on kişi yoktu.",
       "yil": 1872,
       "yilEtiketi": "4-5 Aralık 1872",
@@ -822,6 +828,7 @@
     {
       "id": "karun-hazinesi-1966",
       "baslik": "Kanatlı Denizatının Uzun Yolculuğu",
+      "seoBaslik": "Karun Hazinesi: Kanatlı Denizatının Uzun Yolculuğu",
       "altBaslik": "Uşak'taki tümülüslerden yağmalanan Lidya hazinesi New York'a gitti, geri döndü ve bir kez daha çalındı.",
       "yil": 1966,
       "yilEtiketi": "Eserler: MÖ 7.-6. yüzyıl; yağma: 1965-1968 dolayları; iade: 1993; broşun dönüşü: 2013",
@@ -913,6 +920,7 @@
     {
       "id": "agatha-christie-kayboluyor-1926",
       "baslik": "Agatha Christie Kayboluyor",
+      "seoBaslik": "Agatha Christie'nin Kayboluşu 1926: On Bir Gün",
       "altBaslik": "Ünlü polisiye yazarı bir gece evinden çıktı ve 11 gün boyunca ülkenin en büyük gizemi oldu.",
       "yil": 1926,
       "yilEtiketi": "3-14 Aralık 1926",
