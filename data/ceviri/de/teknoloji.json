@@ -120,6 +120,7 @@
   },
   "arpanet-ilk-mesaj-lo-1969": {
     "baslik": "Lo: Warum die erste Nachricht des Internets auf halbem Weg abbrach",
+    "seoBaslik": "Erste ARPANET-Nachricht 1969: Das abgebrochene „Lo“",
     "altBaslik": "Am Abend des 29. Oktober 1969 stürzte in einem Raum der UCLA das System ab, als \"LOGIN\" getippt wurde; die ersten beiden Buchstaben im Netz lauteten \"lo\".",
     "ozet": "Am 29. Oktober 1969 versuchte der studentische Programmierer Charley Kline von der UCLA, über das ARPANET \"LOGIN\" an einen Rechner des Stanford Research Institute zu schicken; das System stürzte ab, sodass nur \"LO\" ankam. Etwa eine Stunde später klappte die Verbindung vollständig.",
     "yer": "UCLA, Los Angeles, und SRI, Menlo Park, Kalifornien, USA",
@@ -242,6 +243,7 @@
   },
   "kisisel-bilgisayar-ucluusu-1977": {
     "baslik": "Einstecken und loslegen: Die drei Computer von 1977",
+    "seoBaslik": "Heimcomputer 1977: Einstecken und loslegen",
     "altBaslik": "Binnen weniger Monate eines Jahres stellten der Apple II, der Commodore PET und der TRS-80 die Idee des fertigen Computers auf drei verschiedenen Wegen vor.",
     "ozet": "1977 brachten der Commodore PET (im Januar auf der CES gezeigt), der Apple II (im April auf der West Coast Computer Faire vorgestellt) und der TRS-80 (am 3. August angekündigt) die Idee eines fertigen Computers statt eines Bausatzes auf den Markt. Nach Angaben einiger Quellen nannte das Magazin BYTE dieses Trio später die \"Trinity\"; es wird zu den Maschinen gezählt, die den Computer über den Kreis der Bastler hinaus brachten.",
     "yer": "San Francisco, Chicago und Fort Worth, USA",
@@ -361,6 +363,7 @@
   },
   "kasparov-deep-blue-1997": {
     "baslik": "Neunzehn Züge: Kasparow, Deep Blue und die einstündige letzte Partie",
+    "seoBaslik": "Kasparow gegen Deep Blue 1997: Neunzehn Züge",
     "altBaslik": "Die letzte Partie eines Sechs-Partien-Wettkampfs in New York dauerte etwa eine Stunde; doch ein Zug in der zweiten Partie wurde jahrelang diskutiert.",
     "ozet": "Am 11. Mai 1997 gab Garri Kasparow die sechste und letzte Partie nach 19 Zügen auf; IBMs Deep Blue gewann den Wettkampf mit 3,5:2,5. Zum ersten Mal hatte ein Computer einen amtierenden Weltmeister unter Turnierbedingungen in einem Wettkampf besiegt; Kasparows Betrugsverdacht wird bis heute erwähnt.",
     "yer": "Equitable Center, New York, USA",
@@ -482,6 +485,7 @@
   },
   "ilk-web-sitesi-cern-1991": {
     "baslik": "Diese Maschine ist ein Server: Die erste Website und die Öffnung des Web für alle",
+    "seoBaslik": "Erste Website der Welt 1991: Dieser Rechner ist ein Server",
     "altBaslik": "Ein \"vages, aber aufregendes\" Konzept gegen verlorene Informationen am CERN, ein NeXT-Rechner und eine Software, die 1993 für alle freigegeben wurde.",
     "ozet": "Tim Berners-Lees Vorschlag vom März 1989 am CERN wurde bis Ende 1990 zum ersten Browser und Server und am 6. August 1991 zu einer Ankündigung in Internet-Newsgroups. Am 30. April 1993 verzichtete das CERN auf seine Rechte an der Software und öffnete das Web für alle.",
     "yer": "CERN, Genf (Meyrin), Schweiz",
@@ -607,6 +611,7 @@
   },
   "nokia-snake-1998": {
     "baslik": "Die Schlange in der Hosentasche: Nokia und Snake",
+    "seoBaslik": "Nokia Snake 1998: Die Schlange in der Hosentasche",
     "altBaslik": "Ein grauer Bildschirm mit 84 × 48 Pixeln, ein paar Tasten und eine Idee aus dem Jahr 1976: das Spiel, das auf Hunderten Millionen Handys landete.",
     "ozet": "Snake, das Taneli Armanto für das Nokia 6110 programmierte, kam 1998 auf die Handys. Mit Wurzeln im Arcade-Spiel Blockade von 1976 wurde das schlichte Spiel zu einem der bekanntesten Ausgangspunkte des mobilen Spielens.",
     "yer": "Nokia, Finnland",
@@ -857,6 +862,7 @@
   },
   "attention-is-all-you-need-2017": {
     "baslik": "Attention Is All You Need: Die Geburt des Transformers",
+    "seoBaslik": "Attention Is All You Need 2017: Geburt des Transformers",
     "altBaslik": "Acht Namen mit Sternchen, ein Titel nach einem Beatles-Song und eine neue Idee, die Wörter nicht mehr einzeln hintereinander las.",
     "ozet": "Am 12. Juni 2017 veröffentlichten acht Forscher bei Google das Paper zum Transformer, einer Architektur für maschinelle Übersetzung, die allein auf dem Mechanismus der „Aufmerksamkeit“ beruht. Der Titel spielt auf einen Beatles-Song an; das fünfzehnseitige Paper wurde zur Grundlage der meisten heutigen großen Sprachmodelle.",
     "yer": "Google Brain und Google Research, USA; vorgestellt in Long Beach, Kalifornien",

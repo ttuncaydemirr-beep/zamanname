@@ -1,6 +1,7 @@
 {
   "apollo-1-yangini-1967": {
     "baslik": "Ein Probenabend: Apollo 1 und die gezogene Lehre",
+    "seoBaslik": "Apollo-1-Brand 1967: Eine Probe und ihre Lehre",
     "altBaslik": "Der Verlust am Startkomplex 34 am 27. Januar 1967 veränderte das Apollo-Programm von Grund auf, und die Namen dreier Astronauten wurden Teil seines Gedächtnisses.",
     "ozet": "Bei einer Startrampenprobe am 27. Januar 1967 kamen Gus Grissom, Ed White und Roger Chaffee ums Leben. Die Untersuchungskommission der NASA konnte die Zündquelle nicht eindeutig bestimmen, nannte die Testbedingungen aber „äußerst gefährlich“; Luke, Materialien und Kabinenatmosphäre wurden neu konstruiert, und die bemannten Flüge begannen rund 20 Monate später mit Apollo 7 wieder.",
     "yer": "Cape Kennedy (Florida, USA), Startkomplex 34",
@@ -122,6 +123,7 @@
   },
   "mavi-mermer-fotografi-1972": {
     "baslik": "Die Blaue Murmel: Ein Porträt der Erde auf dem Weg zum Mond",
+    "seoBaslik": "Blue Marble 1972: Die Erde auf dem Weg zum Mond",
     "altBaslik": "Eine Aufnahme durch ein Fenster, etwa fünf Stunden nach dem Start von Apollo 17 Richtung Mond, wurde zu einem der bekanntesten Fotos der Geschichte; wer den Auslöser drückte, ist jedoch bis heute nicht sicher.",
     "ozet": "Am 7. Dezember 1972 fotografierte die Besatzung von Apollo 17 auf dem Weg zum Mond die vollständig beleuchtete Erde. Wer das unter dem Namen „Blue Marble“ bekannte Bild aufnahm, ist bis heute nicht sicher.",
     "yer": "Auf dem Weg zum Mond, etwa 29.000 km von der Erde entfernt (Raumschiff Apollo 17)",
@@ -366,6 +368,7 @@
   },
   "laika-sputnik-2-1957": {
     "baslik": "Laika: Vom Straßenhund in die Umlaufbahn – ein Flug ohne Rückkehr",
+    "seoBaslik": "Laika 1957: Ein Flug ohne Rückkehr",
     "altBaslik": "Eine Hündin von den Straßen Moskaus, ein in wenigen Wochen gebauter Satellit und eine Wahrheit, die erst mehr als vierzig Jahre später ans Licht kam.",
     "ozet": "Laika, die am 3. November 1957 mit Sputnik 2 in die Umlaufbahn gebracht wurde, war das erste Tier, das die Erde umkreiste. Der Flug war ohne Rückkehr geplant; dass sie schon nach wenigen Stunden starb, wurde erst 2002 bekannt.",
     "yer": "Sowjetischer Startplatz (im heutigen Kasachstan) und Erdumlaufbahn",
@@ -488,6 +491,7 @@
   },
   "opportunity-mars-2004": {
     "baslik": "Opportunity: Eine Mission auf 90 Tage, eine Reise von 15 Jahren",
+    "seoBaslik": "Marsrover Opportunity 2004: 90 Tage, 15 Jahre",
     "altBaslik": "Die Geschichte eines Marsrovers, der mit einem Hole-in-one begann, in einem Staubsturm verstummte und etwa 45 Kilometer zurücklegte.",
     "ozet": "Opportunity landete am 25. Januar 2004 (Greenwich-Zeit) auf Airbags in der Meridiani Planum auf dem Mars. Der für 90 Tage ausgelegte Rover arbeitete etwa 15 Jahre; im Staubsturm vom Juni 2018 verstummte er, und die NASA erklärte die Mission am 13. Februar 2019 für beendet.",
     "yer": "Meridiani Planum (Eagle-Krater), Mars",
@@ -610,6 +614,7 @@
   },
   "pluton-kesfi-1930": {
     "baslik": "Blinkende Platten und der Name eines Schulmädchens: Die Entdeckung des Pluto",
+    "seoBaslik": "Entdeckung des Pluto 1930: Blinkende Platten",
     "altBaslik": "Am 18. Februar 1930 fand ein Farmersohn in Flagstaff den neunten Planeten; wenige Wochen später entstand sein Name am Frühstückstisch in Oxford, von einem 11-jährigen Mädchen.",
     "ozet": "Am Lowell-Observatorium fand Clyde Tombaugh mit einem Blinkkomparator den „Planeten X“, den Percival Lowell gesucht hatte; die Entdeckung wurde am 13. März 1930 bekannt gegeben. Den Namen schlug die 11-jährige Venetia Burney aus Oxford vor. 2006 wurde Pluto als Zwergplanet eingestuft, 2015 sah ihn New Horizons erstmals aus der Nähe.",
     "yer": "Flagstaff (Arizona, USA) und Oxford (England)",
@@ -731,6 +736,7 @@
   },
   "sputnik-1-1957": {
     "baslik": "Piep Piep: Sputnik 1 und der erste Klang des Raumfahrtzeitalters",
+    "seoBaslik": "Sputnik 1 (1957): Das erste Piepen aus dem All",
     "altBaslik": "Eine polierte Metallkugel, vier Antennen und kurze Klicks im Radio: Ein Satellit von 83,6 Kilogramm veränderte den Blick der Welt auf den Himmel.",
     "ozet": "Am 4. Oktober 1957 brachte die Sowjetunion eine 58 Zentimeter große Kugel, gebaut von Sergej Koroljows Team, mit einer R-7-Rakete in die Umlaufbahn. Sputnik 1 sendete nur 22 Tage lang, löste aber in den USA den „Sputnik-Schock“ aus und ebnete den Weg zur Gründung der NASA.",
     "yer": "Kosmodrom Tjuratam (Baikonur), Sowjetunion; Erdumlaufbahn",
@@ -853,6 +859,7 @@
   },
   "tereskova-vostok-6-1963": {
     "baslik": "Tschaika: Walentina Tereschkowas drei Tage",
+    "seoBaslik": "Walentina Tereschkowa 1963: Drei Tage im All",
     "altBaslik": "Eine Textilarbeiterin, ein Fallschirmklub und die erste Frau im Orbit unter dem Rufzeichen „Möwe“: die Geschichte einer glänzenden Leistung und der Berichte, die sich darüber widersprechen.",
     "ozet": "Am 16. Juni 1963 wurde Walentina Tereschkowa mit Wostok 6 die erste Frau im Weltraum und umkreiste die Erde in rund 71 Stunden 48-mal. Die zweite Frau flog erst 1982. Über die Schwierigkeiten des Fluges gehen die Quellen auseinander.",
     "yer": "Baikonur und die Grenzregion Kasachstan–Altai, Sowjetunion",
@@ -975,6 +982,7 @@
   },
   "voyager-altin-plak-1977": {
     "baslik": "Grüße von der Erde: Die Goldenen Schallplatten der Voyager-Sonden",
+    "seoBaslik": "Voyager Golden Record 1977: Grüße von der Erde",
     "altBaslik": "1977 erhielten zwei Raumsonden je eine Schallplatte; darauf waren Grüße in 55 Sprachen, 115 Bilder und rund 90 Minuten Musik.",
     "ozet": "Voyager 2 startete am 20. August, Voyager 1 am 5. September 1977; beide tragen eine vergoldete Kupferplatte, die ein Komitee unter Vorsitz von Carl Sagan zusammenstellte. Sie enthält Grüße in 55 Sprachen, 115 Bilder, Naturgeräusche und 90 Minuten Musik; Voyager 1 trat 2012 in den interstellaren Raum ein.",
     "yer": "Cape Canaveral (Florida, USA) und interstellarer Raum",

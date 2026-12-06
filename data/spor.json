@@ -4,6 +4,7 @@
     {
       "id": "olympia-ilk-olimpiyat-mo776",
       "baslik": "Olympia'da İlk Koşu",
+      "seoBaslik": "İlk Olimpiyat Oyunları MÖ 776: Olympia'da İlk Koşu",
       "altBaslik": "Zeus'un kutsal korusunda başlayan bir yarış, Yunan dünyasına hem bir bayram hem de bir takvim kazandırdı.",
       "yil": -776,
       "yilEtiketi": "MÖ 776 (geleneksel tarih)",
@@ -95,6 +96,7 @@
     {
       "id": "kirkpinar-yagli-gures-1361",
       "baslik": "Kırk Pınarın Efsanesi",
+      "seoBaslik": "Kırkpınar Yağlı Güreşleri (14. Yüzyıl): Kırk Pınar Efsanesi",
       "altBaslik": "Rumeli'ye geçen akıncıların güreşinden doğduğu anlatılan Kırkpınar, altı yüz yılı aşkın bir geleneğe dönüştü.",
       "yil": 1361,
       "yilEtiketi": "14. yüzyıl (rivayete göre 1360'lar)",
@@ -185,6 +187,7 @@
     {
       "id": "floransa-kusatmasinda-calcio-1530",
       "baslik": "Kuşatma Altında Bir Maç",
+      "seoBaslik": "Calcio Storico 1530: Floransa Kuşatmasında Bir Maç",
       "altBaslik": "Floransa, kapısına dayanmış ordulara inat, meydanında top oynadı.",
       "yil": 1530,
       "yilEtiketi": "17 Şubat 1530",
@@ -271,6 +274,7 @@
     {
       "id": "jesse-owens-berlin-1936",
       "baslik": "Berlin'de Dört Altın",
+      "seoBaslik": "Jesse Owens 1936: Berlin'de Dört Altın",
       "altBaslik": "Nazi Almanyası'nın propaganda sahnesine dönüşen oyunlarda Alabamalı bir çiftçi çocuğu tarihe koştu.",
       "yil": 1936,
       "yilEtiketi": "3-9 Ağustos 1936",
@@ -456,6 +460,7 @@
     {
       "id": "nika-ayaklanmasi-hipodrom-532",
       "baslik": "Hipodromda Yükselen “Nika!”",
+      "seoBaslik": "Nika Ayaklanması 532: Hipodromda Yükselen “Nika!”",
       "altBaslik": "Araba yarışı tutkusuyla bölünmüş bir kent, bir hafta içinde imparatorunu tahtından etmenin eşiğine geldi.",
       "yil": 532,
       "yilEtiketi": "13-18 Ocak 532",
@@ -547,6 +552,7 @@
     {
       "id": "okmeydani-menzil-taslari-1835",
       "baslik": "Rüzgârın Adını Taşıyan Taşlar",
+      "seoBaslik": "Okmeydanı Menzil Taşları 1835: Rüzgârın Taşları",
       "altBaslik": "Okmeydanı'nın sırtlarında her rekor bir taşa kazındı; o taşlar bugün hâlâ okun nereye düştüğünü gösteriyor.",
       "yil": 1835,
       "yilEtiketi": "14 Eylül 1835",
@@ -639,6 +645,7 @@
     {
       "id": "spyridon-louis-atina-maratonu-1896",
       "baslik": "Marusi'den Gelen Sucu",
+      "seoBaslik": "İlk Olimpiyat Maratonu 1896: Marusi'den Gelen Sucu",
       "altBaslik": "İlk modern olimpiyatın son büyük yarışında, Atina'ya su taşıyan bir genç adam bütün bir ülkenin kahramanı oldu.",
       "yil": 1896,
       "yilEtiketi": "10 Nisan 1896 (Jülyen takvimiyle 29 Mart)",
@@ -730,6 +737,7 @@
     {
       "id": "abebe-bikila-roma-maratonu-1960",
       "baslik": "Appia Yolu'nda Çıplak Ayaklar",
+      "seoBaslik": "Abebe Bikila 1960: Roma Maratonunda Çıplak Ayaklar",
       "altBaslik": "Roma'nın antik yollarında, meşalelerin ışığında koşan bir Etiyopyalı asker, Afrika'nın olimpiyat tarihine ilk büyük altınını yazdı.",
       "yil": 1960,
       "yilEtiketi": "10 Eylül 1960",
@@ -821,6 +829,7 @@
     {
       "id": "londra-1948-turk-guresciler",
       "baslik": "Londra'da Altı Altın",
+      "seoBaslik": "Londra Olimpiyatları 1948: Güreşte Altı Altın",
       "altBaslik": "Savaşın yaralarını saran bir kentte, Türk güreşçileri minderden altı olimpiyat şampiyonluğuyla döndü.",
       "yil": 1948,
       "yilEtiketi": "Temmuz-Ağustos 1948",

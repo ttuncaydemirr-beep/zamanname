@@ -235,6 +235,7 @@
  },
  "kayip-roanoke-kolonisi-1590": {
   "baslik": "A Single Word Carved on a Post",
+  "seoBaslik": "Lost Colony of Roanoke 1590: A Word Carved on a Post",
   "altBaslik": "More than a hundred people vanished on an island; all that remained was the word “CROATOAN.”",
   "ozet": "English colonists who settled in North America in 1587 were gone when their governor returned three years later. What happened is still not known for certain, but some theories are far stronger than others.",
   "yer": "Roanoke Island, North Carolina, USA",
@@ -357,6 +358,7 @@
  },
  "tutankamon-laneti-1922": {
   "baslik": "The Pharaoh's Curse Was Born in the Newspapers",
+  "seoBaslik": "Tutankhamun's Curse 1922: Born in the Newspapers",
   "altBaslik": "Tutankhamun's tomb was one of the greatest archaeological discoveries in history; the “curse” is a headline story.",
   "ozet": "In 1922 Howard Carter found Tutankhamun's almost untouched tomb. The death of Lord Carnarvon a few months later gave birth to a legend of a “curse,” but the evidence does not support it.",
   "yer": "Valley of the Kings, Luxor, Egypt",
@@ -476,6 +478,7 @@
  },
  "romanovlar-anastasia-1918": {
   "baslik": "DNA Found Anastasia",
+  "seoBaslik": "Execution of the Romanovs 1918: DNA Found Anastasia",
   "altBaslik": "The family of Russia's last tsar was killed in 1918; it took the science of genetics to settle the rumour that his daughter survived.",
   "ozet": "Tsar Nicholas II and his family were killed in Yekaterinburg in 1918. The legend that Princess Anastasia survived lasted for decades; DNA analyses, however, proved that the entire family died that night.",
   "yer": "Yekaterinburg, Russia",
@@ -713,6 +716,7 @@
  },
  "voynich-el-yazmasi-1420": {
   "baslik": "The Book No One Can Read",
+  "seoBaslik": "Voynich Manuscript 15th Century: The Book No One Can Read",
   "altBaslik": "A six-hundred-year-old manuscript, an unknown alphabet and a text that still resists decipherment.",
   "ozet": "Written in an unknown script and full of strange drawings of plants and figures, this manuscript dates, by carbon dating, to the early 15th century. Neither its language nor its author is known; the many claims of “I've solved it” have been rejected by experts.",
   "yer": "Central Europe (exact place unknown); today Yale University, USA",
@@ -827,6 +831,7 @@
  },
  "zigetvar-kanuni-turbesi-1566": {
   "baslik": "The Tomb Beneath the Vineyards",
+  "seoBaslik": "Suleiman the Magnificent's Tomb, Szigetvár 1566",
   "altBaslik": "The trace Suleiman the Magnificent left behind at Szigetvár was lost for four centuries; how did a research team go looking for it?",
   "ozet": "Suleiman the Magnificent died in his tent during the siege of Szigetvár in 1566; it was known that his internal organs were buried there and a tomb built over them. The site of the demolished tomb was searched for in the wrong place for centuries; work between 2013 and 2016 found it, most probably, beneath a vineyard.",
   "yer": "Szigetvár (Zigetvar) and Turbék, Hungary",
@@ -944,6 +949,7 @@
  },
  "mary-celeste-1872": {
   "baslik": "A Deck with No One on It",
+  "seoBaslik": "Mary Celeste 1872: A Deck with No One on It",
   "altBaslik": "In 1872 a ship was found drifting in the Atlantic: her cargo was in place, but the ten people aboard were gone.",
   "ozet": "The Mary Celeste was found drifting without a crew between the Azores and Portugal. Nothing more was ever heard of the captain, his wife, their two-year-old daughter and seven sailors. The event itself is a genuine mystery; but some of its best-known details come from a short story.",
   "yer": "Between the Azores and Portugal, Atlantic Ocean",
@@ -1062,6 +1068,7 @@
  },
  "karun-hazinesi-1966": {
   "baslik": "The Long Journey of the Winged Seahorse",
+  "seoBaslik": "Lydian Hoard: The Winged Seahorse's Long Journey",
   "altBaslik": "The Lydian treasure looted from the burial mounds of Uşak went to New York, came back, and was stolen once more.",
   "ozet": "In the mid-1960s the Lydian burial mounds around the village of Güre in Uşak were plundered by illicit digging, and the artefacts were sold to the Metropolitan Museum in New York. Turkey won the treasure back in 1993 after a long lawsuit; but its most famous piece, the winged seahorse brooch, was stolen by the museum's own director.",
   "yer": "Güre, Uşak, Turkey",
@@ -1180,6 +1187,7 @@
  },
  "agatha-christie-kayboluyor-1926": {
   "baslik": "Agatha Christie Vanishes",
+  "seoBaslik": "Agatha Christie's Disappearance 1926: Eleven Days Gone",
   "altBaslik": "A famous crime writer left her home one night and for 11 days became the country's greatest mystery.",
   "ozet": "On 3 December 1926 Agatha Christie left her home. Her car was found abandoned on a hillside, and she herself turned up 11 days later at a spa hotel under another name. A hundred years on there is still no full explanation: was it memory loss, or a plan?",
   "yer": "Sunningdale, Newlands Corner (Surrey) and Harrogate, England",

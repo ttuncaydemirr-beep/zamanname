@@ -4,6 +4,7 @@
     {
       "id": "onbinlerin-donusu-mo-401",
       "baslik": "Deniz! Deniz!",
+      "seoBaslik": "Onbinlerin Dönüşü MÖ 401: Deniz! Deniz!",
       "altBaslik": "Komutansız kalan on bin Yunan paralı asker, Mezopotamya'dan Karadeniz'e uzanan bilinmeyen dağları aşarak eve dönmenin yolunu aradı.",
       "yil": -401,
       "yilEtiketi": "MÖ 401-400",
@@ -94,6 +95,7 @@
     {
       "id": "ibn-battuta-yolculugu-1325",
       "baslik": "Yirmi Bir Yaşında, Tek Başına Yola",
+      "seoBaslik": "İbn Battuta'nın Yolculuğu 1325: Yirmi Bir Yaşında Yola",
       "altBaslik": "Tancalı genç bir hukukçu hacca gitmek için yola çıktı; evine yaklaşık çeyrek yüzyıl sonra döndü.",
       "yil": 1325,
       "yilEtiketi": "14 Haziran 1325",
@@ -187,6 +189,7 @@
     {
       "id": "macellan-elcano-dunya-turu-1519",
       "baslik": "Dünyayı Dolaşan On Sekiz Kişi",
+      "seoBaslik": "Macellan'ın Dünya Turu 1519: Dolaşan On Sekiz Kişi",
       "altBaslik": "Beş gemi ve yaklaşık 270 kişiyle başlayan yolculuk, üç yıl sonra tek bir gemi ve 18 kişiyle sona erdi.",
       "yil": 1519,
       "yilEtiketi": "1519-1522",
@@ -272,6 +275,7 @@
     {
       "id": "evliya-celebi-seyahatname-1640",
       "baslik": "Şefaat Değil, Seyahat",
+      "seoBaslik": "Evliya Çelebi Seyahatname 1640: Şefaat Değil, Seyahat",
       "altBaslik": "Bir rüyadan doğan merak, Evliya Çelebi'yi kırk yılı aşkın bir yolculuğa ve on ciltlik bir esere taşıdı.",
       "yil": 1640,
       "yilEtiketi": "1640",
@@ -364,6 +368,7 @@
     {
       "id": "guney-kutbu-yarisi-1911",
       "baslik": "Beyaz Sessizlikte Bir Yarış",
+      "seoBaslik": "Güney Kutbu'na Ulaşım 1911: Beyaz Sessizlikte Yarış",
       "altBaslik": "İki ekip dünyanın en güneyindeki noktaya ulaşmak için yola çıktı; biri zaferle, diğeri trajediyle tarihe geçti.",
       "yil": 1911,
       "yilEtiketi": "14 Aralık 1911",
@@ -457,6 +462,7 @@
     {
       "id": "kasgarli-mahmud-dunya-haritasi-1072",
       "baslik": "Ortasında Balasagun Olan Dünya",
+      "seoBaslik": "Kaşgarlı Mahmud'un Dünya Haritası 1072: Balasagun Merkezli",
       "altBaslik": "Bağdat'ta bir Türk bilgini, bir sözlüğün sayfalarına bildiği dünyanın haritasını çizdi.",
       "yil": 1072,
       "yilEtiketi": "1072–1074",
@@ -644,6 +650,7 @@
     {
       "id": "kolomb-ilk-yolculuk-1492",
       "baslik": "Gece Saat İkide Görünen Kıyı",
+      "seoBaslik": "Kolomb'un Yolculuğu 1492: Gece İkide Görünen Kıyı",
       "altBaslik": "Kolomb Asya'ya kestirme yol ararken bir başka dünyanın kıyısına vardı; o kıyıda yaşayan Taínolar için hiçbir şey eskisi gibi olmayacaktı.",
       "yil": 1492,
       "yilEtiketi": "12 Ekim 1492",
@@ -737,6 +744,7 @@
     {
       "id": "seydi-ali-reis-miratul-memalik-1553",
       "baslik": "Gemisiz Kalan Kaptan",
+      "seoBaslik": "Seydi Ali Reis'in Yolculuğu 1553: Gemisiz Kalan Kaptan",
       "altBaslik": "Hint Okyanusu'nda filosunu kaybeden bir Osmanlı amirali, İstanbul'a dönmek için yarım Asya'yı karadan aştı.",
       "yil": 1553,
       "yilEtiketi": "1553–1557",

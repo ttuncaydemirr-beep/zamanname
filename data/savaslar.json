@@ -369,6 +369,7 @@
     {
       "id": "normandiya-cikarmasi-1944",
       "baslik": "Fırtınanın Ortasında Bir Karar",
+      "seoBaslik": "Normandiya Çıkarması 1944: Fırtınanın Ortasında Bir Karar",
       "altBaslik": "Tarihin en büyük deniz çıkarması, bir hava tahmini ve bir aldatmaca üzerine kuruluydu.",
       "yil": 1944,
       "yilEtiketi": "6 Haziran 1944",
@@ -464,6 +465,7 @@
       "id": "saraybosna-suikasti-1914",
       "altBolum": "dunya-savaslari",
       "baslik": "Yanlış Köşedeki Otomobil",
+      "seoBaslik": "Saraybosna Suikastı 1914: Yanlış Köşedeki Otomobil",
       "altBaslik": "Bir bomba hedefini ıskaladı, bir şoför yanlış sokağa döndü; otuz yedi gün sonra Avrupa savaştaydı.",
       "yil": 1914,
       "yilEtiketi": "28 Haziran 1914",
@@ -559,6 +561,7 @@
       "id": "noel-ateskesi-1914",
       "altBolum": "dunya-savaslari",
       "baslik": "Siperlerin Arasında Sessiz Gece",
+      "seoBaslik": "Noel Ateşkesi 1914: Siperlerin Arasında Sessiz Gece",
       "altBaslik": "Savaşın ilk Noel'inde, emir almadan silahlarını bırakan askerler düşmanlarıyla el sıkıştı.",
       "yil": 1914,
       "yilEtiketi": "24-26 Aralık 1914",
@@ -652,6 +655,7 @@
       "id": "stalingrad-muharebesi-1942",
       "altBolum": "dunya-savaslari",
       "baslik": "Volga Kıyısındaki Kıskaç",
+      "seoBaslik": "Stalingrad Muharebesi 1942: Volga Kıyısındaki Kıskaç",
       "altBaslik": "Bir şehrin harabeleri arasında başlayan savaş, kuşatanların kuşatılmasıyla bitti.",
       "yil": 1942,
       "yilEtiketi": "Ağustos 1942 – 2 Şubat 1943",
@@ -747,6 +751,7 @@
       "id": "adana-gorusmesi-1943",
       "altBolum": "dunya-savaslari",
       "baslik": "Yan Yoldaki Vagon",
+      "seoBaslik": "Adana Görüşmesi 1943: Yan Yoldaki Vagon",
       "altBaslik": "Churchill, Türkiye'yi savaşa çekmek için geldi; İnönü, ülkesini savaşın dışında tutmanın yolunu aradı.",
       "yil": 1943,
       "yilEtiketi": "30-31 Ocak 1943",
@@ -839,6 +844,7 @@
     {
       "id": "kannai-muharebesi-mo-216",
       "baslik": "Hilalin İçine Yürüyen Lejyonlar",
+      "seoBaslik": "Kannai Muharebesi MÖ 216: Hilalin İçindeki Lejyonlar",
       "altBaslik": "Hannibal, sayıca üstün bir Roma ordusunu, merkezini bilinçli olarak geri çekip kuşattı ve savaş tarihinin en çok incelenen zaferlerinden birini kazandı.",
       "yil": -216,
       "yilEtiketi": "2 Ağustos MÖ 216",
@@ -925,6 +931,7 @@
     {
       "id": "talas-savasi-751",
       "baslik": "Talas Irmağında Beş Gün",
+      "seoBaslik": "Talas Savaşı 751: Talas Irmağında Beş Gün",
       "altBaslik": "Abbasiler ile Tang Çini Orta Asya'da karşılaştı; savaşın sonucunu Karlukların verdiği karar belirledi.",
       "yil": 751,
       "yilEtiketi": "Temmuz 751",
@@ -1011,6 +1018,7 @@
     {
       "id": "ankara-savasi-1402",
       "baslik": "Çubuk Ovasında Susuz Bir Temmuz",
+      "seoBaslik": "Ankara Savaşı 1402: Çubuk Ovasında Susuz Bir Temmuz",
       "altBaslik": "Yıldırım Bayezid'in Timur karşısındaki yenilgisi, Osmanlı Devleti'ni on yıllık bir taht kavgasına sürükledi.",
       "yil": 1402,
       "yilEtiketi": "28 Temmuz 1402",
@@ -1101,6 +1109,7 @@
     {
       "id": "preveze-deniz-savasi-1538",
       "baslik": "Rüzgârın Durduğu Gün",
+      "seoBaslik": "Preveze Deniz Savaşı 1538: Rüzgârın Durduğu Gün",
       "altBaslik": "Barbaros Hayreddin Paşa, Andrea Doria komutasındaki Haçlı donanmasını Preveze önlerinde geri çekilmeye zorladı.",
       "yil": 1538,
       "yilEtiketi": "28 Eylül 1538",
@@ -1191,6 +1200,7 @@
     {
       "id": "waterloo-muharebesi-1815",
       "baslik": "Çamurda Bekleyen Toplar",
+      "seoBaslik": "Waterloo Muharebesi 1815: Çamurda Bekleyen Toplar",
       "altBaslik": "Bir gece süren yağmur, birkaç saatlik gecikme ve tutulan bir söz, Napolyon'un son savaşının sonucunu belirledi.",
       "yil": 1815,
       "yilEtiketi": "18 Haziran 1815",
@@ -1280,6 +1290,7 @@
     {
       "id": "sakarya-meydan-muharebesi-1921",
       "baslik": "Çizgi Değil, Yüzey",
+      "seoBaslik": "Sakarya Meydan Muharebesi 1921: Çizgi Değil, Yüzey",
       "altBaslik": "Ankara'nın batısındaki çıplak tepelerde 22 gün 22 gece süren savaş, Kurtuluş Savaşı'nda geri çekilmenin bittiği yer oldu.",
       "yil": 1921,
       "yilEtiketi": "23 Ağustos – 13 Eylül 1921",
@@ -1369,6 +1380,7 @@
     {
       "id": "kore-turk-tugayi-kunuri-1950",
       "baslik": "Kunuri'de Kasım Gecesi",
+      "seoBaslik": "Kunuri Muharebesi 1950: Türk Tugayı'nın Kasım Gecesi",
       "altBaslik": "Dünyanın öbür ucuna giden beş bin kişilik bir Türk tugayı, ilk büyük sınavını dondurucu bir geri çekilmenin ortasında verdi.",
       "yil": 1950,
       "yilEtiketi": "26-30 Kasım 1950",
@@ -1455,6 +1467,7 @@
     {
       "id": "pearl-harbor-baskini-1941",
       "baslik": "Pazar Sabahı, 7.55: Pearl Harbor",
+      "seoBaslik": "Pearl Harbor Baskını 1941: Pazar Sabahı, 7.55",
       "altBaslik": "Bir radar ekranındaki büyük iz, iki dalga uçak, 1.177 kişinin can verdiği bir gemi ve ertesi gün Kongre'de okunan kısa bir konuşma.",
       "yil": 1941,
       "yilEtiketi": "7 Aralık 1941",

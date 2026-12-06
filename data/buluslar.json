@@ -4,6 +4,7 @@
     {
       "id": "arsimet-kaldirma-kuvveti-mo-250",
       "baslik": "Hamamdan Yükselen Çığlık: Arşimet ve Suyun Sırrı",
+      "seoBaslik": "Arşimet ve Kaldırma Kuvveti: Hamamdan Yükselen Çığlık",
       "altBaslik": "Bir kralın tacı, bir matematikçinin inadı ve yüzyıllardır anlatılan bir 'Buldum!' hikâyesi.",
       "yil": -250,
       "yilEtiketi": "MÖ 3. yüzyıl (tahminen MÖ 250 civarı)",
@@ -95,6 +96,7 @@
     {
       "id": "el-cezeri-otomatlar-1206",
       "baslik": "Su ile Çalışan Saray: El-Cezeri'nin Akıllı Makineleri",
+      "seoBaslik": "El-Cezeri'nin Otomatları 1206: Su ile Çalışan Saray",
       "altBaslik": "Artuklu sarayında çeyrek asır boyunca deneyen bir ustanın, 'yapılabilsin diye' yazdığı kitap.",
       "yil": 1206,
       "yilEtiketi": "Hicrî 602 (1205-1206)",
@@ -178,6 +180,7 @@
     {
       "id": "hezarfen-ahmed-celebi-ucus-1632",
       "baslik": "Galata'dan Üsküdar'a: Hezarfen'in Kanatları",
+      "seoBaslik": "Hezarfen Ahmed Çelebi 1630'lar: Galata'dan Üsküdar'a",
       "altBaslik": "Bir seyyahın kaleminden bize ulaşan, Boğaz'ın üzerinden süzülen adamın hikâyesi.",
       "yil": 1632,
       "yilEtiketi": "IV. Murad dönemi, 1630'lar (rivayet; kesin yıl bilinmiyor)",
@@ -449,6 +452,7 @@
     {
       "id": "ibn-sina-kanun-1025",
       "baslik": "Kırk Kez Okunan Kitap: İbn-i Sînâ ve el-Kânûn",
+      "seoBaslik": "İbn-i Sînâ ve el-Kânûn 1025: Kırk Kez Okunan Kitap",
       "altBaslik": "Buharalı genç bir hekimin inadı, altı yüzyıl boyunca okutulan bir tıp kitabına dönüştü.",
       "yil": 1025,
       "yilEtiketi": "1012'de başlandı, 1025 civarında tamamlandı (tahmini)",
@@ -634,6 +638,7 @@
     {
       "id": "takiyuddin-istanbul-rasathanesi-1577",
       "baslik": "Tophane Sırtlarında Gökyüzünü Ölçen Adam: Takiyüddin",
+      "seoBaslik": "İstanbul Rasathanesi 1577: Gökyüzünü Ölçen Takiyüddin",
       "altBaslik": "Dönemin en gelişmiş rasathanelerinden biri İstanbul'da kuruldu ve üç yıl sonra yıkıldı. Neden yıkıldığı hâlâ tartışılıyor.",
       "yil": 1577,
       "yilEtiketi": "1577–1580",
@@ -724,6 +729,7 @@
     {
       "id": "curie-polonyum-radyum-1898",
       "baslik": "Karanlıkta Parlayan Tüpler: Curie'ler ve Radyum",
+      "seoBaslik": "Curie'ler ve Radyum 1898: Karanlıkta Parlayan Tüpler",
       "altBaslik": "Marie ve Pierre Curie, bir maden atığının içinde iki yeni element buldu ve görünmez ışınlara bir ad verdi.",
       "yil": 1898,
       "yilEtiketi": "18 Temmuz ve 26 Aralık 1898",
@@ -915,6 +921,7 @@
     {
       "id": "marconi-atlantik-sinyali-1901",
       "baslik": "Üç Nokta: Marconi ve Okyanusu Aşan Sinyal",
+      "seoBaslik": "Marconi'nin Atlantik Sinyali 1901: Üç Nokta",
       "altBaslik": "Newfoundland'in rüzgârlı bir tepesinde, bir uçurtmanın taşıdığı tel ve okyanusun öbür yakasından gelen üç tıkırtı: bugün hâlâ tartışılan bir an.",
       "yil": 1901,
       "yilEtiketi": "12 Aralık 1901",
@@ -1007,6 +1014,7 @@
     {
       "id": "ilk-nobel-toreni-1901",
       "baslik": "Gizli Vasiyetten İlk Ödüllere: 1901 Nobel Töreni",
+      "seoBaslik": "İlk Nobel Töreni 1901: Gizli Vasiyetten İlk Ödüllere",
       "altBaslik": "Dinamitin mucidinin kimseye açmadığı bir karar, ölümünden beş yıl sonra Stockholm'de ve Kristiania'da gerçek oldu.",
       "yil": 1901,
       "yilEtiketi": "10 Aralık 1901",
@@ -1102,6 +1110,7 @@
     {
       "id": "baird-ilk-televizyon-gosterimi-1926",
       "baslik": "Çay Sandığından Soho'ya: Baird ve İlk Televizyon Gösterisi",
+      "seoBaslik": "İlk Televizyon Gösterisi 1926: Baird ve Çay Sandığı",
       "altBaslik": "Bir şapka kutusunun kartonundan kesilmiş disk, bir vantrilok kuklasının başı ve kırk konuk: televizyon dünyaya ilk kez böyle gösterildi.",
       "yil": 1926,
       "yilEtiketi": "26 Ocak 1926",
@@ -1196,6 +1205,7 @@
     {
       "id": "concorde-ilk-yolcu-ucusu-1976",
       "baslik": "Aynı Anda Kalkan İki Concorde: Sesten Hızlı Yolculuk Başlıyor",
+      "seoBaslik": "Concorde İlk Yolcu Uçuşu 1976: Sesten Hızlı Yolculuk",
       "altBaslik": "Londra'dan Bahreyn'e, Paris'ten Rio'ya: 21 Ocak 1976'da iki uçak 30 saniyelik bir geri sayımla birlikte yola koyuldu; bu öykü ise bir antlaşmayla, bir “e” harfiyle ve büyük bir ticari hayal kırıklığıyla örülüydü.",
       "yil": 1976,
       "yilEtiketi": "21 Ocak 1976",
