@@ -107,4 +107,6 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 
 ## 6 Aralık 2026 akşam — yeni sohbet (dal sohbet/hikaye-rosetta, önerilen sürüm v14.13)
 - Hatırlatmalar bu sohbete taşındı, eski sohbettekiler silindi: 7 Ara 19:12 Umami + ana sayfa reklamı; 24 Ara 19:13 Ocak video takvimi; 5 Oca 19:07 Google başlık ölçümü; 5 Oca 19:20 yabancı dil seoBaslik önerisi.
-- Devam eden iş: Rosetta Taşı hikâyesi (rosetta-tasi-1799, buluslar). Hat: Sonnet yazar → bağımsız Opus denetçi → 3 Sonnet çevirmen + Fable kapak. Çalışma dosyaları /home/claude/yeni/rosetta/ (geçici).
+- Rosetta Taşı hikâyesi hazır (dal sohbet/hikaye-rosetta, v14.13, CEO "birleştir" bekliyor): "Üç Yazıda Saklı Anahtar" (rosetta-tasi-1799, buluslar; 4 dil, test, kesinlik, seoBaslik, 15 kaynak bağlantısı, özel kapak). Hat: Sonnet yazar → bağımsız Opus denetçi (62 iddia, 16 düzeltme) → 3 Sonnet çevirmen + Fable kapak (aynı anda 4 ajan, sınıra takılmadı). Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti. Toplam 139 hikâye, 55 özel sahne. Çalışma dosyaları /home/claude/yeni/rosetta/ (geçici; DENETIM.md orada).
+- Not: yazar/çevirmen rehberlerindeki /home/claude/tarih yolları eski; görevlerde depo yolu ayrıca verilmeli.
+- Sıradaki: kalan 2 hikâye (Süveyş 1869, ENIAC 1946); sonraki 10 kapak; 5. Shorts (17 Aralık Wright Kardeşler).
