@@ -193,7 +193,7 @@
  ],
  "ek_de5": {
   "tarih": "6 Aralık 2026 (v14.15)",
-  "aciklama": "En çok gösterim alan, seoBaslik'i olmayan 10 Almanca sayfa (iki parti, v14.15; değişiklik öncesi değerler).",
+  "aciklama": "En çok gösterim alan, seoBaslik'i olmayan 20 Almanca sayfa (üç parti, v14.15; değişiklik öncesi değerler).",
   "sayfalar": [
    {
     "id": "ibn-sina-kanun-1025",
@@ -254,6 +254,66 @@
     "gosterim": 4,
     "sira": 9.2,
     "yeniSeoBaslik": "Großer Gestank von London 1858: Das Parlament erwacht"
+   },
+   {
+    "id": "evliya-celebi-seyahatname-1640",
+    "gosterim": 4,
+    "sira": 10.0,
+    "yeniSeoBaslik": "Evliya Çelebi 1640: Nicht Fürsprache, sondern Reise"
+   },
+   {
+    "id": "kannai-muharebesi-mo-216",
+    "gosterim": 4,
+    "sira": 25.2,
+    "yeniSeoBaslik": "Schlacht bei Cannae 216 v. Chr.: Legionen im Halbmond"
+   },
+   {
+    "id": "tambora-patlamasi-yazsiz-yil-1815",
+    "gosterim": 4,
+    "sira": 36.0,
+    "yeniSeoBaslik": "Tambora-Ausbruch 1815: Das Jahr ohne Sommer"
+   },
+   {
+    "id": "kolomb-ilk-yolculuk-1492",
+    "gosterim": 4,
+    "sira": 58.8,
+    "yeniSeoBaslik": "Kolumbus' erste Reise 1492: Das Ufer um zwei Uhr nachts"
+   },
+   {
+    "id": "tutankamon-laneti-1922",
+    "gosterim": 4,
+    "sira": 75.0,
+    "yeniSeoBaslik": "Fluch des Tutanchamun 1922: Geboren in den Zeitungen"
+   },
+   {
+    "id": "mete-han-hun-birligi-mo209",
+    "gosterim": 3,
+    "sira": 4.7,
+    "yeniSeoBaslik": "Mete Han (Modu Chanyu) 209 v. Chr.: Der pfeifende Pfeil"
+   },
+   {
+    "id": "sivas-kongresi-1919",
+    "gosterim": 3,
+    "sira": 6.3,
+    "yeniSeoBaslik": "Kongress von Sivas 1919: Eine Woche im Schulgebäude"
+   },
+   {
+    "id": "waterloo-muharebesi-1815",
+    "gosterim": 3,
+    "sira": 17.0,
+    "yeniSeoBaslik": "Schlacht bei Waterloo 1815: Kanonen, die im Schlamm warteten"
+   },
+   {
+    "id": "kasgarli-mahmud-dunya-haritasi-1072",
+    "gosterim": 3,
+    "sira": 19.0,
+    "yeniSeoBaslik": "Kaschgaris Weltkarte 1072: Balasagun in der Mitte"
+   },
+   {
+    "id": "voynich-el-yazmasi-1420",
+    "gosterim": 3,
+    "sira": 21.3,
+    "yeniSeoBaslik": "Voynich-Manuskript: Das Buch, das niemand lesen kann"
    }
   ]
  }
