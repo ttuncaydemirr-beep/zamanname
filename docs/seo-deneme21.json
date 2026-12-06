@@ -193,7 +193,7 @@
  ],
  "ek_de5": {
   "tarih": "6 Aralık 2026 (v14.15)",
-  "aciklama": "En çok gösterim alan, seoBaslik'i olmayan 5 Almanca sayfa (sıra 20-36, değişiklik öncesi değerler).",
+  "aciklama": "En çok gösterim alan, seoBaslik'i olmayan 10 Almanca sayfa (iki parti, v14.15; değişiklik öncesi değerler).",
   "sayfalar": [
    {
     "id": "ibn-sina-kanun-1025",
@@ -224,6 +224,36 @@
     "gosterim": 7,
     "sira": 20.4,
     "yeniSeoBaslik": "Spanische Armada 1588: Ein Halbmond im Kanal"
+   },
+   {
+    "id": "jesse-owens-berlin-1936",
+    "gosterim": 7,
+    "sira": 29.9,
+    "yeniSeoBaslik": "Jesse Owens 1936: Vier Goldmedaillen in Berlin"
+   },
+   {
+    "id": "lidya-ilk-sikke-mo-600",
+    "gosterim": 7,
+    "sira": 32.6,
+    "yeniSeoBaslik": "Lydien und die ersten Münzen: Der Löwe in der Hand"
+   },
+   {
+    "id": "mary-celeste-1872",
+    "gosterim": 6,
+    "sira": 32.3,
+    "yeniSeoBaslik": "Geisterschiff Mary Celeste 1872: Ein Deck ohne Menschen"
+   },
+   {
+    "id": "kapalicarsinin-dogusu-1461",
+    "gosterim": 4,
+    "sira": 7.5,
+    "yeniSeoBaslik": "Großer Basar Istanbul um 1461: Schatz unter fünfzehn Kuppeln"
+   },
+   {
+    "id": "londranin-buyuk-kokusu-1858",
+    "gosterim": 4,
+    "sira": 9.2,
+    "yeniSeoBaslik": "Großer Gestank von London 1858: Das Parlament erwacht"
    }
   ]
  }
