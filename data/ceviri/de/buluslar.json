@@ -1,6 +1,7 @@
 {
   "arsimet-kaldirma-kuvveti-mo-250": {
     "baslik": "Der Ruf aus dem Badehaus: Archimedes und das Geheimnis des Wassers",
+    "seoBaslik": "Archimedisches Prinzip um 250 v. Chr.: Ruf aus dem Bad",
     "altBaslik": "Die Krone eines Königs, der Eigensinn eines Mathematikers und ein „Ich hab’s gefunden!“, das seit Jahrhunderten erzählt wird.",
     "ozet": "Archimedes, der größte Mathematiker der Antike, klärte, warum Körper im Wasser scheinbar leichter werden. Die Geschichte vom nackten Lauf aus dem Badehaus mag eine Legende sein, doch das Prinzip, das er fand, lässt noch heute Schiffe schwimmen.",
     "yer": "Syrakus (Syrakusai), Sizilien",
@@ -119,6 +120,7 @@
   },
   "el-cezeri-otomatlar-1206": {
     "baslik": "Der Palast, den das Wasser antrieb: die klugen Maschinen des al-Dschazarī",
+    "seoBaslik": "Al-Dschazarī 1206: Der Palast, den das Wasser antrieb",
     "altBaslik": "Ein Meister experimentierte ein Vierteljahrhundert am Hof der Artukiden und schrieb ein Buch, damit man seine Werke nachbauen kann.",
     "ozet": "Ismail ibn ar-Razzaz al-Dschazarī (al-Jazari), der am Artukidenhof in Diyarbakır arbeitete, entwarf wasserbetriebene Uhren, Automaten und Pumpen. Sein Buch, in dem er Schritt für Schritt zeichnet und erklärt, wie man sie baut, gilt als eines der Meisterwerke der Technikgeschichte.",
     "yer": "Āmid (Diyarbakır), Anatolien",
@@ -229,6 +231,7 @@
   },
   "hezarfen-ahmed-celebi-ucus-1632": {
     "baslik": "Von Galata nach Üsküdar: Hezârfens Flügel",
+    "seoBaslik": "Hezârfen Ahmed Çelebi (1630er): Von Galata nach Üsküdar",
     "altBaslik": "Die Geschichte des Mannes, der über den Bosporus schwebte, überliefert aus der Feder eines Reisenden.",
     "ozet": "Nach Evliya Çelebi sprang Hezârfen Ahmed Çelebi mit selbstgebauten Flügeln vom Galata-Turm, überquerte den Bosporus und landete in Üsküdar. Evliya ist die einzige Quelle, die das Ereignis schildert; die Geschichte ist deshalb kein Dokument, sondern eine starke Überlieferung.",
     "yer": "Istanbul, Osmanisches Reich",
@@ -821,6 +824,7 @@
   },
   "takiyuddin-istanbul-rasathanesi-1577": {
     "baslik": "Der Mann, der auf den Hügeln über Tophane den Himmel vermaß: Taqi ad-Din",
+    "seoBaslik": "Taqi ad-Dins Sternwarte in Istanbul 1577",
     "altBaslik": "Eine der fortschrittlichsten Sternwarten ihrer Zeit entstand in Istanbul und wurde drei Jahre später zerstört. Warum, ist bis heute umstritten.",
     "ozet": "Der Hofastronom (müneccimbaşı) Taqi ad-Din errichtete mit Erlaubnis Murads III. auf den Hügeln über Tophane eine Sternwarte und vermaß den Himmel mit selbst entworfenen Instrumenten. Die Sternwarte wurde am 22. Januar 1580 auf Befehl des Sultans abgerissen; über den Grund dafür sind die Historiker unterschiedlicher Meinung.",
     "yer": "Tophane, Istanbul",
@@ -938,6 +942,7 @@
   },
   "curie-polonyum-radyum-1898": {
     "baslik": "Röhrchen, die im Dunkeln leuchten: die Curies und das Radium",
+    "seoBaslik": "Entdeckung von Radium 1898: Röhrchen im Dunkeln",
     "altBaslik": "Marie und Pierre Curie fanden in einem Bergbauabfall zwei neue Elemente und gaben unsichtbaren Strahlen einen Namen.",
     "ozet": "Marie Curie, die die seltsamen Strahlen des Urans maß, bemerkte, dass manche Erze weit wirksamer waren als erwartet. Gemeinsam mit Pierre Curie gab sie 1898 die Entdeckung von Polonium und Radium bekannt; um sie zu beweisen, verarbeiteten sie jahrelang Tonnen von Erz.",
     "yer": "Paris, Frankreich",
@@ -1183,6 +1188,7 @@
   },
   "marconi-atlantik-sinyali-1901": {
     "baslik": "Drei Punkte: Marconi und das Signal über den Ozean",
+    "seoBaslik": "Marconis Transatlantiksignal 1901: Drei Punkte",
     "altBaslik": "Auf einem windumtosten Hügel in Neufundland: ein Draht, den ein Drachen trägt, und drei schwache Klicks von der anderen Seite des Ozeans – ein Moment, über den bis heute gestritten wird.",
     "ozet": "Am 12. Dezember 1901 meldete Marconi, in Neufundland den Morsebuchstaben „S“ gehört zu haben, der aus Cornwall gesendet wurde. Außer ihm sagte nur sein Assistent, das Signal gehört zu haben, und es gab keine gedruckte Aufzeichnung; zwei Monate später zeigte jedoch ein dokumentierter Empfang auf einem Schiff, dass der Atlantik überbrückt werden konnte.",
     "yer": "St. John's (Signal Hill), Neufundland, und Poldhu, Cornwall",
@@ -1302,6 +1308,7 @@
   },
   "ilk-nobel-toreni-1901": {
     "baslik": "Vom geheimen Testament zu den ersten Preisen: Die Nobelfeier von 1901",
+    "seoBaslik": "Erste Nobelpreisverleihung 1901: Das geheime Testament",
     "altBaslik": "Ein Entschluss, den der Erfinder des Dynamits niemandem anvertraute, wurde fünf Jahre nach seinem Tod in Stockholm und Kristiania Wirklichkeit.",
     "ozet": "Alfred Nobels Testament überraschte seine Familie, rief rechtliche Einwände hervor und brauchte Jahre, bis es in Kraft trat. Am 10. Dezember 1901 fanden in Stockholm und Kristiania die ersten Nobelpreise ihre Preisträger.",
     "yer": "Stockholm, Schweden, und Kristiania (heute Oslo), Norwegen",
@@ -1424,6 +1431,7 @@
   },
   "baird-ilk-televizyon-gosterimi-1926": {
     "baslik": "Von der Teekiste nach Soho: Baird und die erste Fernsehvorführung",
+    "seoBaslik": "Erste Fernsehvorführung 1926: Baird und die Teekiste",
     "altBaslik": "Eine aus dem Karton einer Hutschachtel geschnittene Scheibe, der Kopf einer Bauchrednerpuppe und vierzig Gäste: So wurde das Fernsehen der Welt zum ersten Mal gezeigt.",
     "ozet": "Am 26. Januar 1926 zeigte John Logie Baird Mitgliedern der Royal Institution in seiner Werkstatt in der Frith Street in London ein bewegtes Gesicht, das über eine kurze Strecke übertragen wurde. Sein mechanisches System unterlag am Ende dem elektronischen Fernsehen, doch auf die Frage \"Wer hat das Fernsehen erfunden?\" gibt es keine einzige Antwort.",
     "yer": "22 Frith Street, Soho, London, England (zuvor Hastings)",
@@ -1545,6 +1553,7 @@
   },
   "concorde-ilk-yolcu-ucusu-1976": {
     "baslik": "Zwei Concorde, ein Countdown: Der Überschallflug beginnt",
+    "seoBaslik": "Concorde 1976: Zwei Maschinen, ein Countdown",
     "altBaslik": "Von London nach Bahrain, von Paris nach Rio: Am 21. Januar 1976 rollten zwei Flugzeuge nach einem 30-Sekunden-Countdown gleichzeitig los; die Geschichte dahinter ist aus einem Vertrag, einem Buchstaben „e“ und einer großen kommerziellen Enttäuschung gewoben.",
     "ozet": "Am 21. Januar 1976 starteten Concorde-Maschinen von British Airways (London–Bahrain) und Air France (Paris–Dakar–Rio de Janeiro) gleichzeitig und flogen die ersten planmäßigen Überschall-Passagierflüge. Wegen Überschallknall, Lärm und Kosten wurden jedoch nur 20 Flugzeuge gebaut.",
     "yer": "London (Heathrow) und Paris, Vereinigtes Königreich und Frankreich",

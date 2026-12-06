@@ -1,6 +1,7 @@
 {
   "tbmm-acilisi-1920": {
     "baslik": "Ein Freitag: von Hacı Bayram ins Parlament",
+    "seoBaslik": "Eröffnung der türkischen Nationalversammlung 1920",
     "altBaslik": "Fünf Wochen nach der Besetzung Istanbuls tritt in Ankara in einem unfertigen Klubgebäude ein neues Parlament zusammen.",
     "ozet": "Am Freitag, dem 23. April 1920, wurde nach dem Gebet in der Hacı-Bayram-Moschee in Ankara die Große Nationalversammlung der Türkei (TBMM) eröffnet. Diese Versammlung, die mit mehr als hundert Abgeordneten begann, sollte den Befreiungskrieg führen und den Grundstein für den neuen Staat legen.",
     "yer": "Ankara, Türkei",
@@ -122,6 +123,7 @@
   },
   "buyuk-taarruz-1922": {
     "baslik": "Morgengrauen auf dem Kocatepe",
+    "seoBaslik": "Schlacht von Dumlupınar 1922: Morgengrauen auf dem Kocatepe",
     "altBaslik": "Nach einem Jahr stiller Vorbereitung beginnt am Morgen des 26. August 1922 mit Artilleriefeuer die Große Offensive.",
     "ozet": "Die am 26. August 1922 vom Kocatepe aus geleitete Große Offensive (Büyük Taarruz) fand mit der Schlacht des Oberbefehlshabers am 30. August ihren Abschluss. Am 9. September zog die türkische Armee in Izmir ein.",
     "yer": "Afyonkarahisar und Kütahya, Türkei",
@@ -244,6 +246,7 @@
   },
   "cumhuriyetin-ilani-1923": {
     "baslik": "Ein Abendessen in Çankaya",
+    "seoBaslik": "Ausrufung der Türkischen Republik 1923: Abend in Çankaya",
     "altBaslik": "Ein einziger Satz, gesprochen mitten in einer Regierungskrise, wird am nächsten Tag im Parlament zu einem Verfassungsartikel.",
     "ozet": "Am Abend des 28. Oktober 1923 sagte Mustafa Kemal bei einem Essen in Çankaya, dass am nächsten Tag die Republik ausgerufen werde. Am Abend des 29. Oktober nahm das Parlament die Verfassungsänderung an, und Mustafa Kemal wurde zum ersten Staatspräsidenten gewählt.",
     "yer": "Ankara, Türkei",
@@ -366,6 +369,7 @@
   },
   "nutuk-1927": {
     "baslik": "Sechs Tage, sechsunddreißig Stunden",
+    "seoBaslik": "Nutuk 1927: Sechs Tage, sechsunddreißig Stunden",
     "altBaslik": "In einem Parteitagssaal erzählt Mustafa Kemal mit eigenen Worten die Jahre von 1919 bis 1927.",
     "ozet": "Vom 15. bis 20. Oktober 1927 trug Mustafa Kemal auf dem Zweiten Großen Parteitag der Republikanischen Volkspartei (Cumhuriyet Halk Fırkası) die sechs Tage dauernde große Rede, den Nutuk, vor. Die Rede endete mit einer Ansprache an die Jugend.",
     "yer": "Ankara, Türkei",
@@ -488,6 +492,7 @@
   },
   "son-yillar-1938": {
     "baslik": "Das letzte Fenster zum Bosporus",
+    "seoBaslik": "Atatürks Tod 1938: Das letzte Fenster zum Bosporus",
     "altBaslik": "Ein Familienname, eine Grenzfrage und der letzte Herbst im Dolmabahçe-Palast.",
     "ozet": "1934 verlieh das Parlament Mustafa Kemal den Familiennamen „Atatürk“. Atatürk, der seine letzten Jahre mit der Hatay-Frage und seiner sich verschlimmernden Krankheit verbrachte, starb am 10. November 1938 um 09.05 Uhr im Dolmabahçe-Palast.",
     "yer": "Ankara und Istanbul, Türkei",
@@ -606,6 +611,7 @@
   },
   "selanikte-bir-cocuk-1881": {
     "baslik": "Das rosa Haus in der Islahhane-Straße",
+    "seoBaslik": "Atatürks Kindheit in Thessaloniki 1881: Das rosa Haus",
     "altBaslik": "Der in Thessaloniki aufwachsende Mustafa lernt auf dem Weg von einem Familienstreit über zwei Schulen bis auf die Bänke der Militärschule, seine eigenen Entscheidungen zu treffen.",
     "ozet": "Mustafa wurde 1881 in Thessaloniki als Sohn von Ali Rıza Efendi und Zübeyde Hanım geboren. Seine Kinderjahre – von der Wahl zwischen der Koranschule des Viertels und einer Schule neuer Art bis zur Militär-Mittelschule und zur Kriegsschule – sind auch die Geschichte seiner ersten eigenen Entscheidungen.",
     "yer": "Thessaloniki, Osmanisches Reich (heute Griechenland)",
@@ -721,6 +727,7 @@
   },
   "trablusgarp-derne-1911": {
     "baslik": "Şerif, der Journalist, der die Wüste durchquerte",
+    "seoBaslik": "Italienisch-Türkischer Krieg 1911: Mustafa Kemal in Derna",
     "altBaslik": "Als Italien Tripolitanien angreift, reisen junge Offiziere heimlich durch Ägypten und organisieren gemeinsam mit der einheimischen Bevölkerung die Verteidigung.",
     "ozet": "Als Italien 1911 Tripolitanien, das letzte osmanische Gebiet in Nordafrika, angriff, gelangte Mustafa Kemal getarnt als Journalist über Ägypten nach Libyen. In Tobruk und Derna organisierte er ein Jahr lang gemeinsam mit einheimischen Kämpfern die Verteidigung.",
     "yer": "Tobruk und Derna, Libyen",
@@ -958,6 +965,7 @@
   },
   "erzurum-kongresi-1919": {
     "baslik": "Ein Delegierter ohne Rang",
+    "seoBaslik": "Kongress von Erzurum 1919: Ein Delegierter ohne Rang",
     "altBaslik": "Mustafa Kemal, der aus dem Militärdienst ausgetreten ist, schreibt in Erzurum nach einer umstrittenen Wahl zum Vorsitzenden gemeinsam mit den Delegierten die ersten Grundsätze nieder.",
     "ozet": "Mustafa Kemal, der im Juli 1919 aus dem Militärdienst ausgeschieden war, nahm als ziviler Delegierter am Kongress von Erzurum teil. Am Ende zweiwöchiger Debatten wurden Grundsätze wie die Unteilbarkeit des Vaterlandes, die Souveränität des nationalen Willens und die Ablehnung eines Mandats angenommen.",
     "yer": "Erzurum, Türkei",
@@ -1774,6 +1782,7 @@
   },
   "talas-savasi-751": {
     "baslik": "Fünf Tage am Fluss Talas",
+    "seoBaslik": "Schlacht am Talas 751: Fünf Tage am Fluss",
     "altBaslik": "Abbasiden und Tang-China trafen in Zentralasien aufeinander; über den Ausgang der Schlacht entschied das Verhalten der Karluken.",
     "ozet": "Das Heer der Abbasiden und das Heer Tang-Chinas kämpften fünf Tage lang nahe dem Fluss Talas. Der Seitenwechsel der Karluk-Türken führte zur Niederlage des Tang-Heeres.",
     "yer": "Nahe dem Fluss Talas, Grenzgebiet zwischen Kasachstan und Kirgisistan",
@@ -1887,6 +1896,7 @@
   },
   "ankara-savasi-1402": {
     "baslik": "Ein Juli ohne Wasser in der Çubuk-Ebene",
+    "seoBaslik": "Schlacht bei Ankara 1402: Ein Juli ohne Wasser",
     "altBaslik": "Die Niederlage Bayezids des „Blitzes“ gegen Timur stürzte das Osmanische Reich in einen zehnjährigen Thronstreit.",
     "ozet": "Der osmanische Sultan Bayezid I., genannt Yıldırım („der Blitz“), wurde bei Ankara von Timur besiegt und gefangen genommen. Das darauf folgende Interregnum (Fetret Devri) waren Jahre, in denen dem Osmanischen Reich der Zerfall drohte.",
     "yer": "Çubuk-Ebene, Ankara, Türkei",
@@ -2004,6 +2014,7 @@
   },
   "preveze-deniz-savasi-1538": {
     "baslik": "Der Tag, an dem der Wind stillstand",
+    "seoBaslik": "Seeschlacht von Preveza 1538: Der Tag ohne Wind",
     "altBaslik": "Barbaros Hayreddin Pascha zwang die Flotte der Heiligen Liga unter Andrea Doria vor Preveza zum Rückzug.",
     "ozet": "Die osmanische Flotte unter Barbaros Hayreddin Pascha zwang vor Preveza die zahlenmäßig überlegene Flotte der christlichen Liga zum Rückzug. Dieser Sieg festigte die Macht der Osmanen im Mittelmeer.",
     "yer": "Preveza, Griechenland",
@@ -2238,6 +2249,7 @@
   },
   "sakarya-meydan-muharebesi-1921": {
     "baslik": "Keine Linie, sondern eine Fläche",
+    "seoBaslik": "Schlacht am Sakarya 1921: Keine Linie, sondern Fläche",
     "altBaslik": "Die Schlacht, die 22 Tage und 22 Nächte auf den kahlen Hügeln westlich von Ankara tobte, beendete im Türkischen Befreiungskrieg den Rückzug.",
     "ozet": "Das auf Ankara vorrückende griechische Heer traf östlich des Flusses Sakarya auf das türkische Heer unter dem Befehl von Mustafa Kemal Pascha. Nach drei Wochen Kampf zog sich das griechische Heer auf das Westufer des Flusses zurück, und der Krieg nahm eine Wende.",
     "yer": "Fluss Sakarya und Umgebung von Polatlı, Ankara, Türkei",
@@ -2940,6 +2952,7 @@
   },
   "normandiya-cikarmasi-1944": {
     "baslik": "Eine Entscheidung mitten im Sturm",
+    "seoBaslik": "Landung in der Normandie 1944: Entscheidung im Sturm",
     "altBaslik": "Die größte Landung von See aus in der Geschichte beruhte auf einer Wettervorhersage und einer Täuschung.",
     "ozet": "Alliierte Streitkräfte landeten an der Küste der Normandie im deutsch besetzten Frankreich. Diese Operation war der Beginn der Befreiung Westeuropas und des Endes des Zweiten Weltkriegs.",
     "yer": "Normandie, Frankreich",
