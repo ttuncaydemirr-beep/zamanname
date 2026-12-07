@@ -123,3 +123,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - 5. Shorts: Wright Kardeşler 1903 (insta dalı video/shorts-05-wright-kardesler-1903.mp4; Sadık Açıkgöz sesi, 33 sn; üretici video/araclar/kare_05_wright.py + render_05.py). Önerilen 17 Ara 19:30, CEO onayı bekliyor; CEO elle zamanlayacak. ElevenLabs ~1.750 kredi kaldı (23 Ara yenilenir).
 - 8 dil planı sıradaki işler listesine eklendi (madde 8).
 - Sıradaki: ENIAC (1946) hikâyesi; sonraki 10 kapak; 8 dil altyapısı (AdSense onayından sonra).
+## 7 Aralık 2026 akşam — ENIAC (dal sohbet/hikaye-eniac, önerilen sürüm v14.17; "birleştir" bekliyor)
+- Yeni hikâye: "Lambalarla Dolu Oda, Adı Anılmayan Altı Programcı" (eniac-tanitimi-1946, teknoloji; 4 dil, test, kesinlik, seoBaslik, 17 kaynak bağlantısı — Wikipedia yok; özel kapak: U biçimli salon, kablo takan iki yüzsüz programcı silüeti, gazeteciler ve flaş). Hat: Sonnet yazar → bağımsız Opus denetçi (~95 iddia, 12 düzeltme) → 3 Sonnet çevirmen + Fable kapak. Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti. Çalışma dosyaları /home/claude/yeni/eniac/ (geçici).
+- Not: bu dal main'den açıldı; sohbet/hikaye-suveys ile ikisi de site.src.html'de OZEL_SAHNE'ye ve bu dosyaya ekleme yapıyor. İkisi birleştirilirken çakışma çıkar: iki girdi de tutularak elle çözülür.
+- Böylece onaylı 7 yeni hikâye listesi bitti (Bastille, Berlin Duvarı, Apollo 13, Mohaç, Rosetta, Süveyş, ENIAC).

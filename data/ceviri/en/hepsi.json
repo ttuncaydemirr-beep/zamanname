@@ -5024,5 +5024,140 @@
         "Share sale and debt figures. The sale price is a round 4 million pounds in the Rothschild Archive and Wikipedia, and 3,976,582 pounds in Wikipedia's article on Ismail; Britannica gives 176,602 shares and 568 francs per share (Said's holding is given elsewhere as about 177,000). For the debt, Britannica says from 7 million to about 100 million pounds (1876); Wikipedia says from 3 million to about 90 million pounds."
       ]
     }
+  },
+  "eniac-tanitimi-1946": {
+    "baslik": "A Room Full of Tubes, Six Programmers Left Unnamed",
+    "seoBaslik": "ENIAC 1946: A Room of Tubes, Six Programmers",
+    "altBaslik": "A machine that filled a hall in Philadelphia answered in seconds; the women who ran it were left out of the spotlight that day.",
+    "ozet": "ENIAC was unveiled to the public at the University of Pennsylvania in February 1946: an electronic calculator built for artillery firing tables, it performed thousands of operations per second. The six women who programmed it went unseen at the unveiling.",
+    "yer": "Moore School of Electrical Engineering, Philadelphia, USA",
+    "yilEtiketi": "14–15 February 1946",
+    "alinti": null,
+    "bolumler": [
+      {
+        "baslik": "A room full of tubes",
+        "metin": "Thursday, 14 February 1946. At the University of Pennsylvania's Moore School of Electrical Engineering in Philadelphia, reporters and Army officials stand before a machine that had been kept secret until that day. Forty panels ring the hall in a U shape, and inside them sit thousands of vacuum tubes, the glass bulbs of early electronics. The Army's figure is 17,468; many sources round it to 18,000. The machine weighs somewhere between 27 and 30 tons, draws about 150 kilowatts of power, and needs separate ventilation to keep it cool.\n\nIts name is ENIAC: Electronic Numerical Integrator and Computer. In the demonstration a shell's trajectory is calculated; a job that takes hours by hand is finished by the machine in seconds. The Army's press release describes it as a \"mathematical robot.\" Those in the hall see a calculation done not at the pace of a human being but at the speed of electricity. The machine became fully operational only after the war ended, but what gave birth to it was the Army's wartime computing problem."
+      },
+      {
+        "baslik": "The people we called \"computers\"",
+        "metin": "The story begins with the war. At Aberdeen Proving Ground, the Army's Ballistic Research Laboratory (BRL) prepared firing tables that told gunners where a shell would land for any given angle of fire. A wrong table meant wasted shells and lost lives. The trajectory calculations behind the tables were done by hand; a single trajectory could take about 40 hours. The mechanical differential analyzer at the Moore School could produce the same result in 15 minutes, but even that could not keep up with the war's demand for tables.\n\nThe people who did this work were called \"computers\"; the word was first a job title, not a machine. From 1942 the Army recruited women who had studied mathematics, and nearly a hundred women worked as human computers at the Moore School. To speed the work up, the BRL turned to the school for help. This is where the seed of ENIAC was planted."
+      },
+      {
+        "baslik": "Mauchly, Eckert and Goldstine",
+        "metin": "At the Moore School, the physicist John Mauchly wrote a secret memo in August 1942 proposing a high-speed calculating machine built with vacuum tubes. The young engineer J. Presper Eckert worked with him. Herman Goldstine, a mathematician and the BRL's liaison officer, backed the project in 1943. The initial grant was $61,700 for six months; Mauchly was 35 and Eckert 24. On 8 April 1943 the two presented the BRL with their proposal, titled \"Report on an Electronic Diff. Analyzer\"; it was accepted, and the work began under the code name \"Project PX.\" The contract between the Army and the university was signed in June 1943.\n\nConstruction continued until 1945. The machine did its first real job on 10 December 1945: a calculation from Los Alamos. The program is still classified; it is believed to have concerned the hydrogen bomb. Because tubes are fragile, Eckert ran them at a quarter of their rated power, which extended their lives. According to Penn's account, Mauchly brought the vision and Eckert the solutions to the technical problems. According to Smithsonian Magazine, Goldstine rated Eckert's contribution above everyone else's. John von Neumann also advised the project from 1944."
+      },
+      {
+        "baslik": "The six women who wrote the program",
+        "metin": "\"Programming\" ENIAC was not like writing code today: cables were plugged in and switches were set. The work was done by six women chosen from among the computers: Kathleen McNulty, Jean Jennings, Betty Snyder, Marlyn Wescoff, Frances Bilas and Ruth Lichterman. At first they were not even cleared to see the machine; they learned its workings from diagrams.\n\nAccording to Penn's account, the trajectory program shown at the unveiling was the work of Jean Jennings Bartik and Betty Snyder Holberton. According to Penn Engineering, Marlyn Wescoff and Ruth Lichterman ran the demonstration. Even so, the press coverage of that day did not mention the women, and they were not even invited to the celebratory dinner at Houston Hall. In later years Jean Bartik programmed BINAC and UNIVAC I, and Betty Holberton wrote the first major file-sorting program. The wider public learned their names only decades later, in 1997, when all six were inducted into the Women in Technology Hall of Fame."
+      },
+      {
+        "baslik": "The machine that made the headlines",
+        "metin": "The announcement came on 14 February; the next day the New York Times ran the story on its front page, and a formal opening ceremony was held at Penn the same day. The newspaper wrote that a calculation the machine finished in two hours would have kept a hundred trained people busy for a year; APS News ties this calculation to the Los Alamos program. Sources say ENIAC performed about 5,000 additions per second; according to History of Information's compilation, that was roughly a thousand times the speed of the electromechanical Harvard Mark I. This is why finishing the Los Alamos job in two hours impressed the press. Still, the machine was not flawless: thousands of tubes meant thousands of separate chances for a failure, and Eckert's precaution only reduced that risk. By Eckert's own later account, a tube failed about once every two days, and the faulty tube was often found within 15 minutes.\n\nBut this account leaves something out: according to Penn's account, only men appeared in the newspaper stories and photographs of those days. Yet the people who wrote the program that made the demonstration possible were women, and the press coverage did not mention them. The unveiling was counted a brilliant success, but part of that success stayed invisible."
+      },
+      {
+        "baslik": "The aftermath and the \"first computer\" dispute",
+        "metin": "When Mauchly and Eckert could not agree with Penn over patent rights, they left the university in March 1946 and founded their own company. ENIAC was moved to Aberdeen in 1947. That same year it began to be converted into a crude \"stored-program\" arrangement that read its instructions from function tables; the first program to run in this arrangement ran in April 1948. The machine was shut down for good on 2 October 1955. Meanwhile, John von Neumann's 1945 \"First Draft of a Report on the EDVAC\" spread the idea of the stored program. By Goldstine's own account, the two men had met by chance on a railway platform in the summer of 1944 and Goldstine had told him about the project; but when only von Neumann's name appeared on the report as sole author, the question of who owned the idea became a matter of dispute.\n\nIn 1973, in Honeywell v. Sperry Rand, Judge Earl Larson declared the ENIAC patent invalid on several grounds: the machine had been shown to the public more than a year before the patent application, and the judge also ruled that Eckert and Mauchly had derived the invention from John Atanasoff of Iowa. Mauchly had stayed at Atanasoff's home for a few days in June 1941 and had seen his machine up close. Colossus, delivered to Bletchley Park in England in 1944, had remained secret and was built for a specific codebreaking job. Which one deserves to be called the \"first computer\" depends on how \"computer\" is defined. The ruling was issued on 19 October 1973; the case, which lasted about five years, is cited as one of the longest in the US federal courts. The court's decision is a legal ruling on a patent; it cannot be said that historians of science have closed this debate.\n\nThe legacy, though, is clear: ENIAC showed everyone what electronic speed could do for calculation; four of its panels stand at Penn today, and the names of the six programmers have entered history. UNIVAC I, built by the company Eckert and Mauchly founded, was counted among the machines that began the computer age in the following years; the commercial computing era walked the path opened by this machine, born for war."
+      }
+    ],
+    "kronoloji": [
+      {
+        "tarih": "August 1942",
+        "olay": "Mauchly writes his secret memo proposing a high-speed vacuum-tube calculating machine."
+      },
+      {
+        "tarih": "June 1943",
+        "olay": "The contract between the Army and the University of Pennsylvania is signed; the work proceeds under the code name Project PX."
+      },
+      {
+        "tarih": "10 December 1945",
+        "olay": "ENIAC runs its first real job, a secret calculation from Los Alamos."
+      },
+      {
+        "tarih": "14–15 February 1946",
+        "olay": "ENIAC is announced to the public in Philadelphia; the next day the New York Times runs the story on its front page and a formal ceremony is held."
+      },
+      {
+        "tarih": "1947",
+        "olay": "ENIAC is moved to Aberdeen Proving Ground and its conversion to a stored-program arrangement begins (the first program runs in April 1948)."
+      },
+      {
+        "tarih": "2 October 1955",
+        "olay": "The power is switched off for the last time at Aberdeen; ENIAC is retired."
+      },
+      {
+        "tarih": "19 October 1973",
+        "olay": "Judge Larson, in Honeywell v. Sperry Rand, declares the ENIAC patent invalid and rules that the invention was derived from Atanasoff."
+      }
+    ],
+    "biliyorMuydun": [
+      "According to the Army, besides its 17,468 vacuum tubes ENIAC had 7,200 crystal diodes, 1,500 relays, 70,000 resistors and 10,000 capacitors.",
+      "The story that \"Philadelphia's lights dimmed when it was switched on\" is often told; but in an interview recorded in 1989, Eckert called it a tale invented by a journalist. The machine drew about 150 kilowatts from the grid.",
+      "According to Penn's account, four of ENIAC's 40 panels are on display in the Moore Building today; that is roughly a tenth of the machine's original size."
+    ],
+    "kaynaklar": [
+      "University of Pennsylvania, Penn Engineering: Celebrating Penn Engineering History: ENIAC",
+      "Penn Today: On ENIAC's Anniversary, a Nod to Its Female 'Computers'",
+      "Encyclopaedia Britannica: ENIAC",
+      "ABD Ordusu Ulusal Müzesi: ENIAC Computer (Army Innovations)",
+      "Smithsonian Magazine: The Brief History of the ENIAC Computer",
+      "APS News: December 1945: The ENIAC Computer Runs Its First, Top-Secret Program",
+      "Computer History Museum: The New York Times ENIAC article",
+      "Computer History Museum: Programming the ENIAC: an example of why computer history is hard",
+      "History of Information: Key Events in the Development of the ENIAC",
+      "Franklin Institute: Case Files: John W. Mauchly and J. Presper Eckert",
+      "IEEE Computer Society: Herman Heine Goldstine",
+      "IEEE Computer Society: Earl R. Larson",
+      "Iowa State University: Atanasoff-Berry Computer Court Case",
+      "ABD Minnesota Bölge Mahkemesi: Honeywell v. Sperry Rand, Findings of Fact, Conclusions of Law and Order for Judgment (19 Ekim 1973)",
+      "Encyclopaedia Britannica: Atanasoff-Berry Computer",
+      "Encyclopaedia Britannica: Colossus",
+      "Computerworld: Q&A: A lost interview with ENIAC co-inventor J. Presper Eckert"
+    ],
+    "test": [
+      {
+        "soru": "Why did the Army want an electronic calculating machine built?",
+        "secenekler": [
+          "The trajectory calculations behind the firing tables were done too slowly by hand; a single trajectory could take about 40 hours",
+          "Coded messages used in the war could not be deciphered by hand",
+          "It wanted to steer university students toward a new profession",
+          "It wanted to speed up postal and payroll calculations"
+        ],
+        "aciklama": "According to the text, the BRL prepared artillery firing tables; the trajectory calculations needed for them took a long time by hand, and the BRL turned to the Moore School to speed the work up."
+      },
+      {
+        "soru": "According to the text, what happened to the six women programmers in the days of the unveiling?",
+        "secenekler": [
+          "They gave the speech introducing the machine",
+          "The newspaper stories did not mention them and they were not invited to the dinner at Houston Hall",
+          "The Army awarded them medals",
+          "They were merely forbidden from appearing in photographs"
+        ],
+        "aciklama": "The text says that the press coverage of that day did not mention the women and that they were not invited to the celebratory dinner; their names reached a wide public only when they entered the Hall of Fame in 1997."
+      },
+      {
+        "soru": "What is said to have happened in the 1973 Honeywell v. Sperry Rand case?",
+        "secenekler": [
+          "The judge ruled ENIAC a dangerous machine that had to be shut down",
+          "The court officially declared that ENIAC was built before Colossus",
+          "The judge ruled the ENIAC patent invalid and held that the idea was taken from Atanasoff",
+          "Mauchly and Eckert won the case and secured the patent rights forever"
+        ],
+        "aciklama": "Judge Earl Larson declared the ENIAC patent invalid on several grounds and ruled that Eckert and Mauchly derived the invention from Atanasoff; the text adds that the question of the \"first computer\" depends on the definition."
+      }
+    ],
+    "kesinlik": {
+      "kesin": [
+        "ENIAC was built for the Army at the University of Pennsylvania's Moore School (Project PX, 1943 contract); it was unveiled to the public in Philadelphia in February 1946, and the New York Times ran the story on its front page on 15 February.",
+        "Six women (McNulty, Jennings, Snyder, Wescoff, Bilas, Lichterman) programmed ENIAC; the trajectory program in the unveiling is attributed to Jennings Bartik and Holberton, the women were not invited to the celebratory dinner at Houston Hall, and in 1997 all six were inducted into the Women in Technology International Hall of Fame.",
+        "ENIAC was moved to Aberdeen Proving Ground in 1947 and shut down on 2 October 1955; on 19 October 1973 Judge Larson declared the ENIAC patent invalid and ruled that the invention was derived from Atanasoff."
+      ],
+      "tartismali": [
+        "Numbers. The Army gives the tube count as 17,468, Penn Engineering and Smithsonian as about 18,000, and Britannica as \"more than 17,000.\" The weight varies between just over 27 tons (Army) and 30 tons (Penn, Smithsonian). Power is 150 kW (Army, Penn Engineering); Britannica says 174 kW of heat was produced. For the cost, Britannica and Smithsonian give $400,000, while other accounts cite about $487,000.",
+        "Date and demonstration. Penn Engineering, Smithsonian and History of Information tie the unveiling to 14 February 1946; APS News places the opening, and the 1973 court ruling the formal ceremony, on 15 February. Some accounts also say a preview for the press was held on 1 February; we could not verify this against a primary document. The duration of the demonstration calculation is given in the sources as seconds, and in some accounts as 15 or 20 seconds.",
+        "Contract and stored-program dates. The contract is said to have been signed in June 1943; History of Information gives 1 July 1943 as the effective date. The stored-program conversion appears as 1947 in some sources; according to the Computer History Museum the work began in July 1947, and the first program in this arrangement ran in April 1948.",
+        "The \"first computer\" question. Judge Larson declared the patent invalid on several grounds; according to the IEEE Computer Society, the ruling held Atanasoff to be the first inventor of the electronic computer. Britannica, however, writes that ENIAC and Colossus were long counted as the first electronic digital computers; Colossus was secret and built for a specific codebreaking job. The answer depends on the definition of \"computer.\"",
+        "Ownership of the stored-program idea and the platform story. Von Neumann's 1945 First Draft carried only his name; Eckert and Mauchly were not mentioned, so the share of credit for the idea is disputed. Goldstine's meeting with von Neumann on the platform rests on Goldstine's own account; the location of the station (Aberdeen or Philadelphia) differs among the sources."
+      ]
+    }
   }
 }

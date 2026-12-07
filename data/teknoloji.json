@@ -768,6 +768,114 @@
           "Yazar sırası katkıyı gösterir mi? Hayır: makaledeki dipnot, bütün yazarların eşit katkıda bulunduğunu ve sıranın rastgele olduğunu belirtir. Kimin hangi parçayı yaptığı yalnızca kısa katkı notundan ve yazarların sonraki anlatımlarından bilinir."
         ]
       }
+    },
+    {
+      "id": "eniac-tanitimi-1946",
+      "baslik": "Lambalarla Dolu Oda, Adı Anılmayan Altı Programcı",
+      "seoBaslik": "ENIAC 1946: Lambalarla Dolu Oda, Altı Programcı",
+      "altBaslik": "Philadelphia'da bir salonu dolduran makine saniyeler içinde yanıt verdi; onu çalıştıran kadınlar ise o gün ışığın dışında kaldı.",
+      "yil": 1946,
+      "yilEtiketi": "14–15 Şubat 1946",
+      "donem": "Çağdaş Dönem",
+      "yer": "Moore School of Electrical Engineering, Philadelphia, ABD",
+      "ozet": "ENIAC, Şubat 1946'da Pennsylvania Üniversitesi'nde kamuoyuna tanıtıldı: topçu atış tabloları için yapılan bu elektronik hesap makinesi, saniyede binlerce işlem yapıyordu. Onu programlayan altı kadın ise tanıtımda görünmez kaldı.",
+      "kategori": "teknoloji",
+      "sahne": "devre",
+      "alinti": null,
+      "bolumler": [
+        {
+          "baslik": "Lambalarla dolu bir oda",
+          "metin": "14 Şubat 1946, perşembe. Philadelphia'da Pennsylvania Üniversitesi'nin Moore Elektrik Mühendisliği Okulu'nda gazeteciler ve Ordu yetkilileri, o güne dek gizli tutulan bir makinenin karşısında duruyor. Kırk panel salonu U biçiminde çevreliyor; panellerin içinde binlerce vakum tüpü, yani cam lamba var. Ordu'nun verdiği sayı 17.468, birçok kaynak yuvarlayarak 18.000 der. Makine 27 ila 30 ton arasında, yaklaşık 150 kilovat güç çekiyor ve soğutması için ayrı havalandırma gerekiyor.\n\nAdı ENIAC: Electronic Numerical Integrator and Computer. Gösteride bir mermi yörüngesi hesaplanıyor; elle saatler süren iş, makinede saniyeler içinde bitiyor. Ordu'nun basın bildirisi makineyi bir \"matematiksel robot\" diye anlatıyor. Salondakiler, hesabın bir insanın değil, elektriğin hızıyla yapıldığını görüyor. Makine ancak savaş bittikten sonra tam olarak çalışır hâle geldi; ama onu doğuran, Ordu'nun savaş yıllarındaki hesap sorunuydu."
+        },
+        {
+          "baslik": "\"Computer\" dediğimiz insanlar",
+          "metin": "Hikâye savaşla başlar. Ordu'nun Aberdeen Proving Ground'daki Balistik Araştırma Laboratuvarı (BRL), topçuya hangi açıyla ateş ederse merminin nereye düşeceğini söyleyen atış tabloları hazırlardı. Yanlış tablo, boşa giden mermi ve can kaybı demekti. Tabloların dayanağı olan yörünge hesapları ise elle yapılıyordu; tek bir yörünge yaklaşık 40 saat sürebiliyordu. Moore School'daki diferansiyel analizör denen mekanik makine aynı işi 15 dakikada çıkarabiliyordu, ama savaşın tablo talebini karşılamaya o da yetmiyordu.\n\nBu işi yapanlara \"computer\" (hesapçı) denirdi; yani sözcük önce bir meslekti, makine değil. 1942'den itibaren Ordu matematik okumuş kadınları işe aldı; Moore School'da yüze yakın kadın hesapçı çalışıyordu. BRL, işi hızlandırmak için okulun yardımına başvurdu. İşte ENIAC'ın tohumu burada atıldı."
+        },
+        {
+          "baslik": "Mauchly, Eckert ve Goldstine",
+          "metin": "Moore School'da fizikçi John Mauchly, Ağustos 1942'de yüksek hızlı vakum tüplü bir hesap makinesini öneren gizli bir not yazdı. Genç mühendis J. Presper Eckert onunla birlikte çalıştı. BRL'deki bağlantı subayı, matematikçi Herman Goldstine 1943'te projeyi destekledi. İlk ödenek altı aylık 61.700 dolardı; Mauchly 35, Eckert 24 yaşındaydı. İkili, 8 Nisan 1943'te BRL'ye \"Elektronik Fark Çözümleyici Üzerine Rapor\" başlıklı önerisini sundu; öneri kabul edildi ve iş \"Project PX\" kod adıyla başladı. Ordu ile üniversite arasındaki sözleşme Haziran 1943'te imzalandı.\n\nYapım 1945'e kadar sürdü. Makine ilk gerçek işini 10 Aralık 1945'te yaptı: Los Alamos'tan gelen bir hesap. Program hâlâ gizli; hidrojen bombasıyla ilgili olduğu sanılıyor. Tüpler kırılgan olduğundan Eckert onları güçlerinin dörtte biriyle çalıştırdı; böylece ömürleri uzadı. Penn'in anlatımına göre Mauchly vizyonu, Eckert ise teknik sorunların çözümünü getirmişti. Smithsonian Magazine'e göre Goldstine, Eckert'in katkısını herkesinkinden büyük sayıyordu. John von Neumann da 1944'ten itibaren projeye danışmanlık yaptı."
+        },
+        {
+          "baslik": "Programı yazan altı kadın",
+          "metin": "ENIAC'ı \"programlamak\" bugünkü gibi kod yazmak değildi: kablolar takılıyor, anahtarlar ayarlanıyordu. Bu işi, hesapçılar arasından seçilen altı kadın yaptı: Kathleen McNulty, Jean Jennings, Betty Snyder, Marlyn Wescoff, Frances Bilas ve Ruth Lichterman. Önce makineyi görmeye bile yetkileri yoktu; mekaniğini şemalardan öğrendiler.\n\nTanıtımda gösterilen yörünge programı, Penn'in anlatımına göre Jean Jennings Bartik ile Betty Snyder Holberton'un çalışmasıydı. Penn Engineering'e göre gösteriyi Marlyn Wescoff ile Ruth Lichterman yürüttü. Buna rağmen o günün basın yazılarında kadınlar anılmadı, hatta kutlama yemeğine, Houston Hall'daki akşam yemeğine davet edilmediler. Sonraki yıllarda Jean Bartik BINAC ve UNIVAC I'i programladı; Betty Holberton ilk büyük dosya sıralama programını yazdı. Adlarını geniş kitleler onlarca yıl sonra, 1997'de altısı birden Women in Technology Hall of Fame'e girince duydu."
+        },
+        {
+          "baslik": "Manşete çıkan makine",
+          "metin": "Duyuru 14 Şubat'ta yapıldı; ertesi gün New York Times haberi birinci sayfadan verdi ve aynı gün Penn'de resmî bir açılış töreni düzenlendi. Gazete, makinenin iki saatte bitirdiği bir hesabın yüz eğitimli insanı bir yıl boyunca meşgul edeceğini yazdı; APS News bu hesabı Los Alamos programıyla ilişkilendirir. Kaynaklar ENIAC'ın saniyede yaklaşık 5.000 toplama yaptığını söyler; History of Information'ın derlemesine göre bu hız, Harvard Mark I adlı elektromekanik makinenin yaklaşık bin katıydı. Los Alamos işinin iki saatte bitmesi basını bu yüzden etkiledi. Yine de makine kusursuz değildi: binlerce tüp, her biri ayrı bir arıza ihtimali demekti ve Eckert'in önlemi bu riski yalnızca azaltıyordu. Eckert'in sonraki yıllardaki anlatımına göre yaklaşık iki günde bir tüp bozuluyor, arızalı tüp de çoğu zaman 15 dakika içinde bulunuyordu.\n\nAma bu anlatıda eksik bir yan var: Penn'in anlatımına göre o günlerin gazete yazılarında ve fotoğraflarında yalnız erkekler yer aldı. Oysa gösteriyi ortaya çıkaran programı yazanlar kadınlardı; basın yazıları onları anmadı. Tanıtım parlak bir başarı sayıldı, ama başarının bir kısmı görünmez kaldı."
+        },
+        {
+          "baslik": "Sonrası ve \"ilk bilgisayar\" tartışması",
+          "metin": "Mauchly ile Eckert, patent hakları konusunda Penn'le anlaşamayınca Mart 1946'da üniversiteden ayrılıp kendi şirketlerini kurdu. ENIAC 1947'de Aberdeen'e taşındı. Aynı yıl, işlemleri function table denen tablolardan okuyan ilkel bir \"depolanmış program\" düzenine çevrilmeye başlandı; bu düzende çalışan ilk program Nisan 1948'de koştu. Makine 2 Ekim 1955'te kalıcı olarak kapatıldı. Bu arada 1945'te John von Neumann'ın yazdığı \"EDVAC Raporu'nun İlk Taslağı\" depolanmış program fikrini yaydı. Goldstine'in kendi anlatımına göre ikisi 1944 yazında bir tren peronunda tesadüfen karşılaşmış, Goldstine de ona projeyi anlatmıştı; ama rapora tek yazar olarak yalnız von Neumann'ın adı yazılınca, fikrin kime ait olduğu tartışma konusu oldu.\n\n1973'te Honeywell v. Sperry Rand davasında Yargıç Earl Larson, ENIAC patentini birkaç gerekçeyle geçersiz saydı: makine, patent başvurusundan bir yıldan uzun süre önce kamuya gösterilmişti; ayrıca yargıç, Eckert ile Mauchly'nin buluşu Iowa'daki John Atanasoff'tan türettiğine hükmetti. Mauchly Haziran 1941'de birkaç gün Atanasoff'un evinde kalmış, makinesini yakından görmüştü. İngiltere'de 1944'te Bletchley Park'a teslim edilen Colossus ise gizli kalmış, belirli bir şifre işi için yapılmış bir makineydi. Hangisine \"ilk bilgisayar\" denir, \"bilgisayar\" tanımına bağlıdır. Karar 19 Ekim 1973'te çıktı; yaklaşık beş yıl süren dava, ABD federal mahkemelerinin en uzun davalarından biri olarak anılır. Mahkemenin kararı hukukî bir patent hükmüdür; bilim tarihçilerinin bu tartışmayı kapattığı söylenemez.\n\nMirası ise açık: ENIAC, elektronik hızın hesapta neler yapabileceğini herkese gösterdi; dört paneli bugün Penn'de durur, altı programcının adı da tarihe geçti. Eckert ile Mauchly'nin kurduğu şirketin yaptığı UNIVAC I, sonraki yıllarda bilgisayar çağını başlatan makinelerden biri sayıldı; ticarî bilgisayar dönemi, savaş için doğan bu makinenin açtığı yoldan yürüdü."
+        }
+      ],
+      "kronoloji": [
+        {
+          "tarih": "Ağustos 1942",
+          "olay": "Mauchly, yüksek hızlı vakum tüplü hesap makinesini öneren gizli notunu yazar."
+        },
+        {
+          "tarih": "Haziran 1943",
+          "olay": "Ordu ile Pennsylvania Üniversitesi arasındaki sözleşme imzalanır; iş Project PX kod adıyla yürür."
+        },
+        {
+          "tarih": "10 Aralık 1945",
+          "olay": "ENIAC ilk gerçek işini, Los Alamos'tan gelen gizli bir hesabı çalıştırır."
+        },
+        {
+          "tarih": "14–15 Şubat 1946",
+          "olay": "ENIAC, Philadelphia'da kamuoyuna duyurulur; ertesi gün New York Times haberi birinci sayfadan verir ve resmî tören yapılır."
+        },
+        {
+          "tarih": "1947",
+          "olay": "ENIAC Aberdeen Proving Ground'a taşınır; depolanmış program düzenine çevrilmeye başlanır (ilk program Nisan 1948'de çalışır)."
+        },
+        {
+          "tarih": "2 Ekim 1955",
+          "olay": "Aberdeen'de güç son kez kesilir; ENIAC emekli edilir."
+        },
+        {
+          "tarih": "19 Ekim 1973",
+          "olay": "Yargıç Larson, Honeywell v. Sperry Rand davasında ENIAC patentini geçersiz sayar ve buluşun Atanasoff'tan türetildiğine hükmeder."
+        }
+      ],
+      "biliyorMuydun": [
+        "Ordu'ya göre ENIAC'ta 17.468 vakum tüpünün yanında 7.200 kristal diyot, 1.500 röle, 70.000 direnç ve 10.000 kondansatör vardı.",
+        "\"Açıldığında Philadelphia'nın ışıkları karardı\" hikâyesi sık anlatılır; ama Eckert, 1989'da kaydedilen bir söyleşide bunu bir gazetecinin uydurduğu bir masal olarak niteledi. Makine şebekeden yaklaşık 150 kilovat çekiyordu.",
+        "Penn'in anlatımına göre ENIAC'ın 40 panelinden dördü bugün Moore Binası'nda sergilenir; bu, makinenin özgün boyutunun yaklaşık onda biridir."
+      ],
+      "kaynaklar": [
+        "University of Pennsylvania, Penn Engineering: Celebrating Penn Engineering History: ENIAC",
+        "Penn Today: On ENIAC's Anniversary, a Nod to Its Female 'Computers'",
+        "Encyclopaedia Britannica: ENIAC",
+        "ABD Ordusu Ulusal Müzesi: ENIAC Computer (Army Innovations)",
+        "Smithsonian Magazine: The Brief History of the ENIAC Computer",
+        "APS News: December 1945: The ENIAC Computer Runs Its First, Top-Secret Program",
+        "Computer History Museum: The New York Times ENIAC article",
+        "Computer History Museum: Programming the ENIAC: an example of why computer history is hard",
+        "History of Information: Key Events in the Development of the ENIAC",
+        "Franklin Institute: Case Files: John W. Mauchly and J. Presper Eckert",
+        "IEEE Computer Society: Herman Heine Goldstine",
+        "IEEE Computer Society: Earl R. Larson",
+        "Iowa State University: Atanasoff-Berry Computer Court Case",
+        "ABD Minnesota Bölge Mahkemesi: Honeywell v. Sperry Rand, Findings of Fact, Conclusions of Law and Order for Judgment (19 Ekim 1973)",
+        "Encyclopaedia Britannica: Atanasoff-Berry Computer",
+        "Encyclopaedia Britannica: Colossus",
+        "Computerworld: Q&A: A lost interview with ENIAC co-inventor J. Presper Eckert"
+      ],
+      "kesinlik": {
+        "kesin": [
+          "ENIAC, Ordu için Pennsylvania Üniversitesi Moore School'da (Project PX, 1943 sözleşmesi) yapıldı; Şubat 1946'da Philadelphia'da kamuoyuna tanıtıldı ve New York Times haberi 15 Şubat'ta birinci sayfadan verdi.",
+          "Altı kadın (McNulty, Jennings, Snyder, Wescoff, Bilas, Lichterman) ENIAC'ı programladı; tanıtımdaki yörünge programı Jennings Bartik ile Holberton'a atfedilir, kadınlar Houston Hall'daki kutlama yemeğine çağrılmadı ve 1997'de altısı birden Women in Technology International Hall of Fame'e alındı.",
+          "ENIAC 1947'de Aberdeen Proving Ground'a taşındı ve 2 Ekim 1955'te kapatıldı; 19 Ekim 1973'te Yargıç Larson ENIAC patentini geçersiz saydı ve buluşun Atanasoff'tan türetildiğine hükmetti."
+        ],
+        "tartismali": [
+          "Sayılar. Tüp sayısını Ordu 17.468, Penn Engineering ve Smithsonian yaklaşık 18.000, Britannica \"17.000'den fazla\" verir. Ağırlık 27 tonun üstü (Ordu) ile 30 ton (Penn, Smithsonian) arasında değişir. Güç 150 kW (Ordu, Penn Engineering); Britannica 174 kW ısı üretildiğini yazar. Maliyet için Britannica ve Smithsonian 400.000 dolar verir, başka anlatımlarda yaklaşık 487.000 dolar geçer.",
+          "Tarih ve gösteri. Penn Engineering, Smithsonian ve History of Information tanıtımı 14 Şubat 1946'ya bağlar; APS News açılışı, 1973 mahkeme kararı ise resmî töreni 15 Şubat'a koyar. Bazı anlatımlar ayrıca 1 Şubat'ta basına bir ön gösterim yapıldığını söyler; bunu birincil bir belgeyle doğrulayamadık. Gösteri hesabının süresi kaynaklarda saniyeler içinde, kimi anlatımda 15, kimi 20 saniye diye geçer.",
+          "Sözleşme ve depolanmış program tarihleri. Sözleşmenin Haziran 1943'te imzalandığı yazılır; History of Information yürürlük tarihi olarak 1 Temmuz 1943'ü verir. Depolanmış program dönüşümü bazı kaynaklarda 1947 diye geçer; Computer History Museum'a göre çalışma Temmuz 1947'de başladı, bu düzendeki ilk program Nisan 1948'de çalıştı.",
+          "\"İlk bilgisayar\" meselesi. Yargıç Larson patenti birkaç gerekçeyle geçersiz saydı; IEEE Computer Society'ye göre kararı Atanasoff'u elektronik bilgisayarın ilk mucidi saydı. Britannica ise ENIAC ile Colossus'un uzun süre ilk elektronik dijital bilgisayarlar sayıldığını yazar; Colossus gizliydi ve belirli bir şifre işi içindi. Cevap, \"bilgisayar\" tanımına bağlıdır.",
+          "Depolanmış program fikrinin sahibi ve peron hikâyesi. Von Neumann'ın 1945 tarihli İlk Taslak'ında yalnız onun adı vardı; Eckert ve Mauchly anılmadı, bu yüzden fikirdeki pay tartışmalıdır. Goldstine'in von Neumann'la peronda karşılaşması Goldstine'in kendi anlatımına dayanır; istasyonun yeri (Aberdeen mi Philadelphia mı) kaynaklarda farklı geçer."
+        ]
+      }
     }
   ]
 }

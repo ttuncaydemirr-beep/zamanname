@@ -4898,5 +4898,40 @@
       "dogru": 0,
       "aciklama": "Metne göre bina 1 Kasım 1869'da Verdi'nin Rigoletto'suyla açıldı; Aida ise savaş yüzünden ertelenip 24 Aralık 1871'de sahnelendi."
     }
+  ],
+  "eniac-tanitimi-1946": [
+    {
+      "soru": "Ordu neden elektronik bir hesap makinesi yaptırmak istedi?",
+      "secenekler": [
+        "Tabloların dayanağı olan yörünge hesapları elle çok yavaş yapılıyor, tek bir yörünge yaklaşık 40 saat sürebiliyordu",
+        "Savaşta kullanılan şifreli mesajlar elle çözülemiyordu",
+        "Üniversite öğrencilerini yeni bir mesleğe yönlendirmek istiyordu",
+        "Posta ve maaş hesaplarını hızlandırmak istiyordu"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre BRL topçu atış tabloları hazırlıyordu; bunun için gereken yörünge hesapları elle yapıldığından çok zaman alıyordu ve BRL işi hızlandırmak için Moore School'a başvurdu."
+    },
+    {
+      "soru": "Metne göre tanıtım günlerinde altı kadın programcıya ne oldu?",
+      "secenekler": [
+        "Makineyi tanıtan konuşmayı onlar yaptı",
+        "Gazete yazıları onları anmadı ve Houston Hall'daki yemeğe davet edilmediler",
+        "Ordu onlara madalya verdi",
+        "Yalnızca fotoğraflarda yer almaları yasaklandı"
+      ],
+      "dogru": 1,
+      "aciklama": "Metin, o günün basın yazılarında kadınların anılmadığını ve kutlama yemeğine davet edilmediklerini söyler; adları ancak 1997'de Hall of Fame'e girince geniş kitlelere ulaştı."
+    },
+    {
+      "soru": "1973'teki Honeywell v. Sperry Rand davasında ne olduğu söylenir?",
+      "secenekler": [
+        "Yargıç ENIAC'ı kapatılması gereken tehlikeli bir makine saydı",
+        "Mahkeme ENIAC'ın Colossus'tan önce yapıldığını resmen ilan etti",
+        "Yargıç ENIAC patentinin geçersiz olduğuna, fikrin Atanasoff'tan alındığına hükmetti",
+        "Mauchly ile Eckert davayı kazandı ve patent haklarını sonsuza dek aldı"
+      ],
+      "dogru": 2,
+      "aciklama": "Yargıç Earl Larson ENIAC patentini birkaç gerekçeyle geçersiz saydı ve Eckert ile Mauchly'nin buluşu Atanasoff'tan türettiğine hükmetti; metin, 'ilk bilgisayar' sorusunun tanıma bağlı olduğunu da ekler."
+    }
   ]
 }
