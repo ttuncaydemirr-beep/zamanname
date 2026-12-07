@@ -4863,5 +4863,40 @@
       "dogru": 3,
       "aciklama": "Champollion sonuçlarını Bon-Joseph Dacier'ye yazdığı Lettre à M. Dacier'de topladı; mektup 27 Eylül 1822'de Académie'de tanıtıldı."
     }
+  ],
+  "suveys-kanali-acilisi-1869": [
+    {
+      "soru": "Mısırlı köylülerin angarya ile çalıştırılması neden sona erdi?",
+      "secenekler": [
+        "Said Paşa 1863'te öldüğü için şirket işçi bulamadı",
+        "Sultan Abdülaziz 1866'da ferman çıkarıp yasakladı",
+        "İngiltere ve Osmanlı itiraz edince III. Napolyon 1864'te hakemlik yaptı ve angaryayı kaldırdı",
+        "Köylüler kolera salgını yüzünden çalışmayı reddetti"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre İngiltere ve Osmanlı Devleti itiraz edince III. Napolyon 1864 yazında hakemlik yaptı; karar angaryayı sona erdirdi, işi yabancı işçiler ve makineler üstlendi."
+    },
+    {
+      "soru": "İsmail Paşa 1875'te Mısır'ın kanal hisselerini neden İngiltere'ye sattı?",
+      "secenekler": [
+        "Kanalı Fransa'dan geri almak istediği için",
+        "Sultan Abdülaziz'in emri üzerine",
+        "Kanaldan hiç gelir elde edilemediği için",
+        "Borçlarını ödeyemediği için"
+      ],
+      "dogru": 3,
+      "aciklama": "Metinde Mısır'ın borcunun hızla büyüdüğü ve İsmail Paşa'nın borçlarını ödeyemeyince hisseleri sattığı yazılıdır."
+    },
+    {
+      "soru": "Kanalın açılışını kutlamak için yaptırılan Kahire Opera Binası, Kasım 1869'da hangi operayla açıldı?",
+      "secenekler": [
+        "Rigoletto",
+        "Aida",
+        "La Traviata",
+        "Nabucco"
+      ],
+      "dogru": 0,
+      "aciklama": "Metne göre bina 1 Kasım 1869'da Verdi'nin Rigoletto'suyla açıldı; Aida ise savaş yüzünden ertelenip 24 Aralık 1871'de sahnelendi."
+    }
   ]
 }
