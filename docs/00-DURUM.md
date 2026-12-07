@@ -1,4 +1,4 @@
-# Zamanname — Durum ve devir notu (son güncelleme: 6 Aralık 2026 gece)
+# Zamanname — Durum ve devir notu (son güncelleme: 7 Aralık 2026 akşam)
 
 Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir kuralı için CLAUDE.md'ye bak.
 (Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
@@ -115,3 +115,11 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - v14.15 YAYINDA: CEO isteğiyle en çok gösterim alan, 139 Almanca hikâyenin hepsinde artık seoBaslik var: önce en çok gösterim alan 20 sayfa (İbn Sina, Manchester, Canossa, Olimpiya, Armada, Jesse Owens, Lidya, Mary Celeste, Kapalıçarşı, Londra Kokusu, Evliya Çelebi, Kannai, Tambora, Kolomb, Tutankamon, Mete Han, Sivas Kongresi, Waterloo, Kaşgarlı, Voynich), sonra kalan 74 hikâye (2 Sonnet yazar + Opus kontrol; 8 başlık düzeltildi). Liste: docs/seo-deneme21.json içinde "ek_de5".
 - Aynı dala (v14.15) kalan 96 İngilizce hikâyenin seoBaslik alanı da eklendi (2 Sonnet yazar + Opus kontrol; 14 başlık düzeltildi). Artık EN ve DE sayfaların hepsinde (139/139) Google başlığı var; AR'de yalnız deneme sayfaları ve v14.3 hikâyeleri.
 - Aynı dala (v14.15) kalan 103 Türkçe ve 98 Arapça seoBaslik da eklendi (4 Sonnet yazar + Opus kontrol; 23 başlık düzeltildi). Artık 4 dilde 139 hikâyenin hepsinde (556 sayfa) Google başlığı var; yeni hikâyelerde seoBaslik 4 dilde zorunlu tutulmalı.
+
+## 7 Aralık 2026 — yeni sohbet (dal sohbet/hikaye-suveys, önerilen sürüm v14.16; "birleştir" bekliyor)
+- Hatırlatmalar bu sohbete yeniden kuruldu (7 Ara 19:12 Umami+reklam; 24 Ara 19:13 Ocak video takvimi; 5 Oca 19:07 ve 19:20 Google başlıkları). Eski sohbetteki kopyalardan yalnız biri silinebildi (silme izni verilmedi); üçü iki sohbette birden duruyor, CEO isterse zamanlanmış görevler listesinden siler.
+- AdSense: hâlâ "Hazırlanıyor"; panelde ads.txt "Bulunamadı" görünüyor ama dosya yayında ve doğru (https://zamanname.com/ads.txt) — panelin son kontrolü 29 Kasım'dan kalma. Search Console (7 Ara): 377 dizinde, 35 dışarıda (2 yönlendirme = http/www, bilerek; 33 "tarandı-dizinde değil", çoğu 30 Kas–1 Ara'da taranmış TR hikâyeler, düzeltme gerekmiyor).
+- Yeni hikâye: "İki Denizin Buluştuğu Gün" (suveys-kanali-acilisi-1869, kesifler; 4 dil, test, kesinlik, seoBaslik, 15 kaynak bağlantısı, özel kapak: Port Said'de L'Aigle ve gemi alayı). Hat: Sonnet yazar → bağımsız Opus denetçi (~72 iddia, 19 düzeltme; Kure Ansiklopedi zayıf kaynak diye çıkarıldı) → 3 Sonnet çevirmen + Fable kapak (aynı anda 4 ajan). Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti. Toplam 140 hikâye, 56 özel sahne. Çalışma dosyaları /home/claude/yeni/suveys/ (geçici; DENETIM.md orada). Yeni araç (geçici): /home/claude/yeni/ceviri_kontrol.py — depoya dokunmadan tek çeviri dosyasını denetler; CEVIRI_GOREV.md görev şablonu.
+- 5. Shorts: Wright Kardeşler 1903 (insta dalı video/shorts-05-wright-kardesler-1903.mp4; Sadık Açıkgöz sesi, 33 sn; üretici video/araclar/kare_05_wright.py + render_05.py). Önerilen 17 Ara 19:30, CEO onayı bekliyor; CEO elle zamanlayacak. ElevenLabs ~1.750 kredi kaldı (23 Ara yenilenir).
+- 8 dil planı sıradaki işler listesine eklendi (madde 8).
+- Sıradaki: ENIAC (1946) hikâyesi; sonraki 10 kapak; 8 dil altyapısı (AdSense onayından sonra).
