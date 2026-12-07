@@ -11,6 +11,7 @@
 | 2 | Mary Celeste 1872 | 6 Ara 2026 19:30 (zamanlandı) | video/shorts-02-mary-celeste-1872.mp4 | müzik, seslendirme yok |
 | 3 | İlk Nobel Töreni 1901 (125. yıl) | 10 Ara 2026 19:30 (zamanlandı; YouTube Shorts + Instagram Reels) | video/shorts-03-ilk-nobel-toreni-1901.mp4 | ElevenLabs seslendirme (Kemal - Tarih Belgeseli Anlatıcısı, ff8TgPbmPoaByayJxcra, eleven_multilingual_v2, 482 kredi) + müzik |
 | 4 | Marconi ve okyanusu aşan sinyal 1901 (125. yıl) | önerilen 12 Ara 2026 19:30 — CEO onayı bekliyor | video/shorts-04-marconi-1901.mp4 | ElevenLabs: Caglar - Documentary & Storytelling (LpCCnITNIQ16T4UIFXa9; gerilimli belgesel sesi — hikâye 'gerçekten duydu mu?' tartışması), 500 kredi |
+| 5 | Wright Kardeşler, Kitty Hawk 1903 (123. yıl) | önerilen 17 Ara 2026 19:30 — CEO onayı bekliyor; YouTube Studio + Instagram'dan elle zamanlanır (Aralık Metricool hakkı bitti) | video/shorts-05-wright-kardesler-1903.mp4 | ElevenLabs: Sadık Açıkgöz (hl7naHI8cIii9UUkxCK4; bilim belgeseli, merak uyandıran sıcak ses — buluş hikâyesi), eleven_multilingual_v2, 470 kredi; atempo 1.08; 33 sn |
 
 ## Kararlar (CEO onaylı)
 - Her video Tuncay'a önce önizleme olarak gösterilir; onaysız paylaşılmaz.
