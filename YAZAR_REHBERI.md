@@ -14,7 +14,7 @@ Sen bu sitenin bir bölüm yazarısın. Görevin: kendi bölümün için **5 hik
 - En az 2 hikâye Türk / Anadolu tarihinden, en az 2 dünya tarihinden olsun.
 
 ## Dosya biçimi
-Dosyayı `/home/claude/tarih/data/<KATEGORİ_ANAHTARI>.json` yoluna, aşağıdaki şemayla yaz. Geçerli JSON olmalı (yazdıktan sonra `python3 -m json.tool dosya.json > /dev/null` ile doğrula).
+Hikâyeyi sana verilen çalışma klasörüne `hikaye.json` adıyla (düz hikâye nesnesi, `kategori` alanıyla), aşağıdaki şemayla yaz; depoya doğrudan yazma. Depoya ekleme tek komutla yapılır: `python3 araclar/hikaye_ekle.py <klasör>` (depo kökünden; sohbette depo `/home/claude/zamanname`). Hikâyeler depoda `data/<KATEGORİ_ANAHTARI>.json` içinde durur. Geçerli JSON olmalı (yazdıktan sonra `python3 -m json.tool dosya.json > /dev/null` ile doğrula).
 
 ```json
 {

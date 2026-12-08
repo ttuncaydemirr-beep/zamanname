@@ -1,5 +1,7 @@
 # Çeviri rehberi: "Zamanname"
 
+> Yollar depo köküne göredir (sohbette depo: `/home/claude/zamanname`).
+
 Görevin, sana verilen hikâyeleri Türkçeden hedef dile çevirmek. Hedef dil İngilizce (en), Almanca (de) ya da Arapça (ar) olacak. Hikâyelerin olguları editörler tarafından doğrulandı. Görevin çevirmek; içerik eklemek, çıkarmak ya da "düzeltmek" değil.
 
 ## Temel ilkeler
@@ -22,7 +24,7 @@ Görevin, sana verilen hikâyeleri Türkçeden hedef dile çevirmek. Hedef dil �
 - **Kaynaklar:** `kaynaklar` alanındaki eser adlarını değiştirme, olduğu gibi kopyala. Yalnızca parantez içindeki Türkçe açıklamaları çevir.
 
 ## Çıktı biçimi
-Her bölüm için bir çeviri dosyası yaz: `/home/claude/tarih/data/ceviri/<dil>/<bölüm>.json` (ör. `data/ceviri/en/liderler.json`). Bölümün hikâyeleri `/home/claude/tarih/data/<bölüm>.json` dosyasında, testleri `/home/claude/tarih/data/test/testler.json` içinde (anahtar = hikâye id). Bir hikâye zaten `data/ceviri/<dil>/hepsi.json` içinde varsa yeniden çevirme.
+Her bölüm için bir çeviri dosyası yaz: `data/ceviri/<dil>/<bölüm>.json` (ör. `data/ceviri/en/liderler.json`). Bölümün hikâyeleri `data/<bölüm>.json` dosyasında, testleri `data/test/testler.json` içinde (anahtar = hikâye id). Bir hikâye zaten `data/ceviri/<dil>/hepsi.json` içinde varsa yeniden çevirme.
 
 ```json
 {
@@ -41,14 +43,14 @@ Her bölüm için bir çeviri dosyası yaz: `/home/claude/tarih/data/ceviri/<dil
 Uyulacak kurallar:
 - `bolumler`, `kronoloji`, `biliyorMuydun` ve `test` dizilerinde öğe sayısı ve sıra kaynakla birebir aynı olmalı.
 - Paragrafları kaynakta olduğu gibi `\n\n` ile ayır.
-- `test` alanı, `/home/claude/tarih/data/test/testler.json` dosyasında o hikâyenin sorularının çevirisidir. Seçenekleri yeniden sıralama; `dogru` alanını yazma, kaynaktaki geçerli kalır.
+- `test` alanı, `data/test/testler.json` dosyasında o hikâyenin sorularının çevirisidir. Seçenekleri yeniden sıralama; `dogru` alanını yazma, kaynaktaki geçerli kalır.
 - `yil`, `donem`, `sahne`, `id` gibi alanları yazma; bunlar kaynaktan alınır.
 
 ## Çalışma yöntemi
 - Hikâyeleri tek tek çevir. Her hikâyeden sonra dosyayı diske kaydet; böylece kesinti olursa ilerleme kaybolmaz. Yöntem: dosyayı oku, yeni hikâyeyi ekle, yaz.
 - Geçici dosyaların için yalnızca sana verilen kendi scratchpad klasörünü kullan.
 - Her hikâyeden sonra denetçiyi çalıştır ve uyarıları düzelt:
-  `python3 /home/claude/tarih/ceviri_denetle.py <dil> <bölüm>`
+  `python3 ceviri_denetle.py <dil> <bölüm>` (depo kökünden). Yeni tek hikâye çevirisinde ise depoya yazmadan `python3 araclar/yazim/ceviri_kontrol.py <dil> ceviri_<dil>.json` ile denetle, sonra `python3 araclar/hikaye_ekle.py <klasör>` ile ekle (bkz. araclar/yazim/CEVIRI_GOREV.md)
   Denetçi yapıyı ve sayıları kontrol eder: kaynaktaki her yıl ve sayı çeviride de bulunmalı.
 - Sonunda kısa bir rapor ver: kaç hikâye çevirdin, çeviride zorlandığın terimler ve emin olmadığın yerler.
 

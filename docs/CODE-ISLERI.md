@@ -20,10 +20,17 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
   - Bilinmesi gerekenler: zamanlanmış çalışma yalnız main'deki dosyayla çalışır, yani birleştirilmeden denenemez; ilk gerçek deneme birleştirmeden sonraki gece 00:05'tir (ya da Actions sekmesinden elle, dry_run işaretsiz). GitHub yoğunlukta 5–30 dk gecikebilir. Depoda 60 gün hiç değişiklik olmazsa GitHub zamanlamayı kendisi kapatır (bugünkü tempoda sorun değil). İçerik değişmediyse yayin dalına yeni kayıt düşmez.
   - Denetim: derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
 
-### C2 — Araç temizliği · bekliyor · küçük
+### C2 — Araç temizliği · yayında (v14.18.3) · küçük
 - `araclar/ekle.py` eski yolları kullanıyor (K=/home/claude/tarih, ceviri/<dil>/<kategori>.json). Yeni hikâyeler elle ekleniyor: `data/<kategori>.json` + `data/test/testler.json` + `data/_kaynak_url.json` + `data/ceviri/<dil>/hepsi.json` (girinti: kategori ve test 2, kaynak_url 1, çeviri 2).
 - Bu dört dosyaya tek komutla hikâye ekleyen yeni bir `araclar/hikaye_ekle.py` yaz (girdi: sohbetin ürettiği `hikaye.json` + `ceviri_<dil>.json`; biçimi `araclar/yazim/CEVIRI_GOREV.md` ve 00-DURUM'daki hat notlarında). Eski ekle.py'yi kaldır ya da yönlendir.
 - YAZAR_REHBERI.md, TEST_REHBERI.md, CEVIRI_REHBERI.md içindeki /home/claude/tarih yollarını depo yollarıyla düzelt.
+- **Rapor (Code, 8 Aralık 2026; dal `claude/stoic-hopper-d8nliq`, önerilen sürüm v14.18.3):**
+  - Yeni `araclar/hikaye_ekle.py`: `python3 araclar/hikaye_ekle.py <klasör> [--dene] [--guncelle] [--zorla]`. Sohbetin dosyalarını olduğu gibi alır: `hikaye.json` (düz nesne ya da sarmalı), `test.json` (ya da hikaye.json içinde `test`), `ceviri_<dil>.json` (eski ad `<dil>.json` da olur), isteğe bağlı `kaynak_url.json`. Dört dosyaya yazar, girinti/sıra/son satır korunur; sonra ceviri_ci.py çalışır.
+  - Önce denetler, hata varsa hiçbir şey yazmaz: id biçimi, kategori, zorunlu alanlar, test biçimi (`dogru` geçerli mi), çevirilerde bölüm/kronoloji/kaynak/kesinlik/test sayıları Türkçeyle eşit mi, adresler https mi. seoBaslik/kesinlik eksikse durur (`--zorla` ile geçilir). Aynı id varsa `--guncelle` ister; güncellemede çevirinin başka dosyadaki eski kopyasını siler (çift kayıt olmaz).
+  - Sohbetin çeviri hattıyla uyum: `hikaye.json` yoksa yalnız çevirileri ekler. Hat: (1) hikâye + test eklenir → (2) çevirmenler `araclar/yazim/ceviri_kontrol.py` ile denetler (hikâye artık depoda olduğu için çalışır) → (3) aynı komutla çeviriler eklenir. `ceviri_kontrol.py` ve `CEVIRI_GOREV.md` silinmedi; ceviri_kontrol.py'de yalnız depo yolu artık dosyanın yerinden bulunuyor (bulunamazsa eski `/home/claude/zamanname` yolu; sohbette davranış aynı).
+  - Deneme: ENIAC kopya depoda çıkarılıp araçla geri eklendi → 6 dosyanın 6'sı orijinaliyle bayt bayt aynı. Aşamalı hat (hikâye → ceviri_kontrol → çeviriler) aynı sonucu verdi. Bozuk girdi (yanlış `dogru`, eksik bölüm, eksik seoBaslik) yazılmadan durduruldu.
+  - `araclar/ekle.py` kaldırıldı. YAZAR_REHBERI.md, CEVIRI_REHBERI.md ve araclar/yazim/GOREV-parti2/3.md'deki /home/claude/tarih yolları düzeltildi (TEST_REHBERI.md'de eski yol yoktu). CEVIRI_GOREV.md'ye dokunulmadı (sohbetin şablonu); oradaki "rehberlerdeki yollar eski" notu artık gereksiz, sohbet isterse siler.
+  - Denetim: derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
 
 ### C3 — 8 dil altyapısı: hazırlık · bekliyor · büyük
 - CEO kararı (7 Aralık): TR, EN, DE, AR'ye ek olarak es, pt, ru, id. Başlangıç AdSense onayından sonra; Code şimdiden altyapıyı ayrı dalda hazırlayabilir, birleştirme onaydan sonra.
