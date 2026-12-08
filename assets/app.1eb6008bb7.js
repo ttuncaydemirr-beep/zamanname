@@ -5024,8 +5024,8 @@ function readerHtml(h,prev,next,ssr){
      ${adOk(h)?adSlot("side",ADS.sidebar):""}
    </aside></div>
    ${shareHtml(h)}
-   ${quizHtml(h)}
    <div class="nextup" id="nextup" hidden></div>
+   ${quizHtml(h)}
    ${relatedHtml(h)}
    <nav class="pager">${prev?`<a href="${hrefOf(prev)}"><span class="label">${t("prev")} · ${yearTxt(prev.yil)}</span><span ${LA(prev)}>${esc(prev.baslik)}</span></a>`:"<span></span>"}${next?`<a href="${hrefOf(next)}"><span class="label">${yearTxt(next.yil)} · ${t("next")}</span><span ${LA(next)}>${esc(next.baslik)}</span></a>`:"<span></span>"}</nav><p class="kbdhint">${t("kbd")}</p></div>`;
 }
@@ -5049,7 +5049,7 @@ async function openStory(id){
   document.querySelectorAll("#reader [data-src]").forEach(a=>a.addEventListener("click",()=>iz(a.dataset.src==="d"?"kaynak":"kaynak-kitap")));
   bindQuiz(h);
   ttsBind(h);
-  if(!testsFor(h))showNext(h);
+  showNext(h);
   if(!hyd)window.scrollTo(0,0);
   fillAds();
   if(io)io.disconnect();
@@ -5140,7 +5140,7 @@ function bindQuiz(h){const qs=testsFor(h);if(!qs)return;let right=0,done=0;
     box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.dogru)x.classList.add("ok")});if(j!==q.dogru)b.classList.add("no");else right++;done++;
     const w=box.querySelector(".why");w.hidden=false;w.innerHTML=`<strong>${j===q.dogru?t("correct"):t("correctIs",{x:"ABCD"[q.dogru]})}</strong> ${esc(q.aciklama||"")}`;
     if(done===qs.length){$("#score").textContent=`${t("score",{n:qs.length,r:right})} ${right===qs.length?t("bravo"):t("retry")}`;markSeen(h.id);iz("test-bitti");showNext(h)}})})}
-// Sıradaki hikâye: related() önerilerinden seçili dilde olan okunmamış ilki, yoksa ilk öneri. Test bitince (test yoksa hemen) görünür.
+// Sıradaki hikâye: related() önerilerinden seçili dilde olan okunmamış ilki, yoksa ilk öneri. Hikâye açılınca metnin hemen altında, testten önce görünür (v14.18).
 function showNext(h){const box=$("#nextup");if(!box||CUR!==h)return;const r=related(h,6);if(!r.length)return;
   const tr=x=>hasTr(x.o,LANG),un=x=>!SEEN.has(x.o.id);   // önce seçili dilde ve okunmamış olan
   const x=r.find(o=>tr(o)&&un(o))||r.find(tr)||r.find(un)||r[0],o=x.o;sceneScope("n");
@@ -5163,10 +5163,11 @@ function canSpa(u){if(u.origin!==location.origin)return false;const r=parsePath(
   if(r.lang==="tr"&&r.id){const h=ALL.find(x=>x.id===r.id);return !hasTr(h,LANG)}return false}
 function go(url){if(!PATHS){location.hash=url.replace(/^#/,"");return}const u=new URL(url,location.href);
   if(!canSpa(u)){location.href=u.href;return}if(u.pathname!==location.pathname)history.pushState(null,"",u.pathname);route()}
-let _sv=0,_okIz=null;
+let _sv=0,_okIz=null,_yrIz=null;
 window.addEventListener("scroll",()=>{const d=document.documentElement;$("#toTop").hidden=d.scrollTop<900;if($("#reader").hidden||!CUR)return;const p=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight);$("#progress").style.width=(p*100).toFixed(1)+"%";
-  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.92){markSeen(CUR.id);if(_okIz!==CUR.id){_okIz=CUR.id;iz("okundu")}}
+  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.5&&_yrIz!==CUR.id){_yrIz=CUR.id;iz("okundu-yari")}if(pr>.92){markSeen(CUR.id);if(_okIz!==CUR.id){_okIz=CUR.id;iz("okundu")}}
   const t=Date.now();if(t-_sv>800){_sv=t;store.set("zi-son",{id:CUR.id,p:+pr.toFixed(2)})}}},{passive:true});
+document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("#reader a");if(!a)return;if(a.closest("#nextup"))iz("siradaki-tik");else if(a.matches(".rel"))iz("ilgili-tik")},true);
 $("#toTop").onclick=()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 /* ---------- Bölümler menüsü ve arama (üst çubuk) ---------- */
 function menuHtml(){
@@ -5199,7 +5200,7 @@ $("#m-yil").onclick=()=>{state.mode="yil";save();renderChips();renderShelves()};
 $("#q").addEventListener("input",e=>{Q=e.target.value;renderShelves()});
 $("#q").addEventListener("focus",loadAra);
 $("#q").addEventListener("keydown",e=>{if(e.key==="Escape"){const was=!!Q;Q="";e.target.value="";renderShelves();if(!was&&$(".controls").classList.contains("srch-open")){setSrch(false);$("#qbtn").focus()}}});
-$("#rnd").onclick=()=>{const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;go(hrefOf(list[Math.floor(Math.random()*list.length)]))};
+$("#rnd").onclick=()=>{iz("rastgele");const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;go(hrefOf(list[Math.floor(Math.random()*list.length)]))};
 $("#secBtn").onclick=()=>{if($("#secMenu").hidden)openMenu();else closeMenu(true)};
 $("#secBtn").addEventListener("keydown",e=>{if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();openMenu(e.key==="ArrowUp"?"last":"first")}});
 $("#secMenu").addEventListener("keydown",e=>{const its=[...$("#secMenu").querySelectorAll("a")];const i=its.indexOf(document.activeElement);

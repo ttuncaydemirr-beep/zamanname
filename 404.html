@@ -31,9 +31,11 @@ var lm=p.match(/^\/(en|de|ar|tr)(\/|$)/),L=lm&&lm[1]!=="tr"?lm[1]:"tr";
 function url(id){var a=IDS[id];return (L!=="tr"&&a.indexOf(L[0])>=0?"/"+L+"/":"/")+"h/"+id+"/"}
 function find(seg){seg=slug(String(seg).replace(/\.html?$/,"").replace(/^h-/,""));if(!seg||seg.length<4)return null;if(IDS[seg]!=null)return seg;if(seg.length<8)return null;
   var c=Object.keys(IDS).filter(function(i){return i.indexOf(seg)===0||seg.indexOf(i)===0});return c.length===1?c[0]:null}
+var SAB=["gizlilik","hakkimizda","iletisim","nasil-hazirliyoruz","privacy","about","contact","how-we-work","datenschutz","ueber-uns","kontakt","so-arbeiten-wir"],seg0=p.split("/").filter(Boolean),k0=seg0[0]&&/^(en|de|ar)$/.test(seg0[0])?1:0;
+if(seg0[k0]&&SAB.indexOf(seg0[k0])>=0&&seg0.length>k0+1){location.replace("/"+seg0.slice(0,k0+1).join("/")+"/");return}
 var cand=[],hm=location.hash.match(/#h-([^&]+)/);if(hm)cand.push(hm[1]);
 p.split("/").filter(Boolean).reverse().forEach(function(s){cand.push(s)});
-for(var i=0;i<cand.length;i++){var id=find(cand[i]);if(id){document.getElementById("yon").hidden=false;location.replace(url(id));return}}
+for(var i=0;i<cand.length;i++){var id=find(cand[i])||find(String(cand[i]).replace(/th/gi,"t"));if(id){document.getElementById("yon").hidden=false;location.replace(url(id));return}}
 var x=T[L];document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
 document.getElementById("t").textContent=x.t;document.getElementById("p").textContent=x.p;var a=document.getElementById("a");a.textContent=x.a;a.href=L==="tr"?"/":"/"+L+"/";
 document.getElementById("b").textContent=x.b;document.getElementById("yon").textContent=x.g;document.title=x.t+" · Zamanname"})();</script>
