@@ -136,3 +136,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## 8 Aralık 2026 — iş bölümü (dal sohbet/is-bolumu; "birleştir" bekliyor)
 - CEO bir Claude Code oturumu açtı. İş bölümü CLAUDE.md'de ("İş bölümü: sohbet ve Code"): sohbet = içerik ve kararlar, Code = teknik altyapı. Code'un iş listesi: docs/CODE-ISLERI.md (C1 gece derlemesi, C2 araç temizliği, C3 8 dil altyapısı hazırlığı; C4–C7 AdSense sonrası; C8–C9 CEO kararı bekliyor).
 - Geçici araçlar depoya alındı: araclar/yazim/ceviri_kontrol.py (depoya dokunmadan tek çeviri dosyasını denetler) ve araclar/yazim/CEVIRI_GOREV.md (tek hikâye çeviri görevi şablonu).
+
+## Code — 8 Aralık 2026 (dal claude/stoic-hopper-d8nliq; "birleştir" bekliyor)
+- C1 gece derlemesi hazır (önerilen sürüm v14.18.2): yayın iş akışı her gece 00:05 İstanbul saatinde main'den derleyip yayınlar. Ayda ~120 dk, açık depo olduğu için ücretsiz. Ayrıntı ve rapor: docs/CODE-ISLERI.md C1.
+- Not (Code ortamı): bulut oturumunda Python Playwright kurulu gelmiyor; `pip install "playwright==1.63.0" "pillow>=11" "pyoxipng>=9"` yeterli, tarayıcı /opt/pw-browsers'ta hazır (playwright install gerekmez).
+- Sıradaki: C2 araç temizliği (küçük), sonra C3 8 dil altyapısı hazırlığı (büyük, dalda bekler).
+
