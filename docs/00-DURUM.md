@@ -140,6 +140,6 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Code — 8 Aralık 2026 (dal claude/stoic-hopper-d8nliq; v14.18.2 yayında)
 - C1 gece derlemesi yayında (v14.18.2): yayın iş akışı her gece 00:05 İstanbul saatinde main'den derleyip yayınlar. Ayda ~120 dk, açık depo olduğu için ücretsiz. Ayrıntı ve rapor: docs/CODE-ISLERI.md C1.
 - Not (Code ortamı): bulut oturumunda Python Playwright kurulu gelmiyor; `pip install "playwright==1.63.0" "pillow>=11" "pyoxipng>=9"` yeterli, tarayıcı /opt/pw-browsers'ta hazır (playwright install gerekmez).
-- C2 araç temizliği dalda (önerilen sürüm v14.18.3; "birleştir" bekliyor): yeni hikâye ekleme aracı `araclar/hikaye_ekle.py` (sohbetin hikaye.json + test.json + ceviri_<dil>.json dosyalarını doğrudan alır; önce `--dene`), eski ekle.py kaldırıldı, rehberlerdeki eski yollar düzeltildi. Ayrıntı: docs/CODE-ISLERI.md C2.
+- C2 araç temizliği yayında (v14.18.3): yeni hikâye ekleme aracı `araclar/hikaye_ekle.py` (sohbetin hikaye.json + test.json + ceviri_<dil>.json dosyalarını doğrudan alır; önce `--dene`), eski ekle.py kaldırıldı, rehberlerdeki eski yollar düzeltildi. Ayrıntı: docs/CODE-ISLERI.md C2.
 - Sıradaki: C3 8 dil altyapısı hazırlığı (büyük, dalda bekler, AdSense onayından sonra birleşir).
 

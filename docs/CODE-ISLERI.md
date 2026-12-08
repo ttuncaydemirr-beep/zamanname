@@ -20,7 +20,7 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
   - Bilinmesi gerekenler: zamanlanmış çalışma yalnız main'deki dosyayla çalışır, yani birleştirilmeden denenemez; ilk gerçek deneme birleştirmeden sonraki gece 00:05'tir (ya da Actions sekmesinden elle, dry_run işaretsiz). GitHub yoğunlukta 5–30 dk gecikebilir. Depoda 60 gün hiç değişiklik olmazsa GitHub zamanlamayı kendisi kapatır (bugünkü tempoda sorun değil). İçerik değişmediyse yayin dalına yeni kayıt düşmez.
   - Denetim: derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
 
-### C2 — Araç temizliği · dalda (birleştir bekliyor) · küçük
+### C2 — Araç temizliği · yayında (v14.18.3) · küçük
 - `araclar/ekle.py` eski yolları kullanıyor (K=/home/claude/tarih, ceviri/<dil>/<kategori>.json). Yeni hikâyeler elle ekleniyor: `data/<kategori>.json` + `data/test/testler.json` + `data/_kaynak_url.json` + `data/ceviri/<dil>/hepsi.json` (girinti: kategori ve test 2, kaynak_url 1, çeviri 2).
 - Bu dört dosyaya tek komutla hikâye ekleyen yeni bir `araclar/hikaye_ekle.py` yaz (girdi: sohbetin ürettiği `hikaye.json` + `ceviri_<dil>.json`; biçimi `araclar/yazim/CEVIRI_GOREV.md` ve 00-DURUM'daki hat notlarında). Eski ekle.py'yi kaldır ya da yönlendir.
 - YAZAR_REHBERI.md, TEST_REHBERI.md, CEVIRI_REHBERI.md içindeki /home/claude/tarih yollarını depo yollarıyla düzelt.
