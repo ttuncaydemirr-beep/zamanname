@@ -14,6 +14,24 @@ Kullanıcı (CEO) Tuncay programcı değil: her açıklama sade Türkçe; dosya,
 - Denenmeyen iş çalışıyor sayılmaz: derleme, `kontrol/tasarim/dogrula.py` ve `kontrol/ci/ceviri_ci.py` geçmeden teslim yok.
 - İçerik sınırları (din, siyaset, reklam yerleri, renkler) için 00-DURUM.md'deki "Sabit kurallar" bölümüne uy.
 
+## İş bölümü: sohbet ve Code (CEO kararı, 8 Aralık 2026)
+Zamanname iki yerden yürütülür; ikisi de Genel Müdür'e (sohbetteki Claude) bağlıdır ve aynı kurallara uyar.
+
+| | Sohbet (claude.ai) | Code (Claude Code) |
+| --- | --- | --- |
+| Asıl işi | İçerik ve kararlar | Teknik altyapı |
+| Örnekler | Yeni hikâye (yazar → denetçi → çevirmen hattı), eski hikâye denetimi, kapak sahneleri (Fable), kısa videolar ve sosyal medya, Umami / Search Console / AdSense değerlendirmeleri, CEO'ya rapor ve öneriler | Hız ve mobil performans, derleme (build.py, build_site.py), GitHub Actions, kontrol/ altındaki testler, 8 dil altyapısı, yeni sayfa türleri (gün sayfaları, seri sayfaları), araçların bakımı |
+| Dal adı | `sohbet/…` | `claude/…` |
+| Ağırlıklı dosyalar | `data/` (hikâye, test, çeviri, kaynak), site.src.html içinde yalnız `OZEL_SAHNE` girdileri, `docs/00-DURUM.md` kendi bölümü | build_site.py, build.py, `.github/`, `kontrol/`, `araclar/`, site.src.html'in geri kalanı (CSS, kabuk, uygulama kodu) |
+
+Kurallar:
+- Code'un iş listesi: `docs/CODE-ISLERI.md`. Sohbet yeni teknik iş açınca oraya yazar; Code bitirince işaretler ve raporunu oraya ekler.
+- Diğer tarafın ağırlıklı dosyasına dokunmak gerekirse önce `git pull`, sonra küçük ve ayrı bir değişiklik; birleştirmede çakışma çıkarsa ikinci birleştiren iki tarafın değişikliğini de koruyarak çözer.
+- Her iki taraf da işe başlamadan `git pull` yapar ve açık dallara (`git branch -r`) bakar; aynı dosyada açık bir dal varsa önce o birleştirilir.
+- Main'e alma yine yalnız CEO'nun "birleştir" demesiyle; Code da birleştirmeden önce CEO'ya sade Türkçe özet, sürüm adı ve iş büyüklüğü verir.
+- Code teknik işi bitirince `docs/00-DURUM.md`'ye kendi bölümünü ("Code — <tarih>") yazar; sohbet kendi bölümünü. Biri diğerinin bölümünü silmez.
+- AdSense onayı gelene kadar sayfa yapısını değiştiren işler (reklam betiği, ana sayfa yapısı, büyük JS bölme) yapılmaz; Code bu işleri hazırlayıp dalda bekletebilir.
+
 ## Sohbet devri kuralı
 Ekip Yapısı belgesinde tanımlandı (CEO onayı, 3 Aralık 2026): https://claude.ai/artifact/B8P7njW81mZjt3oxEkZtTK
 - **Ne zaman:** büyük bir sürüm ya da iş bittiğinde, sohbet veya oturum çok uzadığında, en geç ayda bir. Genel Müdür (Code oturumunda Code) kullanıcıya haber verir.
