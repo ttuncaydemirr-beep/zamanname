@@ -49,11 +49,11 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Hatırlatmalar (2 Aralık sohbetinde yeniden kuruldu; sohbet değişirse yeniden kurulmalı): 7 Aralık 19:12 Umami verisi + ana sayfa reklamı kararı; 5 Ocak 19:07 Google başlıkları etkisi (Search Console karşılaştırması). Aylık Instagram planı görevi (her ayın 22'si) ayrıca çalışıyor.
 - Kullanım: haftalık sınır Cumartesi 13:00 (İstanbul) sıfırlanır.
 
-## 5 Aralık 2026 — kesinlik kutusu tamamlandı (dal sohbet/kesinlik-103, önerilen sürüm v14.6)
+## 5 Aralık 2026 — kesinlik kutusu tamamlandı (dal sohbet/kesinlik-103; v14.6 yayında)
 - Kalan 103 hikâyeye "Kesin olan / Tartışmalı olan" kutusu eklendi; artık 133/133 hikâyede var, 4 dilde. Hat: Sonnet yazar → Opus doğruluk denetçisi (web doğrulamalı; toplam ~66 madde düzeltildi) → Sonnet çevirmen. Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
 - Aynı dalda iki metin düzeltmesi: Talas (Zehebî 14. yüzyıl), Kolomb bölüm başlığı "otuz altı gün" (4 dil).
-- Denetçilerin önerdiği, henüz YAPILMAMIŞ metin düzeltmeleri (CEO kararı bekliyor): Marconi (kâğıda basılan alım ~1.551 mil, 2.099 mil yalnız kulakla); Anafartalar saat olayı "Mustafa Kemal'in 1918'de Ruşen Eşref'e anlattığına göre" + Servet Bey ayrıntısı; TBMM "Yunus Nadi'ye göre 22 Nisan" anlatısı doğrulanamadı; Selanik kronolojisi babanın ölümü 1888–1890; Karun (1998'de 10 eser ele geçti, 2000'de 8 eser Paris'te görüldü; ceza 2009'da 12 yıl 11 ay, 2011'de 17 yıl 6 ay, Yargıtay onadı); Zigetvar (Zrínyi 7 Eylül'de öldü, kale çoğu kaynakta 7 Eylül); Takvim reformu ("1914 Paris kongresi" gerçekte 1912 Saat Konferansı olabilir); Jesse Owens yarda/metre rekor açıklaması (isteğe bağlı); Kaşgarlı ilk baskı 1915–1917 (isteğe bağlı).
-- Açık dal: sohbet/otomatik-dinle (Dinle bitince sıradaki hikâyeye otomatik geçiş; v14.5.4; "birleştir" bekliyor).
+- Denetçilerin önerdiği, metin düzeltmeleri (ilk yedisi v14.6.2'de yapıldı, yayında; Jesse Owens ve Kaşgarlı isteğe bağlı olarak kaldı): Marconi (kâğıda basılan alım ~1.551 mil, 2.099 mil yalnız kulakla); Anafartalar saat olayı "Mustafa Kemal'in 1918'de Ruşen Eşref'e anlattığına göre" + Servet Bey ayrıntısı; TBMM "Yunus Nadi'ye göre 22 Nisan" anlatısı doğrulanamadı; Selanik kronolojisi babanın ölümü 1888–1890; Karun (1998'de 10 eser ele geçti, 2000'de 8 eser Paris'te görüldü; ceza 2009'da 12 yıl 11 ay, 2011'de 17 yıl 6 ay, Yargıtay onadı); Zigetvar (Zrínyi 7 Eylül'de öldü, kale çoğu kaynakta 7 Eylül); Takvim reformu ("1914 Paris kongresi" gerçekte 1912 Saat Konferansı olabilir); Jesse Owens yarda/metre rekor açıklaması (isteğe bağlı); Kaşgarlı ilk baskı 1915–1917 (isteğe bağlı).
+- Açık dal: sohbet/otomatik-dinle (Dinle bitince sıradaki hikâyeye otomatik geçiş; v14.5.4 yayında).
 
 ## 5 Aralık 2026 — günün yayınları (v14.5.4 → v14.8.1)
 - v14.5.4 Dinle: hikâye bitince sıradakine otomatik geçiş (varsayılan açık). v14.6.1 uyku zamanlayıcısı (15/30/45/60 dk, "bu hikâye bitince").
@@ -80,7 +80,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - GitHub'da birleştirilmiş 26 eski dal duruyor; bu ortamdan dal silinemiyor (git push --delete bağlantı keser, gh api engelli). CEO isterse https://github.com/ttuncaydemirr-beep/zamanname/branches/all sayfasından siler.
 - Sıradaki öneriler: 6 yeni hikâye daha (Bastille, Apollo 13, Mohaç, Rosetta, Süveyş, ENIAC); sonraki 10 kapak sahnesi; 5. Shorts (17 Aralık Wright Kardeşler); "Bugün tarihte" gün sayfaları.
 
-## 5–6 Aralık 2026 gece (dal sohbet/hikaye-bastille-apollo13, önerilen sürüm v14.10)
+## 5–6 Aralık 2026 gece (dal sohbet/hikaye-bastille-apollo13; v14.10 yayında)
 - 2 yeni hikâye: "Barutun Peşinde: Bastille'in Alınışı" (bastille-baskini-1789, savaslar) ve "Başarısız Olan En Başarılı Görev: Apollo 13" (apollo-13-1970, uzay). İkisi de 4 dilde, testli, kesinlik kutulu, seoBaslik'li, özel kapaklı. Toplam 137 hikâye, 43 özel sahne.
 - Hat: Sonnet yazar → bağımsız Opus denetçi (Bastille 58 iddia / 11 düzeltme; Apollo 13 52 iddia / 13 düzeltme) → 3 Sonnet çevirmen → Fable 5.2 kapak (ayrı worktree). Çalışma dosyaları /home/claude/yeni/ (geçici; DENETIM.md ve KAYNAKLAR.md orada).
 - Apollo 13'te Artemis II'nin 6 Nisan 2026'da rekoru geçtiği (406.771 km / 252.756 mil, AP) yazıyor. Jim Lovell Ağustos 2025'te öldü (metinde yaşıyor gibi geçmiyor).
@@ -116,23 +116,29 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Aynı dala (v14.15) kalan 96 İngilizce hikâyenin seoBaslik alanı da eklendi (2 Sonnet yazar + Opus kontrol; 14 başlık düzeltildi). Artık EN ve DE sayfaların hepsinde (139/139) Google başlığı var; AR'de yalnız deneme sayfaları ve v14.3 hikâyeleri.
 - Aynı dala (v14.15) kalan 103 Türkçe ve 98 Arapça seoBaslik da eklendi (4 Sonnet yazar + Opus kontrol; 23 başlık düzeltildi). Artık 4 dilde 139 hikâyenin hepsinde (556 sayfa) Google başlığı var; yeni hikâyelerde seoBaslik 4 dilde zorunlu tutulmalı.
 
-## 7 Aralık 2026 — yeni sohbet (dal sohbet/hikaye-suveys, önerilen sürüm v14.16; "birleştir" bekliyor)
+## 7 Aralık 2026 — yeni sohbet (dal sohbet/hikaye-suveys; v14.16 yayında)
 - Hatırlatmalar bu sohbete yeniden kuruldu (7 Ara 19:12 Umami+reklam; 24 Ara 19:13 Ocak video takvimi; 5 Oca 19:07 ve 19:20 Google başlıkları). Eski sohbetteki kopyalardan yalnız biri silinebildi (silme izni verilmedi); üçü iki sohbette birden duruyor, CEO isterse zamanlanmış görevler listesinden siler.
 - AdSense: hâlâ "Hazırlanıyor"; panelde ads.txt "Bulunamadı" görünüyor ama dosya yayında ve doğru (https://zamanname.com/ads.txt) — panelin son kontrolü 29 Kasım'dan kalma. Search Console (7 Ara): 377 dizinde, 35 dışarıda (2 yönlendirme = http/www, bilerek; 33 "tarandı-dizinde değil", çoğu 30 Kas–1 Ara'da taranmış TR hikâyeler, düzeltme gerekmiyor).
 - Yeni hikâye: "İki Denizin Buluştuğu Gün" (suveys-kanali-acilisi-1869, kesifler; 4 dil, test, kesinlik, seoBaslik, 15 kaynak bağlantısı, özel kapak: Port Said'de L'Aigle ve gemi alayı). Hat: Sonnet yazar → bağımsız Opus denetçi (~72 iddia, 19 düzeltme; Kure Ansiklopedi zayıf kaynak diye çıkarıldı) → 3 Sonnet çevirmen + Fable kapak (aynı anda 4 ajan). Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti. Toplam 140 hikâye, 56 özel sahne. Çalışma dosyaları /home/claude/yeni/suveys/ (geçici; DENETIM.md orada). Yeni araç (geçici): /home/claude/yeni/ceviri_kontrol.py — depoya dokunmadan tek çeviri dosyasını denetler; CEVIRI_GOREV.md görev şablonu.
 - 5. Shorts: Wright Kardeşler 1903 (insta dalı video/shorts-05-wright-kardesler-1903.mp4; Sadık Açıkgöz sesi, 33 sn; üretici video/araclar/kare_05_wright.py + render_05.py). Önerilen 17 Ara 19:30, CEO onayı bekliyor; CEO elle zamanlayacak. ElevenLabs ~1.750 kredi kaldı (23 Ara yenilenir).
 - 8 dil planı sıradaki işler listesine eklendi (madde 8).
 - Sıradaki: ENIAC (1946) hikâyesi; sonraki 10 kapak; 8 dil altyapısı (AdSense onayından sonra).
-## 7 Aralık 2026 akşam — ENIAC (dal sohbet/hikaye-eniac, önerilen sürüm v14.17; "birleştir" bekliyor)
+## 7 Aralık 2026 akşam — ENIAC (dal sohbet/hikaye-eniac; v14.17 yayında)
 - Yeni hikâye: "Lambalarla Dolu Oda, Adı Anılmayan Altı Programcı" (eniac-tanitimi-1946, teknoloji; 4 dil, test, kesinlik, seoBaslik, 17 kaynak bağlantısı — Wikipedia yok; özel kapak: U biçimli salon, kablo takan iki yüzsüz programcı silüeti, gazeteciler ve flaş). Hat: Sonnet yazar → bağımsız Opus denetçi (~95 iddia, 12 düzeltme) → 3 Sonnet çevirmen + Fable kapak. Derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti. Çalışma dosyaları /home/claude/yeni/eniac/ (geçici).
 - Not: bu dal main'den açıldı; sohbet/hikaye-suveys ile ikisi de site.src.html'de OZEL_SAHNE'ye ve bu dosyaya ekleme yapıyor. İkisi birleştirilirken çakışma çıkar: iki girdi de tutularak elle çözülür.
 - Böylece onaylı 7 yeni hikâye listesi bitti (Bastille, Berlin Duvarı, Apollo 13, Mohaç, Rosetta, Süveyş, ENIAC).
 
-## 8 Aralık 2026 — küçük iyileştirmeler (dal sohbet/kucuk-iyilestirmeler, önerilen sürüm v14.18; "birleştir" bekliyor)
+## 8 Aralık 2026 — küçük iyileştirmeler (dal sohbet/kucuk-iyilestirmeler; v14.18 yayında)
 - Değerlendirme belgesi (ChatGPT incelemesi + Umami + PageSpeed, kodla doğrulanmış): https://claude.ai/artifact/TfxLvrt1T1PHtHhNZvdN96 — 30/60/90 gün planı orada. Ana sayfa reklamı kararı: şimdilik yok (ayda 1.000+ gerçek ziyaretçi ve hemen çıkma <%70 olunca yeniden bakılır).
 - Bu sürümde: (1) "Sıradaki hikâye" kartı hikâye açılınca hemen, metnin altında ve testin önünde görünüyor (eskiden test bitince); (2) yeni Umami olayları: okundu-yari (%50), siradaki-tik, ilgili-tik, rastgele; (3) sayfa kabuğuna <main id="ana">; (4) 404 sayfası /hikayeler/thermopylae gibi "th" yazımlı adresleri ve /nasil-hazirliyoruz/<x> gibi sabit sayfa alt adreslerini doğru sayfaya yönlendiriyor. dogrula.py'deki sıradaki-kart kontrolü yeni yere göre güncellendi (96/0), ceviri_ci 0.
 - Mobil LCP'nin nedeni (kodla doğrulandı): ana sayfadaki günün seferi kartı JavaScript'le sonradan çiziliyor. Çözüm (kartı HTML'e yazmak + her gece 00.05 yeniden derleme) ve AdSense betiğini yalnız reklamlı sayfalara almak AdSense onayından SONRA.
 
-## 8 Aralık 2026 — iş bölümü (dal sohbet/is-bolumu; "birleştir" bekliyor)
+## 8 Aralık 2026 — iş bölümü (dal sohbet/is-bolumu; v14.18.1 yayında)
 - CEO bir Claude Code oturumu açtı. İş bölümü CLAUDE.md'de ("İş bölümü: sohbet ve Code"): sohbet = içerik ve kararlar, Code = teknik altyapı. Code'un iş listesi: docs/CODE-ISLERI.md (C1 gece derlemesi, C2 araç temizliği, C3 8 dil altyapısı hazırlığı; C4–C7 AdSense sonrası; C8–C9 CEO kararı bekliyor).
 - Geçici araçlar depoya alındı: araclar/yazim/ceviri_kontrol.py (depoya dokunmadan tek çeviri dosyasını denetler) ve araclar/yazim/CEVIRI_GOREV.md (tek hikâye çeviri görevi şablonu).
+
+## Code — 8 Aralık 2026 (dal claude/stoic-hopper-d8nliq; v14.18.2 yayında)
+- C1 gece derlemesi yayında (v14.18.2): yayın iş akışı her gece 00:05 İstanbul saatinde main'den derleyip yayınlar. Ayda ~120 dk, açık depo olduğu için ücretsiz. Ayrıntı ve rapor: docs/CODE-ISLERI.md C1.
+- Not (Code ortamı): bulut oturumunda Python Playwright kurulu gelmiyor; `pip install "playwright==1.63.0" "pillow>=11" "pyoxipng>=9"` yeterli, tarayıcı /opt/pw-browsers'ta hazır (playwright install gerekmez).
+- Sıradaki: C2 araç temizliği (küçük), sonra C3 8 dil altyapısı hazırlığı (büyük, dalda bekler).
+

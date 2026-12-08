@@ -4,6 +4,8 @@
 # Yalnızca şu durumlarda, denetimler geçerse dist/ içeriği `yayin` dalına yayınlanır (geçmiş korunur):
 #   - main dalına push
 #   - v ile başlayan bir etiket (ör. v12.1) push edildiğinde
+#   - Her gece 00.05'te (İstanbul saati; zamanlanmış çalışma, yalnız main) — içerik değişmese de
+#     günün hikâyesi gibi tarihe bağlı bölümler o günün sabit HTML'ine yazılsın diye
 #   - Actions sekmesinden elle çalıştırıp "dry_run" kutusunun işaretini kaldırdığınızda (main veya v* etiketi seçiliyse)
 # Elle çalıştırmada "dry_run" işaretliyse (varsayılan) hiçbir şey yayınlanmaz; dist/ yalnızca indirilebilir artefakt olur.
 name: Derle, denetle, yayınla
@@ -13,6 +15,10 @@ on:
     branches-ignore: [yayin, insta]
     tags: ['v*']
   pull_request:
+  schedule:
+    # 21:05 UTC = 00:05 İstanbul (Türkiye 2016'dan beri yaz saati uygulamıyor, UTC+3 sabit).
+    # GitHub zamanlanmış çalışmaları yoğunlukta birkaç dakika–yarım saat gecikebilir; sorun değil.
+    - cron: '5 21 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -109,7 +115,8 @@ jobs:
     needs: derle-denetle
     if: >-
       (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')) &&
-      (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run))
+      (github.event_name == 'push' || github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_dispatch' && !inputs.dry_run))
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

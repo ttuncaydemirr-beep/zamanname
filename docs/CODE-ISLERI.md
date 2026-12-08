@@ -10,10 +10,15 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 
 ## Şimdi yapılabilir (AdSense incelemesini etkilemez)
 
-### C1 — Gece derlemesi (zamanlanmış GitHub Actions) · bekliyor · orta
+### C1 — Gece derlemesi (zamanlanmış GitHub Actions) · yayında (v14.18.2) · küçük
 - Sorun: Ana sayfadaki günün seferi kartı her gün değişiyor ama sabit HTML derleme günündeki gibi kalıyor; mobil LCP 4,4 sn'nin nedeni kartın JavaScript'le sonradan çizilmesi (yayınlanan index.html'de `p.alt-b` yok).
 - Bu adım: `.github/workflows/derle-denetle-yayinla.yml`'e her gece 00.05 (Europe/Istanbul = 21:05 UTC) çalışan `schedule` tetikleyicisi; içerik değişmese de main'den derleyip yayınlar. Actions bütçesi ayda 10 $ (limitte durur): çalışma süresini ölç, ayda kaç dakika tutacağını raporla.
 - Kart HTML'e yazma işi C4'te (AdSense sonrası).
+- **Rapor (Code, 8 Aralık 2026; dal `claude/stoic-hopper-d8nliq`, önerilen sürüm v14.18.2):** `derle-denetle-yayinla.yml`'e `schedule: cron '5 21 * * *'` (21:05 UTC = 00:05 İstanbul; Türkiye'de yaz saati yok, kayma olmaz) eklendi; yayınla işi artık `schedule` olayında da main'den yayınlar. Başka hiçbir şey değişmedi.
+  - Süre (son iki main çalışması): derle+denetle 2,5–3,4 dk, yayınla ~0,4 dk, Pages yayını ~0,7 dk → gece başına ~4 dk, ayda ~120 dk.
+  - Maliyet: **0 $.** Depo herkese açık; GitHub, açık depolarda standart çalıştırıcıyı ücretsiz sayıyor (Actions "timing" kaydında faturalanan süre 0 ms). 10 $ bütçeye dokunmaz.
+  - Bilinmesi gerekenler: zamanlanmış çalışma yalnız main'deki dosyayla çalışır, yani birleştirilmeden denenemez; ilk gerçek deneme birleştirmeden sonraki gece 00:05'tir (ya da Actions sekmesinden elle, dry_run işaretsiz). GitHub yoğunlukta 5–30 dk gecikebilir. Depoda 60 gün hiç değişiklik olmazsa GitHub zamanlamayı kendisi kapatır (bugünkü tempoda sorun değil). İçerik değişmediyse yayin dalına yeni kayıt düşmez.
+  - Denetim: derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
 
 ### C2 — Araç temizliği · bekliyor · küçük
 - `araclar/ekle.py` eski yolları kullanıyor (K=/home/claude/tarih, ceviri/<dil>/<kategori>.json). Yeni hikâyeler elle ekleniyor: `data/<kategori>.json` + `data/test/testler.json` + `data/_kaynak_url.json` + `data/ceviri/<dil>/hepsi.json` (girinti: kategori ve test 2, kaynak_url 1, çeviri 2).
