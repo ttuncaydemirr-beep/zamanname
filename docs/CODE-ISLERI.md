@@ -10,7 +10,7 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 
 ## Şimdi yapılabilir (AdSense incelemesini etkilemez)
 
-### C1 — Gece derlemesi (zamanlanmış GitHub Actions) · dalda (birleştir bekliyor) · küçük
+### C1 — Gece derlemesi (zamanlanmış GitHub Actions) · yayında (v14.18.2) · küçük
 - Sorun: Ana sayfadaki günün seferi kartı her gün değişiyor ama sabit HTML derleme günündeki gibi kalıyor; mobil LCP 4,4 sn'nin nedeni kartın JavaScript'le sonradan çizilmesi (yayınlanan index.html'de `p.alt-b` yok).
 - Bu adım: `.github/workflows/derle-denetle-yayinla.yml`'e her gece 00.05 (Europe/Istanbul = 21:05 UTC) çalışan `schedule` tetikleyicisi; içerik değişmese de main'den derleyip yayınlar. Actions bütçesi ayda 10 $ (limitte durur): çalışma süresini ölç, ayda kaç dakika tutacağını raporla.
 - Kart HTML'e yazma işi C4'te (AdSense sonrası).
