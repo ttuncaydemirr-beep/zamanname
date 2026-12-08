@@ -57,5 +57,6 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 - Seri: birkaç hikâyeyi bir konu altında toplayan sayfa şablonu (seri listesi sohbetten gelir).
 - Gün sayfaları: kronoloji verisinden 366 sayfa ("17 Aralık'ta ne oldu"). SEO ve geri dönüş için.
 
-### C9 — Uzun önbellek (Cloudflare) · CEO kararı · araştırma
+### C9 — Uzun önbellek (Cloudflare) · araştırma bitti, rapor verildi (uygulama yok) · araştırma
 - GitHub Pages önbelleği 10 dakikaya sabit. Cloudflare (ücretsiz) önüne konursa parmak izli dosyalar 1 yıl önbellekte kalır. DNS isimtescil'de; Search Console TXT kaydı korunmalı, ImprovMX e-posta kayıtları bozulmamalı. Önce risk ve adımları rapor et, uygulama yok.
+- **Rapor (Code, 8 Aralık 2026):** docs/C9-cloudflare-rapor.md. Özet: kod tarafı hazır (tüm /assets/ dosyaları parmak izli). Kazanç yalnız geri dönen okurda; PageSpeed puanı neredeyse değişmez. Riskler: MX/SPF ve Search Console TXT'nin eksiksiz kopyalanması, GitHub Pages sertifika yenilemesinin Cloudflare vekiliyle sorun çıkarabilmesi, DNSSEC, AdSense incelemesi. Öneri: şimdi uygulama yok; AdSense onayı + C4/C6'dan sonra yeniden bakılsın. Uygulama adımları ve geri dönüş planı raporda.
