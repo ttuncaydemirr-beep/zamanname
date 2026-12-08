@@ -141,6 +141,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - C1 gece derlemesi yayında (v14.18.2): yayın iş akışı her gece 00:05 İstanbul saatinde main'den derleyip yayınlar. Ayda ~120 dk, açık depo olduğu için ücretsiz. Ayrıntı ve rapor: docs/CODE-ISLERI.md C1.
 - Not (Code ortamı): bulut oturumunda Python Playwright kurulu gelmiyor; `pip install "playwright==1.63.0" "pillow>=11" "pyoxipng>=9"` yeterli, tarayıcı /opt/pw-browsers'ta hazır (playwright install gerekmez).
 - C2 araç temizliği yayında (v14.18.3): yeni hikâye ekleme aracı `araclar/hikaye_ekle.py` (sohbetin hikaye.json + test.json + ceviri_<dil>.json dosyalarını doğrudan alır; önce `--dene`), eski ekle.py kaldırıldı, rehberlerdeki eski yollar düzeltildi. Ayrıntı: docs/CODE-ISLERI.md C2.
-- C9 Cloudflare araştırması bitti (uygulama yok): docs/C9-cloudflare-rapor.md. Öneri: şimdilik yapılmasın; AdSense onayı + C4/C6 sonrası yeniden bakılsın.
+- C9 Cloudflare araştırması yayında (v14.18.4, yalnız belge; uygulama yok): docs/C9-cloudflare-rapor.md. CEO kararı: ertelendi, AdSense onayı + C4/C6 sonrası yeniden bakılacak.
+- CEO talimatı (8 Aralık): 12 Aralık Cumartesi 13:05 hatırlatmasına kadar yeni Code işi açılmaz. Açık Code dalı yok (claude/stoic-hopper-d8nliq tamamen main'de).
 - Sıradaki: C3 8 dil altyapısı — CEO kararıyla Cumartesi 12 Aralık 13:00'ten sonra, ayrı `claude/sekiz-dil` dalında (bu Code oturumunda 12 Ara 13:05 hatırlatması kurulu). O dala gönderme izni CEO'dan alınacak. Büyük iş, dalda bekler, AdSense onayından sonra birleşir.
 
