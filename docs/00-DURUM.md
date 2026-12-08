@@ -23,7 +23,7 @@ Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir 
 ## Teknik
 - Depo: github.com/ttuncaydemirr-beep/zamanname (herkese açık). `main` = kaynak; push sonrası CI (derle-denetle-yayinla) `dist`'i `yayin` dalına yayınlar → zamanname.com. `insta` dalı = Instagram görselleri + araclar/ (kart_uret.py, hikaye_uret.py, NASIL.md) + plan/.
 - Derleme: `python3 build.py && python3 build_site.py --og-yok`. Yerel sunucu: `python3 kontrol/adim3/sunucu.py 8731 &`. Denetim: `python3 kontrol/tasarim/dogrula.py` (96 madde), `python3 kontrol/ci/ceviri_ci.py`. Test sonrası `git checkout -- kontrol`.
-- Veri: `data/<kategori>.json`, `data/test/testler.json`, `data/ceviri/<dil>/<kategori>.json`. Yazım kuralları: YAZAR_REHBERI.md, TEST_REHBERI.md, CEVIRI_REHBERI.md, ATATURK_REHBERI.md. Hikâye birleştirme betiği: `araclar/ekle.py` (devir dalında). Yazım ekip görev örnekleri: `araclar/yazim/`.
+- Veri: `data/<kategori>.json`, `data/test/testler.json`, `data/ceviri/<dil>/<kategori>.json`. Yazım kuralları: YAZAR_REHBERI.md, TEST_REHBERI.md, CEVIRI_REHBERI.md, ATATURK_REHBERI.md. Hikâye ekleme aracı: `python3 araclar/hikaye_ekle.py <klasör>` (hikaye.json, test.json, ceviri_<dil>.json, kaynak_url.json; `--dene` ile önce denetler; ayrıntı dosyanın başında). Yazım ekip görev örnekleri: `araclar/yazim/`.
 - Hikâye hattı: Sonnet yazar → bağımsız Opus doğruluk denetçisi → Sonnet düzeltici (4 dil) → birleştir, test, onay, yayın.
 - Ölçüm: Umami Cloud (çerezsiz), Website ID build_site.py'de. Olaylar: okundu, test-bitti, dinle, gunun-sorusu, kaydet, paylas.
 - Google başlığı: isteğe bağlı `seoBaslik` alanı (hikâye + çeviri). 30 öncelikli hikâyede dolu (docs/oncelikli30.txt, docs/seo30.md).
@@ -140,5 +140,6 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Code — 8 Aralık 2026 (dal claude/stoic-hopper-d8nliq; v14.18.2 yayında)
 - C1 gece derlemesi yayında (v14.18.2): yayın iş akışı her gece 00:05 İstanbul saatinde main'den derleyip yayınlar. Ayda ~120 dk, açık depo olduğu için ücretsiz. Ayrıntı ve rapor: docs/CODE-ISLERI.md C1.
 - Not (Code ortamı): bulut oturumunda Python Playwright kurulu gelmiyor; `pip install "playwright==1.63.0" "pillow>=11" "pyoxipng>=9"` yeterli, tarayıcı /opt/pw-browsers'ta hazır (playwright install gerekmez).
-- Sıradaki: C2 araç temizliği (küçük), sonra C3 8 dil altyapısı hazırlığı (büyük, dalda bekler).
+- C2 araç temizliği dalda (önerilen sürüm v14.18.3; "birleştir" bekliyor): yeni hikâye ekleme aracı `araclar/hikaye_ekle.py` (sohbetin hikaye.json + test.json + ceviri_<dil>.json dosyalarını doğrudan alır; önce `--dene`), eski ekle.py kaldırıldı, rehberlerdeki eski yollar düzeltildi. Ayrıntı: docs/CODE-ISLERI.md C2.
+- Sıradaki: C3 8 dil altyapısı hazırlığı (büyük, dalda bekler, AdSense onayından sonra birleşir).
 
