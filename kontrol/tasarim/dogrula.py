@@ -192,7 +192,7 @@ with sync_playwright() as p:
     pg.screenshot(path=str(OUT / "sonra-devam-karti-tr-390.png"))
     ctx.close()
 
-    # 6) Hikâye sonu: test bitince "Sıradaki hikâye" kartı (testin hemen altında, "Bunu da okuyun"dan önce; reklamın yanında değil)
+    # 6) Hikâye sonu: "Sıradaki hikâye" kartı hikâye açılınca hemen görünür, testin ÖNÜNDE durur (v14.18); reklamın yanında değil, "Bunu da okuyun"da tekrar etmez
     for yol, dil in [(f"/h/{NORMAL}/?reklam=onizle", "tr"), (f"/ar/h/{AR_STORY}/", "ar"), (f"/h/{ATA}/", "tr-ata")]:
         for w in [390, 1440]:
             ctx, pg = sayfa(b, w, ls={})
@@ -204,7 +204,7 @@ with sync_playwright() as p:
               const yakin=ads.some(x=>Math.abs(x.top-r.bottom)<120||Math.abs(r.top-x.bottom)<120);
               const rel=[...document.querySelectorAll('#reader .rel')].filter(x=>!x.hidden).map(x=>x.getAttribute('href'));
               return {gorunur:!n.hidden&&n.offsetHeight>100,href:a&&a.getAttribute('href'),prev:prev&&prev.id,next:next&&next.className,yakin,tekrar:rel.includes(a&&a.getAttribute('href'))}}""")
-            ok = once and s["gorunur"] and s["prev"] == "quiz" and s["next"] == "related" and not s["yakin"] and not s["tekrar"] and not pg._hatalar
+            ok = (not once) and s["gorunur"] and s["next"] == "quiz" and not s["yakin"] and not s["tekrar"] and not pg._hatalar
             kontrol(f"'Sıradaki hikâye' kartı {w} {dil}", ok, str(s))
             if w == 390 and dil in ("tr", "ar"):
                 pg.evaluate("document.querySelector('#score').scrollIntoView({block:'start'});scrollBy(0,-120)"); pg.wait_for_timeout(200)

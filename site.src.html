@@ -846,6 +846,7 @@ header.top{position:relative}
     <div class="secpop" id="secMenu" role="menu" aria-label="Bölümler" hidden></div>
   </header>
 
+  <main id="ana">
   <div id="home">
     <section class="gar" aria-labelledby="gar-b">
       <div class="cati" aria-hidden="true"><svg viewBox="0 0 1440 330" preserveAspectRatio="xMidYMax slice"><defs><radialGradient id="g-cam" cx="720" cy="330" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFE38A"/><stop offset=".3" stop-color="#FFC727"/><stop offset=".62" stop-color="#F0661E"/><stop offset="1" stop-color="#A81C0D"/></radialGradient><radialGradient id="g-isi" cx="720" cy="330" r="620" gradientUnits="userSpaceOnUse"><stop offset=".45" stop-color="#E63323" stop-opacity=".3"/><stop offset="1" stop-color="#E63323" stop-opacity="0"/></radialGradient></defs><rect width="1440" height="330" fill="#14110E"/><rect width="1440" height="330" fill="url(#g-isi)"/><g fill="none" stroke="#2B251F" stroke-width="7"><path d="M-40 330Q720-170 1480 330"/><path d="M-40 380Q720-90 1480 380" stroke-width="4"/><path d="M80 256v36M180 200v42M280 152v44M380 112v46M1060 112v46M1160 152v44M1260 200v42M1360 256v36M80 256l100-14M180 200l100-4M280 152l100 6M1360 256l-100-14M1260 200l-100-4M1160 152l-100 6" stroke-width="4"/></g><path d="M420 330a300 300 0 0 1 600 0z" fill="url(#g-cam)"/><g stroke="#14110E" fill="none"><path d="M720 330V30M720 330 460 180M720 330 980 180M720 330 570 70M720 330 870 70M720 330 430 252M720 330 1010 252M720 330 642 40M720 330 798 40M720 330 508 118M720 330 932 118" stroke-width="7"/><path d="M520 330a200 200 0 0 1 400 0M620 330a100 100 0 0 1 200 0" stroke-width="6"/></g><path d="M420 330a300 300 0 0 1 600 0" fill="none" stroke="#2B251F" stroke-width="26"/><path d="M420 330a300 300 0 0 1 600 0" fill="none" stroke="#14110E" stroke-width="3" stroke-dasharray="2 22" stroke-linecap="round"/><rect y="322" width="1440" height="8" fill="#2B251F"/><g transform="translate(720 196)"><path d="M0-150v62" stroke="#2B251F" stroke-width="10"/><circle r="92" fill="#14110E"/><circle r="84" fill="none" stroke="#D4A25A" stroke-width="7"/><circle r="76" fill="#F3EBDD"/><g stroke="#14110E"><path id="g-cz" d="M0-72v14" stroke-width="6"/><use href="#g-cz" transform="rotate(30)"/><use href="#g-cz" transform="rotate(60)"/><use href="#g-cz" transform="rotate(90)"/><use href="#g-cz" transform="rotate(120)"/><use href="#g-cz" transform="rotate(150)"/><use href="#g-cz" transform="rotate(180)"/><use href="#g-cz" transform="rotate(210)"/><use href="#g-cz" transform="rotate(240)"/><use href="#g-cz" transform="rotate(270)"/><use href="#g-cz" transform="rotate(300)"/><use href="#g-cz" transform="rotate(330)"/></g><path id="akrep" d="M0 10V-40" stroke="#14110E" stroke-width="9" stroke-linecap="round" transform="rotate(305)"/><path id="yelkovan" d="M0 12V-62" stroke="#14110E" stroke-width="6" stroke-linecap="round" transform="rotate(48)"/><path id="saniye" d="M0 18V-64" stroke="#E63323" stroke-width="2.5" stroke-linecap="round" transform="rotate(200)"/><circle r="6" fill="#E63323"/></g></svg></div>
@@ -907,6 +908,7 @@ header.top{position:relative}
   </div>
 
   <div id="reader" hidden></div>
+  </main>
 
   <footer>
     <span data-i18n="footer">Zamanname · Hikâyeler güvenilir kaynaklara dayanır; anlatım için kurulan sahneler kurgusaldır.</span>
@@ -5948,8 +5950,8 @@ function readerHtml(h,prev,next,ssr){
      ${adOk(h)?adSlot("side",ADS.sidebar):""}
    </aside></div>
    ${shareHtml(h)}
-   ${quizHtml(h)}
    <div class="nextup" id="nextup" hidden></div>
+   ${quizHtml(h)}
    ${relatedHtml(h)}
    <nav class="pager">${prev?`<a href="${hrefOf(prev)}"><span class="label">${t("prev")} · ${yearTxt(prev.yil)}</span><span ${LA(prev)}>${esc(prev.baslik)}</span></a>`:"<span></span>"}${next?`<a href="${hrefOf(next)}"><span class="label">${yearTxt(next.yil)} · ${t("next")}</span><span ${LA(next)}>${esc(next.baslik)}</span></a>`:"<span></span>"}</nav><p class="kbdhint">${t("kbd")}</p></div>`;
 }
@@ -5973,7 +5975,7 @@ async function openStory(id){
   document.querySelectorAll("#reader [data-src]").forEach(a=>a.addEventListener("click",()=>iz(a.dataset.src==="d"?"kaynak":"kaynak-kitap")));
   bindQuiz(h);
   ttsBind(h);
-  if(!testsFor(h))showNext(h);
+  showNext(h);
   if(!hyd)window.scrollTo(0,0);
   fillAds();
   if(io)io.disconnect();
@@ -6064,7 +6066,7 @@ function bindQuiz(h){const qs=testsFor(h);if(!qs)return;let right=0,done=0;
     box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.dogru)x.classList.add("ok")});if(j!==q.dogru)b.classList.add("no");else right++;done++;
     const w=box.querySelector(".why");w.hidden=false;w.innerHTML=`<strong>${j===q.dogru?t("correct"):t("correctIs",{x:"ABCD"[q.dogru]})}</strong> ${esc(q.aciklama||"")}`;
     if(done===qs.length){$("#score").textContent=`${t("score",{n:qs.length,r:right})} ${right===qs.length?t("bravo"):t("retry")}`;markSeen(h.id);iz("test-bitti");showNext(h)}})})}
-// Sıradaki hikâye: related() önerilerinden seçili dilde olan okunmamış ilki, yoksa ilk öneri. Test bitince (test yoksa hemen) görünür.
+// Sıradaki hikâye: related() önerilerinden seçili dilde olan okunmamış ilki, yoksa ilk öneri. Hikâye açılınca metnin hemen altında, testten önce görünür (v14.18).
 function showNext(h){const box=$("#nextup");if(!box||CUR!==h)return;const r=related(h,6);if(!r.length)return;
   const tr=x=>hasTr(x.o,LANG),un=x=>!SEEN.has(x.o.id);   // önce seçili dilde ve okunmamış olan
   const x=r.find(o=>tr(o)&&un(o))||r.find(tr)||r.find(un)||r[0],o=x.o;sceneScope("n");
@@ -6087,10 +6089,11 @@ function canSpa(u){if(u.origin!==location.origin)return false;const r=parsePath(
   if(r.lang==="tr"&&r.id){const h=ALL.find(x=>x.id===r.id);return !hasTr(h,LANG)}return false}
 function go(url){if(!PATHS){location.hash=url.replace(/^#/,"");return}const u=new URL(url,location.href);
   if(!canSpa(u)){location.href=u.href;return}if(u.pathname!==location.pathname)history.pushState(null,"",u.pathname);route()}
-let _sv=0,_okIz=null;
+let _sv=0,_okIz=null,_yrIz=null;
 window.addEventListener("scroll",()=>{const d=document.documentElement;$("#toTop").hidden=d.scrollTop<900;if($("#reader").hidden||!CUR)return;const p=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight);$("#progress").style.width=(p*100).toFixed(1)+"%";
-  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.92){markSeen(CUR.id);if(_okIz!==CUR.id){_okIz=CUR.id;iz("okundu")}}
+  const art=document.querySelector("#reader article");if(art){const r=art.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));if(pr>.5&&_yrIz!==CUR.id){_yrIz=CUR.id;iz("okundu-yari")}if(pr>.92){markSeen(CUR.id);if(_okIz!==CUR.id){_okIz=CUR.id;iz("okundu")}}
   const t=Date.now();if(t-_sv>800){_sv=t;store.set("zi-son",{id:CUR.id,p:+pr.toFixed(2)})}}},{passive:true});
+document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("#reader a");if(!a)return;if(a.closest("#nextup"))iz("siradaki-tik");else if(a.matches(".rel"))iz("ilgili-tik")},true);
 $("#toTop").onclick=()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 /* ---------- Bölümler menüsü ve arama (üst çubuk) ---------- */
 function menuHtml(){
@@ -6123,7 +6126,7 @@ $("#m-yil").onclick=()=>{state.mode="yil";save();renderChips();renderShelves()};
 $("#q").addEventListener("input",e=>{Q=e.target.value;renderShelves()});
 $("#q").addEventListener("focus",loadAra);
 $("#q").addEventListener("keydown",e=>{if(e.key==="Escape"){const was=!!Q;Q="";e.target.value="";renderShelves();if(!was&&$(".controls").classList.contains("srch-open")){setSrch(false);$("#qbtn").focus()}}});
-$("#rnd").onclick=()=>{const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;go(hrefOf(list[Math.floor(Math.random()*list.length)]))};
+$("#rnd").onclick=()=>{iz("rastgele");const pool=ALL.filter(h=>!SEEN.has(h.id)&&(!CUR||h.id!==CUR.id));const list=pool.length?pool:ALL;go(hrefOf(list[Math.floor(Math.random()*list.length)]))};
 $("#secBtn").onclick=()=>{if($("#secMenu").hidden)openMenu();else closeMenu(true)};
 $("#secBtn").addEventListener("keydown",e=>{if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();openMenu(e.key==="ArrowUp"?"last":"first")}});
 $("#secMenu").addEventListener("keydown",e=>{const its=[...$("#secMenu").querySelectorAll("a")];const i=its.indexOf(document.activeElement);
