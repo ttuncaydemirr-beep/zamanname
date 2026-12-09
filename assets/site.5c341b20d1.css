@@ -694,6 +694,12 @@ header.top{position:relative}
 .harita-sar::after{content:"";position:absolute;inset-block:0;inset-inline-end:0;width:34px;pointer-events:none;background:linear-gradient(to var(--son,right),#0C0A0800,#0C0A08)}
 [dir="rtl"] .harita-sar{--son:left}
 .harita-kaydir{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--demir) transparent;padding:0 0 8px}
+@media (pointer:fine){.harita-kaydir{cursor:grab}.harita-kaydir.surukle{cursor:grabbing;user-select:none;scroll-behavior:auto}.harita-kaydir.surukle a{pointer-events:none}}
+.harita-bas{grid-template-columns:1fr auto;align-items:end}.harita-bas>p{grid-column:1/-1}
+.harita-oklar{display:flex;gap:8px;grid-row:1;grid-column:2}
+.harita-ok{width:44px;height:44px;border-radius:50%;border:2px solid var(--demir);background:#0C0A08;color:var(--sari);font:700 24px/1 var(--f-b);display:grid;place-content:center;cursor:pointer}
+.harita-ok:hover:not(:disabled){border-color:var(--sari)}.harita-ok:disabled{opacity:.35;cursor:default}
+.harita-ok:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
 .hatlar{width:max-content;min-width:100%;padding:0 14px;display:grid;gap:4px}
 .hat{--hr:#FFC727;padding-top:12px}
 .hat-ad{position:sticky;inset-inline-start:14px;display:inline-grid;grid-template-columns:auto auto;align-items:center;column-gap:9px;max-width:calc(100vw - 60px);font-family:var(--f-b);text-transform:uppercase;line-height:1.1}
