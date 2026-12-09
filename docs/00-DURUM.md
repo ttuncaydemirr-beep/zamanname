@@ -145,3 +145,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - CEO talimatı (8 Aralık): 12 Aralık Cumartesi 13:05 hatırlatmasına kadar yeni Code işi açılmaz. Açık Code dalı yok (claude/stoic-hopper-d8nliq tamamen main'de).
 - Sıradaki: C3 8 dil altyapısı — CEO kararıyla Cumartesi 12 Aralık 13:00'ten sonra, ayrı `claude/sekiz-dil` dalında (bu Code oturumunda 12 Ara 13:05 hatırlatması kurulu). O dala gönderme izni CEO'dan alınacak. Büyük iş, dalda bekler, AdSense onayından sonra birleşir.
 
+
+
+## Sohbet — 9 Aralık 2026
+- **v14.18.5 yayında:** Hat haritasına ‹ › kaydırma düğmeleri ve masaüstünde fareyle sürükleme eklendi (dal sohbet/harita-kaydir, birleştirildi). Arapçada da doğru yönde kayıyor; dokunmatik kaydırma değişmedi.
