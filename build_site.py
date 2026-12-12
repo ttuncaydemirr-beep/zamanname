@@ -325,9 +325,11 @@ def main():
 
     # 2) Uygulamanın kendi fonksiyonlarıyla HTML parçaları
     print("Sayfa parçaları üretiliyor (Chromium)…")
-    on = on_uret(shell, js, veri, "")
-    ids = on["ids"]
     yayin, degisim = tarihler(veri, bilgi)
+    # hikâye sayfasındaki "Yayın: …" tarihi önceden üretilen HTML'de de görünsün (yalnız ön üretim kopyasına eklenir)
+    veri_on = {**veri, "hikayeler": [{**h, "t": yayin.get(h["id"])} for h in veri["hikayeler"]]}
+    on = on_uret(shell, js, veri_on, "")
+    ids = on["ids"]
 
     # 3) Veri dosyaları
     tests = veri["testler"]
