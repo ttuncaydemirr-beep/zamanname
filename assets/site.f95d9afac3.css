@@ -153,6 +153,7 @@ aside h4{margin:0 0 10px;color:var(--muted)}
 .src a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .src a:hover{color:var(--fg);text-decoration-color:currentColor}
 .src a.lib{font-size:14px;white-space:nowrap;letter-spacing:.02em}
+.hata{margin:14px 0 0;font-size:.9rem}.hata a{color:inherit;text-decoration:underline;text-underline-offset:3px;opacity:.85}.hata a:hover{opacity:1}
 .src a.lib::after,.src a[data-src=d]::after{content:" ↗";font-size:.85em}
 .kz{border:1px solid var(--line);border-radius:4px;padding:18px}
 .kz h4+ul{margin-top:8px}
