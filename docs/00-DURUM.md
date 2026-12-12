@@ -149,3 +149,8 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 
 ## Sohbet — 9 Aralık 2026
 - **v14.18.5 yayında:** Hat haritasına ‹ › kaydırma düğmeleri ve masaüstünde fareyle sürükleme eklendi (dal sohbet/harita-kaydir, birleştirildi). Arapçada da doğru yönde kayıyor; dokunmatik kaydırma değişmedi.
+
+## Sohbet — 13 Aralık 2026
+- **AdSense 2. ret (12 Ara):** Google e-postası belirli neden vermiyor ("birkaç küçük düzeltme", içerik kalitesine odaklanın). Yinelenen hesap yok: nilkaren.tuncay.demir@gmail.com'da AdSense hesabı yok, tek hesap pub-3269207938446570. Görünen Google Ads hesapları (biri kapalı) AdSense'i etkilemez.
+- **v14.18.6 yayında:** hikâye başlığı altında yayın tarihi; kaynakların altında "Bir hata mı gördün? Bildir" (hazır e-posta, Umami olayı hata-bildir); Nasıl hazırlıyoruz? sayfaları 4 dilde güncellendi.
+- **Öneri (CEO onayı bekliyor):** AdSense'e yeniden gönderme Ocak'ın ilk haftası (site ~1 aylık olunca). O zamana kadar büyük yapı değişikliği yok.
