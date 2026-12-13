@@ -13,7 +13,7 @@
       },
       {
         "baslik": "The overlooked hill",
-        "metin": "Göbeklitepe was first recorded in 1963, during a survey led by Halet Çambel of Istanbul University and Robert Braidwood of the University of Chicago. At the time, however, the broken limestone slabs seen on the hill attracted little attention; some researchers took them for the remains of a cemetery from a later period.\n\nWhen the German archaeologist Klaus Schmidt re-examined the area in 1994, he realised that these stones were anything but ordinary. In 1995 excavations began as a joint project of the Şanlıurfa Museum and the German Archaeological Institute. One stone ring after another emerged from the earth. Geomagnetic surveys suggested that at least twenty similar structures might still lie unexcavated on the hill.\n\nAs the excavation went on, it became clear that the structures had not been built in one go but had been used over a long span of time, being rearranged and repaired. Schmidt had at first identified three successive layers on the hill; later research abandoned this scheme, and in 2020 a more complex chronology with eight phases was proposed. Radiocarbon dates, that is, age measurements based on carbon isotopes in organic remains, show that the oldest structures date to roughly 9500–9000 BC."
+        "metin": "Göbeklitepe was first recorded in 1963, during a survey led by Halet Çambel of Istanbul University and Robert Braidwood of the University of Chicago. At the time, however, the broken limestone slabs seen on the hill attracted little attention; some researchers took them for the remains of a cemetery from a later period.\n\nWhen the German archaeologist Klaus Schmidt re-examined the area in 1994, he realised that these stones were anything but ordinary. In 1995 excavations began as a joint project of the Şanlıurfa Museum and the German Archaeological Institute. One stone ring after another emerged from the earth. Geomagnetic surveys suggested that the hill might hold at least twenty similar structures in all, counting those already excavated.\n\nAs the excavation went on, it became clear that the structures had not been built in one go but had been used over a long span of time, being rearranged and repaired. Schmidt had at first identified three successive layers on the hill; later research abandoned this scheme, and in 2020 a more complex chronology with eight phases was proposed. Radiocarbon dates, that is, age measurements based on carbon isotopes in organic remains, show that the oldest structures date to roughly 9500–9000 BC."
       },
       {
         "baslik": "A world carved in stone",
@@ -71,14 +71,14 @@
     ],
     "test": [
       {
-        "soru": "Why is it thought that the hunter-gatherers who built Göbeklitepe lived in larger and better-organised communities than once believed?",
+        "soru": "Why is it thought that the hunter-gatherers who built Göbeklitepe lived in better-organised communities than once believed?",
         "secenekler": [
-          "Because moving and raising a single pillar required dozens of people working for days, planning of the work, and everyone being fed",
+          "Because moving and raising a single pillar required many people working together, planning of the work, and everyone being fed",
           "Because clay tablets written by these communities were found in the excavations",
           "Because many bones of domesticated sheep and goats were found on the hill",
           "Because all the structures were built in one go and in a very short time"
         ],
-        "aciklama": "According to the text, quarrying and raising a pillar required dozens of people working together for days, someone planning the work, and everyone being fed in the meantime. This points to the existence of large, organised communities."
+        "aciklama": "According to the text, quarrying and raising a pillar required many people working together, someone planning the work, and everyone being fed in the meantime. This points to the existence of organised communities; how many people did the work is debated."
       },
       {
         "soru": "Which widely held idea about human history did Göbeklitepe call into question?",
@@ -108,7 +108,7 @@
         "Excavations led by Klaus Schmidt began in 1995; the site was inscribed on the UNESCO World Heritage List in 2018."
       ],
       "tartismali": [
-        "A temple or a village? Schmidt regarded the site as a ceremonial centre that nobody lived in. Researchers such as Banning argued that it was a settlement; residential buildings and cisterns found since 2019 have strengthened that view, but the debate continues.",
+        "A temple or a village? Schmidt regarded the site as a ceremonial centre that nobody lived in. Researchers such as Banning argued that it was a settlement; residential buildings and cisterns found since the mid-2010s have strengthened that view, but the debate continues.",
         "Were the structures buried on purpose? It was once thought that the rings were deliberately filled in; today many researchers point to fill that built up through landslides and repairs. Why the pillars were replaced is unknown.",
         "Monument first, or farming? It has been suggested that the great gatherings sped up the domestication of wild cereals; however, it is unclear whether the grain found here was wild or cultivated, and whether settled life came before or after farming remains debated."
       ]
@@ -496,7 +496,7 @@
       },
       {
         "baslik": "29 October: a long day in the Assembly",
-        "metin": "On the morning of 29 October the People's Party group met and discussed the draft. In the afternoon the matter came before the Assembly. The amendment added to the Teşkilât-ı Esasiye Kanunu, the constitution of 1921, the article “Türkiye Devletinin şekl-i hükûmeti Cumhuriyettir”: “The form of government of the State of Turkey is a Republic.” Deputies took the floor and set out their views; the debate went on until evening.\n\nThe amendment was adopted in the evening. In the vote that followed, Mustafa Kemal was elected the first President of the Republic of Turkey with the votes of the 158 deputies who took part. It is related that cries of “Long live the Republic!” rose in the chamber. All night long, guns were fired and celebrations held in Ankara and in many other towns. The celebrations continued the next day, and telegrams of congratulation began to arrive from every corner of the country. The new regime was also watched closely in foreign capitals. On 30 October İsmet Pasha formed the government as the first prime minister. All of this took place in the first Assembly building, opened in 1920.\n\nThe same amendment laid down that the president would be elected by the Assembly from among its members, and that the president would appoint the prime minister. This also removed the deadlock that had arisen from electing ministers one by one."
+        "metin": "On the morning of 29 October the People's Party group met and discussed the draft. At 18.00 the Assembly met and began to debate the draft. The amendment added to the Teşkilât-ı Esasiye Kanunu, the constitution of 1921, the article “Türkiye Devletinin şekl-i hükûmeti Cumhuriyettir”: “The form of government of the State of Turkey is a Republic.” Deputies took the floor and set out their views.\n\nThe amendment was adopted at around 20.30. In the vote that followed, Mustafa Kemal was elected the first President of the Republic of Turkey with the votes of the 158 deputies who took part. It is related that cries of “Long live the Republic!” rose in the chamber. All night long, guns were fired and celebrations held in Ankara and in many other towns. The celebrations continued the next day, and telegrams of congratulation began to arrive from every corner of the country. The new regime was also watched closely in foreign capitals. On 30 October İsmet Pasha formed the government as the first prime minister. All of this took place in the first Assembly building, opened in 1920.\n\nThe same amendment laid down that the president would be elected by the Assembly from among its members, and that the president would appoint the prime minister. This also removed the deadlock that had arisen from electing ministers one by one."
       },
       {
         "baslik": "Different voices",
@@ -742,11 +742,11 @@
       },
       {
         "baslik": "A summer, a yacht, a will",
-        "metin": "The first signs of the illness had appeared in 1937. In the first months of 1938 the doctors diagnosed cirrhosis of the liver. Besides Turkish physicians, foreign doctors were also involved in his treatment, such as the French specialist Fiessinger, who was called to Ankara in March 1938. Because the sea air did him good, he spent part of the summer aboard the yacht Savarona. Even in this period he did not set aside the affairs of state; he went on meeting the prime minister and ministers and following developments. At the end of the summer he settled into Dolmabahçe Palace.\n\nOn 5 September 1938 he wrote his will. He left the greater part of his property to the Republican People's Party; among the institutions to which he allotted a share of the income were the Turkish Historical Society (Türk Tarih Kurumu) and the Turkish Language Association (Türk Dil Kurumu), both founded at his initiative. He did not forget his sister Makbule Hanım or his adopted children. In October his condition grew worse; he was unable to attend the celebrations of the Republic's 15th anniversary. On 1 November 1938 the speech he had prepared for the opening of the Assembly was read by Prime Minister Celâl Bayar. The text was full of plans for the country's development, health and education."
+        "metin": "The first signs of the illness had appeared in 1937. In the first months of 1938 the doctors diagnosed cirrhosis of the liver. Besides Turkish physicians, foreign doctors were also involved in his treatment, such as the French specialist Fiessinger, who was called to Ankara in March 1938. Because the sea air did him good, he spent part of the summer aboard the yacht Savarona. Even in this period he did not set aside the affairs of state; he went on meeting the prime minister and ministers and following developments. At the end of July he settled into Dolmabahçe Palace.\n\nOn 5 September 1938 he wrote his will. He left the greater part of his property to the Republican People's Party; among the institutions to which he allotted a share of the income were the Turkish Historical Society (Türk Tarih Kurumu) and the Turkish Language Association (Türk Dil Kurumu), both founded at his initiative. He did not forget his sister Makbule Hanım or his adopted children. In October his condition grew worse; he was unable to attend the celebrations of the Republic's 15th anniversary. On 1 November 1938 the speech he had prepared for the opening of the Assembly was read by Prime Minister Celâl Bayar. The text was full of plans for the country's development, health and education."
       },
       {
         "baslik": "Five past nine",
-        "metin": "In the second half of October he twice fell into a coma. On the morning of Thursday, 10 November 1938, at 09:05, he died in his room at Dolmabahçe Palace. He was fifty-seven years old. The news spread by radio and newspaper; across the country workplaces closed, flags were lowered to half-mast, and people were plunged into deep mourning. The news of his death was also widely covered in the world press; newspapers in many countries remembered him as the founder of a new state. The next day, 11 November, the Assembly elected İsmet İnönü president.\n\nToday, every year on 10 November at 09:05, sirens sound across Turkey and people stand in silence."
+        "metin": "On 16 October he fell into a coma for the first time and came round three days later; on the evening of 8 November he fell into a coma again. On the morning of Thursday, 10 November 1938, at 09:05, he died in his room at Dolmabahçe Palace. He was fifty-seven years old. The news spread by radio and newspaper; across the country workplaces closed, flags were lowered to half-mast, and people were plunged into deep mourning. The news of his death was also widely covered in the world press; newspapers in many countries remembered him as the founder of a new state. The next day, 11 November, the Assembly elected İsmet İnönü president.\n\nToday, every year on 10 November at 09:05, sirens sound across Turkey and people stand in silence."
       },
       {
         "baslik": "The last journey",
@@ -973,7 +973,7 @@
       },
       {
         "baslik": "A secret journey",
-        "metin": "Mustafa Kemal left Istanbul on 15 October 1911. With him were volunteers such as his schoolmate Ömer Naci, Yakup Cemil and Sabancalı Hakkı. To get through Egypt he concealed his identity, posing as a journalist under the alias “Şerif”. It is related that he fell ill in Alexandria on the way and set out again after resting for a while. According to the accounts, the British officials had a list of officers who were not to be allowed through; thanks to his journalist's identity he managed to cross the border.\n\nCrossing the desert by camel, the group finally reached the Ottoman headquarters near Tobruk. In the meantime, on 27 November 1911, he had been promoted to major. One of the best known of the volunteer officers gathered in the region was Enver Bey.\n\nThe details of the journey rest on memoirs written years later and on subsequent retellings, so the sources describe the route and dates with small differences. What is certain is that the officers did not arrive as a regular army unit; they reached the region in disguise and in small groups, with the help of local guides."
+        "metin": "Mustafa Kemal left Istanbul on 15 October 1911. With him were volunteers such as Ömer Naci and Yakup Cemil. To get through Egypt he concealed his identity, posing as a journalist under the alias “Şerif”. It is related that he fell ill in Alexandria on the way and set out again after resting for a while. According to the accounts, the British officials had a list of officers who were not to be allowed through; thanks to his journalist's identity he managed to cross the border.\n\nCrossing the desert by camel, the group finally reached the Ottoman headquarters near Tobruk. In the meantime, on 27 November 1911, he had been promoted to major. One of the best known of the volunteer officers gathered in the region was Enver Bey.\n\nThe details of the journey rest on memoirs written years later and on subsequent retellings, so the sources describe the route and dates with small differences. What is certain is that the officers did not arrive as a regular army unit; they reached the region in disguise and in small groups, with the help of local guides."
       },
       {
         "baslik": "First clash at Tobruk",
@@ -1322,7 +1322,7 @@
       },
       {
         "baslik": "Opening and oath",
-        "metin": "The congress opened on 4 September 1919. Twenty to twenty-five delegates were present at the opening; with later arrivals the number reached thirty-eight. The figures given in the sources range between 28 and 48. Mustafa Kemal was elected chairman unanimously; as he relates in Nutuk, some of his colleagues had earlier shown hesitation over the chairmanship. The delegates swore to serve the caliphate, the sultanate, Islam, the state, the nation and the country, not to engage in party politics during the congress, and not to try to revive the Committee of Union and Progress. This oath was an answer to accusations that the congress was a continuation of the former ruling party.\n\nThe congress had a crowded agenda. It was to discuss how the decisions taken in Erzurum would be applied to the whole country, how the scattered societies would be united, what tone to adopt towards the Istanbul government, and how to support the armed resistance in Western Anatolia. On each of these questions the delegates held differing views, and the decisions took shape after long discussions."
+        "metin": "The congress opened on 4 September 1919. Twenty to twenty-five delegates were present at the opening; with later arrivals the number reached thirty-eight. The figures given in the sources range between 28 and 48. Mustafa Kemal was elected chairman by secret ballot; some sources say three votes were cast against him; as he relates in Nutuk, some of his colleagues had earlier shown hesitation over the chairmanship. The delegates swore to serve the caliphate, the sultanate, Islam, the state, the nation and the country, not to engage in party politics during the congress, and not to try to revive the Committee of Union and Progress. This oath was an answer to accusations that the congress was a continuation of the former ruling party.\n\nThe congress had a crowded agenda. It was to discuss how the decisions taken in Erzurum would be applied to the whole country, how the scattered societies would be united, what tone to adopt towards the Istanbul government, and how to support the armed resistance in Western Anatolia. On each of these questions the delegates held differing views, and the decisions took shape after long discussions."
       },
       {
         "baslik": "The mandate debate",
@@ -1564,7 +1564,7 @@
       },
       {
         "baslik": "The voice of the stone",
-        "metin": "The inscriptions speak in the first person, in the voice of Bilge Qaghan. The qaghan addresses the lords and the people; he tells how his ancestors founded the state, and how independence was then lost when the lords and the people turned against one another. He says that they must not be taken in by the sweet words and soft silks of the Tang court, and that the people will remain strong as long as they stay in the region of Ötüken, which they hold sacred. He also tells, with pride, how in his own time he gathered the scattered people together, reduced poverty and increased the population.\n\nOne of the best-known passages is on the east face of the Kül Tigin inscription. The sentence that begins \"Üze teŋri basmasar, asra yir telinmeser...\" in the original runs as follows in Muharrem Ergin's Turkish rendering (given here in English): \"Turkish and Oghuz lords and people, hear this: if the sky above did not press down and the earth below did not give way, who could have destroyed the realm and the laws (töre) of the Turkish nation!\" Talât Tekin, by contrast, translates the same sentence as \"Unless the heaven above collapsed and the earth below gave way, O Turkish people, who would be able to destroy your state and institutions?\"\n\nThe short sentence that follows immediately (\"Türk bodun, ertiŋ, ökün!\") shows the difference even better. Ergin rendered it as \"Turkish nation, tremble and come to your senses!\", and this form has become very widespread. In Tekin's translation, however, the sentence carries a meaning that calls on the people to give up their bad ways and repent. The language of the inscriptions is 8th-century Turkic; the meaning of some words is still debated, and renderings into modern Turkish differ from translator to translator. The editions of Talât Tekin and Muharrem Ergin are among the texts most often consulted today."
+        "metin": "The inscriptions speak in the first person, in the voice of Bilge Qaghan. The qaghan addresses the lords and the people; he tells how his ancestors founded the state, and how independence was then lost when the lords and the people turned against one another. He says that they must not be taken in by the sweet words and soft silks of the Tang court, and that the people will remain strong as long as they stay in the region of Ötüken, which they hold sacred. He also tells, with pride, how in his own time he gathered the scattered people together, reduced poverty and increased the population.\n\nOne of the best-known passages is on the east face of the Kül Tigin inscription. The sentence that begins \"Üze teŋri basmasar, asra yir telinmeser...\" in the original runs as follows in Muharrem Ergin's Turkish rendering (given here in English): \"Turkish and Oghuz lords and people, hear this: if the sky above did not press down and the earth below did not give way, who could have destroyed the realm and the laws (töre) of the Turkish nation!\" Talât Tekin, by contrast, translates the same sentence as \"Unless the heaven above collapsed and the earth below gave way, O Turkish people, who would be able to destroy your state and institutions?\"\n\nThe short sentence that follows immediately (\"Türk bodun, ertiŋ, ökün!\") shows the difference even better. Ergin renders it as \"Turkish nation, give up, repent!\" The very widespread form \"O Turk, tremble and come to your senses!\" is not a literal translation of what the inscription says but a free interpretation; the word \"ökün\" means \"repent\". The language of the inscriptions is 8th-century Turkic; the meaning of some words is still debated, and renderings into modern Turkish differ from translator to translator. The editions of Talât Tekin and Muharrem Ergin are among the texts most often consulted today."
       },
       {
         "baslik": "Letters read a thousand years later",
@@ -1577,7 +1577,7 @@
     ],
     "alinti": {
       "metin": "Unless the heaven above collapsed and the earth below gave way, O Turkish people, who would be able to destroy your state and institutions?",
-      "kaynak": "Kül Tigin Yazıtı (Kül Tigin inscription), east face, line 22 (732); English translation by Talât Tekin"
+      "kaynak": "Kül Tigin Yazıtı (Kül Tigin inscription), east face (732); English translation by Talât Tekin"
     },
     "kronoloji": [
       {
@@ -1658,7 +1658,7 @@
         "The script of the inscriptions was deciphered by the Danish linguist Vilhelm Thomsen, who announced it on 15 December 1893. The inscription itself states that the Turkic text was written by Yollig Tigin, a member of the dynasty."
       ],
       "tartismali": [
-        "How is the famous sentence translated? Muharrem Ergin and Talât Tekin render the sentence beginning \"Üze teŋri basmasar...\" differently. The phrase \"Türk bodun, ertiŋ, ökün\" means \"tremble and return to yourself\" in Ergin, while in Tekin it has the sense of calling the people to repentance. The meaning of some words is still debated.",
+        "How is the famous sentence translated? Muharrem Ergin and Talât Tekin render the sentence beginning \"Üze teŋri basmasar...\" differently. The phrase \"Türk bodun, ertiŋ, ökün\" is rendered by Ergin as \"give up, repent\"; the very widespread \"tremble and return to yourself\" is not a literal translation of the inscription. The meaning of some words is still debated.",
         "How did Bilge Kagan die? Sources report that he was poisoned in 734 by one of his officials. The details of the poisoning and who was behind it are not known with certainty.",
         "Are the inscriptions an impartial history? The texts are counsel in the first person, which the ruler had written from his own point of view. Chinese sources and neighbouring tribes look at the same events differently; for this reason historians evaluate the inscriptions together with them."
       ]
@@ -2037,7 +2037,7 @@
       },
       {
         "baslik": "Setting out as an inspector",
-        "metin": "Officially, Mustafa Kemal had been sent to Anatolia as Inspector of the Ninth Army. His task was to maintain public order in the region, to oversee the collection of weapons and to prevent unrest. The powers he had been given, however, were very broad; he could issue orders to the units in the eastern and central Black Sea region and to the civil administrators of the surrounding provinces.\n\nMustafa Kemal, however, would use these powers to unite the resistance movements in Anatolia. Shortly after landing at Samsun he moved on to Havza, and on 28 May he issued a circular calling for public rallies to be held. The Amasya Circular, issued on 22 June, declared that the independence of the nation would be saved by the nation's own determination and resolve.\n\nThese circulars were sent by telegraph to military and civil administrators all over Anatolia. In those years the telegraph was the fastest means of communication, and it played a major role in organising the movement.\n\nMustafa Kemal's journey soon began to be watched with concern in Istanbul and in Allied circles. The Istanbul government recalled him and dismissed him from his post at the beginning of July; Mustafa Kemal, for his part, resigned from the army on the night of 8–9 July 1919 and chose to remain in Anatolia and continue his work."
+        "metin": "Officially, Mustafa Kemal had been sent to Anatolia as Inspector of the Ninth Army. His task was to maintain public order in the region, to oversee the collection of weapons and to prevent unrest. The powers he had been given, however, were very broad; he could issue orders to the units and civil administrators in a broad region stretching from the Black Sea to eastern Anatolia, namely the provinces of Trabzon, Erzurum, Sivas and Van and the sanjaks of Samsun and Erzincan.\n\nMustafa Kemal, however, would use these powers to unite the resistance movements in Anatolia. Shortly after landing at Samsun he moved on to Havza, and on 28 May he issued a circular calling for public rallies to be held. The Amasya Circular, issued on 22 June, declared that the independence of the nation would be saved by the nation's own determination and resolve.\n\nThese circulars were sent by telegraph to military and civil administrators all over Anatolia. In those years the telegraph was the fastest means of communication, and it played a major role in organising the movement.\n\nMustafa Kemal's journey soon began to be watched with concern in Istanbul and in Allied circles. The Istanbul government recalled him and dismissed him from his post at the beginning of July; Mustafa Kemal, for his part, resigned from the army on the night of 8–9 July 1919 and chose to remain in Anatolia and continue his work."
       },
       {
         "baslik": "From congresses to the Assembly",
@@ -2327,7 +2327,7 @@
     ],
     "biliyorMuydun": [
       "The Gräf & Stift car in which Franz Ferdinand was riding at the time of the assassination is on display today in the Museum of Military History in Vienna.",
-      "Apis, who later claimed to have planned the assassination himself, was tried in another case in Serbia in 1917 and executed; many historians today regard that trial as unfair.",
+      "Apis, who later claimed to have planned the assassination himself, was tried in another case in 1917 by a court that the Serbian government in exile had set up in Thessaloniki, and executed; many historians today regard that trial as unfair.",
       "One of the assassins, Muhamed Mehmedbašić, did nothing that day and slipped away from the crowd, fleeing to Montenegro. Although he was arrested there, he escaped from prison before he could be extradited and became the only assassin to avoid trial in the Sarajevo case."
     ],
     "kaynaklar": [
@@ -2402,7 +2402,7 @@
       },
       {
         "baslik": "Did the ball really roll?",
-        "metin": "The first scene that comes to mind at the mention of the Christmas Truce is a football match played between two armies. So what do the documents say? Here we must separate records made in the heat of events from what was told afterwards.\n\nWhat is documented is impromptu kickabouts. The strongest evidence is the diary of Lieutenant Kurt Zehmisch of the Saxon 134th Infantry Regiment. In this diary, found in an attic by his son in the late 1990s, it is written that on Christmas Day the British brought a ball from their trenches and a lively game soon began. Some letters written home in the same days also mention similar games; according to a letter from a British officer, a woollen cap stuffed with straw was used instead of a ball. Private Ernie Williams of the Cheshire Regiment, in a television interview given about seventy years later, described a chaotic game, with perhaps a few hundred taking part and no referee and no score; this testimony is valuable, but it is a memory from much later.\n\nA proper match with rules and a score, however, remains at the level of legend. A letter from an unnamed army doctor, published in The Times on 1 January 1915, mentions a match in which a British regiment lost 3–2 to the Saxons; the German Lieutenant Johannes Niemann also described, years later, a match the Germans won 3–2. But these accounts have not been confirmed by the other side's unit records. It is also recorded that in some units attempts to organise a match came to nothing because the units were moved or because of shelling.\n\nThe general view of historians is this: at a few points soldiers of the two armies played football together, but these games were spontaneous amusements rather than organised matches."
+        "metin": "The first scene that comes to mind at the mention of the Christmas Truce is a football match played between two armies. So what do the documents say? Here we must separate records made in the heat of events from what was told afterwards.\n\nWhat is documented is impromptu kickabouts. The strongest evidence is the diary of Lieutenant Kurt Zehmisch of the Saxon 134th Infantry Regiment. In this diary, found in an attic by his son in the late 1990s, it is written that on Christmas Day the British brought a ball from their trenches and a lively game soon began. Some letters written home in the same days also mention similar games; in some places makeshift balls, such as an empty tin can, were used instead of a real ball. Private Ernie Williams of the Cheshire Regiment, in a television interview given about seventy years later, described a chaotic game, with perhaps a few hundred taking part and no referee and no score; this testimony is valuable, but it is a memory from much later.\n\nA proper match with rules and a score, however, remains at the level of legend. A letter from an unnamed army doctor, published in The Times on 1 January 1915, mentions a match in which a British regiment lost 3–2 to the Saxons; the German Lieutenant Johannes Niemann also described, years later, a match the Germans won 3–2. But these accounts have not been confirmed by the other side's unit records. It is also recorded that in some units attempts to organise a match came to nothing because the units were moved or because of shelling.\n\nThe general view of historians is this: at a few points soldiers of the two armies played football together, but these games were spontaneous amusements rather than organised matches."
       },
       {
         "baslik": "The commanders' concern",
@@ -3106,7 +3106,7 @@
       },
       {
         "baslik": "The Holy League",
-        "metin": "In 1537 the Ottoman siege of the Venetian island of Corfu pushed Venice to take an open stand against the Ottomans. In 1538, under the leadership of Pope Paul III, Venice, Charles V and other Christian powers formed an alliance called the “Holy League.” But the members of the alliance had different interests: Venice wanted to protect its trade in the eastern Mediterranean, while Charles V's main concern was North Africa and the western Mediterranean.\n\nThe sources give very different figures for the size of the fleets. According to Western sources, the Holy League fleet had between 130 and 150 galleys and, in addition, between 50 and 70 large sailing warships; Turkish sources give higher numbers, such as 168 galleys and 140 galleons. Including smaller vessels, the total was much higher. The Ottoman fleet consisted of 122 galleys according to Turkish sources, and of as many as 150 galleys and galliots (smaller galleys) according to some Western sources. With Barbaros were experienced captains such as Turgut Reis (Dragut), Salih Reis, Murad Reis and Seydi Ali Reis."
+        "metin": "In 1537 the Ottoman siege of the Venetian island of Corfu pushed Venice to take an open stand against the Ottomans. In 1538, under the leadership of Pope Paul III, Venice, Charles V and other Christian powers formed an alliance called the “Holy League.” But the members of the alliance had different interests: Venice wanted to protect its trade in the eastern Mediterranean, while Charles V's main concern was North Africa and the western Mediterranean.\n\nThe sources give very different figures for the size of the fleets. According to Western sources, the Holy League fleet had between 130 and 150 galleys and, in addition, between 50 and 70 large sailing warships; Turkish sources give higher numbers, such as 168 galleys and 140 galleons. Including smaller vessels, the total was much higher. The Ottoman fleet consisted of 122 galleys according to Turkish sources, and of a total of about 150 vessels (galleys, galliots, which are smaller galleys, and smaller craft) according to some Western sources. With Barbaros were experienced captains such as Turgut Reis (Dragut), Salih Reis, Murad Reis and Seydi Ali Reis."
       },
       {
         "baslik": "Waiting at the mouth of the gulf",
@@ -3333,7 +3333,7 @@
     "bolumler": [
       {
         "baslik": "A headquarters at Alagöz",
-        "metin": "August 1921, west of Ankara. The Sakarya River winds across the arid steppe; the hills are treeless, the villages short of water, the roads choked with dust. In the village of Alagöz near Polatlı, a village house has become a headquarters. On the table, maps and telephone wires; messengers coming and going. On 12 August, after inspecting positions at Karadağ south of Polatlı, the Commander-in-Chief, Mustafa Kemal Pasha, was thrown when his horse shied and broke a rib. He returned to Ankara for treatment and, despite his doctors' advice to rest, came back to the front on 17 August.\n\nThe target of the Greek army advancing from the west is Ankara. If Ankara falls, the centre of a resistance that has lasted two years will fall with it. Behind the front, ox-carts (kağnı) carry ammunition and provisions; among the villagers driving them are women. Most of the soldiers waiting in the trenches have been at war for years: men who saw the Balkan Wars and the First World War and never made it home. The battle to be fought on these hills will decide the future not just of a piece of land, but of the newly founded Grand National Assembly (TBMM) and the hope it represents."
+        "metin": "August 1921, west of Ankara. The Sakarya River winds across the arid steppe; the hills are treeless, the villages short of water, the roads choked with dust. In the village of Alagöz near Polatlı, a village house has become a headquarters. On the table, maps and telephone wires; messengers coming and going. On 12 August, after inspecting positions at Karadağ south of Polatlı, the Commander-in-Chief, Mustafa Kemal Pasha, was thrown when his horse shied and broke a rib. He returned to Ankara for treatment and, despite his doctors' advice to rest, came back to the front within a few days.\n\nThe target of the Greek army advancing from the west is Ankara. If Ankara falls, the centre of a resistance that has lasted two years will fall with it. Behind the front, ox-carts (kağnı) carry ammunition and provisions; among the villagers driving them are women. Most of the soldiers waiting in the trenches have been at war for years: men who saw the Balkan Wars and the First World War and never made it home. The battle to be fought on these hills will decide the future not just of a piece of land, but of the newly founded Grand National Assembly (TBMM) and the hope it represents."
       },
       {
         "baslik": "The road to Ankara",
@@ -4048,7 +4048,7 @@
       },
       {
         "baslik": "The sixth of June",
-        "metin": "Stagg forecast a brief break in the weather for 6 June. On the strength of this forecast, Eisenhower decided to launch the operation. The Germans, for their part, did not expect a landing in bad weather; that is why Rommel had gone home to Germany for his wife's birthday.\n\nOn the night of 6 June, paratroopers dropped behind the coast. In the morning, thousands of ships and landing craft approached the beaches. American, British and Canadian forces made up the bulk; Free French, Polish and soldiers from other countries also took part. On the first day, about 156,000 troops came ashore. On some beaches the advance was swift; at Omaha, however, fierce defence, bad weather and heavy seas made the landing extremely difficult, and the heaviest casualties were suffered there.\n\nThe German response in those first hours was also slow. Some armoured units needed approval from the high command to move, and that approval came late. Many German commanders, meanwhile, continued to believe that the Normandy landings were a diversion and that the main attack would come later at Pas-de-Calais. By the end of the day the Allies had set foot on all five beaches, but they had not yet reached many of their planned objectives."
+        "metin": "Stagg forecast a brief break in the weather for 6 June. On the strength of this forecast, Eisenhower decided to launch the operation. The Germans, for their part, did not expect a landing in bad weather; that is why Rommel had gone home to Germany for his wife's birthday.\n\nOn the night between 5 and 6 June, paratroopers dropped behind the coast. In the morning, thousands of ships and landing craft approached the beaches. American, British and Canadian forces made up the bulk; Free French, Polish and soldiers from other countries also took part. On the first day, about 156,000 troops came ashore. On some beaches the advance was swift; at Omaha, however, fierce defence, bad weather and heavy seas made the landing extremely difficult, and the heaviest casualties were suffered there.\n\nThe German response in those first hours was also slow. Some armoured units needed approval from the high command to move, and that approval came late. Many German commanders, meanwhile, continued to believe that the Normandy landings were a diversion and that the main attack would come later at Pas-de-Calais. By the end of the day the Allies had set foot on all five beaches, but they had not yet reached many of their planned objectives."
       },
       {
         "baslik": "Holding on to the shore",
@@ -5156,6 +5156,270 @@
         "Date and demonstration. Penn Engineering, Smithsonian and History of Information tie the unveiling to 14 February 1946; APS News places the opening, and the 1973 court ruling the formal ceremony, on 15 February. Some accounts also say a preview for the press was held on 1 February; we could not verify this against a primary document. The duration of the demonstration calculation is given in the sources as seconds, and in some accounts as 15 or 20 seconds. Contract and stored-program dates. The contract is said to have been signed in June 1943; History of Information gives 1 July 1943 as the effective date. The stored-program conversion appears as 1947 in some sources; according to the Computer History Museum the work began in July 1947, and the first program in this arrangement ran in April 1948.",
         "The \"first computer\" question. Judge Larson declared the patent invalid on several grounds; according to the IEEE Computer Society, the ruling held Atanasoff to be the first inventor of the electronic computer. Britannica, however, writes that ENIAC and Colossus were long counted as the first electronic digital computers; Colossus was secret and built for a specific codebreaking job. The answer depends on the definition of \"computer.\"",
         "Ownership of the stored-program idea and the platform story. Von Neumann's 1945 First Draft carried only his name; Eckert and Mauchly were not mentioned, so the share of credit for the idea is disputed. Goldstine's meeting with von Neumann on the platform rests on Goldstine's own account; the location of the station (Aberdeen or Philadelphia) differs among the sources."
+      ]
+    }
+  },
+  "machu-picchu-bingham-1911": {
+    "baslik": "A City Announced, Not Lost",
+    "seoBaslik": "Machu Picchu 1911: A City Announced, Not Lost",
+    "altBaslik": "When Hiram Bingham climbed to Machu Picchu in 1911, farmers were already living there; the word “discovery” is still debated today.",
+    "ozet": "On 24 July 1911 Hiram Bingham climbed to Machu Picchu with local guides; farming families were living there. He announced the site to the world, but the word “discovery” is contested; the artifacts taken to Yale returned to Peru in 2011-2012.",
+    "yer": "Urubamba Valley, Cusco region, Peru",
+    "yilEtiketi": "24 July 1911",
+    "bolumler": [
+      {
+        "baslik": "Up the Valley, Onto a Ridge",
+        "metin": "Late July 1911. Deep in the valley of the Urubamba River, the Yale Peruvian Expedition is making its way upstream. Its leader, Hiram Bingham, is an academic born in Hawaii with a doctorate in history from Harvard and almost no training in archaeology. What he is after is clear: traces of Vilcabamba, the last stronghold of Inca resistance against the Spanish.\n\nOn the evening of 23 July the party reaches a small settlement called Mandor Pampa. There a local Quechua-speaking man named Melchor Arteaga, who sold fodder for animals to passing travelers, tells them about stone buildings on a high ridge across the river. This was not the first time Bingham had heard of it: in January 1911 Braulio Polo and Albert Giesecke from Cusco had also heard what Arteaga had to say but had not made the climb; Giesecke passed this on to Bingham afterwards. The next morning, 24 July 1911, Bingham, Arteaga and a police sergeant named Carrasco, assigned by the Peruvian government to accompany the expedition, crossed the river and climbed the ridge. The rest of the party stayed below. According to Bingham's 1913 article, the man from Mandor Pampa had asked for 50 cents for a day's work as a guide, two and a half times his usual daily wage."
+      },
+      {
+        "baslik": "People Were Already Living There",
+        "metin": "Up above, no empty city awaited them. In his 1913 article for National Geographic, Bingham says that a family who had been living “three or four years” in a grass hut near the ridge offered them cool water and boiled sweet potatoes. Elsewhere he mentions three native families who had made this “eagle’s nest” their home. Later sources give the names of two farming families as Richarte (spelled Recharte in some accounts) and Álvarez; the families farmed the site’s terraces.\n\nPeru’s official news agency Andina and its official gazette El Peruano write that a child from one of these families, Pablo Recharte, led Bingham to the forest-covered urban section of the site. This name rests on the Peruvian press; Bingham’s own writings do not give the boy’s name. According to his son Alfred M. Bingham, Bingham took thirty photographs that day."
+      },
+      {
+        "baslik": "A Name on the Wall",
+        "metin": "Others had been up there before Bingham. Agustín Lizárraga was a muleteer who lived near the San Miguel bridge over the Urubamba. According to Andina, a photograph taken by Bingham shows the inscription “julio 1902” on a wall of the Temple of the Three Windows, and the writing is attributed to Lizárraga. According to his son Alfred M. Bingham, Hiram Bingham had noted in his notebook that “This place discovered in 1902 by Lizarraga.” In addition, a German, Carl Haenel, claimed in a letter to The Times in 1916 that he had visited the area in 1910 with the explorer J. M. von Hassel; he never documented the claim.\n\nThis is why the word “discover” is problematic. Richard Burger, an archaeologist at Yale, says that in Peru some call Bingham “the scientific discoverer of Machu Picchu” and that he finds this quite apt: he was the one who mapped and published the site and drew the world’s attention to it. On the other hand, it is also a fact that the families living there and the people of the surrounding area had never forgotten the site. The honest summary is this: Machu Picchu was announced to the world that day, but it was not lost."
+      },
+      {
+        "baslik": "Excavation, a Magazine, and a Big Question",
+        "metin": "In 1912 Bingham returned with a larger team, backed by Yale and the National Geographic Society. The vegetation was cleared, the site was mapped and burial caves were excavated. In his own account Bingham says that this expedition turned up about 200 small bronze objects and 50 boxes of pottery fragments. The article titled “In the Wonderland of Peru” appeared in National Geographic in April 1913 and contained 250 photographs; it was largely through this article that Machu Picchu’s fame spread around the world. According to Peruvian sources, the excavations continued from 1912 to 1915.\n\nIn the following years Bingham became convinced that he had found the Vilcabamba he was looking for; in his 1913 article, however, he had also suggested that the place might be Tampu Tocco, the legendary place of origin of the Incas. Later research rejected the Vilcabamba view. Even so, the phrase “lost city,” which Bingham kept using, was firmly cemented by his 1948 book Lost City of the Incas."
+      },
+      {
+        "baslik": "The Crates That Went to Yale",
+        "metin": "Thousands of items from the excavations, such as pottery, tools, jewelry and human bones, were sent to Yale. According to NPR, Peru allowed them to be taken to Yale for study in 1912 on condition that they be returned when requested. Most of the items remained in Yale’s Peabody Museum; Yale argued that under the laws of the time, finders were entitled to keep antiquities. Peru demanded their return and in 2008 sued Yale in US federal court.\n\nIn November 2010 the two sides reached an agreement: Yale would return the material within two years. According to Yale’s own account, the first shipment was sent to Peru in March 2011 and the remainder in December 2011 and November 2012. The pieces suitable for display were meant to be ready for July 2011, the centennial of Machu Picchu’s announcement to the world. The joint center of the National University of Saint Anthony the Abbot in Cusco (UNSAAC) and Yale, at Casa Concha, opened in October 2011 and housed an exhibition of more than 360 pieces."
+      },
+      {
+        "baslik": "The Incas, Uncertainty and a Legacy",
+        "metin": "The real owners of the site were the Incas. According to historical sources, the ruler Pachacuti (Pachacútec) came to power in AD 1438, and Machu Picchu was thought to have been founded as his royal estate after 1440, perhaps as late as 1450. In 2021 Richard Burger of Yale and his team used AMS (accelerator mass spectrometry radiocarbon) dating on the remains of 26 individuals from burials that Bingham had excavated in 1912: according to the findings, the place was in use from about AD 1420 to 1530. This shows that the site is at least twenty years older than the written records suggest. According to Yale, the remains most likely belonged to retainers who served on the royal estate. The exact year of construction is still uncertain.\n\nToday Machu Picchu is both a major visitor destination and an opportunity to reflect on the very idea of “discovery.” Bingham introduced the site to the world; but it is equally an undeniable fact that Arteaga showed him the way, that farming families lived there, and that Lizárraga’s name remained on the wall. The artifacts Yale returned are now on display in Cusco, in Peru."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "~15th century",
+        "olay": "The Incas build Machu Picchu; it was in use from about 1420 to 1530."
+      },
+      {
+        "tarih": "July 1902",
+        "olay": "According to Andina, Agustín Lizárraga leaves the inscription “julio 1902” on a wall of the Temple of the Three Windows."
+      },
+      {
+        "tarih": "24 July 1911",
+        "olay": "Bingham climbs to Machu Picchu accompanied by Arteaga and Sergeant Carrasco."
+      },
+      {
+        "tarih": "1912",
+        "olay": "A large expedition backed by Yale and National Geographic carries out excavations; Peru allows the artifacts to be studied at Yale."
+      },
+      {
+        "tarih": "April 1913",
+        "olay": "Bingham’s article “In the Wonderland of Peru,” with 250 photographs, appears in National Geographic."
+      },
+      {
+        "tarih": "November 2010",
+        "olay": "Yale and Peru reach an agreement on the return of the artifacts."
+      },
+      {
+        "tarih": "2011-2012",
+        "olay": "The artifacts are sent to Peru in March 2011, December 2011 and November 2012; the museum in Cusco opens in October 2011."
+      }
+    ],
+    "biliyorMuydun": [
+      "In his 1913 article for National Geographic, Bingham wrote that the family they met on the way up to the site had been living there for three or four years; in other words, Bingham himself published this information.",
+      "The remains of 26 individuals found in Bingham’s 1912 excavations were redated in 2021; the results pushed the settlement back to about AD 1420.",
+      "After Yale returned the artifacts, the exhibition that opened at the UNSAAC-Yale Center at Casa Concha in Cusco featured more than 360 pieces."
+    ],
+    "kaynaklar": [
+      "Hiram Bingham: In the Wonderland of Peru, National Geographic (April 1913)",
+      "Hiram Bingham: Lost City of the Incas (1948)",
+      "Alfred M. Bingham: Raiders of the Lost City, American Heritage (July/August 1987)",
+      "Daniel W. Gade: A Philadelphian in the Land of the Incas, Expedition 48(3), Penn Museum",
+      "Smithsonian Magazine: Who Discovered Machu Picchu?",
+      "EBSCO Research Starters: Bingham Discovers Machu Picchu",
+      "Andina: Peru: The day Machu Picchu was made known to the outside world",
+      "Andina: Fotografía de Hiram Bingham evidencia escrito de Agustín Lizárraga en 1902 en Machu Picchu (23 July 2011)",
+      "El Peruano: ¿Qué ocurrió el 24 de julio de 1911 en Machu Picchu?",
+      "NPR: Yale Returns Machu Picchu Artifacts To Peru (15 December 2010)",
+      "Yale News: Statement from Yale University Regarding Machu Picchu Archaeological Materials (November 2010)",
+      "Yale News: Peru-Yale Partnership for the Future of Machu Picchu Artifacts (2015)",
+      "Yale Alumni Magazine: Machu Picchu relics returned to Peru",
+      "Yale News: Machu Picchu is older than expected, study reveals (4 August 2021)",
+      "Richard L. Burger et al.: New AMS dates for Machu Picchu: results and implications, Antiquity (2021)"
+    ],
+    "test": [
+      {
+        "soru": "According to the story, why is calling Machu Picchu a “lost city” an incomplete account?",
+        "secenekler": [
+          "In 1911 the site was already completely overgrown and abandoned",
+          "Because only the Yale team had ever seen the site",
+          "Because Bingham never actually climbed up to the site",
+          "Because in 1911 farming families were living there and cultivating its terraces; Bingham himself described this in his own article"
+        ],
+        "aciklama": "According to the text, in his 1913 article Bingham mentions families who had been living at the site for a few years, and sources say the Richarte and Álvarez families farmed the terraces. In other words, the site was not lost to the local people."
+      },
+      {
+        "soru": "On what condition did Peru allow the artifacts to go to Yale in 1912?",
+        "secenekler": [
+          "They would never be asked for again",
+          "They would go there to be studied and be sent back when requested",
+          "Yale could only sell them to National Geographic",
+          "Yale would give them to Peru as a gift ten years later"
+        ],
+        "aciklama": "The text, based on NPR, says that Peru allowed the artifacts to go to Yale for study on condition that they be sent back when requested."
+      },
+      {
+        "soru": "What did the 2021 AMS dating show about the age of Machu Picchu?",
+        "secenekler": [
+          "The settlement had never been used",
+          "The settlement had been founded only in the 19th century",
+          "The settlement was in use from about 1420 to 1530, making it at least twenty years older than earlier estimates",
+          "The settlement had been founded in the early 1300s"
+        ],
+        "aciklama": "According to the text, Burger and his team dated the remains of 26 individuals and found that the place was in use from about AD 1420 to 1530; this was at least twenty years earlier than the estimate of after 1440-1450 drawn from historical records."
+      }
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Hiram Bingham climbed to Machu Picchu on 24 July 1911, accompanied by a local man, Melchor Arteaga, and Sergeant Carrasco, a police officer assigned by the government.",
+        "Bingham’s own 1913 article mentions native farming families who had been living at the site for a few years; the site was not empty in 1911.",
+        "Bingham’s 1912 expedition was backed by Yale and the National Geographic Society; his article was published in April 1913.",
+        "Yale and Peru signed a return agreement in November 2010; the artifacts went to Peru in 2011-2012."
+      ],
+      "tartismali": [
+        "The name of the child guide. The name Pablo Recharte (Richarte) rests on the Peruvian press; Bingham’s own writings do not give the boy’s name.",
+        "Lizárraga’s inscription. The “julio 1902” inscription on the wall is attributed to him; the sources are not clear about who erased it or when.",
+        "The word “discovery.” Burger finds it apt to call Bingham the “scientific discoverer”; but it cannot be denied that the local people and Lizárraga already knew of the site.",
+        "The date of construction. Against the estimate of after 1440-1450 based on written records, the 2021 AMS datings pushed the use of the site back to about 1420."
+      ]
+    }
+  },
+  "krakatau-patlamasi-1883": {
+    "baslik": "The Rumble Heard Across the World",
+    "seoBaslik": "Krakatoa 1883: The Rumble That Circled the Earth",
+    "altBaslik": "The explosion of a small island in the Sunda Strait was heard 4,800 kilometers away, shook the air around the world, and sent the news across the globe by telegraph within days.",
+    "ozet": "In August 1883 the eruptions of Krakatoa sank most of the island into the sea; the tsunamis that followed destroyed coastal towns, and about 36,000 people died in the disaster. The sound of the explosion was heard thousands of kilometers away, the pressure wave in the air circled the globe several times, and sunsets stayed red for months.",
+    "yer": "Sunda Strait, between Java and Sumatra, Indonesia (then the Dutch East Indies)",
+    "yilEtiketi": "26–27 August 1883",
+    "bolumler": [
+      {
+        "baslik": "A Note from 4,800 Kilometers Away",
+        "metin": "August 1883, in the western Indian Ocean: Rodrigues, a small island east of Mauritius. James Wallis, the island's “Chief Officer of Police,” makes an entry in his record: on the night of 26–27 August, sounds are coming from the east, like the rumble of distant heavy guns. They repeat every three or four hours and go on until three o'clock the next afternoon. Nobody on the island that night had any way of knowing where the noise came from; that would become clear only later.\n\nThe truth lies about 4,800 kilometers away as the crow flies. In the Sunda Strait between Java and Sumatra, a small volcanic island called Krakatoa (Krakatau in the modern Indonesian spelling) is erupting. The report that London's Royal Society later commissioned relays Wallis's account and states that Rodrigues lies almost 3,000 English miles from Krakatoa, the farthest place from which the eruption was heard. This story tells where that sound came from and what it changed in the world."
+      },
+      {
+        "baslik": "The Island Wakes: Four Great Explosions",
+        "metin": "Krakatoa was a volcanic cluster of several islands in the Sunda Strait. According to the sources, the island woke again in May 1883; ships reported clouds of ash over the strait. Through the summer the eruptions continued at intervals.\n\nOn 26 August things turned serious. The sources differ slightly on the times, but they describe a large explosion in the early afternoon and a column of black ash rising about 26 kilometers in the middle of the day. The explosions were repeating every ten minutes. Around three in the afternoon the sounds could be heard from about 670 kilometers away, and the first unusual sea wave was recorded. By evening the explosions were audible across most of Java. Through the night lightning flashed, and ships in the strait reported a smell of sulfur.\n\nThe main act began on the morning of 27 August. Pressure changes recorded in the gas tank of the gasworks at Batavia (today's Jakarta) later helped establish the times of the strongest explosions: about 05:30, 06:44, 10:00 and 10:45. The third was the most violent; its sound was heard even in Singapore. The largest tsunami was generated at about the same time. The northern part of the island collapsed into the sea; when the collapse was over, about two-thirds of the main island had vanished, and in its place lay a pit on the seafloor, a caldera.\n\nThe scale of the eruption is hard to grasp in numbers. Studies estimate that 18-21 cubic kilometers of material were ejected. The ash column rose at least 36 kilometers, and ash fell thousands of kilometers away."
+      },
+      {
+        "baslik": "Waves Against the Shore",
+        "metin": "Most of the deaths came not from the eruption itself but from the sea waves it set off. Over 26 and 27 August the waves crossed the strait several times. According to the sources, the highest wave reached about 37-41 meters; the US agency NOAA gives it as about 41 meters for the Banten coast of Java. Towns such as Anyer and Merak were swamped; at Telok Betong on the Sumatran coast, according to one witness, open sea was all that remained where the town had stood. The Dutch government steamship Berouw was carried inland and left stranded. The steamship Loudon, anchored off Telok Betong, was saved from the waves through the efforts of Captain Lindemann, and her passengers survived.\n\nThe number of dead varies by source. The official Dutch figure is 36,417; the contents section of the Royal Society report says 36,380; many modern sources say “about 36,000.” About 90 percent of the dead died in the tsunamis; the rest were killed by ash and scorching gas flows. These figures are estimates: who died and which villages vanished was not recorded in detail at the time."
+      },
+      {
+        "baslik": "The Sound and the Pressure That Circled the World",
+        "metin": "The sound of the eruption is counted among the loudest ever recorded. It was heard deep inside Australia, in places such as Alice Springs; in all, it is said to have been heard at more than 50 places, across an area covering about one thirteenth of the Earth's surface. The record from Rodrigues is among the most distant of these.\n\nWhat was more remarkable than the sound, though, was the air itself. The pressure wave created by the eruption traveled through the atmosphere and went around the world. Barometers and gas tanks measured it: the wave circled the globe three or four times in each direction and was recorded again and again, at intervals of about 34 hours, in about fifty cities, in some cases over a span of up to five days. In December 1883 the journal Nature published a summary of this work, which had been read at the Royal Society, under the title “The Krakatoa Air-Wave”: R. H. Scott had compiled the barometric disturbances, and General Strachey had linked them to the eruption in the Sunda Strait."
+      },
+      {
+        "baslik": "The Telegraph's First Great Story",
+        "metin": "Krakatoa was one of the earliest great natural disasters whose news spread quickly by telegraph; an article in the Gale Review calls it “the first global media event.” Many eyewitness reports were sent from the telegraph station at Anjer on Java, and Reuters telegrams carried the news around the world. According to an article in the Gale archives, the Morning Post ran the Reuters story on 30 August 1883; in the United States, the Milwaukee Journal wrote about it on 29 August. In other words, the news was reaching newspaper readers on the other side of the world within days, at a speed never seen before.\n\nThe sky changed afterwards, too. In September 1883 unusual red twilights were reported from Hawaii; by December, brilliant sunsets were being seen from Australia to northern Europe. The German physicist Johann Kiessling, who taught in Hamburg, showed through his experiments that this was caused by tiny particles in the upper atmosphere scattering sunlight; his explanation was accepted by the scientists of the day. In London, the painter William Ascroft recorded the colors of the sunset on the evening of 26 November 1883 in six pastel drawings on the bank of the Thames. In 1888 the Royal Society placed these six drawings, as color prints, at the front of its great report."
+      },
+      {
+        "baslik": "A Child of the Island",
+        "metin": "After 1883, no major eruption was seen at Krakatoa for more than forty years. In December 1927 a new eruption began on the seafloor inside the old caldera. The cone reached the sea surface in early 1928 and by 1930 had become a small island. It was named Anak Krakatau, “Child of Krakatoa.” According to the Smithsonian's records, the new cone rose between the old Danan and Perbuwatan cones and has erupted frequently ever since.\n\nAnak Krakatau erupted again on 22 December 2018; according to NOAA, at least 437 people died in the tsunami this event triggered. Krakatoa's legacy is twofold. First, scientists were able to follow and compare the effects of an eruption around the world; the Royal Society report is an example of this. Second, for people living on the shores of the strait, the danger from this mountain continues today."
+      }
+    ],
+    "alinti": null,
+    "kronoloji": [
+      {
+        "tarih": "May 1883",
+        "olay": "Krakatoa wakes again; ships report clouds of ash over the strait."
+      },
+      {
+        "tarih": "26 August 1883",
+        "olay": "Large explosions begin in the afternoon; the first unusual wave is recorded, and lightning flashes through the night."
+      },
+      {
+        "tarih": "27 August 1883, morning",
+        "olay": "Four great explosions: about 05:30, 06:44, 10:00 and 10:45; the north of the island collapses and the largest tsunami is generated."
+      },
+      {
+        "tarih": "29-30 August 1883",
+        "olay": "The news reaches the world's newspapers by telegraph: the Milwaukee Journal writes on 29 August, the Morning Post in London on 30 August."
+      },
+      {
+        "tarih": "September-December 1883",
+        "olay": "Unusual red sunsets are reported from Hawaii to Europe."
+      },
+      {
+        "tarih": "1888",
+        "olay": "The report of the Royal Society's Krakatoa Committee is published."
+      },
+      {
+        "tarih": "December 1927",
+        "olay": "A new eruption begins inside the old caldera; Anak Krakatau is born."
+      }
+    ],
+    "biliyorMuydun": [
+      "James Wallis, the chief of police on the island of Rodrigues, noted the rumbling from the east on the night of 26–27 August, like the sound of distant heavy guns; the Royal Society report says the island lies almost 3,000 miles from Krakatoa.",
+      "The gas tank of the gasworks at Batavia recorded the pressure waves of the eruptions like a kind of barometer; the times of the strongest explosions were worked out from these records.",
+      "At the front of the Royal Society's 1888 report are color prints of six sunset drawings that William Ascroft made on the bank of the Thames on the evening of 26 November 1883."
+    ],
+    "kaynaklar": [
+      "NOAA NCEI: The Day of the Historic Krakatau Eruption (1883)",
+      "San Diego State University, How Volcanoes Work: Krakatau",
+      "Smithsonian Global Volcanism Program: Krakatau",
+      "Nature: The Krakatoa Air-Wave (20 December 1883)",
+      "Royal Society Krakatoa Committee (G. J. Symons, ed.): The Eruption of Krakatoa and Subsequent Phenomena (1888)",
+      "Madden-Nadeau et al.: The magmatic and eruptive evolution of the 1883 caldera-forming eruption of Krakatau",
+      "Google Arts & Culture: The 1883 Eruption of Krakatoa",
+      "Gale Review: The Eruption of Krakatoa, August 1883: The First Global Media Event",
+      "Scientific American, History of Geology: August 27, 1883: Krakatoa",
+      "EBSCO Research Starters: Krakatau",
+      "Nautilus: The Sound So Loud That It Circled the Earth Four Times",
+      "Al Jazeera: Anak Krakatoa: The Dark History of the Volcano Emerging from the Sea",
+      "Linda Hall Library, Scientist of the Day: Johann Kiessling"
+    ],
+    "test": [
+      {
+        "soru": "According to the text, what caused most of the deaths at Krakatoa?",
+        "secenekler": [
+          "Earthquakes around the island",
+          "The tsunamis set off by the eruption",
+          "Fires on Java",
+          "Shipwrecks in the strait"
+        ],
+        "aciklama": "The text says that about 90 percent of the dead died in the tsunamis, and that the rest were killed by ash and scorching gas flows."
+      },
+      {
+        "soru": "About how far away was the source of the sounds heard on Rodrigues?",
+        "secenekler": [
+          "About 670 kilometers",
+          "About 2,000 kilometers",
+          "About 3,200 kilometers",
+          "About 4,800 kilometers"
+        ],
+        "aciklama": "According to the text, Rodrigues lies about 4,800 kilometers in a straight line from the site of the eruption; the sounds were noted in the report of the chief of police, Wallis."
+      },
+      {
+        "soru": "According to the text, what explains why sunsets looked unusually red in many parts of the world for months after the eruption?",
+        "secenekler": [
+          "Corals in the sea reflecting the light",
+          "Tiny particles in the upper atmosphere scattering sunlight",
+          "The ocean water turning red",
+          "Lightning flashing through the night lighting up the sky"
+        ],
+        "aciklama": "According to the text, the German physicist Johann Kiessling showed through his experiments that the unusual twilights were caused by tiny particles in the upper atmosphere scattering sunlight."
+      }
+    ],
+    "kesinlik": {
+      "kesin": [
+        "Krakatoa erupted on 26–27 August 1883; four great explosions occurred on the morning of 27 August, and most of the island collapsed into the sea.",
+        "Most of the deaths were caused by the tsunamis; coastal settlements on Java such as Anyer and Merak were destroyed.",
+        "The sound of the eruption was heard on Rodrigues, about 4,800 kilometers away; the pressure wave circled the globe several times and was recorded by barometers.",
+        "About 44 years after the eruption, in December 1927, Anak Krakatau began to form in the same caldera."
+      ],
+      "tartismali": [
+        "The death toll. The official Dutch figure is 36,417 and the contents section of the Royal Society report gives 36,380; many sources say “about 36,000.” The exact number is unknown; the share of deaths caused by the tsunami as against ash also varies by source.",
+        "Tsunami height. For the largest wave, sources give values between about 37 and 41 meters (NOAA gives 41 m for Banten, San Diego State University “up to 40 meters”). Because the places and measurement methods differ, there is no single value.",
+        "The times of the explosions. The times of the four great explosions are given within a few minutes of one another in different sources (for example, the third explosion at “about 10:00” or at 10:02). It also has not been determined exactly which of the explosions caused the collapse of the island.",
+        "Atmospheric and climate effects. How red the sunsets were and how large the drop in annual temperature was is reported differently in different sources; this story gives no figure."
       ]
     }
   }

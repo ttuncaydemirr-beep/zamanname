@@ -19,7 +19,7 @@
         },
         {
           "baslik": "Yıkımın haritası",
-          "metin": "Antik kaynaklar en az on iki şehrin yıkıldığından söz eder. Sardes'in yanı sıra Magnesia (bugünkü Manisa), Philadelphia (Alaşehir), Temnos, Aigai, Apollonis, Mostene, Hyrkanis, Hierokaisareia, Myrina, Kyme ve Tmolos bunlar arasında sayılır. Sonradan Efes ve Kibyra gibi kentler de zarar görenler listesine eklendi.\n\nKaç kişinin hayatını kaybettiğini bilmiyoruz; o döneme ait güvenilir bir sayı yoktur. Bilinen şu ki Sardes en ağır darbeyi aldı ve kaynaklara göre bir daha eski parlaklığına tam olarak kavuşamadı. Yaklaşık altmış yıl sonra bile Romalı doğa bilgini Yaşlı Plinius bu depremi insan hafızasındaki en büyük deprem olarak anıyordu. Coğrafyacı Strabon ve çok daha sonra kilise tarihçisi Eusebios da depremi kaydetti; bu kadar farklı yazarın aynı olaydan söz etmesi, felaketin antik dünyada ne kadar derin bir iz bıraktığını gösterir.\n\nDepremin büyüklüğü hakkında bugün güvenilir bir ölçüm yoktur; çünkü o çağda sismograf yoktu ve elimizde yalnızca yazılı anlatımlar ve yıkım izleri var. Deprem kataloglarında merkezin Sardes, Magnesia ya da Efes yakınlarında olabileceği öne sürülür; bu konuda da kesin bir uzlaşma yoktur.\n\nBölgenin coğrafyası bu yıkımı anlamamıza yardım eder. Gediz ve Küçük Menderes ovaları, yer kabuğunun gerilerek çöktüğü uzun çukurluklardır; bu ovaları sınırlayan faylar bugün de depremler üretir. Antik kentlerin pek çoğu verimli ovalarla dağ eteklerinin buluştuğu bu hatlar üzerine kurulmuştu."
+          "metin": "Antik kaynaklar en az on iki şehrin yıkıldığından söz eder. Sardes'in yanı sıra Magnesia (bugünkü Manisa), Philadelphia (Alaşehir), Temnos, Aigai, Apollonis, Mostene, Hyrkanis, Hierokaisareia, Myrina, Kyme ve Tmolos bunlar arasında sayılır. Sonraki yıllarda başka sarsıntılarla zarar gören Efes ve Kibyra da yardım alan kentler arasına girdi (Tacitus'a göre Kibyra MS 23'teki bir depremden sonra vergiden bağışlandı).\n\nKaç kişinin hayatını kaybettiğini bilmiyoruz; o döneme ait güvenilir bir sayı yoktur. Bilinen şu ki Sardes en ağır darbeyi aldı ve kaynaklara göre bir daha eski parlaklığına tam olarak kavuşamadı. Yaklaşık altmış yıl sonra bile Romalı doğa bilgini Yaşlı Plinius bu depremi insan hafızasındaki en büyük deprem olarak anıyordu. Coğrafyacı Strabon ve çok daha sonra kilise tarihçisi Eusebios da depremi kaydetti; bu kadar farklı yazarın aynı olaydan söz etmesi, felaketin antik dünyada ne kadar derin bir iz bıraktığını gösterir.\n\nDepremin büyüklüğü hakkında bugün güvenilir bir ölçüm yoktur; çünkü o çağda sismograf yoktu ve elimizde yalnızca yazılı anlatımlar ve yıkım izleri var. Deprem kataloglarında merkezin Sardes, Magnesia ya da Efes yakınlarında olabileceği öne sürülür; bu konuda da kesin bir uzlaşma yoktur.\n\nBölgenin coğrafyası bu yıkımı anlamamıza yardım eder. Gediz ve Küçük Menderes ovaları, yer kabuğunun gerilerek çöktüğü uzun çukurluklardır; bu ovaları sınırlayan faylar bugün de depremler üretir. Antik kentlerin pek çoğu verimli ovalarla dağ eteklerinin buluştuğu bu hatlar üzerine kurulmuştu."
         },
         {
           "baslik": "Roma'nın kararı",
@@ -85,7 +85,7 @@
         "tartismali": [
           "Kaç kişi öldü? Antik kaynaklar bir can kaybı sayısı vermez; kesin rakam bilinmiyor.",
           "Deprem nerede ve ne kadar büyüktü? O çağda sismograf yoktu, elimizde yalnızca yazılı anlatımlar ve yıkım izleri var. Merkezin Sardes, Magnesia ya da Efes yakınlarında olabileceği öne sürülür; büyüklük için güvenilir bir tahmin yoktur ve bu konuda bir uzlaşma bulunmaz.",
-          "Yıkılan kentlerin listesi tam mı? Tacitus on iki kent sayar; Efes ve Kibyra gibi kentler zarar görenlerin listesine sonradan eklendi. Bu yüzden “on iki şehir” sayısı, hangi kaynağa bakıldığına göre değişir."
+          "Yıkılan kentlerin listesi tam mı? Tacitus on iki kent sayar; Efes ve Kibyra, sonraki yıllarda başka depremlerle zarar gördükten sonra yardım alanlar arasına eklendi; Puteoli kaidesinde bu yüzden on dört kent vardır. Bu yüzden “on iki şehir” sayısı, hangi kaynağa bakıldığına göre değişir."
         ]
       }
     },
@@ -208,7 +208,7 @@
         },
         {
           "baslik": "Bir devlet adamının kararları",
-          "metin": "Kriz yönetimini kralın bakanı Sebastião José de Carvalho e Melo üstlendi; o, yıllar sonra aldığı Pombal Markisi unvanıyla tanınacaktı. Rivayete göre krala verdiği öğüt “Ölüleri gömün, yaşayanlara bakın” olmuştu; ancak tarihçi T. D. Kendrick başta olmak üzere pek çok araştırmacı bu sözün sonradan uydurulduğunu düşünür. Kesin olan, alınan önlemlerin hızlı ve somut olmasıdır: Salgın riskini azaltmak için cesetler hızla defnedildi, ordu şehre konuşlandırıldı, yağmaya karşı sert önlemler alındı ve yiyecek fiyatları denetim altına alındı.\n\nPombal'ın belki de en ileri görüşlü kararı, ülkenin bütün kilise bölgelerine bir anket göndermekti. Depremin ne kadar sürdüğü, kaç sarsıntı hissedildiği, denizin nasıl davrandığı, kaç kişinin öldüğü ve yangın çıkıp çıkmadığı soruluyordu. Bu cevaplar bugün Portekiz Ulusal Arşivi'nde saklanır ve deprem biliminin öncülerinden sayılan sistemli bir veri toplama örneğidir."
+          "metin": "Kriz yönetimini kralın bakanı Sebastião José de Carvalho e Melo üstlendi; o, yıllar sonra aldığı Pombal Markisi unvanıyla tanınacaktı. Rivayete göre krala verdiği öğüt “Ölüleri gömün, yaşayanlara bakın” olmuştu; ancak pek çok araştırmacı bu sözün sonradan uydurulduğunu düşünür. Kesin olan, alınan önlemlerin hızlı ve somut olmasıdır: Salgın riskini azaltmak için cesetler hızla defnedildi, ordu şehre konuşlandırıldı, yağmaya karşı sert önlemler alındı ve yiyecek fiyatları denetim altına alındı.\n\nPombal'ın belki de en ileri görüşlü kararı, ülkenin bütün kilise bölgelerine bir anket göndermekti. Depremin ne kadar sürdüğü, kaç sarsıntı hissedildiği, denizin nasıl davrandığı, kaç kişinin öldüğü ve yangın çıkıp çıkmadığı soruluyordu. Bu cevaplar bugün Portekiz Ulusal Arşivi'nde saklanır ve deprem biliminin öncülerinden sayılan sistemli bir veri toplama örneğidir."
         },
         {
           "baslik": "Askerlerin yürüdüğü maketler",
@@ -231,7 +231,7 @@
         },
         {
           "tarih": "Kasım 1755",
-          "olay": "Pombal yardım ve düzen önlemlerini yönetir; kilise bölgelerine deprem anketi gönderilir; 4 Aralık'ta Manuel da Maia yeniden inşa önerilerini sunmaya başlar."
+          "olay": "Pombal yardım ve düzen önlemlerini yönetir; 4 Aralık'ta Manuel da Maia yeniden inşa önerilerini sunmaya başlar."
         },
         {
           "tarih": "1756",
@@ -297,7 +297,7 @@
         },
         {
           "baslik": "Karanlıkta gelen yardım",
-          "metin": "Çağrıyı alan gemilerden biri Cunard şirketinin Carpathia gemisiydi. Kaptan Arthur Rostron, Titanik'in telsizle bildirdiği konuma göre yaklaşık 58 deniz mili uzaktaki gemiye doğru, buz alanlarının içinden tam yolla ilerledi; yolcuların ısıtılması için battaniye, sıcak içecek ve yer hazırlattı. Carpathia, Titanik battıktan yaklaşık bir buçuk saat sonra bölgeye ulaştı ve sabah saat 09.00'u biraz geçene kadar filikalardaki 705-710 civarındaki kazazedeyi gemiye aldı. Sonradan enkazın bulunmasıyla, Titanik'in bildirdiği konumun birkaç mil hatalı olduğu anlaşıldı; bazı araştırmacılara göre Carpathia gerçekte 58 değil, 48 mil kadar yol almıştı. Kazazedeleri taşıyan gemi, 18 Nisan akşamı New York'a ulaştı.\n\nYakınlarda bulunduğu sanılan Californian gemisinin telsizcisi ise çarpışmadan kısa bir süre önce cihazını kapatıp yatmıştı; bu yüzden imdat çağrıları duyulmadı. Bu geminin gerçekte ne kadar uzakta olduğu ve yardım edip edemeyeceği bugün hâlâ tartışılmaktadır."
+          "metin": "Çağrıyı alan gemilerden biri Cunard şirketinin Carpathia gemisiydi. Kaptan Arthur Rostron, Titanik'in telsizle bildirdiği konuma göre yaklaşık 58 deniz mili uzaktaki gemiye doğru, buz alanlarının içinden tam yolla ilerledi; yolcuların ısıtılması için battaniye, sıcak içecek ve yer hazırlattı. Carpathia, Titanik battıktan yaklaşık bir buçuk saat sonra bölgeye ulaştı ve sabah saat 08.30 sularına kadar filikalardaki 705-710 civarındaki kazazedeyi gemiye aldı. Sonradan enkazın bulunmasıyla, Titanik'in bildirdiği konumun birkaç mil hatalı olduğu anlaşıldı; bazı araştırmacılara göre Carpathia gerçekte 58 değil, 48 mil kadar yol almıştı. Kazazedeleri taşıyan gemi, 18 Nisan akşamı New York'a ulaştı.\n\nYakınlarda bulunduğu sanılan Californian gemisinin telsizcisi ise çarpışmadan kısa bir süre önce cihazını kapatıp yatmıştı; bu yüzden imdat çağrıları duyulmadı. Bu geminin gerçekte ne kadar uzakta olduğu ve yardım edip edemeyeceği bugün hâlâ tartışılmaktadır."
         },
         {
           "baslik": "Kayıplar ve soruşturmalar",
@@ -398,7 +398,7 @@
         },
         {
           "baslik": "Uzun vadeli etkiler",
-          "metin": "Çernobil'in toplam can kaybı, bugün hâlâ bilim insanları arasında tartışılan bir konudur; çünkü radyasyonun etkileri yıllar içinde ortaya çıkar ve başka nedenlerden ayırt edilmesi zordur. Birleşmiş Milletler kuruluşlarının 2005'te yayımladığı değerlendirme, en çok etkilenen nüfuslar arasında radyasyon kaynaklı ölümlerin sonunda 4.000 civarına ulaşabileceğini tahmin etti. Avrupa genelini hesaba katan bazı çalışmalar 16.000 civarında, bazı bağımsız çalışmalar ise çok daha yüksek tahminler verir.\n\nEn açık belgelenen etki, kaza sırasında çocuk olanlarda görülen tiroit kanseridir. 2005 itibarıyla yaklaşık 6.000 vaka kaydedilmişti; bunların büyük kısmı tedaviyle iyileşti ve Çernobil Forumu'na göre o tarihe kadar bu hastalardan 15'i hayatını kaybetmişti. Bu kanserlerin başlıca nedeni, kazanın ilk haftalarında kirlenmiş süt ve gıdalarla alınan radyoaktif iyottu. Kazanın ardından 500.000'den fazla kişi, “likidatör” denen temizlik ve kontrol çalışmalarında görev aldı. Hasarlı reaktörün üzeri 1986 sonunda beton bir “lahit” ile kapatıldı; 2016'da da onun üzerine yeni ve dev bir koruma kubbesi yerleştirildi."
+          "metin": "Çernobil'in toplam can kaybı, bugün hâlâ bilim insanları arasında tartışılan bir konudur; çünkü radyasyonun etkileri yıllar içinde ortaya çıkar ve başka nedenlerden ayırt edilmesi zordur. Birleşmiş Milletler kuruluşlarının 2005'te yayımladığı değerlendirme, en çok etkilenen nüfuslar arasında radyasyon kaynaklı ölümlerin sonunda 4.000 civarına ulaşabileceğini tahmin etti. Avrupa genelini hesaba katan bazı çalışmalar 16.000 civarında, bazı bağımsız çalışmalar ise çok daha yüksek tahminler verir.\n\nEn açık belgelenen etki, kaza sırasında çocuk olanlarda görülen tiroit kanseridir. 2005 itibarıyla yaklaşık 6.000 vaka kaydedilmişti; bunların büyük kısmı tedaviyle iyileşti ve BM Atom Radyasyonunun Etkileri Bilimsel Komitesi'ne (UNSCEAR) göre o tarihe kadar bu hastalardan 15'i hayatını kaybetmişti. Bu kanserlerin başlıca nedeni, kazanın ilk haftalarında kirlenmiş süt ve gıdalarla alınan radyoaktif iyottu. Kazanın ardından 500.000'den fazla kişi, “likidatör” denen temizlik ve kontrol çalışmalarında görev aldı. Hasarlı reaktörün üzeri 1986 sonunda beton bir “lahit” ile kapatıldı; 2016'da da onun üzerine yeni ve dev bir koruma kubbesi yerleştirildi."
         },
         {
           "baslik": "Bu neden önemli?",
@@ -581,7 +581,7 @@
         },
         {
           "baslik": "Kayıplar ve suçlu arayışı",
-          "metin": "Yangın, surlarla çevrili eski kentin yaklaşık beşte dördünü yok etti. Kaynaklara göre 13.200 kadar ev, 87 bölge kilisesi, St Paul Katedrali ve şehrin pek çok kamu binası yandı. Şehrin yaklaşık 80.000 kişilik nüfusunun 70.000 kadarı evsiz kaldı.\n\nResmî kayıtlarda yalnızca 6 ölüm yer alır; bazı kaynaklar bu sayıyı 6 ile 16 arasında verir. Tarihçi Neil Hanson ise yoksulların ve kayıt dışı yaşayanların ölümlerinin belgelenmemiş olabileceğini, gerçek kaybın yüzlerce, hatta binlerce olabileceğini savunur. Adrian Tinniswood gibi başka tarihçiler, yangının doğrudan öldürdüğü kişi sayısının düşük kaldığını ama sonraki haftalarda açıkta kalan evsizler arasında kayda geçmemiş ölümler olmasının muhtemel olduğunu düşünür. Bu tartışma sürüyor; kesin sayıyı bilmiyoruz.\n\nFelaketin ardından öfke, suçlu arayışına dönüştü. Hollandalı ve Fransız yabancılara saldırılar oldu. Fransız saatçi Robert Hubert, yangını kendisinin çıkardığını itiraf etti ve 28 Eylül 1666'da idam edildi. Sonradan Hubert'in yangın başladığında Londra'da bile olmadığı anlaşıldı. Parlamentonun incelemesi ise yangının bir kaza olduğu sonucuna vardı."
+          "metin": "Yangın, surlarla çevrili eski kentin yaklaşık beşte dördünü yok etti. Kaynaklara göre 13.200 kadar ev, 87 bölge kilisesi, St Paul Katedrali ve şehrin pek çok kamu binası yandı. Şehrin yaklaşık 80.000 kişilik nüfusunun 70.000 kadarı evsiz kaldı.\n\nResmî kayıtlarda yalnızca 6 ölüm yer alır; bazı kaynaklar bu sayıyı 6 ile 16 arasında verir. Tarihçi Neil Hanson ise yoksulların ve kayıt dışı yaşayanların ölümlerinin belgelenmemiş olabileceğini, gerçek kaybın yüzlerce, hatta binlerce olabileceğini savunur. Adrian Tinniswood gibi başka tarihçiler, yangının doğrudan öldürdüğü kişi sayısının düşük kaldığını ama sonraki haftalarda açıkta kalan evsizler arasında kayda geçmemiş ölümler olmasının muhtemel olduğunu düşünür. Bu tartışma sürüyor; kesin sayıyı bilmiyoruz.\n\nFelaketin ardından öfke, suçlu arayışına dönüştü. Hollandalı ve Fransız yabancılara saldırılar oldu. Fransız saatçi Robert Hubert, yangını kendisinin çıkardığını itiraf etti ve 27 Ekim 1666'da Tyburn'de asıldı. Sonradan Hubert'in yangın başladığında Londra'da bile olmadığı anlaşıldı. Parlamentonun incelemesi ise yangının bir kaza olduğu sonucuna vardı."
         },
         {
           "baslik": "Taştan ve tuğladan bir şehir",
@@ -614,7 +614,7 @@
           "olay": "Rüzgâr hafifler, barutla açılan yangın kesicilerle yangın kontrol altına alınır."
         },
         {
-          "tarih": "28 Eylül 1666",
+          "tarih": "27 Ekim 1666",
           "olay": "Asılsız bir itirafta bulunan Robert Hubert idam edilir."
         },
         {
@@ -646,7 +646,7 @@
         ],
         "tartismali": [
           "Kaç kişi öldü? Resmî kayıtlarda yalnızca 6 ölüm vardır; bazı kaynaklar 6 ile 16 arasında bir sayı verir. Neil Hanson yoksulların ve kayıt dışı yaşayanların ölümlerinin belgelenmemiş olabileceğini, gerçek kaybın yüzlerce, hatta binlerce olabileceğini savunur. Adrian Tinniswood gibi tarihçiler ise yangının doğrudan öldürdüğü kişi sayısının düşük kaldığını, ama sonraki haftalarda evsizler arasında kayda geçmemiş ölümler olmasının muhtemel olduğunu düşünür.",
-          "Yangını kim çıkardı? Parlamentonun incelemesi yangının bir kaza olduğu sonucuna vardı. Fransız saatçi Robert Hubert yangını kendisinin çıkardığını itiraf edip 28 Eylül 1666'da idam edildi; ama sonradan yangın başladığında Londra'da bile olmadığı anlaşıldı. Yabancıların kundakçılığı iddiaları kanıtlanmadı."
+          "Yangını kim çıkardı? Parlamentonun incelemesi yangının bir kaza olduğu sonucuna vardı. Fransız saatçi Robert Hubert yangını kendisinin çıkardığını itiraf edip 27 Ekim 1666'da idam edildi; ama sonradan yangın başladığında Londra'da bile olmadığı anlaşıldı. Yabancıların kundakçılığı iddiaları kanıtlanmadı."
         ]
       }
     },
@@ -664,7 +664,7 @@
       "bolumler": [
         {
           "baslik": "Top sesi sanılan gürültü",
-          "metin": "(Bu açılış sahnesi, dönemin tanıklıklarına dayanan kurgusal bir canlandırmadır.) Nisan 1815'in başı. Cava Adası'ndaki İngiliz garnizonlarında askerler uzaktan gelen boğuk gümbürtüleri duyar. Önce bunun bir deniz savaşı ya da saldırıya uğrayan bir gemi olduğu düşünülür; bazı yerlerden asker ve gemiler bile yola çıkarılır. Birkaç gün sonra gökten ince bir kül yağmaya başlar ve gerçek anlaşılır: Doğudaki Sumbava Adası'nda Tambora Dağı patlamıştır.\n\nPatlama 5 Nisan akşamı başladı; en şiddetli evresi 10 Nisan akşamı yaşandı ve 11 Nisan'a kadar sürdü. Sesleri yüzlerce, kaynaklara göre bazı yerlerde 2.000 kilometreyi aşan uzaklıklardan, batıda Sumatra'dan duyuldu. Raffles'ın sonradan derlediği raporlara göre kül, yanardağdan yüzlerce kilometre uzaklara, bir yanda Cava'ya, öbür yanda Celebes (Sulawesi) yönüne kadar ulaştı; kül yağışının yoğun olduğu yerlerde gündüz bile ortalık karardı. Denizde, Sumatra'nın batısında gemiciler, kilometrelerce uzanan kalın bir yüzen kül ve pomza tabakası gördü."
+          "metin": "(Bu açılış sahnesi, dönemin tanıklıklarına dayanan kurgusal bir canlandırmadır.) Nisan 1815'in başı. Cava Adası'ndaki İngiliz garnizonlarında askerler uzaktan gelen boğuk gümbürtüleri duyar. Önce bunun bir deniz savaşı ya da saldırıya uğrayan bir gemi olduğu düşünülür; bazı yerlerden asker ve gemiler bile yola çıkarılır. Birkaç gün sonra gökten ince bir kül yağmaya başlar ve gerçek anlaşılır: Doğudaki Sumbava Adası'nda Tambora Dağı patlamıştır.\n\nPatlama 5 Nisan akşamı başladı; en şiddetli evresi 10 Nisan akşamı yaşandı ve 11 Nisan'a kadar sürdü. Sesleri yüzlerce, kaynaklara göre bazı yerlerde 2.000 kilometreyi aşan uzaklıklardan, batıda Sumatra'dan duyuldu. Raffles'ın sonradan derlediği raporlara göre kül, yanardağdan yüzlerce kilometre uzaklara, bir yanda Cava'ya, öbür yanda Celebes (Sulawesi) yönüne kadar ulaştı; kül yağışının yoğun olduğu yerlerde gündüz bile ortalık karardı. Denizde de gemiciler yüzen pomza kümeleriyle karşılaştı; Ekim ayında Tambora'nın yaklaşık 3.600 kilometre batısında İngiliz gemileri, 5 kilometreye varan pomza ve enkaz yığınları bildirdi."
         },
         {
           "baslik": "Dağın eteğindeki krallıklar",
@@ -856,7 +856,7 @@
         },
         {
           "baslik": "Raylar üzerinde gelen yardım",
-          "metin": "O kış bölgeye ulaşmanın en güvenilir yolu demiryoluydu. Hasar gören hatlar demiryolu işçileri tarafından kısa sürede onarıldı; çadır, battaniye, giysi, yiyecek ve sağlık ekipleri taşıyan trenler doğuya yola çıktı. Kızılay ve ordu, kurtarma ve barınma çalışmalarında büyük rol oynadı. Cumhurbaşkanı İsmet İnönü, şehri yalnızca on beş gün önce bir yurt gezisinde görmüştü. Deprem haberi geldiğinde trenle doğuya doğru yoldaydı; 31 Aralık'ta Erzincan'a ulaştı, yıkımı yerinde gördü, felaketzedelerle konuştu ve yardım kampanyasına 10.000 lira bağışladı. Ardından Tokat, Erbaa ve Niksar'daki hasarlı bölgeleri dolaştı. Binaların bu kadar çok yıkılmasının hatalı yapılaşmadan kaynaklandığı kanısına vardı ve Ankara'ya döndüğünde depreme dayanıklı yollar ve binalar yapılmasını öneren bir rapor hazırladı. Yurt içinde yardım kampanyaları başlatıldı, birçok ülkeden de yardım ulaştı.\n\nDayanışmanın belgelerle doğrulanan bir örneği de cezaevinden geldi: Duvarları yıkılan Erzincan Cezaevi'ndeki mahkûmlar kaçmadı. Savcı İzzet Akçal, kaçmamaları ve iş bitince geri dönmeleri koşuluyla onların kurtarma çalışmalarına katılmasına izin verdi. Erzincan'ın ve çevre ilçelerin cezaevlerinden mahkûmlar sabahtan akşama enkaz başında çalıştı, her akşam yoklama verdi. Bu çabanın karşılığı olarak Meclis, 19 Nisan 1940'ta 3804 sayılı kanunla kurtarma çalışmalarında üstün hizmet gösteren 241 mahkûmun cezalarının büyük bölümünü affetti. Ailesini kaybeden çocuklar ve kadınlar, dönen trenlerle başka şehirlere götürülerek yerleştirildi."
+          "metin": "O kış bölgeye ulaşmanın en güvenilir yolu demiryoluydu. Hasar gören hatlar demiryolu işçileri tarafından kısa sürede onarıldı; çadır, battaniye, giysi, yiyecek ve sağlık ekipleri taşıyan trenler doğuya yola çıktı. Kızılay ve ordu, kurtarma ve barınma çalışmalarında büyük rol oynadı. Cumhurbaşkanı İsmet İnönü 12 Aralık'tan beri doğudaki bir yurt gezisindeydi ve deprem haberini Elazığ'da aldı; trenle yola çıkıp 31 Aralık'ta Erzincan'a ulaştı, yıkımı yerinde gördü, felaketzedelerle konuştu ve yardım kampanyasına 10.000 lira bağışladı. Ardından Tokat, Turhal ve Niksar'daki hasarlı bölgeleri dolaştı. Yurt içinde yardım kampanyaları başlatıldı, birçok ülkeden de yardım ulaştı.\n\nDayanışmanın belgelerle doğrulanan bir örneği de cezaevinden geldi: Duvarları yıkılan Erzincan Cezaevi'ndeki mahkûmlar kaçmadı. Savcı İzzet Akçal, kaçmamaları ve iş bitince geri dönmeleri koşuluyla onların kurtarma çalışmalarına katılmasına izin verdi. Erzincan'ın ve çevre ilçelerin cezaevlerinden mahkûmlar sabahtan akşama enkaz başında çalıştı, her akşam yoklama verdi. Bu çabanın karşılığı olarak Meclis, 19 Nisan 1940'ta 3804 sayılı kanunla kurtarma çalışmalarında üstün hizmet gösteren 241 mahkûmun cezalarının büyük bölümünü affetti. Ailesini kaybeden çocuklar ve kadınlar, dönen trenlerle başka şehirlere götürülerek yerleştirildi."
         },
         {
           "baslik": "Yeni bir şehir, yeni kurallar",
@@ -916,6 +916,110 @@
           "Kaç kişi öldü? İlk raporlar yaklaşık 8.000, ertesi gün 20.000 ölümden söz ediyordu. Bugün resmî kayıtlar ve uluslararası kataloglar 32.700 ile 32.968 arasında bir sayı verir; en sık anılan sayı 32.968'dir. Kaynağa göre küçük farklar görülür.",
           "Kaç bina yıkıldı? Kaynaklara göre 116.000'i aşkın bina yıkıldı ya da ağır hasar gördü; hasar sınıflandırması kaynaktan kaynağa değiştiği için bu rakam yaklaşık kabul edilmelidir.",
           "Hikâyedeki bazı ayrıntılar ölçümlere değil, anlatımlara dayanır: sarsıntının yaklaşık bir dakika sürdüğü ve sıcaklığın günler içinde eksi 30 dereceye indiği kaynaklarda “aktarılır”."
+        ]
+      }
+    },
+    {
+      "id": "krakatau-patlamasi-1883",
+      "baslik": "Dünyanın Öbür Ucunda Duyulan Gümbürtü",
+      "seoBaslik": "Krakatau Patlaması 1883: Dünyayı Dolaşan Gümbürtü",
+      "altBaslik": "Sunda Boğazı'ndaki küçük bir adanın patlaması 4.800 kilometre öteden duyuldu, havayı dünya çapında titretti ve haberi telgrafla birkaç günde dünyaya yaydı.",
+      "yil": 1883,
+      "yilEtiketi": "26–27 Ağustos 1883",
+      "donem": "Yakın Çağ",
+      "yer": "Sunda Boğazı, Cava ile Sumatra arası, Endonezya (o dönem Hollanda Doğu Hint Adaları)",
+      "ozet": "Ağustos 1883'te Krakatau'nun patlamaları adanın büyük bölümünü denize gömdü; ardından gelen tsunamiler kıyı kasabalarını yok etti; felakette toplam yaklaşık 36.000 kişi öldü. Patlamanın sesi binlerce kilometre öteden duyuldu, havadaki basınç dalgası dünyayı birkaç kez dolaştı ve gün batımları aylarca kızıl kaldı.",
+      "kategori": "felaketler",
+      "sahne": "dag",
+      "alinti": null,
+      "bolumler": [
+        {
+          "baslik": "4.800 kilometre öteden bir not",
+          "metin": "Ağustos 1883, Hint Okyanusu'nun batısında, Mauritius'un doğusundaki küçük Rodrigues adası. Adanın polis şefi James Wallis, tuttuğu kayda şunu not eder: 26-27 Ağustos gecesi doğu yönünden gelen sesler, uzaktaki ağır topların gümbürtüsüne benzemektedir. Sesler üç dört saatte bir tekrarlanır, ertesi gün öğleden sonra saat üçe kadar sürer. Adadakilerin o gece bu seslerin kaynağını bilmeleri için bir yol yoktu; durum ancak sonradan anlaşılacaktı.\n\nGerçek, kuş uçuşu yaklaşık 4.800 kilometre uzaktadır. Cava ile Sumatra arasındaki Sunda Boğazı'nda, Krakatau (eski yazımla Krakatoa) adlı küçük volkanik ada patlamaktadır. Londra'daki Royal Society'nin sonradan hazırlattığı rapor, Wallis'in anlatımını aktarır ve Rodrigues'in Krakatau'ya neredeyse 3.000 İngiliz mili uzaklıkta olduğunu, patlamanın duyulduğu en uzak yer olduğunu yazar. Bu hikâye, o sesin nereden geldiğini ve dünyada neleri değiştirdiğini anlatıyor."
+        },
+        {
+          "baslik": "Uyanan ada ve dört büyük patlama",
+          "metin": "Krakatau, Sunda Boğazı'nda birkaç adadan oluşan bir volkanik topluluktu. Kaynaklara göre ada Mayıs 1883'te yeniden uyandı; gemiler boğazdan külden oluşan bulutlar bildirdi. Yaz boyunca patlamalar aralıklarla sürdü.\n\n26 Ağustos'ta işler ciddileşti. Kaynaklarda saatler birbirinden biraz ayrılır, ama öğle sonrasında büyük bir patlama yaşandığı ve gün ortasında kara bir kül sütununun yaklaşık 26 kilometre yükseldiği anlatılır. Patlamalar on dakikada bir yineleniyordu. Öğleden sonra saat üç sularında sesler yaklaşık 670 kilometre öteden duyuluyor, ilk olağandışı deniz dalgası da kaydediliyordu. Akşam olduğunda patlama sesleri Cava'nın büyük bölümünde duyulmaktaydı. Gece boyunca yıldırımlar çaktı, boğazdaki gemiler kükürt kokusunu bildirdi.\n\nAsıl sahne 27 Ağustos sabahı başladı. Batavia'daki (bugünkü Cakarta) gaz fabrikasının gaz tankındaki basınç değişimleri, sonradan en güçlü patlamaların saatlerini çıkarmaya yaradı: yaklaşık 05.30, 06.44, 10.00 ve 10.45. Bunların üçüncüsü en şiddetli olandı; sesi Singapur'da bile duyuldu. Aynı saatlerde en büyük tsunami de oluştu. Adanın kuzey bölümü denize çöktü; çöküş sonunda ana adanın yaklaşık üçte ikisi yok oldu ve yerinde deniz tabanında bir çukur, yani kaldera, kaldı.\n\nPatlamanın büyüklüğünü sayılarla anlamak zor. Araştırmalar patlamada 18-21 kilometreküp malzemenin atıldığını tahmin ediyor. Kül sütunu en az 36 kilometreye çıktı; kül binlerce kilometre öteye kadar yağdı."
+        },
+        {
+          "baslik": "Kıyıya vuran dalgalar",
+          "metin": "En çok can kaybı, patlamanın kendisinden çok onun doğurduğu deniz dalgalarından geldi. Dalgalar 26 ve 27 Ağustos boyunca boğazı birkaç kez aştı. Kaynaklara göre en yüksek dalga yaklaşık 37-41 metreye ulaştı; ABD'nin NOAA kurumu bunu Cava'nın Banten kıyısı için yaklaşık 41 metre olarak verir. Anyer ve Merak gibi kasabalar sular altında kaldı; Sumatra kıyısındaki Telok Betong'un yerinde, bir tanığa göre, açık deniz kaldı. Hollanda hükûmetinin Berouw adlı buharlı gemisi karaya sürüklendi. Telok Betong açıklarında demirli Loudon adlı buharlı gemi ise Kaptan Lindemann'ın çabasıyla dalgalardan kurtuldu ve yolcuları sağ çıktı.\n\nÖlenlerin sayısı kaynağa göre değişir. Hollanda hükûmetinin resmî rakamı 36.417'dir; Royal Society raporunun içindekiler bölümünde 36.380 yazar; birçok modern kaynak ise ‘yaklaşık 36.000’ der. Ölenlerin yaklaşık yüzde 90'ı tsunamilerde can verdi, kalanı kül ve sıcak gaz akıntılarından öldü. Bu rakamlar tahmindir: kimin öldüğü, hangi köylerin yok olduğu o dönemde ayrıntılı kaydedilmemişti."
+        },
+        {
+          "baslik": "Dünyayı dolaşan ses ve basınç",
+          "metin": "Patlamanın sesi, kaydedilen en yüksek seslerden biri sayılır. Avustralya'nın içlerinde, Alice Springs gibi yerlerde bile duyuldu; toplam olarak yeryüzünün yaklaşık on üçte birini kapsayan bir alanda, 50'den fazla yerde işitildiği söylenir. Rodrigues'teki kayıt bunların en uzaklarından biridir.\n\nAsıl ilginç olan, sesten çok havanın kendisiydi. Patlamanın yarattığı basınç dalgası atmosferde ilerleyerek dünyayı dolaştı. Barometreler ve gaz tankları bunu ölçtü: dalga her yöne üç dört kez dünyayı dolaştı ve yaklaşık elli kentte, bazen beş güne varan sürede, yaklaşık 34 saatlik aralıklarla tekrar tekrar kaydedildi. Aralık 1883'te Nature dergisi, Royal Society'de okunan bu çalışmaların özetini ‘Krakatoa Hava Dalgası’ başlığıyla yayımladı: barometrik bozulmaları R. H. Scott derlemiş, General Strachey bunları Sunda Boğazı'ndaki patlamaya bağlamıştı."
+        },
+        {
+          "baslik": "Telgrafın ilk büyük haberi",
+          "metin": "Krakatau, haberin telgrafla hızla yayıldığı en erken büyük doğal afetlerden biriydi; Gale'in bir yazısı onu ‘ilk küresel medya olayı’ diye anar. Cava'daki Anjer'in telgraf istasyonundan çok sayıda görgü tanığı raporu gönderildi; Reuter ajansının telgrafları haberi dünyaya taşıdı. Gale arşivlerindeki bir yazıya göre, Morning Post'ta 30 Ağustos 1883'te Reuter haberi yer aldı; ABD'de Milwaukee Journal 29 Ağustos'ta konuyu yazdı. Yani haber, o güne dek görülmemiş bir hızla, birkaç gün içinde dünyanın öbür ucundaki gazete okurlarına ulaşıyordu.\n\nSonrasında gökyüzü de değişti. Eylül 1883'te Hawaii'den olağandışı kızıl alacakaranlıklar bildirildi; aralığa gelindiğinde parlak gün batımları Avustralya'dan Kuzey Avrupa'ya kadar görülüyordu. Hamburg'da ders veren Alman fizikçi Johann Kiessling, deneyleriyle bunun yüksek atmosferdeki küçük parçacıkların güneş ışığını saçmasından kaynaklandığını gösterdi; açıklaması dönemin bilim insanlarınca kabul gördü. Londra'da ressam William Ascroft, 26 Kasım 1883 akşamı Thames kıyısında gün batımının renklerini altı pastel çizimle kaydetti. Royal Society, 1888'de yayımladığı büyük raporun başına bu altı çizimi renkli baskı olarak koydu."
+        },
+        {
+          "baslik": "Bir adanın çocuğu",
+          "metin": "1883'ten sonra Krakatau'da kırk yılı aşkın bir süre büyük bir patlama görülmedi. Aralık 1927'de, eski kalderanın içinde, deniz tabanında yeni bir patlama başladı. Koni 1928'in başında deniz yüzeyine ulaştı, 1930'a gelindiğinde küçük bir ada olmuştu. Adı Anak Krakatau, yani ‘Krakatau'nun Çocuğu’ oldu. Smithsonian'ın kayıtlarına göre yeni koni, eski Danan ve Perbuwatan konilerinin arasında yükseldi ve o günden beri sık sık patladı.\n\nAnak Krakatau 22 Aralık 2018'de de patladı; NOAA'ya göre bu olayın tetiklediği tsunamide en az 437 kişi öldü. Krakatau'nun mirası iki yönlüdür: birincisi, bilim insanları bir patlamanın etkilerini dünya çapında izleyip karşılaştırabildi, Royal Society raporu bunun örneğidir; ikincisi, boğazın kıyılarında yaşayanlar için bu dağın tehlikesi bugün de sürüyor."
+        }
+      ],
+      "kronoloji": [
+        {
+          "tarih": "Mayıs 1883",
+          "olay": "Krakatau yeniden uyanır; gemiler boğazda kül bulutları bildirir."
+        },
+        {
+          "tarih": "26 Ağustos 1883",
+          "olay": "Öğleden sonra büyük patlamalar başlar; ilk olağandışı dalga ve geceboyu yıldırımlar."
+        },
+        {
+          "tarih": "27 Ağustos 1883, sabah",
+          "olay": "Dört büyük patlama: yaklaşık 05.30, 06.44, 10.00 ve 10.45; adanın kuzeyi çöker, en büyük tsunami oluşur."
+        },
+        {
+          "tarih": "29-30 Ağustos 1883",
+          "olay": "Haber telgrafla dünya gazetelerine ulaşır: Milwaukee Journal 29 Ağustos'ta, Londra'da Morning Post 30 Ağustos'ta yazar."
+        },
+        {
+          "tarih": "Eylül-Aralık 1883",
+          "olay": "Hawaii'den Avrupa'ya olağandışı kızıl gün batımları bildirilir."
+        },
+        {
+          "tarih": "1888",
+          "olay": "Royal Society Krakatoa Komitesi'nin raporu yayımlanır."
+        },
+        {
+          "tarih": "Aralık 1927",
+          "olay": "Eski kalderanın içinde yeni bir patlama başlar; Anak Krakatau doğar."
+        }
+      ],
+      "biliyorMuydun": [
+        "Rodrigues adasının polis şefi James Wallis, 26-27 Ağustos gecesi doğudan gelen, uzaktaki ağır top seslerine benzeyen gümbürtüleri not etti; Royal Society raporu adanın Krakatau'ya neredeyse 3.000 mil uzakta olduğunu yazar.",
+        "Batavia'daki gaz fabrikasının gaz tankı, patlamaların basınç dalgalarını bir tür barometre gibi kaydetti; en güçlü patlamaların saatleri bu kayıtlardan çıkarıldı.",
+        "Royal Society'nin 1888 raporunun başında, William Ascroft'un 26 Kasım 1883 akşamı Thames kıyısında yaptığı altı gün batımı çiziminin renkli baskıları yer alır."
+      ],
+      "kaynaklar": [
+        "NOAA NCEI: The Day of the Historic Krakatau Eruption (1883)",
+        "San Diego State University, How Volcanoes Work: Krakatau",
+        "Smithsonian Global Volcanism Program: Krakatau",
+        "Nature: The Krakatoa Air-Wave (20 Aralık 1883)",
+        "Royal Society Krakatoa Committee (G. J. Symons, ed.): The Eruption of Krakatoa and Subsequent Phenomena (1888)",
+        "Madden-Nadeau ve ark.: The magmatic and eruptive evolution of the 1883 caldera-forming eruption of Krakatau",
+        "Google Arts & Culture: The 1883 Eruption of Krakatoa",
+        "Gale Review: The Eruption of Krakatoa, August 1883: The First Global Media Event",
+        "Scientific American, History of Geology: August 27, 1883: Krakatoa",
+        "EBSCO Research Starters: Krakatau",
+        "Nautilus: The Sound So Loud That It Circled the Earth Four Times",
+        "Al Jazeera: Anak Krakatoa: The Dark History of the Volcano Emerging from the Sea",
+        "Linda Hall Library, Scientist of the Day: Johann Kiessling"
+      ],
+      "kesinlik": {
+        "kesin": [
+          "Krakatau 26-27 Ağustos 1883'te patladı; 27 Ağustos sabahı dört büyük patlama oldu ve adanın büyük bölümü denize çöktü.",
+          "Ölümlerin büyük çoğunluğu tsunamilerden kaynaklandı; Cava'daki Anyer ve Merak gibi kıyı yerleşimleri yok oldu.",
+          "Patlamanın sesi Rodrigues adasında, yaklaşık 4.800 kilometre uzakta duyuldu; basınç dalgası dünyayı birkaç kez dolaştı ve barometrelerle kaydedildi.",
+          "Patlamadan yaklaşık 44 yıl sonra, Aralık 1927'de aynı kalderada Anak Krakatau doğmaya başladı."
+        ],
+        "tartismali": [
+          "Ölü sayısı. Hollanda'nın resmî rakamı 36.417, Royal Society raporunun içindekiler bölümü 36.380 verir; birçok kaynak ‘yaklaşık 36.000’ der. Kesin sayı bilinmez; ayrıca ölümlerin kaç yüzdesinin tsunamiden, kaçının külden olduğu kaynağa göre değişir.",
+          "Tsunami yüksekliği. En büyük dalga için kaynaklar yaklaşık 37 ile 41 metre arasında değerler verir (NOAA Banten için 41 m, San Diego State University ‘40 metreye kadar’). Yer ve ölçüm yöntemi farklı olduğu için tek bir değer yoktur.",
+          "Patlamanın saatleri. Dört büyük patlamanın saatleri kaynaklarda dakikalar farkla verilir (örneğin üçüncü patlama ‘yaklaşık 10.00’ ya da 10.02). Ayrıca patlamaların hangisinde adanın çöktüğü tam olarak belirlenememiştir.",
+          "Atmosfer ve iklim etkisi. Gün batımlarının kızıllığının ve yıllık sıcaklık düşüşünün büyüklüğü kaynaklarda farklı aktarılır; bu hikâyede sayı verilmemiştir."
         ]
       }
     }

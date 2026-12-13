@@ -4,7 +4,6 @@ Her yeni sohbet ve Code oturumu ilk iş bu dosyayı ve CLAUDE.md'yi okur. Devir 
 (Eski adı docs/DEVIR.md idi; 3 Aralık'ta Ekip Yapısı belgesindeki "Sohbet devri kuralı" gereği 00-DURUM.md oldu.)
 
 ## Açık dallar ve bekleyen onaylar
-- **`claude/sekiz-dil` (Code, C3 — 8 dil altyapısı):** dalda hazır, denetimler geçti. CEO kararı: AdSense onayından sonra birleştirilecek (önerilen sürüm v15.0). Main ilerledikçe Code bu dalı main ile güncel tutar.
 - `sohbet/devir-kurali`: 4 Aralık'ta main'e birleştirildi (v14.5.1, yalnız belge).
 - `devir` ve `sohbet/devir-kurali` dalları artık gereksiz (silmek kullanıcı onayıyla).
 - 4 Aralık v14.5.2: `sohbet/okunabilirlik` birleştirildi (15px altındaki 59 yazı boyutu büyütüldü; Copilot değerlendirmesi 1. madde).
@@ -163,8 +162,49 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Code — 13 Aralık 2026
 - **Açık dal `claude/sekiz-dil` (C3, 8 dil altyapısı):** hazır, CI geçti; AdSense onayından sonra CEO "birleştir" deyince main'e alınacak (v15.0). Yasal sayfaların yeni dil metinleri sohbetin işi. Dal, v14.18.10 (ENIAC) sonrası main ile güncellendi.
 - **Gece derlemesi üç saate kuruldu** (v14.18.11 yayında): 00:13, 01:43, 04:13 İstanbul; gecede en fazla bir derleme. Ayrıntı: docs/CODE-ISLERI.md C1 eki.
+- **v14.18.12 yayında (13 Ara):** Denetim parti 4 (Cumhuriyetin İlanı, Trablusgarp, Saraybosna, Vezüv, Spyridon Louis). En çok okunan 20 hikâyenin bağımsız denetimi tamamlandı: hiçbirinde ciddi hata ya da uydurma alıntı yok; toplam ~25 küçük düzeltme 4 dilde yayında. Açık not: Erzurum Kongresi telgraf saatleri Nutuk ile karşılaştırılacak.
 
-## Code — 13 Aralık 2026, C3 ayrıntısı (dal claude/sekiz-dil; birleştirilmedi)
-- **C3 8 dil altyapısı hazır**, dalda bekliyor (AdSense onayı sonrası birleşir, önerilen sürüm v15.0). Ayrıntı: docs/CODE-ISLERI.md C3 raporu.
-- Yeni diller es, pt, ru, id; arayüz metinleri 4 dilde çevrildi. Bir dil 10 hikâye çevirisine ulaşmadan Google'a açılmaz (sayfa noindex, haritada ve dil seçicide yok).
-- **Sohbet için:** yeni dillerde hikâye çevirisi `ceviri_es.json` / `ceviri_pt.json` / `ceviri_ru.json` / `ceviri_id.json` adlarıyla `araclar/hikaye_ekle.py`'ye verilebilir (dal birleşince). Yasal sayfa metinleri (gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz) yeni dillerde yazılınca statik/<dil>/… altına konur; adresler CODE-ISLERI C3'te.
+## Sohbet — 13 Aralık 2026 (sabah)
+- **Erzurum telgraf saatleri:** Nutuk ile uyumlu ("8 Temmuz 1919 gecesi saat 10.50'de Harbiye Nezareti'ne, saat 11.00'de padişaha"), değişiklik yok. Açık not kapandı.
+- **Denetim parti 5** (dal `sohbet/denetim-parti5`; **v14.18.13 YAYINDA**): öncelikli 30'dan Titanik, Göbeklitepe, Samsun'a Çıkış, Harf Devrimi, Wright Kardeşler. Ciddi hata: Harf Devrimi'nde "111.378 kadın" yanlış okumaydı (B dershanesi belgesi). 16 düzeltme 4 dilde; Wright temiz. Derleme + dogrula (96/0) + ceviri_ci (0) geçti. Not: Samsun kesinlik kutusundaki "Ali Fuat Paşa → Mehmed Ali Bey tavsiye zinciri" kaynaksız, "tartışmalı" olarak duruyor.
+- **CEO kararı: yeni hikâyeler bundan sonra 8 dilde** (TR, EN, DE, AR + es, pt, ru, id) hazırlanır. Yeni 4 dilin çevirileri `claude/sekiz-dil` tabanlı dalda bekler, 8 dil birleşince görünür. Bir dil 10 hikâyede Google'a açılır (DIL_ESIK).
+- **Yasal sayfalar 4 yeni dilde hazır:** dal `sohbet/yasal-8dil` (`claude/sekiz-dil` üstünde; 8 dil dalıyla birlikte, AdSense onayından sonra birleşir). 16 yeni sayfa; 32 sayfada 8 dilli hreflang + dil menüsü; "dört dilde" ifadeleri dil sayısız yazıldı. Derleme + dogrula (113/0) + ceviri_ci (0) geçti. Code'a küçük iş notu CODE-ISLERI C3'te (açık olmayan dillerin yasal sayfaları haritaya girmesin).
+
+## Sohbet — 13 Aralık 2026 (öğlen): tüm hikâye denetimi bitti (v14.19)
+- CEO talimatı (05:28): kalan bütün hikâyeler onay beklemeden denetlensin, sonunda tek seferde birleştirilsin. Dal `sohbet/denetim-tumu` → **v14.19**.
+- Kapsam: 109 hikâye (önceki 25 + yeni yazılırken denetlenen 7 hikâye ve Meclis'teki Kadınlar hariç; böylece **141 hikâyenin tamamı bağımsız denetimden geçti**). 3 Opus denetçi × 27 grup, ardından açık kalan doğrulamalar için ayrı tur.
+- Sonuç: 48 hikâyede 102 Türkçe düzeltme, hepsi en/de/ar'ye işlendi. Uydurma alıntı yok; doğrulanamayan özgül ayrıntılar yumuşatıldı/çıkarıldı (ör. Karun 2011 cezası, Erzincan'da İnönü raporu, Concorde 7.574 $, Marconi McClure's, Hezarfen Galata hatırası, Noel samanlı başlık). Önemli düzeltmeler: Londra Yangını Hubert idam tarihi, Voynich 2023 Widemann kaydı, Ramazan ilk mahya (Fatih Camii), Güney Kutbu siyah bayrak, Bilge Kağan çeviri atfı, Kasparov 2017 kitabı, Sivas başkanlık oylaması.
+- Kontroller: derleme, dogrula 96/0, ceviri_ci 0 gerçek uyarı.
+- Kalan küçük notlar: Okmeydanı yilEtiketi "14 Eylül 1835" kesin yazıyor (metin Ünsal Yücel'e atıflı); Bilge Kağan alıntısındaki Talât Tekin çevirisi ve "22. satır" kitaptan kontrol edilebilir; Hattuşa'da 2026'da Kadeş antlaşmasının yeni parçası bulunduğu bilgisi denetçi notunda (doğrulanmadı, eklenmedi).
+
+## Sohbet — 13 Aralık 2026 (öğleden sonra): iki küçük not kapandı (dal `sohbet/kucuk-notlar`; **v14.19.1 YAYINDA**)
+- Okmeydanı: `yilEtiketi` "14 Eylül 1835" → "1835" (4 dil). Gün bilgisi metinde Ünsal Yücel'e atıflı olarak kalıyor.
+- Bilge Kağan: alıntı, Talât Tekin'in *Orhon Yazıtları* metnine birebir uyduruldu ("yer (de) delinmedikçe", "devletini (ve) yasalarını"). "22. satır" bilgisi doğrulanamadığı için kaynak satırından çıkarıldı (4 dil).
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti.
+## Sohbet — 13 Aralık 2026 (öğleden sonra): 10 yeni kapak (dal `sohbet/sahne-10c`; **v14.20 YAYINDA**)
+- Özel kapak eklenenler (en çok okunan 20'den kapağı olmayan 10): Agatha Christie, Kunuri, Opportunity, Spyridon Louis, Erzurum Kongresi, Selanik'te Bir Çocuk, Takiyüddin, Attention Is All You Need, Cumhuriyetin İlanı, Trablusgarp. Toplam 67 hikâyede özel sahne (74 kaldı).
+- Her biri ayrı Fable 5.2 ajanı, ayrı worktree, ayrı port (aynı anda en fazla 4 ajan; sınıra takılmadı). Görev şablonu /home/claude/yeni/SAHNE_GOREV.md (geçici; kopyası bu dalda değil). Ajanlar dogrula.py çalıştırmaz, genel müdür sonda topluca çalıştırır.
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti. Hiçbir sahnede yeni renk kodu yok.
+- Not: Spyridon Louis sahnesi gündüz göğünü kendi boyar (scene()'in yıldızlarını örter). Cumhuriyet sahnesinde top atışları yok (yemek 28 Ekim akşamı, toplar 29 Ekim).
+- Sıradaki öneriler: sonraki 10 kapak (en çok okunan, kapağı olmayanlardan); 2 yeni hikâye 8 dilde (CEO onayı bekliyor); AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor).
+
+## Sohbet — 13 Aralık 2026 (akşamüstü): 10 yeni kapak daha (dal `sohbet/sahne-10d`; **v14.21 YAYINDA**)
+- Seçim: Search Console gösterimine göre kapağı olmayan ilk 10 (docs/seo-deneme21.json): ARPANET, Olympia, Anastasia, Londra'nın Büyük Kokusu, Canossa, Terrakota Ordusu, Kırkpınar, İbn Battuta, İspanyol Armadası, Jesse Owens. Toplam 77 hikâyede özel sahne (64 kaldı).
+- Aynı düzen: 10 Fable 5.2 ajanı, ayrı worktree/port, aynı anda en fazla 4–5. Olympia bir kez düzeltildi (gündüz göğü, daha orantılı koşucular). Gündüz sahneleri (Olympia, Kırkpınar, Jesse Owens, Londra) gökyüzünü kendi boyar.
+- Notlar: Anastasia'da insan figürü yok (orman + DNA sarmalı), mevsim yaz. İbn Battuta'da kervan yok (metin "tek başına" diyor). Jesse Owens'ta gamalı haç/bayrak/kartal/halka yok; Maraton Kapısı'nda küçük meşale çanağı var. Armada hilalinin ucu sağ alt sakin bölgeye biraz taşıyor, yıl yazısının altı yine boş deniz.
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok.
+
+## Sohbet — 13 Aralık 2026 (akşam): 10 yeni kapak (dal `sohbet/sahne-10e`; **v14.22 YAYINDA**)
+- Seçim: Search Console gösterimine göre kapağı olmayan ilk 10: Lidya'da İlk Sikkeler, Anafartalar, Seydi Ali Reis, Mandela, Hammurabi, Tambora, Kapalıçarşı, Kannai, Evliya Çelebi, Sivas Kongresi. Birleşince 87 hikâyede özel sahne (54 kaldı).
+- 10 Fable 5.2 ajanı, ayrı worktree/port. 15:50 civarı 5 saatlik sınıra takıldık (4 ajan aynı anda); 18:10 sonrası kaldıkları yerden devam ettiler. Ders: aynı anda en fazla 3 ajan.
+- Görev şablonu yeniden yazıldı: /home/claude/yeni/SAHNE_GOREV.md (geçici).
+- Notlar: Anafartalar, Sivas'ta Mustafa Kemal figürü yok; Evliya Çelebi'de rüya ve dinî öğe yok (minaresiz şehir, yol, defter); Hammurabi stelinin kabartma alanı boş (tanrı figürü yok), sahne tapınak avlusu yerine nehir kıyısı meydanı; Kapalıçarşı bedesten kubbeleri içeriden, alemsiz; Tambora'da yalnız patlama (yaz karı yok).
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok. Toplu önizleme: /home/claude/yeni/Kapaklar-10e.jpg (geçici).
+- Sıradaki öneriler: sonraki 10 kapak (kalan 54'ten; aynı anda en fazla 3 ajan); 2 yeni hikâye 8 dilde (CEO onayı bekliyor); AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor). Zamanname hatırlatmaları (24 Ara, 5 Oca ×2) eski sohbetlerde kurulu duruyor.
+
+## Sohbet — 14 Aralık 2026 (gece): 24 yeni kapak (dal `sohbet/sahne-24`; **v14.23 YAYINDA**)
+- CEO isteği: kalan 54'ten 24. Seçim: Kaşgarlı, Mete Han, Büyük Taarruz, TBMM'nin Açılışı, Curie, Lizbon Depremi, Büyük Londra Yangını, Tunguska, Macellan, Güney Kutbu, Noel Ateşkesi, Ankara Savaşı, Preveze, Gandhi, Gettysburg, Kasparov–Deep Blue, İlk Web Sitesi, Sputnik, Voyager, Celsus, Çatalhöyük, Arşimet, Hezarfen, Roanoke. Ramazan geceleri dinî öğe nedeniyle bilerek dışarıda. Birleşince 111 hikâyede özel sahne (30 kaldı).
+- 24 Fable 5.2 ajanı, aynı anda en fazla 3. 18. kapaktan sonra (≈21:10) 5 saatlik sınıra takıldı; 00:10'dan sonra kaldıkları yerden devam.
+- Notlar: Büyük Taarruz/TBMM'de Atatürk figürü yok; Noel Ateşkesi'nde metinde geçen küçük ışıklı çamlar var, haç yok; Gandhi ve Gettysburg'da portre yok (küçük yüzsüz konuşmacı/öncü); Lizbon/Londra'da kilise-kubbe yok; Hezarfen'de minare-kubbe yok; Roanoke'ta kazıma soyut çentik.
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok. Önizleme: /home/claude/yeni/Kapaklar-24-1.jpg, -2.jpg (geçici). Notlar: /home/claude/yeni/SAHNE_24_NOTLAR.md.
+- Sıradaki: kalan 30 kapak (CEO onayıyla), 2 yeni hikâye 8 dilde, AdSense yeniden başvurusu Ocak ilk haftası — hepsi CEO kararı bekliyor.
