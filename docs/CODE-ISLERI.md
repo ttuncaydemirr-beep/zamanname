@@ -53,6 +53,8 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 
 ## AdSense onayından sonra
 
+- **Sohbetten not (14 Aralık 2026, dal `sohbet/hikaye-krakatau-machupicchu-8dil`):** İlk iki hikâyenin (Krakatau, Machu Picchu) es/pt/ru/id çevirileri eklendi. `dogrula.py` 113 kontrolden 1'i kalıyor: "Rusça çoğul biçimi" kontrolü sayıyı tüm hikâyelerden alıyor (`n = len(HIK)` = 143), oysa ru ana sayfası artık ru'ya çevrilmiş hikâye sayısını (2) gösteriyor ("2 коротких исторических рассказа…", dilbilgisi doğru). Hangisinin doğru davranış olduğuna Code karar versin; kontrol ya da sayfa ona göre düzeltilsin. Bu dal ancak 8 dil dalıyla birlikte birleşir.
+
 ### C4 — Günün seferi kartını HTML'e yaz · AdSense sonrası · orta
 - `build_site.py` ana sayfa ön üretiminde günün seferi kartını (o günün hikâyesiyle) HTML'e yazsın; JavaScript yalnız üzerine binsin (içerik aynıysa yeniden çizmesin). C1'in gece derlemesiyle her gün doğru kart sabit HTML'de olur.
 - Ölçüt: PageSpeed mobil LCP < 2,5 sn, mobil performans 90+.
