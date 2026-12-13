@@ -32,10 +32,21 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
   - `araclar/ekle.py` kaldırıldı. YAZAR_REHBERI.md, CEVIRI_REHBERI.md ve araclar/yazim/GOREV-parti2/3.md'deki /home/claude/tarih yolları düzeltildi (TEST_REHBERI.md'de eski yol yoktu). CEVIRI_GOREV.md'ye dokunulmadı (sohbetin şablonu); oradaki "rehberlerdeki yollar eski" notu artık gereksiz, sohbet isterse siler.
   - Denetim: derleme + dogrula.py (96/0) + ceviri_ci.py (0) geçti.
 
-### C3 — 8 dil altyapısı: hazırlık · bekliyor · büyük
+### C3 — 8 dil altyapısı · dalda hazır (`claude/sekiz-dil`), birleştirme AdSense onayından sonra · büyük
 - CEO kararı (7 Aralık): TR, EN, DE, AR'ye ek olarak es, pt, ru, id. Başlangıç AdSense onayından sonra; Code şimdiden altyapıyı ayrı dalda hazırlayabilir, birleştirme onaydan sonra.
 - Kapsam: DILLER listesi, I18N arayüz metinleri (4 yeni dil), yol yapısı (/es/, /pt/, /ru/, /id/), hreflang ve site haritası, yasal sayfaların yeni dil adresleri, 404 sayfası dil tanıma, `ceviri_ci.py` ve `dogrula.py`'nin yeni dillere açılması, çevirisi olmayan hikâyede "yalnız Türkçe" notunun yeni dillerde görünmesi.
 - Hikâye çevirileri sohbetin işi (parti parti, önce `docs/oncelikli30.txt`).
+- **Rapor (Code, 13 Aralık 2026):**
+  - Diller: `build_site.py` başındaki `DIL_AD` (sıra = dil seçicideki sıra). Yeni diller es (Español), pt (Português, Brezilya), ru (Русский), id (Bahasa Indonesia). Adresler /es/, /pt/, /ru/, /id/; hikâye sayfaları /<dil>/h/<id>/.
+  - **Dil açılma eşiği:** bir dil en az `DIL_ESIK = 10` hikâye çevirisine ulaşınca "açık" sayılır: ana sayfası Google'a açılır, site haritası, hreflang, dil seçici ve 404 alt bilgisine girer. O zamana kadar /<dil>/ sayfaları üretilir ama `noindex`'tir (yarısı Türkçe sayfanın zayıf içerik sayılmaması için). Eşik denendi: 0'a indirilince 4 dil haritaya ve seçiciye giriyor (harita 588 adres).
+  - Arayüz metinleri: 4 dilde I18N (~180 anahtar), bölüm adları/açıklamaları (CAT_T), dönem adları (ERA_T), 404 metinleri. Çeviriyi Code yaptı (ajanlar, sonra elle kontrol); sohbet isterse gözden geçirebilir. Rusçada üç çoğul biçim (1 / 2–4 / 5+) `Intl.PluralRules` ile: anahtar, anahtar+"1", anahtar+"2".
+  - Yasal sayfalar: YASAL'da yeni dillerin adresleri tanımlı (/es/privacidad/ … /id/cara-kerja/). Metinleri henüz yok: statik/ altına konana kadar alt bilgi o dilde İngilizce sayfaya bağlanır (otomatik). Yasal metin çevirisi sohbetin işi.
+  - Yazı tipi: Rusça için Literata Kiril parçası (düz + italik, ~28 KB, yalnız Kiril harf görünce iner; ru sayfasında önceden yüklenir). Barlow Condensed'in (pano/bilet yazıları) Kiril harfi yok; Rusçada bu yazılar sistemin dar yazı tipiyle çıkıyor. Görsel denetimde taşma yok.
+  - Düzen düzeltmeleri: pano başlığı (Kalkışlar) uzun dillerde artık hecelenmiyor, tarih kutusu gerekirse alt satıra iniyor (es/ru/id). Rusçada bilet kartında bugünün hücresi gün adını gösterir (`bugunHucre: ""`).
+  - Çeviri hattı: `data/ceviri/{es,pt,ru,id}/hepsi.json` (boş) açıldı; `araclar/hikaye_ekle.py` ceviri_es.json vb. dosyaları doğrudan alır. `ceviri_ci.py` dilleri data/ceviri/ klasörlerinden okur.
+  - Denetim: `dogrula.py`'ye yeni dil kontrolleri eklendi (320/390/1440 px ana sayfa, dil/yön, noindex, seçici, Kiril yazı tipi, Rusça çoğul, 404). Sonuç 113 kontrol / 0 kalan; ceviri_ci 0 gerçek uyarı; derleme 141 hikâye, harita 584 adres.
+  - Bilinen küçük not: Rusça açılınca dil seçicideki "Русский" yazısı yüzünden Kiril parçası (~28 KB) her sayfada sonradan iner (Arapça yazı tipinde bugün de aynı durum var). Sayfa çizimini geciktirmez.
+  - Sürüm önerisi: **v15.0** (dil sayısı ve site yapısı değişiyor). Birleştirme yalnız CEO "birleştir" deyince, AdSense onayından sonra.
 
 ## AdSense onayından sonra
 
