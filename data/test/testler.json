@@ -4933,5 +4933,75 @@
       "dogru": 2,
       "aciklama": "Yargıç Earl Larson ENIAC patentini birkaç gerekçeyle geçersiz saydı ve Eckert ile Mauchly'nin buluşu Atanasoff'tan türettiğine hükmetti; metin, 'ilk bilgisayar' sorusunun tanıma bağlı olduğunu da ekler."
     }
+  ],
+  "machu-picchu-bingham-1911": [
+    {
+      "soru": "Hikâyeye göre Machu Picchu için \"kayıp şehir\" demek neden eksik bir anlatımdır?",
+      "secenekler": [
+        "Site 1911'de zaten ormanla tamamen kaplanmış ve terk edilmişti",
+        "Çünkü yalnızca Yale ekibi siteyi görmüştü",
+        "Çünkü Bingham siteye hiç çıkmamıştı",
+        "Çünkü 1911'de orada çiftçi aileler yaşıyor ve terasları ekiyordu; Bingham da bunu kendi yazısında anlatmıştı"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Bingham 1913 yazısında sitede birkaç yıldır yaşayan aileleri anar; kaynaklar da Richarte ve Álvarez ailelerinin teraslarda tarım yaptığını söyler. Yani site yerel halk için kayıp değildi."
+    },
+    {
+      "soru": "Peru 1912'de eserlerin Yale'e gitmesine hangi şartla izin verdi?",
+      "secenekler": [
+        "Eserler bir daha geri istenmeyecekti",
+        "Eserler çalışılmak üzere gidecek, istendiğinde geri gönderilecekti",
+        "Yale eserleri yalnızca National Geographic'e satabilecekti",
+        "Yale eserleri on yıl sonra Peru'ya hediye edecekti"
+      ],
+      "dogru": 1,
+      "aciklama": "NPR'ye dayanan metinde Peru'nun eserlerin çalışılmak üzere Yale'e gitmesine, istendiğinde geri gönderilmesi şartıyla izin verdiği yazılıdır."
+    },
+    {
+      "soru": "2021'deki AMS tarihlemesi Machu Picchu'nun yaşı hakkında ne gösterdi?",
+      "secenekler": [
+        "Yerleşim hiç kullanılmamıştı",
+        "Yerleşim yalnızca 19. yüzyılda kurulmuştu",
+        "Yerleşim yaklaşık 1420-1530 arasında kullanılmıştı; yani önceki tahminlerden en az yirmi yıl eskiydi",
+        "Yerleşim 1300'lerin başında kurulmuştu"
+      ],
+      "dogru": 2,
+      "aciklama": "Metne göre Burger ve ekibi 26 kişinin kalıntısını tarihledi ve yerin yaklaşık M.S. 1420-1530 arasında kullanıldığını buldu; bu, tarihsel kayıtlardan çıkan 1440-1450 sonrası tahmininden en az yirmi yıl eskiydi."
+    }
+  ],
+  "krakatau-patlamasi-1883": [
+    {
+      "soru": "Krakatau'daki can kaybının büyük bölümünün nedeni metne göre nedir?",
+      "secenekler": [
+        "Adanın çevresindeki depremler",
+        "Patlamanın doğurduğu tsunamiler",
+        "Cava'daki yangınlar",
+        "Boğazdaki gemi kazaları"
+      ],
+      "dogru": 1,
+      "aciklama": "Metinde ölenlerin yaklaşık yüzde 90'ının tsunamilerde can verdiği, kalanının kül ve sıcak gaz akıntılarından öldüğü yazılıdır."
+    },
+    {
+      "soru": "Rodrigues adasında duyulan sesler yaklaşık kaç kilometre uzaktan gelmiştir?",
+      "secenekler": [
+        "Yaklaşık 670 kilometre",
+        "Yaklaşık 2.000 kilometre",
+        "Yaklaşık 3.200 kilometre",
+        "Yaklaşık 4.800 kilometre"
+      ],
+      "dogru": 3,
+      "aciklama": "Metne göre Rodrigues, patlamanın yaşandığı yerden kuş uçuşu yaklaşık 4.800 kilometre uzaktadır; polis şefi Wallis'in raporuna sesler not edilmiştir."
+    },
+    {
+      "soru": "Patlamadan sonra aylarca dünyanın birçok yerinde gün batımlarının alışılmadık kızıl görünmesinin metindeki açıklaması nedir?",
+      "secenekler": [
+        "Denizdeki mercanların ışığı yansıtması",
+        "Yüksek atmosferdeki küçük parçacıkların güneş ışığını saçması",
+        "Okyanus suyunun kızıla dönmesi",
+        "Gece boyunca çakan yıldırımların gökyüzünü aydınlatması"
+      ],
+      "dogru": 1,
+      "aciklama": "Metne göre Alman fizikçi Johann Kiessling, olağandışı alacakaranlıkların yüksek atmosferdeki küçük parçacıkların güneş ışığını saçmasından kaynaklandığını deneyleriyle göstermiştir."
+    }
   ]
 }
