@@ -13,7 +13,7 @@
       },
       {
         "baslik": "The overlooked hill",
-        "metin": "Göbeklitepe was first recorded in 1963, during a survey led by Halet Çambel of Istanbul University and Robert Braidwood of the University of Chicago. At the time, however, the broken limestone slabs seen on the hill attracted little attention; some researchers took them for the remains of a cemetery from a later period.\n\nWhen the German archaeologist Klaus Schmidt re-examined the area in 1994, he realised that these stones were anything but ordinary. In 1995 excavations began as a joint project of the Şanlıurfa Museum and the German Archaeological Institute. One stone ring after another emerged from the earth. Geomagnetic surveys suggested that at least twenty similar structures might still lie unexcavated on the hill.\n\nAs the excavation went on, it became clear that the structures had not been built in one go but had been used over a long span of time, being rearranged and repaired. Schmidt had at first identified three successive layers on the hill; later research abandoned this scheme, and in 2020 a more complex chronology with eight phases was proposed. Radiocarbon dates, that is, age measurements based on carbon isotopes in organic remains, show that the oldest structures date to roughly 9500–9000 BC."
+        "metin": "Göbeklitepe was first recorded in 1963, during a survey led by Halet Çambel of Istanbul University and Robert Braidwood of the University of Chicago. At the time, however, the broken limestone slabs seen on the hill attracted little attention; some researchers took them for the remains of a cemetery from a later period.\n\nWhen the German archaeologist Klaus Schmidt re-examined the area in 1994, he realised that these stones were anything but ordinary. In 1995 excavations began as a joint project of the Şanlıurfa Museum and the German Archaeological Institute. One stone ring after another emerged from the earth. Geomagnetic surveys suggested that the hill might hold at least twenty similar structures in all, counting those already excavated.\n\nAs the excavation went on, it became clear that the structures had not been built in one go but had been used over a long span of time, being rearranged and repaired. Schmidt had at first identified three successive layers on the hill; later research abandoned this scheme, and in 2020 a more complex chronology with eight phases was proposed. Radiocarbon dates, that is, age measurements based on carbon isotopes in organic remains, show that the oldest structures date to roughly 9500–9000 BC."
       },
       {
         "baslik": "A world carved in stone",
@@ -71,14 +71,14 @@
     ],
     "test": [
       {
-        "soru": "Why is it thought that the hunter-gatherers who built Göbeklitepe lived in larger and better-organised communities than once believed?",
+        "soru": "Why is it thought that the hunter-gatherers who built Göbeklitepe lived in better-organised communities than once believed?",
         "secenekler": [
-          "Because moving and raising a single pillar required dozens of people working for days, planning of the work, and everyone being fed",
+          "Because moving and raising a single pillar required many people working together, planning of the work, and everyone being fed",
           "Because clay tablets written by these communities were found in the excavations",
           "Because many bones of domesticated sheep and goats were found on the hill",
           "Because all the structures were built in one go and in a very short time"
         ],
-        "aciklama": "According to the text, quarrying and raising a pillar required dozens of people working together for days, someone planning the work, and everyone being fed in the meantime. This points to the existence of large, organised communities."
+        "aciklama": "According to the text, quarrying and raising a pillar required many people working together, someone planning the work, and everyone being fed in the meantime. This points to the existence of organised communities; how many people did the work is debated."
       },
       {
         "soru": "Which widely held idea about human history did Göbeklitepe call into question?",
@@ -108,7 +108,7 @@
         "Excavations led by Klaus Schmidt began in 1995; the site was inscribed on the UNESCO World Heritage List in 2018."
       ],
       "tartismali": [
-        "A temple or a village? Schmidt regarded the site as a ceremonial centre that nobody lived in. Researchers such as Banning argued that it was a settlement; residential buildings and cisterns found since 2019 have strengthened that view, but the debate continues.",
+        "A temple or a village? Schmidt regarded the site as a ceremonial centre that nobody lived in. Researchers such as Banning argued that it was a settlement; residential buildings and cisterns found since the mid-2010s have strengthened that view, but the debate continues.",
         "Were the structures buried on purpose? It was once thought that the rings were deliberately filled in; today many researchers point to fill that built up through landslides and repairs. Why the pillars were replaced is unknown.",
         "Monument first, or farming? It has been suggested that the great gatherings sped up the domestication of wild cereals; however, it is unclear whether the grain found here was wild or cultivated, and whether settled life came before or after farming remains debated."
       ]
@@ -2037,7 +2037,7 @@
       },
       {
         "baslik": "Setting out as an inspector",
-        "metin": "Officially, Mustafa Kemal had been sent to Anatolia as Inspector of the Ninth Army. His task was to maintain public order in the region, to oversee the collection of weapons and to prevent unrest. The powers he had been given, however, were very broad; he could issue orders to the units in the eastern and central Black Sea region and to the civil administrators of the surrounding provinces.\n\nMustafa Kemal, however, would use these powers to unite the resistance movements in Anatolia. Shortly after landing at Samsun he moved on to Havza, and on 28 May he issued a circular calling for public rallies to be held. The Amasya Circular, issued on 22 June, declared that the independence of the nation would be saved by the nation's own determination and resolve.\n\nThese circulars were sent by telegraph to military and civil administrators all over Anatolia. In those years the telegraph was the fastest means of communication, and it played a major role in organising the movement.\n\nMustafa Kemal's journey soon began to be watched with concern in Istanbul and in Allied circles. The Istanbul government recalled him and dismissed him from his post at the beginning of July; Mustafa Kemal, for his part, resigned from the army on the night of 8–9 July 1919 and chose to remain in Anatolia and continue his work."
+        "metin": "Officially, Mustafa Kemal had been sent to Anatolia as Inspector of the Ninth Army. His task was to maintain public order in the region, to oversee the collection of weapons and to prevent unrest. The powers he had been given, however, were very broad; he could issue orders to the units and civil administrators in a broad region stretching from the Black Sea to eastern Anatolia, namely the provinces of Trabzon, Erzurum, Sivas and Van and the sanjaks of Samsun and Erzincan.\n\nMustafa Kemal, however, would use these powers to unite the resistance movements in Anatolia. Shortly after landing at Samsun he moved on to Havza, and on 28 May he issued a circular calling for public rallies to be held. The Amasya Circular, issued on 22 June, declared that the independence of the nation would be saved by the nation's own determination and resolve.\n\nThese circulars were sent by telegraph to military and civil administrators all over Anatolia. In those years the telegraph was the fastest means of communication, and it played a major role in organising the movement.\n\nMustafa Kemal's journey soon began to be watched with concern in Istanbul and in Allied circles. The Istanbul government recalled him and dismissed him from his post at the beginning of July; Mustafa Kemal, for his part, resigned from the army on the night of 8–9 July 1919 and chose to remain in Anatolia and continue his work."
       },
       {
         "baslik": "From congresses to the Assembly",

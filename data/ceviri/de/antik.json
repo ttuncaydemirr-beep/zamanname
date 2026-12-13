@@ -13,7 +13,7 @@
       },
       {
         "baslik": "Der übersehene Hügel",
-        "metin": "Göbekli Tepe wurde erstmals 1963 bei einer Oberflächenuntersuchung verzeichnet, die Halet Çambel von der Universität Istanbul und Robert Braidwood von der University of Chicago durchführten. Die zerbrochenen Kalksteinplatten, die auf dem Hügel zu sehen waren, beachtete man damals jedoch nicht; manche Forscher hielten sie für Teile eines Friedhofs aus späteren Epochen.\n\nAls der deutsche Archäologe Klaus Schmidt das Gebiet 1994 erneut untersuchte, erkannte er, dass diese Steine alles andere als gewöhnlich waren. 1995 begannen in Zusammenarbeit des Museums von Şanlıurfa und des Deutschen Archäologischen Instituts die Ausgrabungen. Aus der Erde kam ein Steinring nach dem anderen zum Vorschein. Geomagnetische Messungen zeigten, dass auf dem Hügel noch mindestens zwanzig weitere, bisher nicht ausgegrabene Anlagen dieser Art liegen könnten.\n\nMit dem Fortschreiten der Grabung wurde klar, dass die Bauten nicht in einem Zug entstanden waren, sondern über einen langen Zeitraum hinweg genutzt, umgestaltet und instand gesetzt wurden. Schmidt hatte zunächst drei aufeinanderfolgende Schichten auf dem Hügel beschrieben; die spätere Forschung gab dieses Schema auf, und 2020 wurde eine komplexere Chronologie mit acht Phasen vorgeschlagen. Die Radiokarbondatierungen, also Altersbestimmungen anhand der Kohlenstoffisotope in organischen Resten, zeigen, dass die ältesten Bauten aus der Zeit von etwa 9500 bis 9000 v. Chr. stammen."
+        "metin": "Göbekli Tepe wurde erstmals 1963 bei einer Oberflächenuntersuchung verzeichnet, die Halet Çambel von der Universität Istanbul und Robert Braidwood von der University of Chicago durchführten. Die zerbrochenen Kalksteinplatten, die auf dem Hügel zu sehen waren, beachtete man damals jedoch nicht; manche Forscher hielten sie für Teile eines Friedhofs aus späteren Epochen.\n\nAls der deutsche Archäologe Klaus Schmidt das Gebiet 1994 erneut untersuchte, erkannte er, dass diese Steine alles andere als gewöhnlich waren. 1995 begannen in Zusammenarbeit des Museums von Şanlıurfa und des Deutschen Archäologischen Instituts die Ausgrabungen. Aus der Erde kam ein Steinring nach dem anderen zum Vorschein. Geomagnetische Messungen zeigten, dass auf dem Hügel, die bereits ausgegrabenen mitgerechnet, insgesamt mindestens zwanzig Anlagen dieser Art liegen könnten.\n\nMit dem Fortschreiten der Grabung wurde klar, dass die Bauten nicht in einem Zug entstanden waren, sondern über einen langen Zeitraum hinweg genutzt, umgestaltet und instand gesetzt wurden. Schmidt hatte zunächst drei aufeinanderfolgende Schichten auf dem Hügel beschrieben; die spätere Forschung gab dieses Schema auf, und 2020 wurde eine komplexere Chronologie mit acht Phasen vorgeschlagen. Die Radiokarbondatierungen, also Altersbestimmungen anhand der Kohlenstoffisotope in organischen Resten, zeigen, dass die ältesten Bauten aus der Zeit von etwa 9500 bis 9000 v. Chr. stammen."
       },
       {
         "baslik": "Die Welt auf dem Stein",
@@ -71,14 +71,14 @@
     ],
     "test": [
       {
-        "soru": "Warum nimmt man an, dass die Jäger und Sammler, die Göbekli Tepe errichteten, in größeren und besser organisierten Gemeinschaften lebten als gedacht?",
+        "soru": "Warum nimmt man an, dass die Jäger und Sammler, die Göbekli Tepe errichteten, in besser organisierten Gemeinschaften lebten als gedacht?",
         "secenekler": [
-          "Weil es tagelange Arbeit vieler Menschen, die Planung des Vorhabens und die Versorgung aller erforderte, einen einzelnen Pfeiler zu transportieren und aufzustellen",
+          "Weil es die gemeinsame Arbeit vieler Menschen, die Planung des Vorhabens und die Versorgung aller erforderte, einen einzelnen Pfeiler zu transportieren und aufzustellen",
           "Weil bei den Grabungen Tontafeln gefunden wurden, die diese Gemeinschaften beschrieben hatten",
           "Weil auf dem Hügel zahlreiche Knochen von Hausschafen und Ziegen gefunden wurden",
           "Weil alle Bauten in einem Zug und in sehr kurzer Zeit errichtet wurden"
         ],
-        "aciklama": "Laut Text erfordert es die tagelange gemeinsame Arbeit von Dutzenden von Menschen, einen Pfeiler aus dem Steinbruch zu lösen und aufzustellen; dazu braucht es jemanden, der plant, und die Versorgung aller in dieser Zeit. Das weist auf die Existenz großer, organisierter Gemeinschaften hin."
+        "aciklama": "Laut Text erfordert es die gemeinsame Arbeit vieler Menschen, einen Pfeiler aus dem Steinbruch zu lösen und aufzustellen; dazu braucht es jemanden, der plant, und die Versorgung aller in dieser Zeit. Das weist auf die Existenz organisierter Gemeinschaften hin; wie viele Menschen die Arbeit leisteten, ist allerdings umstritten."
       },
       {
         "soru": "Welche weit verbreitete Vorstellung über die Menschheitsgeschichte stellte Göbekli Tepe infrage?",
@@ -108,7 +108,7 @@
         "Die Ausgrabungen unter der Leitung von Klaus Schmidt begannen 1995; die Stätte wurde 2018 in die UNESCO-Welterbeliste aufgenommen."
       ],
       "tartismali": [
-        "Tempel oder Dorf? Schmidt hielt den Ort für ein Zeremonialzentrum, in dem niemand wohnte. Forscher wie Banning vertraten die Ansicht, es habe sich um eine Siedlung gehandelt; seit 2019 gefundene Wohngebäude und Zisternen haben diese Sicht gestärkt, doch die Debatte dauert an.",
+        "Tempel oder Dorf? Schmidt hielt den Ort für ein Zeremonialzentrum, in dem niemand wohnte. Forscher wie Banning vertraten die Ansicht, es habe sich um eine Siedlung gehandelt; seit Mitte der 2010er-Jahre gefundene Wohngebäude und Zisternen haben diese Sicht gestärkt, doch die Debatte dauert an.",
         "Wurden die Anlagen absichtlich verschüttet? Früher nahm man an, die Ringe seien bewusst verfüllt worden; heute verweisen viele Forscher auf Auffüllungen, die durch Erdrutsche und Reparaturen entstanden. Warum die Pfeiler erneuert wurden, ist unbekannt.",
         "Zuerst das Monument oder zuerst der Ackerbau? Es wird vermutet, dass die großen Zusammenkünfte die Domestikation des Wildgetreides beschleunigten; unklar ist jedoch, ob das hier gefundene Getreide wild oder angebaut war, und ob die Sesshaftigkeit vor oder nach dem Ackerbau kam, ist umstritten."
       ]
