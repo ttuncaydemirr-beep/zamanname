@@ -202,8 +202,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok. Toplu önizleme: /home/claude/yeni/Kapaklar-10e.jpg (geçici).
 - Sıradaki öneriler: sonraki 10 kapak (kalan 54'ten; aynı anda en fazla 3 ajan); 2 yeni hikâye 8 dilde (CEO onayı bekliyor); AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor). Zamanname hatırlatmaları (24 Ara, 5 Oca ×2) eski sohbetlerde kurulu duruyor.
 
-## Sohbet — 14 Aralık 2026 (gece): 24 yeni kapak (dal `sohbet/sahne-24`; CEO "birleştir" bekliyor → v14.23)
+## Sohbet — 14 Aralık 2026 (gece): 24 yeni kapak (dal `sohbet/sahne-24`; **v14.23 YAYINDA**)
 - CEO isteği: kalan 54'ten 24. Seçim: Kaşgarlı, Mete Han, Büyük Taarruz, TBMM'nin Açılışı, Curie, Lizbon Depremi, Büyük Londra Yangını, Tunguska, Macellan, Güney Kutbu, Noel Ateşkesi, Ankara Savaşı, Preveze, Gandhi, Gettysburg, Kasparov–Deep Blue, İlk Web Sitesi, Sputnik, Voyager, Celsus, Çatalhöyük, Arşimet, Hezarfen, Roanoke. Ramazan geceleri dinî öğe nedeniyle bilerek dışarıda. Birleşince 111 hikâyede özel sahne (30 kaldı).
 - 24 Fable 5.2 ajanı, aynı anda en fazla 3. 18. kapaktan sonra (≈21:10) 5 saatlik sınıra takıldı; 00:10'dan sonra kaldıkları yerden devam.
 - Notlar: Büyük Taarruz/TBMM'de Atatürk figürü yok; Noel Ateşkesi'nde metinde geçen küçük ışıklı çamlar var, haç yok; Gandhi ve Gettysburg'da portre yok (küçük yüzsüz konuşmacı/öncü); Lizbon/Londra'da kilise-kubbe yok; Hezarfen'de minare-kubbe yok; Roanoke'ta kazıma soyut çentik.
 - Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok. Önizleme: /home/claude/yeni/Kapaklar-24-1.jpg, -2.jpg (geçici). Notlar: /home/claude/yeni/SAHNE_24_NOTLAR.md.
+- Sıradaki: kalan 30 kapak (CEO onayıyla), 2 yeni hikâye 8 dilde, AdSense yeniden başvurusu Ocak ilk haftası — hepsi CEO kararı bekliyor.
