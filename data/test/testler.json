@@ -1611,15 +1611,15 @@
   ],
   "gobeklitepe-mo-9600": [
     {
-      "soru": "Göbeklitepe'yi yapan avcı-toplayıcıların sanıldığından daha kalabalık ve örgütlü topluluklar halinde yaşadığı neden düşünülüyor?",
+      "soru": "Göbeklitepe'yi yapan avcı-toplayıcıların sanıldığından daha örgütlü topluluklar halinde yaşadığı neden düşünülüyor?",
       "secenekler": [
-        "Tek bir dikmeyi taşıyıp dikmek, onlarca kişinin günlerce çalışmasını, işin planlanmasını ve herkesin beslenmesini gerektirdiği için",
+        "Tek bir dikmeyi taşıyıp dikmek, birçok kişinin birlikte çalışmasını, işin planlanmasını ve herkesin beslenmesini gerektirdiği için",
         "Kazılarda bu toplulukların yazdığı kil tabletler bulunduğu için",
         "Tepede çok sayıda evcil koyun ve keçi kemiği bulunduğu için",
         "Bütün yapılar tek seferde ve çok kısa sürede inşa edildiği için"
       ],
       "dogru": 0,
-      "aciklama": "Metne göre bir dikmeyi ocaktan çıkarıp dikmek, onlarca kişinin günlerce birlikte çalışmasını, birinin planlama yapmasını ve bu sürede herkesin beslenmesini gerektirir. Bu da büyük ve örgütlü toplulukların varlığına işaret eder."
+      "aciklama": "Metne göre bir dikmeyi ocaktan çıkarıp dikmek, birçok kişinin birlikte çalışmasını, birinin planlama yapmasını ve bu sürede herkesin beslenmesini gerektirir. Bu da örgütlü toplulukların varlığına işaret eder; işin kaç kişiyle yapıldığı ise tartışmalıdır."
     },
     {
       "soru": "Göbeklitepe, insanlık tarihine dair hangi yaygın düşünceyi sorgulattı?",
