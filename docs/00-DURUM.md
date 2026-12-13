@@ -188,7 +188,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Not: Spyridon Louis sahnesi gündüz göğünü kendi boyar (scene()'in yıldızlarını örter). Cumhuriyet sahnesinde top atışları yok (yemek 28 Ekim akşamı, toplar 29 Ekim).
 - Sıradaki öneriler: sonraki 10 kapak (en çok okunan, kapağı olmayanlardan); 2 yeni hikâye 8 dilde (CEO onayı bekliyor); AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor).
 
-## Sohbet — 13 Aralık 2026 (akşamüstü): 10 yeni kapak daha (dal `sohbet/sahne-10d`, CEO onayı bekliyor → v14.21)
+## Sohbet — 13 Aralık 2026 (akşamüstü): 10 yeni kapak daha (dal `sohbet/sahne-10d`; **v14.21 YAYINDA**)
 - Seçim: Search Console gösterimine göre kapağı olmayan ilk 10 (docs/seo-deneme21.json): ARPANET, Olympia, Anastasia, Londra'nın Büyük Kokusu, Canossa, Terrakota Ordusu, Kırkpınar, İbn Battuta, İspanyol Armadası, Jesse Owens. Toplam 77 hikâyede özel sahne (64 kaldı).
 - Aynı düzen: 10 Fable 5.2 ajanı, ayrı worktree/port, aynı anda en fazla 4–5. Olympia bir kez düzeltildi (gündüz göğü, daha orantılı koşucular). Gündüz sahneleri (Olympia, Kırkpınar, Jesse Owens, Londra) gökyüzünü kendi boyar.
 - Notlar: Anastasia'da insan figürü yok (orman + DNA sarmalı), mevsim yaz. İbn Battuta'da kervan yok (metin "tek başına" diyor). Jesse Owens'ta gamalı haç/bayrak/kartal/halka yok; Maraton Kapısı'nda küçük meşale çanağı var. Armada hilalinin ucu sağ alt sakin bölgeye biraz taşıyor, yıl yazısının altı yine boş deniz.
