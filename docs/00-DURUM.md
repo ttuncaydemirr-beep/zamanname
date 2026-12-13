@@ -177,8 +177,13 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Kontroller: derleme, dogrula 96/0, ceviri_ci 0 gerçek uyarı.
 - Kalan küçük notlar: Okmeydanı yilEtiketi "14 Eylül 1835" kesin yazıyor (metin Ünsal Yücel'e atıflı); Bilge Kağan alıntısındaki Talât Tekin çevirisi ve "22. satır" kitaptan kontrol edilebilir; Hattuşa'da 2026'da Kadeş antlaşmasının yeni parçası bulunduğu bilgisi denetçi notunda (doğrulanmadı, eklenmedi).
 
-## Sohbet — 13 Aralık 2026 (öğleden sonra): iki küçük not kapandı (dal `sohbet/kucuk-notlar`, CEO onayı bekliyor → v14.19.1)
+## Sohbet — 13 Aralık 2026 (öğleden sonra): iki küçük not kapandı (dal `sohbet/kucuk-notlar`; **v14.19.1 YAYINDA**)
 - Okmeydanı: `yilEtiketi` "14 Eylül 1835" → "1835" (4 dil). Gün bilgisi metinde Ünsal Yücel'e atıflı olarak kalıyor.
 - Bilge Kağan: alıntı, Talât Tekin'in *Orhon Yazıtları* metnine birebir uyduruldu ("yer (de) delinmedikçe", "devletini (ve) yasalarını"). "22. satır" bilgisi doğrulanamadığı için kaynak satırından çıkarıldı (4 dil).
 - Derleme + dogrula (96/0) + ceviri_ci (0) geçti.
-- Sıradaki: 10 yeni kapak sahnesi (dal `sohbet/sahne-10c`, CEO onaylı).
+## Sohbet — 13 Aralık 2026 (öğleden sonra): 10 yeni kapak (dal `sohbet/sahne-10c`; **v14.20 YAYINDA**)
+- Özel kapak eklenenler (en çok okunan 20'den kapağı olmayan 10): Agatha Christie, Kunuri, Opportunity, Spyridon Louis, Erzurum Kongresi, Selanik'te Bir Çocuk, Takiyüddin, Attention Is All You Need, Cumhuriyetin İlanı, Trablusgarp. Toplam 67 hikâyede özel sahne (74 kaldı).
+- Her biri ayrı Fable 5.2 ajanı, ayrı worktree, ayrı port (aynı anda en fazla 4 ajan; sınıra takılmadı). Görev şablonu /home/claude/yeni/SAHNE_GOREV.md (geçici; kopyası bu dalda değil). Ajanlar dogrula.py çalıştırmaz, genel müdür sonda topluca çalıştırır.
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti. Hiçbir sahnede yeni renk kodu yok.
+- Not: Spyridon Louis sahnesi gündüz göğünü kendi boyar (scene()'in yıldızlarını örter). Cumhuriyet sahnesinde top atışları yok (yemek 28 Ekim akşamı, toplar 29 Ekim).
+- Sıradaki öneriler: sonraki 10 kapak (en çok okunan, kapağı olmayanlardan); 2 yeni hikâye 8 dilde (CEO onayı bekliyor); AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor).
