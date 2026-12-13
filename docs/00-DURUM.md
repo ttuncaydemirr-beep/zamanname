@@ -176,3 +176,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Sonuç: 48 hikâyede 102 Türkçe düzeltme, hepsi en/de/ar'ye işlendi. Uydurma alıntı yok; doğrulanamayan özgül ayrıntılar yumuşatıldı/çıkarıldı (ör. Karun 2011 cezası, Erzincan'da İnönü raporu, Concorde 7.574 $, Marconi McClure's, Hezarfen Galata hatırası, Noel samanlı başlık). Önemli düzeltmeler: Londra Yangını Hubert idam tarihi, Voynich 2023 Widemann kaydı, Ramazan ilk mahya (Fatih Camii), Güney Kutbu siyah bayrak, Bilge Kağan çeviri atfı, Kasparov 2017 kitabı, Sivas başkanlık oylaması.
 - Kontroller: derleme, dogrula 96/0, ceviri_ci 0 gerçek uyarı.
 - Kalan küçük notlar: Okmeydanı yilEtiketi "14 Eylül 1835" kesin yazıyor (metin Ünsal Yücel'e atıflı); Bilge Kağan alıntısındaki Talât Tekin çevirisi ve "22. satır" kitaptan kontrol edilebilir; Hattuşa'da 2026'da Kadeş antlaşmasının yeni parçası bulunduğu bilgisi denetçi notunda (doğrulanmadı, eklenmedi).
+
+## Sohbet — 13 Aralık 2026 (öğleden sonra): iki küçük not kapandı (dal `sohbet/kucuk-notlar`, CEO onayı bekliyor → v14.19.1)
+- Okmeydanı: `yilEtiketi` "14 Eylül 1835" → "1835" (4 dil). Gün bilgisi metinde Ünsal Yücel'e atıflı olarak kalıyor.
+- Bilge Kağan: alıntı, Talât Tekin'in *Orhon Yazıtları* metnine birebir uyduruldu ("yer (de) delinmedikçe", "devletini (ve) yasalarını"). "22. satır" bilgisi doğrulanamadığı için kaynak satırından çıkarıldı (4 dil).
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti.
+- Sıradaki: 10 yeni kapak sahnesi (dal `sohbet/sahne-10c`, CEO onaylı).

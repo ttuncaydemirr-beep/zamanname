@@ -578,7 +578,7 @@
         },
         {
           "baslik": "Taşın sesi",
-          "metin": "Yazıtlar birinci ağızdan, Bilge Kağan'ın sesiyle konuşur. Kağan, beylere ve halka seslenir; atalarının devleti nasıl kurduğunu, sonra beylerin ve halkın birbirine düşmesiyle bağımsızlığın nasıl kaybedildiğini anlatır. Tang sarayının tatlı sözlerine ve yumuşak ipeklerine kanılmaması gerektiğini, halkın kutsal saydığı Ötüken yöresinde kaldığı sürece güçlü olacağını söyler. Kendi döneminde dağılmış halkı topladığını, yoksulluğu azaltıp nüfusu çoğalttığını da övünerek anlatır.\n\nEn çok bilinen bölümlerden biri Kül Tigin Yazıtı'nın doğu yüzündedir. Özgün metinde \"Üze teŋri basmasar, asra yir telinmeser...\" diye başlayan cümle, Muharrem Ergin'in aktarımında şöyledir: \"Türk, Oğuz beyleri, milleti, işitin: Üstte gök basmasa, altta yer delinmese, Türk milleti, ilini töreni kim bozabilecekti!\" Talât Tekin ise aynı cümleyi \"Üstte(ki) gök çökmedikçe, altta(ki) yer delinmedikçe (ey) Türk halkı, (senin) devletini, yasalarını kim yıkıp bozabilirdi?\" diye çevirir.\n\nHemen ardından gelen kısa cümle (\"Türk bodun, ertiŋ, ökün!\") farkı daha da iyi gösterir. Ergin bunu \"Türk milleti, vazgeç, pişman ol!\" diye aktarır. Çok yaygınlaşan \"Ey Türk, titre ve kendine dön!\" biçimi ise yazıttaki sözün birebir çevirisi değil, serbest bir yorumudur; \"ökün\" kelimesi \"pişman ol\" anlamına gelir. Yazıtların dili 8. yüzyıl Türkçesidir; bazı kelimelerin anlamı hâlâ tartışılır ve bugünkü Türkçeye aktarımlar çevirmenden çevirmene farklar gösterir. Talât Tekin ve Muharrem Ergin'in yayınları, bugün en çok başvurulan metinler arasındadır."
+          "metin": "Yazıtlar birinci ağızdan, Bilge Kağan'ın sesiyle konuşur. Kağan, beylere ve halka seslenir; atalarının devleti nasıl kurduğunu, sonra beylerin ve halkın birbirine düşmesiyle bağımsızlığın nasıl kaybedildiğini anlatır. Tang sarayının tatlı sözlerine ve yumuşak ipeklerine kanılmaması gerektiğini, halkın kutsal saydığı Ötüken yöresinde kaldığı sürece güçlü olacağını söyler. Kendi döneminde dağılmış halkı topladığını, yoksulluğu azaltıp nüfusu çoğalttığını da övünerek anlatır.\n\nEn çok bilinen bölümlerden biri Kül Tigin Yazıtı'nın doğu yüzündedir. Özgün metinde \"Üze teŋri basmasar, asra yir telinmeser...\" diye başlayan cümle, Muharrem Ergin'in aktarımında şöyledir: \"Türk, Oğuz beyleri, milleti, işitin: Üstte gök basmasa, altta yer delinmese, Türk milleti, ilini töreni kim bozabilecekti!\" Talât Tekin ise aynı cümleyi \"Üstte(ki) gök çökmedikçe, altta(ki) yer (de) delinmedikçe, (ey) Türk halkı, (senin) devletini (ve) yasalarını kim yıkıp bozabilirdi?\" diye çevirir.\n\nHemen ardından gelen kısa cümle (\"Türk bodun, ertiŋ, ökün!\") farkı daha da iyi gösterir. Ergin bunu \"Türk milleti, vazgeç, pişman ol!\" diye aktarır. Çok yaygınlaşan \"Ey Türk, titre ve kendine dön!\" biçimi ise yazıttaki sözün birebir çevirisi değil, serbest bir yorumudur; \"ökün\" kelimesi \"pişman ol\" anlamına gelir. Yazıtların dili 8. yüzyıl Türkçesidir; bazı kelimelerin anlamı hâlâ tartışılır ve bugünkü Türkçeye aktarımlar çevirmenden çevirmene farklar gösterir. Talât Tekin ve Muharrem Ergin'in yayınları, bugün en çok başvurulan metinler arasındadır."
         },
         {
           "baslik": "Bin yıl sonra okunan harfler",
@@ -590,8 +590,8 @@
         }
       ],
       "alinti": {
-        "metin": "Üstte(ki) gök çökmedikçe, altta(ki) yer delinmedikçe (ey) Türk halkı, (senin) devletini, yasalarını kim yıkıp bozabilirdi?",
-        "kaynak": "Kül Tigin Yazıtı, doğu yüzü, 22. satır (732); Talât Tekin'in Türkiye Türkçesine çevirisi"
+        "metin": "Üstte(ki) gök çökmedikçe, altta(ki) yer (de) delinmedikçe, (ey) Türk halkı, (senin) devletini (ve) yasalarını kim yıkıp bozabilirdi?",
+        "kaynak": "Kül Tigin Yazıtı, doğu yüzü (732); Talât Tekin'in Türkiye Türkçesine çevirisi"
       },
       "kronoloji": [
         {
