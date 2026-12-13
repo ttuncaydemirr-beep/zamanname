@@ -13,7 +13,7 @@
    },
    {
     "baslik": "A map of destruction",
-    "metin": "Ancient sources speak of at least twelve cities destroyed. Besides Sardis, they include Magnesia (today's Manisa), Philadelphia (Alaşehir), Temnus, Aegae, Apollonis, Mostene, Hyrcanis, Hierocaesarea, Myrina, Cyme and Tmolus. Cities such as Ephesus and Cibyra were added later to the list of those that suffered damage.\n\nWe do not know how many people lost their lives; there is no reliable figure from that period. What is known is that Sardis took the heaviest blow and, according to the sources, never fully regained its former splendor. Some sixty years later, the Roman naturalist Pliny the Elder still remembered this as the greatest earthquake in human memory. The geographer Strabo, and much later the church historian Eusebius, also recorded the quake; that so many different authors mention the same event shows how deep a mark the catastrophe left on the ancient world.\n\nThere is likewise no reliable measurement of the earthquake's magnitude today, because there were no seismographs in that age and we have only written accounts and traces of destruction. Earthquake catalogs suggest that the epicenter may have been near Sardis, Magnesia or Ephesus; on this point, too, there is no firm consensus.\n\nThe geography of the region helps us understand this devastation. The plains of the Gediz and the Küçük Menderes are long depressions where the earth's crust has stretched and sunk; the faults bordering these plains still produce earthquakes today. Many of the ancient cities were built along these lines, where fertile plains meet the foothills."
+    "metin": "Ancient sources speak of at least twelve cities destroyed. Besides Sardis, they include Magnesia (today's Manisa), Philadelphia (Alaşehir), Temnus, Aegae, Apollonis, Mostene, Hyrcanis, Hierocaesarea, Myrina, Cyme and Tmolus. In later years Ephesus and Cibyra, damaged by other tremors, joined the cities that received aid (according to Tacitus, Cibyra was exempted from tribute after an earthquake in AD 23).\n\nWe do not know how many people lost their lives; there is no reliable figure from that period. What is known is that Sardis took the heaviest blow and, according to the sources, never fully regained its former splendor. Some sixty years later, the Roman naturalist Pliny the Elder still remembered this as the greatest earthquake in human memory. The geographer Strabo, and much later the church historian Eusebius, also recorded the quake; that so many different authors mention the same event shows how deep a mark the catastrophe left on the ancient world.\n\nThere is likewise no reliable measurement of the earthquake's magnitude today, because there were no seismographs in that age and we have only written accounts and traces of destruction. Earthquake catalogs suggest that the epicenter may have been near Sardis, Magnesia or Ephesus; on this point, too, there is no firm consensus.\n\nThe geography of the region helps us understand this devastation. The plains of the Gediz and the Küçük Menderes are long depressions where the earth's crust has stretched and sunk; the faults bordering these plains still produce earthquakes today. Many of the ancient cities were built along these lines, where fertile plains meet the foothills."
    },
    {
     "baslik": "Rome's decision",
@@ -110,7 +110,7 @@
    "tartismali": [
     "How many people died? The ancient sources give no casualty figure; the exact number is unknown.",
     "Where was the earthquake, and how big was it? There were no seismographs in that age; we have only written accounts and traces of destruction. It has been suggested that the epicentre may have been near Sardis, Magnesia or Ephesus; there is no reliable estimate of the magnitude, and no consensus on the matter.",
-    "Is the list of destroyed cities complete? Tacitus names twelve cities; cities such as Ephesus and Cibyra were added later to the list of those that suffered damage. So the figure of “twelve cities” varies depending on which source one consults."
+    "Is the list of destroyed cities complete? Tacitus names twelve cities; Ephesus and Cibyra, after being damaged by other earthquakes in later years, were added to those who received aid; the base at Puteoli therefore lists fourteen cities. So the figure of “twelve cities” varies depending on which source one consults."
    ]
   }
  },
@@ -256,7 +256,7 @@
    },
    {
     "baslik": "A statesman's decisions",
-    "metin": "The management of the crisis fell to the king's minister, Sebastião José de Carvalho e Melo, who would years later become known by the title of Marquis of Pombal. According to tradition, the advice he gave the king was \"Bury the dead and feed the living\"; however, many researchers, T. D. Kendrick foremost among them, think this saying was invented later. What is certain is that the measures taken were swift and concrete: to reduce the risk of epidemic, bodies were buried quickly, the army was deployed in the city, harsh measures were taken against looting, and food prices were brought under control.\n\nPerhaps Pombal's most forward-looking decision was to send a questionnaire to all the parishes of the country. It asked how long the earthquake had lasted, how many tremors had been felt, how the sea had behaved, how many people had died and whether fires had broken out. These answers are kept today in the Portuguese National Archives, and they are an example of systematic data collection regarded as a forerunner of the science of seismology."
+    "metin": "The management of the crisis fell to the king's minister, Sebastião José de Carvalho e Melo, who would years later become known by the title of Marquis of Pombal. According to tradition, the advice he gave the king was \"Bury the dead and feed the living\"; however, many researchers think this saying was invented later. What is certain is that the measures taken were swift and concrete: to reduce the risk of epidemic, bodies were buried quickly, the army was deployed in the city, harsh measures were taken against looting, and food prices were brought under control.\n\nPerhaps Pombal's most forward-looking decision was to send a questionnaire to all the parishes of the country. It asked how long the earthquake had lasted, how many tremors had been felt, how the sea had behaved, how many people had died and whether fires had broken out. These answers are kept today in the Portuguese National Archives, and they are an example of systematic data collection regarded as a forerunner of the science of seismology."
    },
    {
     "baslik": "Models marched on by soldiers",
@@ -279,7 +279,7 @@
    },
    {
     "tarih": "November 1755",
-    "olay": "Pombal directs relief and order-keeping measures; an earthquake questionnaire is sent to the parishes; on 4 December Manuel da Maia begins presenting his rebuilding proposals."
+    "olay": "Pombal directs relief and order-keeping measures; on 4 December Manuel da Maia begins presenting his rebuilding proposals."
    },
    {
     "tarih": "1756",
@@ -500,7 +500,7 @@
    },
    {
     "baslik": "Long-term effects",
-    "metin": "Chernobyl's total death toll is still a matter of debate among scientists today, because the effects of radiation emerge over years and are hard to distinguish from other causes. An assessment published by United Nations agencies in 2005 estimated that radiation-related deaths among the most affected populations could eventually reach about 4,000. Some studies that take all of Europe into account give a figure of around 16,000, and some independent studies give much higher estimates.\n\nThe most clearly documented effect is thyroid cancer among those who were children at the time of the accident. By 2005 about 6,000 cases had been recorded; most of them recovered with treatment, and according to the Chernobyl Forum, 15 of these patients had died by that date. The main cause of these cancers was radioactive iodine taken in through contaminated milk and food in the first weeks after the accident. After the accident, more than 500,000 people took part in the cleanup and control work as so-called \"liquidators.\" The damaged reactor was sealed under a concrete \"sarcophagus\" at the end of 1986; in 2016 a new, giant containment arch was placed over it."
+    "metin": "Chernobyl's total death toll is still a matter of debate among scientists today, because the effects of radiation emerge over years and are hard to distinguish from other causes. An assessment published by United Nations agencies in 2005 estimated that radiation-related deaths among the most affected populations could eventually reach about 4,000. Some studies that take all of Europe into account give a figure of around 16,000, and some independent studies give much higher estimates.\n\nThe most clearly documented effect is thyroid cancer among those who were children at the time of the accident. By 2005 about 6,000 cases had been recorded; most of them recovered with treatment, and according to the United Nations Scientific Committee on the Effects of Atomic Radiation (UNSCEAR), 15 of these patients had died by that date. The main cause of these cancers was radioactive iodine taken in through contaminated milk and food in the first weeks after the accident. After the accident, more than 500,000 people took part in the cleanup and control work as so-called \"liquidators.\" The damaged reactor was sealed under a concrete \"sarcophagus\" at the end of 1986; in 2016 a new, giant containment arch was placed over it."
    },
    {
     "baslik": "Why does this matter?",
@@ -737,7 +737,7 @@
    },
    {
     "baslik": "The losses and the search for a culprit",
-    "metin": "The fire destroyed about four-fifths of the old walled city. According to the sources, some 13,200 houses, 87 parish churches, St Paul's Cathedral and many of the city's public buildings burned. Of the city's population of about 80,000, some 70,000 were left homeless.\n\nThe official records list only 6 deaths; some sources put the figure between 6 and 16. The historian Neil Hanson, however, argues that the deaths of the poor and of those living off the record may have gone undocumented, and that the real toll could have been in the hundreds or even thousands. Other historians, such as Adrian Tinniswood, think that the number the fire killed directly stayed low, but that unrecorded deaths among the homeless left in the open in the following weeks are probable. This debate continues; we do not know the exact number.\n\nIn the wake of the disaster, anger turned into a search for culprits. There were attacks on Dutch and French foreigners. The French watchmaker Robert Hubert confessed to having started the fire himself and was hanged on 28 September 1666. It was later discovered that Hubert had not even been in London when the fire began. Parliament's inquiry, for its part, concluded that the fire had been an accident."
+    "metin": "The fire destroyed about four-fifths of the old walled city. According to the sources, some 13,200 houses, 87 parish churches, St Paul's Cathedral and many of the city's public buildings burned. Of the city's population of about 80,000, some 70,000 were left homeless.\n\nThe official records list only 6 deaths; some sources put the figure between 6 and 16. The historian Neil Hanson, however, argues that the deaths of the poor and of those living off the record may have gone undocumented, and that the real toll could have been in the hundreds or even thousands. Other historians, such as Adrian Tinniswood, think that the number the fire killed directly stayed low, but that unrecorded deaths among the homeless left in the open in the following weeks are probable. This debate continues; we do not know the exact number.\n\nIn the wake of the disaster, anger turned into a search for culprits. There were attacks on Dutch and French foreigners. The French watchmaker Robert Hubert confessed to having started the fire himself and was hanged at Tyburn on 27 October 1666. It was later discovered that Hubert had not even been in London when the fire began. Parliament's inquiry, for its part, concluded that the fire had been an accident."
    },
    {
     "baslik": "A city of stone and brick",
@@ -770,7 +770,7 @@
     "olay": "The wind eases, and the fire is brought under control with firebreaks opened by gunpowder."
    },
    {
-    "tarih": "28 September 1666",
+    "tarih": "27 October 1666",
     "olay": "Robert Hubert, who had made a false confession, is executed."
    },
    {
@@ -833,7 +833,7 @@
    ],
    "tartismali": [
     "How many people died? The official records contain only 6 deaths; some sources give a number between 6 and 16. Neil Hanson argues that the deaths of the poor and of those living off the record may have gone undocumented and that the real toll could have been hundreds, even thousands. Historians such as Adrian Tinniswood, by contrast, think that the number directly killed by the fire stayed low, but that unrecorded deaths among the homeless in the following weeks are likely.",
-    "Who started the fire? A parliamentary inquiry concluded that the fire was an accident. A French watchmaker, Robert Hubert, confessed to starting it and was hanged on 28 September 1666; but it was later found that he was not even in London when the fire began. Claims that foreigners set it deliberately were never proven."
+    "Who started the fire? A parliamentary inquiry concluded that the fire was an accident. A French watchmaker, Robert Hubert, confessed to starting it and was hanged on 27 October 1666; but it was later found that he was not even in London when the fire began. Claims that foreigners set it deliberately were never proven."
    ]
   }
  },
