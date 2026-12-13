@@ -10063,6 +10063,98 @@ const OZEL_SAHNE={
   s+=v;
   return s;
 },
+/* ChatGPT GM teslimi */
+// Yaz bozkırında Talas Irmağı ve iki küçük, yüzsüz birlik. Bayrak yok; yıl alanı sade kıyı.
+"talas-savasi-751":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun}=P;
+  let s=`
+    <circle cx="559" cy="151" r="36" fill="${sun}" opacity=".86"/>
+    <path d="M0 218 90 191 152 202 242 151 291 178 378 131 468 191 530 166 655 210 724 178 800 202V284H0Z" fill="${s1}" opacity=".64"/>
+    <path d="M0 231 102 204 168 225 248 195 321 220 390 184 497 223 562 212 632 231 800 207V297H0Z" fill="${f1}"/>
+    <path d="M0 239Q171 205 334 242Q489 263 800 226V450H0Z" fill="${f2}"/>
+    <path d="M450 219Q394 232 410 248Q427 264 385 278Q336 297 345 319Q354 348 295 384H218Q318 344 306 315Q306 291 369 270Q408 255 394 241Q393 229 450 219Z" fill="${s2}" opacity=".83"/>
+    <path d="M443 221Q398 233 404 243M407 255Q406 264 384 273M337 302Q326 313 330 324M325 347Q309 367 271 382" fill="none" stroke="${sun}" stroke-width="2" opacity=".52"/>
+    <path d="M0 321Q105 309 226 337Q259 345 265 356Q223 363 191 384H0Z" fill="${I}" opacity=".44"/>
+  `;
+  // Karşılıklı iki küçük silüet grubu, orduların büyüklüğünü temsil etmez.
+  const banks=[
+    {x:200,y:264,step:18,scale:1},
+    {x:446,y:241,step:15,scale:.68}
+  ];
+  for(const {x,y,step,scale} of banks){
+    for(let i=0;i<6;i++){
+      const dx=x+i*step;
+      const dy=(y+(r()-.5)*7).toFixed(1);
+      s+=`<g transform="translate(${dx} ${dy}) scale(${scale})" fill="${I}">
+        <circle cy="-13" r="3"/>
+        <path d="M-3-9H3L5 0H2L1 6H-1L-2 0H-5Z"/>
+      </g>`;
+    }
+  }
+  return s;
+},
+/* ChatGPT GM teslimi */
+// Yazısız dönem telefonu ve tek renkli piksel oyunu. Tuşlar işaretsiz; sağ alt sade.
+"nokia-snake-1998":(P,r)=>{
+  const {s1,f1,f2,ink:I,sun}=P;
+  let s=`
+    <path d="M0 295Q173 269 359 285Q568 302 800 272V450H0Z" fill="${f2}"/>
+    <ellipse cx="237" cy="252" rx="194" ry="124" fill="${sun}" opacity=".08"/>
+    <ellipse cx="238" cy="362" rx="90" ry="12" fill="${I}" opacity=".59"/>
+    <path d="M263 131V115Q263 110 269 110H277Q283 110 283 116V143Z" fill="${I}"/>
+    <path d="M186 135Q237 119 286 135Q303 141 307 161L304 310Q304 349 286 355Q237 371 191 355Q172 349 170 321L167 161Q168 142 186 135Z" fill="${I}"/>
+    <path d="M185 140Q236 126 283 139Q296 144 298 163L295 312Q294 341 282 347Q240 363 195 348Q181 342 179 315L176 165Q176 147 185 140Z" fill="${f1}" stroke="${sun}" stroke-opacity=".48" stroke-width="2"/>
+    <path d="M198 148Q237 141 277 148L279 162Q238 168 196 162Z" fill="${f2}"/>
+    <path d="M221 154H253M226 158H248" stroke="${I}" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="187" y="169" width="102" height="65" rx="9" fill="${I}"/>
+    <rect x="196" y="178" width="84" height="48" rx="3" fill="${sun}" opacity=".87"/>
+    <path d="M208 214H226V195H252V207H264" fill="none" stroke="${I}" stroke-width="5" stroke-linejoin="miter"/>
+    <rect x="268" y="188" width="5" height="5" fill="${I}"/>
+    <path d="M196 184V180H276" fill="none" stroke="#fff" stroke-opacity=".54" stroke-width="2"/>
+    <path d="M190 249Q204 241 216 246L215 257Q200 260 190 253ZM284 249Q270 241 258 246L259 257Q274 260 284 253Z" fill="${f2}"/>
+    <rect x="223" y="239" width="28" height="24" rx="9" fill="${s1}" stroke="${sun}" stroke-opacity=".52"/>
+    <path d="M229 248H245M229 254H245" stroke="${sun}" stroke-opacity=".52" stroke-width="1.5"/>
+  `;
+  for(let row=0;row<4;row++){
+    for(let column=0;column<3;column++){
+      const x=192+column*32;
+      const y=273+row*16+(column===1?3:0);
+      s+=`<rect x="${x}" y="${y+2}" width="26" height="11" rx="5" fill="${I}"/>
+        <rect x="${x}" y="${y}" width="26" height="10" rx="5" fill="${f2}"/>
+        <path d="M${x+5} ${y+2}h16" stroke="${sun}" stroke-opacity=".27" stroke-linecap="round"/>`;
+    }
+  }
+  return s;
+},
+/* ChatGPT GM teslimi */
+// Munzur eteklerinde karlı ova ve hasarlı kerpiç evler. İnsan yok; sağ alt yalnız kar.
+"erzincan-depremi-1939":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I}=P;
+  let s=`
+    <path d="M0 224 83 176 128 196 228 146 263 173 338 128 382 159 415 151 489 191 541 160 647 217 725 173 800 208V284H0Z" fill="${f1}"/>
+    <path d="M128 196 228 146 263 173 229 162 206 178 187 177ZM263 173 338 128 382 159 415 151 456 173 416 160 397 170 373 165 356 175 338 145 320 162 306 157ZM489 191 541 160 589 185 546 172 531 177 518 176Z" fill="#fff" opacity=".58"/>
+    <path d="M0 240Q160 212 308 235Q487 258 800 230V450H0Z" fill="${s2}"/>
+    <path d="M0 284Q156 247 326 271Q549 296 800 266V450H0Z" fill="#fff" opacity=".21"/>
+    <path d="M0 336Q197 300 330 326Q539 366 800 300V450H0Z" fill="${f2}" opacity=".55"/>
+    <path d="M107 324 115 258 158 246 197 255 196 274 179 272 192 289 185 303 202 321Z" fill="${f1}"/>
+    <path d="M114 260 111 253 157 240 196 248 198 258 159 250Z" fill="#fff" opacity=".69"/>
+    <path d="M127 276H146V299H127ZM156 323V294H172L177 323Z" fill="${I}"/>
+    <path d="M197 275 188 284 193 292 184 305" fill="none" stroke="${I}" stroke-width="2" opacity=".73"/>
+    <path d="M225 324 225 275 243 271 255 280 266 266 294 269 309 326Z" fill="${s1}"/>
+    <path d="M225 275 241 265 255 273 265 260 294 265 294 271 267 269 256 281 241 272Z" fill="#fff" opacity=".61"/>
+    <path d="M271 282H287V303H271ZM239 325V296H251L256 325Z" fill="${I}"/>
+    <path d="M157 337 172 328 188 332 201 318 216 325 223 319 235 329 254 330 268 321 287 325 306 341Z" fill="${f1}"/>
+    <path d="M173 329 186 331 202 317 215 323M224 319 235 327M254 329 269 320 286 324" fill="none" stroke="#fff" stroke-width="3" opacity=".67"/>
+    <path d="M0 346Q115 331 166 347T307 351Q401 346 479 352Q641 364 800 335V450H0Z" fill="#fff" opacity=".19"/>
+  `;
+  for(let i=0;i<30;i++){
+    const x=(22+r()*756).toFixed(1);
+    const y=(116+r()*146).toFixed(1);
+    const size=(.55+r()*.85).toFixed(1);
+    s+=`<circle cx="${x}" cy="${y}" r="${size}" fill="#fff" opacity=".38"/>`;
+  }
+  return s;
+},
 };
 function scene(h){
   if(NOSCENE)return "";
