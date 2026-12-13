@@ -194,9 +194,10 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Notlar: Anastasia'da insan figürü yok (orman + DNA sarmalı), mevsim yaz. İbn Battuta'da kervan yok (metin "tek başına" diyor). Jesse Owens'ta gamalı haç/bayrak/kartal/halka yok; Maraton Kapısı'nda küçük meşale çanağı var. Armada hilalinin ucu sağ alt sakin bölgeye biraz taşıyor, yıl yazısının altı yine boş deniz.
 - Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok.
 
-## Sohbet — 13 Aralık 2026 (akşam): 10 yeni kapak (dal `sohbet/sahne-10e`; CEO "birleştir" bekliyor → v14.22)
+## Sohbet — 13 Aralık 2026 (akşam): 10 yeni kapak (dal `sohbet/sahne-10e`; **v14.22 YAYINDA**)
 - Seçim: Search Console gösterimine göre kapağı olmayan ilk 10: Lidya'da İlk Sikkeler, Anafartalar, Seydi Ali Reis, Mandela, Hammurabi, Tambora, Kapalıçarşı, Kannai, Evliya Çelebi, Sivas Kongresi. Birleşince 87 hikâyede özel sahne (54 kaldı).
 - 10 Fable 5.2 ajanı, ayrı worktree/port. 15:50 civarı 5 saatlik sınıra takıldık (4 ajan aynı anda); 18:10 sonrası kaldıkları yerden devam ettiler. Ders: aynı anda en fazla 3 ajan.
 - Görev şablonu yeniden yazıldı: /home/claude/yeni/SAHNE_GOREV.md (geçici).
 - Notlar: Anafartalar, Sivas'ta Mustafa Kemal figürü yok; Evliya Çelebi'de rüya ve dinî öğe yok (minaresiz şehir, yol, defter); Hammurabi stelinin kabartma alanı boş (tanrı figürü yok), sahne tapınak avlusu yerine nehir kıyısı meydanı; Kapalıçarşı bedesten kubbeleri içeriden, alemsiz; Tambora'da yalnız patlama (yaz karı yok).
 - Derleme + dogrula (96/0) + ceviri_ci (0) geçti; yeni renk kodu yok. Toplu önizleme: /home/claude/yeni/Kapaklar-10e.jpg (geçici).
+- Sıradaki öneriler: sonraki 10 kapak (kalan 54'ten; aynı anda en fazla 3 ajan); 2 yeni hikâye 8 dilde (CEO onayı bekliyor); AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor). Zamanname hatırlatmaları (24 Ara, 5 Oca ×2) eski sohbetlerde kurulu duruyor.
