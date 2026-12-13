@@ -162,3 +162,4 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Code — 13 Aralık 2026
 - **Açık dal `claude/sekiz-dil` (C3, 8 dil altyapısı):** hazır, CI geçti; AdSense onayından sonra CEO "birleştir" deyince main'e alınacak (v15.0). Yasal sayfaların yeni dil metinleri sohbetin işi. Dal, v14.18.10 (ENIAC) sonrası main ile güncellendi.
 - **Gece derlemesi üç saate kuruldu** (v14.18.11 yayında): 00:13, 01:43, 04:13 İstanbul; gecede en fazla bir derleme. Ayrıntı: docs/CODE-ISLERI.md C1 eki.
+- **v14.18.12 yayında (13 Ara):** Denetim parti 4 (Cumhuriyetin İlanı, Trablusgarp, Saraybosna, Vezüv, Spyridon Louis). En çok okunan 20 hikâyenin bağımsız denetimi tamamlandı: hiçbirinde ciddi hata ya da uydurma alıntı yok; toplam ~25 küçük düzeltme 4 dilde yayında. Açık not: Erzurum Kongresi telgraf saatleri Nutuk ile karşılaştırılacak.
