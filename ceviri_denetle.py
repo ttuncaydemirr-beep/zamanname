@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Çeviri denetçisi.
 Kullanım: python3 ceviri_denetle.py <dil> [bölüm]
-  <dil>   en | de | ar
+  <dil>   en | de | ar | es | pt | ru | id
   [bölüm] isteğe bağlı: ataturk, savaslar, liderler ... (data/<bölüm>.json). Verilmezse tüm bölümler.
 Yapıyı (öğe sayıları) ve sayıları (kaynaktaki 2+ basamaklı sayılar çeviride var mı) denetler.
 Çeviriler data/ceviri/<dil>/ altındaki bütün .json dosyalarından okunur (anahtar = hikâye id)."""

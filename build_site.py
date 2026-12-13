@@ -20,8 +20,18 @@ from zn_ortak import ROOT, veriyi_yukle, veri_json
 KOK = "https://zamanname.com"
 ADSENSE_PUB = "pub-3269207938446570"   # Demir Games Studio AdSense yayıncı kimliği
 UMAMI_ID = "b15865dc-9d25-410f-8d03-90b09e52efb8"   # Umami Cloud "Website ID" (çerezsiz ziyaretçi ölçümü); boşsa ölçüm kodu eklenmez
-DILLER = ["tr", "en", "de", "ar"]
-OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR"}
+# Diller: sıra = dil seçicideki sıra. Yeni dil eklerken: DIL_AD, OG_LOCALE, YASAL, NOT_FOUND ve site.src.html'de
+# I18N / CAT_T / ERA_T / LANGS / LOC; data/ceviri/<dil>/ klasörü (boş hepsi.json ile) dilin açık olduğunu gösterir.
+DIL_AD = {"tr": "Türkçe", "en": "English", "de": "Deutsch", "ar": "العربية",
+          "es": "Español", "pt": "Português", "ru": "Русский", "id": "Bahasa Indonesia"}
+DILLER = list(DIL_AD)
+RTL = {"ar"}
+# Bir dil, en az DIL_ESIK hikâyesi çevrilince "açık" sayılır: ana sayfası Google'a açılır, site haritasına,
+# hreflang'a, dil seçiciye ve 404 alt bilgisine girer. O zamana kadar /<dil>/ sayfaları üretilir ama noindex'tir.
+DIL_ESIK = 10
+ACIK = list(DILLER)   # main() çevirilere bakıp günceller
+OG_LOCALE = {"tr": "tr_TR", "en": "en_GB", "de": "de_DE", "ar": "ar_AR",
+             "es": "es_ES", "pt": "pt_BR", "ru": "ru_RU", "id": "id_ID"}
 YAYINCI = {"@type": "Organization", "name": "Demir Games Studio", "url": "https://ttuncaydemirr-beep.github.io/", "sameAs": ["https://www.instagram.com/zamanname.com.tr/", "https://www.youtube.com/@zamannamecom"]}
 LOGO = {"@type": "ImageObject", "url": "https://zamanname.com/icon-512.png", "width": 512, "height": 512}
 YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
@@ -29,7 +39,21 @@ YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
     "en": ["/en/privacy/", "/en/about/", "/en/contact/", "/en/how-we-work/"],
     "de": ["/de/datenschutz/", "/de/ueber-uns/", "/de/kontakt/", "/de/so-arbeiten-wir/"],
     "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/", "/ar/how-we-work/"],
+    "es": ["/es/privacidad/", "/es/sobre-nosotros/", "/es/contacto/", "/es/como-trabajamos/"],
+    "pt": ["/pt/privacidade/", "/pt/sobre/", "/pt/contato/", "/pt/como-trabalhamos/"],
+    "ru": ["/ru/privacy/", "/ru/about/", "/ru/contact/", "/ru/how-we-work/"],
+    "id": ["/id/privasi/", "/id/tentang/", "/id/kontak/", "/id/cara-kerja/"],
 }
+
+
+def yazi_yonu(l):
+    return "rtl" if l in RTL else "ltr"
+
+
+def yasal(l, i):
+    """l dilindeki yasal sayfa adresi; o dilin sayfası statik/ altında henüz yoksa İngilizcesi."""
+    yol = YASAL[l][i]
+    return yol if (ROOT / "statik" / yol.strip("/") / "index.html").is_file() else YASAL["en"][i]
 GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar", "kaynakLink", "kesinlik"]   # kaynakLink: zn_ortak hesaplar; kesinlik: "kesin olan / tartışmalı olan" kutusu
 LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji", "seoBaslik"]   # seoBaslik: isteğe bağlı Google başlığı
 OG_SURUM = "og-v4"   # v4: oxipng ile kayıpsız ek sıkıştırma
@@ -83,7 +107,7 @@ def fontlari_cikar(css):
         stil = "-italic" if "font-style:italic" in blok else ""
         agirlik = re.search(r"font-weight:([0-9 ]+);", blok).group(1).strip()
         ur = re.search(r"unicode-range:U\+([0-9A-F]+)", blok).group(1)
-        alt = {"0000": "latin", "0100": "latin-ext", "0600": "arabic"}.get(ur, ur.lower())
+        alt = {"0000": "latin", "0100": "latin-ext", "0301": "cyrillic", "0600": "arabic"}.get(ur, ur.lower())
         agirlik = "" if " " in agirlik else "-" + agirlik
         return f"{aile}{stil}{agirlik}-{alt}"
     def degistir(m):
@@ -198,7 +222,7 @@ def og_html(svg, baslik, yil, kat, renk, dil, ana=False, alt=""):
     kat_html = f'<div class="cat" style="color:{renk}"><i></i>{esc(kat)}</div>' if kat else ""
     alt_html = f'<div class="sub">{esc(alt)}</div>' if alt else ""
     marka = f'<div class="brand"><img src="{OG_SIMGE}" alt="">Zamanname</div>' if not ana else f'<img class="amb" src="{OG_AMBLEM}" alt="">'
-    return (f'<div id="og" class="{"ana" if ana else ""}" lang="{dil}" dir="{"rtl" if dil == "ar" else "ltr"}">'
+    return (f'<div id="og" class="{"ana" if ana else ""}" lang="{dil}" dir="{yazi_yonu(dil)}">'
             f'<div class="sc">{svg}</div><div class="shade"></div>'
             f'{marka}{yil_html}'
             f'<div class="txt">{kat_html}<div class="ttl{uzun}">{esc(baslik)}</div>{alt_html}</div></div>')
@@ -283,7 +307,7 @@ def kabuk(shell, C, l, ev):
             f'id="rnd" type="button" aria-label="{esc(t("rnd"))}" title="{esc(t("rnd"))}"')
     s = tek(s, 'class="legal" aria-label="Site bilgileri"', f'class="legal" aria-label="{esc(t("legalAria"))}"')
     secenek = "".join(f'<option value="{k}"{" selected" if k == l else ""}>{v}</option>'
-                      for k, v in [("tr", "Türkçe"), ("en", "English"), ("de", "Deutsch"), ("ar", "العربية")])
+                      for k, v in DIL_AD.items() if k in ACIK or k == l)
     s = tek(s, '<select id="lang" aria-label="Dil"></select>', f'<select id="lang" aria-label="{esc(t("langAria"))}">{secenek}</select>')
     ana = "/" if l == "tr" else f"/{l}/"
     s = tek(s, '<a class="brand" href="#">', f'<a class="brand" href="{ana}">')
@@ -293,7 +317,7 @@ def kabuk(shell, C, l, ev):
     s = tek(s, 'id="secMenu" role="menu" aria-label="Bölümler"', f'id="secMenu" role="menu" aria-label="{esc(t("sections"))}"')
     s = tek(s, '<span class="lcode" id="lcode" aria-hidden="true">TR</span>', f'<span class="lcode" id="lcode" aria-hidden="true">{l.upper()}</span>')
     for i, (eski) in enumerate(YASAL["tr"]):
-        s = tek(s, f'data-legal="{i}" href="{eski}"', f'data-legal="{i}" href="{YASAL[l][i]}"')
+        s = tek(s, f'data-legal="{i}" href="{eski}"', f'data-legal="{i}" href="{yasal(l, i)}"')
     for k, v in ev.items():
         s = v(s)
     return s
@@ -307,6 +331,9 @@ def main():
     for s in sorunlar: print("  ⚠", s)
     hik = {h["id"]: h for h in veri["hikayeler"]}
     cev = veri["ceviri"]
+    ACIK[:] = [l for l in DILLER if l == "tr" or len(cev.get(l, {})) >= DIL_ESIK]
+    kapali = [l for l in DILLER if l not in ACIK]
+    if kapali: print(f"Henüz açılmayan diller (< {DIL_ESIK} çeviri; sayfalar noindex, haritada yok): {', '.join(kapali)}")
 
     if DIST.exists(): shutil.rmtree(DIST)
     DIST.mkdir()
@@ -314,6 +341,8 @@ def main():
     # 1) Ortak dosyalar: yazı tipleri, CSS, JS
     css, shell, js = kaynagi_bol(src)
     css, fontlar = fontlari_cikar(css)
+    js, n = re.subn(r"const LEGAL=\{.*?\};", lambda m: "const LEGAL=" + jdump({l: [yasal(l, i) for i in range(4)] for l in DILLER}) + ";", js, count=1)
+    assert n == 1, "site.src.html'de const LEGAL bulunamadı"
     for lis in sorted((ROOT / "fontlar-lisans").glob("*")):
         yaz(f"assets/fonts/{lis.name}", lis.read_bytes())
     css_ad = f"assets/site.{ozet_hash(css)}.css"; yaz(css_ad, css)
@@ -390,7 +419,9 @@ def main():
     def head(l, baslik, aciklama, kanonik, alternatif, og_resim, og_tip, ld, ek=""):
         alt = "".join(f'\n<link rel="alternate" hreflang="{a}" href="{u}">' for a, u in alternatif)
         loc_alt = "".join(f'\n<meta property="og:locale:alternate" content="{OG_LOCALE[a]}">' for a, _ in alternatif if a not in ("x-default", l))
-        on_yukle = [font["noto-naskh-arabic-400-arabic"]] if l == "ar" else [font["literata-latin"]] + ([font["literata-latin-ext"]] if l == "tr" else [])
+        on_yukle = ([font["noto-naskh-arabic-400-arabic"]] if l == "ar" else
+                    [font["literata-latin"]] + ([font["literata-latin-ext"]] if l == "tr" else [])
+                    + ([font["literata-cyrillic"]] if l == "ru" else []))
         pre = "".join(f'\n<link rel="preload" href="/assets/fonts/{f}" as="font" type="font/woff2" crossorigin>' for f in on_yukle)
         if l == "tr":   # Türkçe adreste: eski #h- bağlantısı ya da dil seçiciyle seçilmiş dil varsa o dildeki adrese geç
             yon = ("(function(){var m=location.hash.match(/^#h-([a-z0-9-]+)$/);if(m){location.replace('/h/'+m[1]+'/');return}"
@@ -401,10 +432,10 @@ def main():
             yon = ("(function(){var m=location.hash.match(/^#h-([a-z0-9-]+)$/);if(m){location.replace('/h/'+m[1]+'/');return}"
                    f"try{{sessionStorage.setItem('zi-dil-s','{l}')}}catch(e){{}}}})();")
         return f"""<!DOCTYPE html>
-<html lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}">
+<html lang="{l}" dir="{yazi_yonu(l)}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">{"" if l in ACIK else chr(10) + '<meta name="robots" content="noindex">'}
 <title>{esc(baslik)}</title>
 <meta name="description" content="{esc(aciklama)}">
 <link rel="canonical" href="{kanonik}">{alt}
@@ -436,7 +467,7 @@ def main():
 """
 
     def ayar(l):
-        return jdump({"dil": l, "idx": idx_ad, "ov": ov_ad, "ara": ara_ad, "soru": soru_ad})
+        return jdump({"dil": l, "idx": idx_ad, "ov": ov_ad, "ara": ara_ad, "soru": soru_ad, "acik": ACIK})
 
     def son(l, govde):
         return f"{govde}\n<script>window.__ZN={ayar(l)};</script>\n<script defer src=\"/{js_ad}\"></script>\n</body>\n</html>\n"
@@ -451,7 +482,7 @@ def main():
     bugun = datetime.date.today().isoformat()
     og_isler = []
     # Ana sayfalar
-    ana_alt = [(l, url(l)) for l in DILLER] + [("x-default", url("tr"))]
+    ana_alt = [(l, url(l)) for l in ACIK] + [("x-default", url("tr"))]
     for l in DILLER:
         hp = on["home"][l]
         baslik = f"Zamanname · {C.t(l, 'brandTag')}"
@@ -480,7 +511,7 @@ def main():
         assert 'data-ssr="' in govde and "<option" in govde
         yol = "index.html" if l == "tr" else f"{l}/index.html"
         yaz(yol, head(l, baslik, aciklama, url(l), ana_alt, og, "website", ld) + son(l, govde))
-        sayfa_listesi.append((yol, ana_alt, bugun))
+        if l in ACIK: sayfa_listesi.append((yol, ana_alt, bugun))
         og_isler.append((f"og/{'' if l == 'tr' else l + '/'}zamanname.png",
                          og_html(on["scene_ana"], "Zamanname", "", C.t(l, "brandTag"), "#fff8e8", l, ana=True,
                                  alt=re.sub(r"<[^>]+>", "", C.t(l, "heroH")))))
@@ -488,7 +519,7 @@ def main():
     for l in DILLER:
         for hid, st in on["story"][l].items():
             h = hik[hid]
-            diller = ["tr"] + [x for x in DILLER[1:] if hid in cev.get(x, {})]
+            diller = ["tr"] + [x for x in DILLER[1:] if x in ACIK and hid in cev.get(x, {})]
             alt = [(x, url(x, hid)) for x in diller] + [("x-default", url("tr", hid))]
             kanonik = url(l, hid)
             # Google başlığı: hikâyede/çeviride "seoBaslik" varsa o (konu adı + yıl + şiirsel başlık), yoksa hikâye başlığı.
@@ -516,13 +547,13 @@ def main():
             yol = (f"h/{hid}/index.html" if l == "tr" else f"{l}/h/{hid}/index.html")
             yaz(yol, head(l, baslik, aciklama, kanonik, alt, og, "article", ld,
                           ek=f'\n<meta property="article:section" content="{esc(st["cat"])}">\n<meta property="article:published_time" content="{yayin.get(hid, bugun)}">\n<meta property="article:modified_time" content="{tarih_d}">') + son(l, govde))
-            sayfa_listesi.append((yol, alt, tarih_d))
+            if l in ACIK: sayfa_listesi.append((yol, alt, tarih_d))
             renk = KAT_RENK.get(h["kategori"], "#fff8e8")
             og_isler.append((f"og/{'' if l == 'tr' else l + '/'}{hid}.png",
                              og_html(on["scene"][hid], st["baslik"], st["year"], f"{st['cat']} · {st['era']}", renk, l)))
 
     # 5) 404
-    harita = {h["id"]: "".join(x[0] for x in DILLER[1:] if h["id"] in cev.get(x, {})) for h in veri["hikayeler"]}
+    harita = {h["id"]: ",".join(x for x in DILLER[1:] if h["id"] in cev.get(x, {})) for h in veri["hikayeler"]}
     yaz("404.html", sayfa_404(css_ad, font, harita, C))
 
     # 6) Diğer dosyalar
@@ -605,7 +636,7 @@ def main():
     # Özet
     dosyalar = [p for p in DIST.rglob("*") if p.is_file()]
     toplam = sum(p.stat().st_size for p in dosyalar)
-    print(f"{len(veri['hikayeler'])} hikâye; sayfa: " + ", ".join(f"{l} {len(on['story'][l])}" for l in DILLER) + " (+4 ana sayfa, 404)")
+    print(f"{len(veri['hikayeler'])} hikâye; sayfa: " + ", ".join(f"{l} {len(on['story'][l])}" for l in DILLER) + f" (+{len(DILLER)} ana sayfa, 404)")
     print(f"sitemap: {len(sayfa_listesi)} adres")
     print(f"dist/: {len(dosyalar)} dosya, {toplam/1024/1024:.1f} MB")
 
@@ -634,32 +665,39 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 140 800 800"><
 """
 
 
+NOT_FOUND = {  # 404 sayfası: t başlık, p açıklama, a ana sayfa bağlantısı, g yönlendirme notu
+    "tr": ["Sayfa bulunamadı", "Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.", "Ana sayfaya dön", "Yönlendiriliyorsun…"],
+    "en": ["Page not found", "The page you are looking for may have moved or may never have existed.", "Back to the home page", "Redirecting…"],
+    "de": ["Seite nicht gefunden", "Die gesuchte Seite wurde vielleicht verschoben oder hat nie existiert.", "Zur Startseite", "Weiterleitung …"],
+    "ar": ["الصفحة غير موجودة", "ربما نُقلت الصفحة التي تبحث عنها أو لم تكن موجودة أصلًا.", "العودة إلى الصفحة الرئيسية", "جارٍ التحويل…"],
+    "es": ["Página no encontrada", "Es posible que la página que buscas se haya movido o que nunca haya existido.", "Volver a la página de inicio", "Redirigiendo…"],
+    "pt": ["Página não encontrada", "A página que você procura pode ter mudado de lugar ou talvez nunca tenha existido.", "Voltar à página inicial", "Redirecionando…"],
+    "ru": ["Страница не найдена", "Страница, которую ты ищешь, могла переехать или никогда не существовала.", "На главную", "Перенаправляем…"],
+    "id": ["Halaman tidak ditemukan", "Halaman yang kamu cari mungkin sudah dipindahkan atau memang tidak pernah ada.", "Kembali ke beranda", "Mengalihkan…"],
+}
+
+
 def sayfa_404(css_ad, font, harita, C):
-    metin = {l: {"t": {"tr": "Sayfa bulunamadı", "en": "Page not found", "de": "Seite nicht gefunden", "ar": "الصفحة غير موجودة"}[l],
-                 "p": {"tr": "Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.",
-                       "en": "The page you are looking for may have moved or may never have existed.",
-                       "de": "Die gesuchte Seite wurde vielleicht verschoben oder hat nie existiert.",
-                       "ar": "ربما نُقلت الصفحة التي تبحث عنها أو لم تكن موجودة أصلًا."}[l],
-                 "a": {"tr": "Ana sayfaya dön", "en": "Back to the home page", "de": "Zur Startseite", "ar": "العودة إلى الصفحة الرئيسية"}[l],
-                 "g": {"tr": "Yönlendiriliyorsun…", "en": "Redirecting…", "de": "Weiterleitung …", "ar": "جارٍ التحويل…"}[l],
-                 "b": C.t(l, "brandTag")} for l in DILLER}
+    metin = {l: dict(zip("tpag", NOT_FOUND[l]), b=C.t(l, "brandTag"), d=yazi_yonu(l)) for l in DILLER}
+    kodlar = "|".join(DILLER)
+    sab = jdump(sorted({y.strip("/").split("/")[-1] for l in YASAL for y in YASAL[l]}))
     js = """(function(){var IDS=__IDS__,T=__T__;
 var tr="çğıöşüâîûÇĞİÖŞÜÂÎÛ",en="cgiosuaiuCGIOSUAIU";
 function slug(s){s=String(s||"");var o="";for(var i=0;i<s.length;i++){var k=tr.indexOf(s[i]);o+=k<0?s[i]:en[k]}return o.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
 var p;try{p=decodeURIComponent(location.pathname)}catch(e){p=location.pathname}
-var lm=p.match(/^\\/(en|de|ar|tr)(\\/|$)/),L=lm&&lm[1]!=="tr"?lm[1]:"tr";
-function url(id){var a=IDS[id];return (L!=="tr"&&a.indexOf(L[0])>=0?"/"+L+"/":"/")+"h/"+id+"/"}
+var lm=p.match(/^\\/(__KOD__)(\\/|$)/),L=lm&&lm[1]!=="tr"?lm[1]:"tr";
+function url(id){var a=IDS[id].split(",");return (L!=="tr"&&a.indexOf(L)>=0?"/"+L+"/":"/")+"h/"+id+"/"}
 function find(seg){seg=slug(String(seg).replace(/\\.html?$/,"").replace(/^h-/,""));if(!seg||seg.length<4)return null;if(IDS[seg]!=null)return seg;if(seg.length<8)return null;
   var c=Object.keys(IDS).filter(function(i){return i.indexOf(seg)===0||seg.indexOf(i)===0});return c.length===1?c[0]:null}
-var SAB=["gizlilik","hakkimizda","iletisim","nasil-hazirliyoruz","privacy","about","contact","how-we-work","datenschutz","ueber-uns","kontakt","so-arbeiten-wir"],seg0=p.split("/").filter(Boolean),k0=seg0[0]&&/^(en|de|ar)$/.test(seg0[0])?1:0;
+var SAB=__SAB__,seg0=p.split("/").filter(Boolean),k0=seg0[0]&&/^(__KOD__)$/.test(seg0[0])&&seg0[0]!=="tr"?1:0;
 if(seg0[k0]&&SAB.indexOf(seg0[k0])>=0&&seg0.length>k0+1){location.replace("/"+seg0.slice(0,k0+1).join("/")+"/");return}
 var cand=[],hm=location.hash.match(/#h-([^&]+)/);if(hm)cand.push(hm[1]);
 p.split("/").filter(Boolean).reverse().forEach(function(s){cand.push(s)});
 for(var i=0;i<cand.length;i++){var id=find(cand[i])||find(String(cand[i]).replace(/th/gi,"t"));if(id){document.getElementById("yon").hidden=false;location.replace(url(id));return}}
-var x=T[L];document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+var x=T[L];document.documentElement.lang=L;document.documentElement.dir=x.d;
 document.getElementById("t").textContent=x.t;document.getElementById("p").textContent=x.p;var a=document.getElementById("a");a.textContent=x.a;a.href=L==="tr"?"/":"/"+L+"/";
 document.getElementById("b").textContent=x.b;document.getElementById("yon").textContent=x.g;document.title=x.t+" · Zamanname"})();"""
-    js = js.replace("__IDS__", jdump(harita)).replace("__T__", jdump(metin))
+    js = js.replace("__IDS__", jdump(harita)).replace("__T__", jdump(metin)).replace("__KOD__", kodlar).replace("__SAB__", sab)
     m = metin["tr"]
     return f"""<!DOCTYPE html>
 <html lang="tr" dir="ltr">
@@ -684,7 +722,7 @@ document.getElementById("b").textContent=x.b;document.getElementById("yon").text
     <p class="label" id="yon" style="color:var(--muted);margin-top:14px" hidden>{m["g"]}</p>
     <p style="margin-top:26px"><a class="tbtn" id="a" href="/">{m["a"]}</a></p></div>
   </section>
-  <footer><span>Zamanname</span><span><a href="/">Türkçe</a> · <a href="/en/">English</a> · <a href="/de/">Deutsch</a> · <a href="/ar/">العربية</a></span></footer>
+  <footer><span>Zamanname</span><span>{" · ".join(f'<a href="{"/" if l == "tr" else "/" + l + "/"}" lang="{l}">{v}</a>' for l, v in DIL_AD.items() if l in ACIK)}</span></footer>
 </div>
 <script>{js}</script>
 </body>

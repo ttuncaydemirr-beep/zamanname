@@ -263,6 +263,38 @@ with sync_playwright() as p:
         # Zaman Garı (Aralık 2026): ana sayfa 9 bölümlü gar akışı + arşiv; sınır 8000 → 11800 px (arşiv rafları ~5850 px, gar bölümleri ~5400 px); 6 Aralık v14.11: 138 hikâyede 360 px'te ~11825 px ölçüldü (yeni eklenenler/gar satırlarındaki başlık uzunlukları), sınır 12000 px
         kontrol(f"telefon sayfa yüksekliği < 12000 px ({w})", r["h"] < 12000 and 50 <= r["c"] <= 62, f"yükseklik {r['h']} px, yapışkan çubuk {r['c']} px")
         ctx.close()
+    # 9b) Yeni diller (C3): ana sayfa taşmasız ve hatasız, dil/yön doğru, "henüz Türkçe" notu, Rusçada Kiril yazı tipi ve çoğul biçimler
+    import build_site as BS
+    for dil in [d for d in BS.DILLER if d not in ("tr", "en", "de", "ar")]:
+        for w in [320, 390, 1440]:
+            ctx, pg = sayfa(b, w, ls={})
+            git(pg, f"/{dil}/", 700)
+            r = pg.evaluate("""()=>{const d=document.documentElement;return {sw:d.scrollWidth,vw:innerWidth,lang:d.lang,dir:d.dir,
+              lcode:document.querySelector('#lcode').textContent,not:(document.querySelector('#trnote')||{}).textContent||'',
+              opt:document.querySelector('#lang').value,noindex:!!document.querySelector('meta[name=robots][content=noindex]'),
+              kart:document.querySelectorAll('#shelves .card').length,
+              kiril:performance.getEntriesByType('resource').some(e=>/literata-cyrillic/.test(e.name)),
+              secici:[...document.querySelectorAll('#lang option')].map(o=>o.value)}}""")
+            acik = len(VERI["ceviri"].get(dil, {})) >= BS.DIL_ESIK
+            ok = (r["sw"] <= r["vw"] and r["lang"] == dil and r["dir"] == "ltr" and r["lcode"] == dil.upper() and r["opt"] == dil
+                  and r["kart"] > 20 and r["noindex"] == (not acik) and (acik or r["not"].strip()) and not pg._hatalar
+                  and (r["kiril"] if dil == "ru" else (not r["kiril"] or "ru" in r["secici"])) and r["secici"] == [d for d in BS.DILLER if d == dil or len(VERI["ceviri"].get(d, {})) >= BS.DIL_ESIK or d == "tr"])
+            kontrol(f"yeni dil ana sayfası {w} /{dil}/", ok, f"{ {k: v for k, v in r.items() if k != 'not'} } {pg._hatalar[:2]}")
+            if dil == "ru" and w == 390:
+                # Ana sayfa alt yazısı hikâye sayısına göre çoğul alır: 141 → "один" biçimi (…1), 11–14 hariç
+                n = len(HIK); son2 = n % 100; son1 = n % 10
+                bek = "heroShort" + ("1" if son1 == 1 and son2 != 11 else "2" if 2 <= son1 <= 4 and not 12 <= son2 <= 14 else "")
+                hs = pg.evaluate("document.querySelector('#heroShort').textContent")
+                kalip = BS.Ceviri((ROOT / "site.src.html").read_text(encoding="utf-8")).I18N["ru"][bek]
+                ok = hs.replace("\u00a0", "").replace(" ", "") == kalip.replace("{n}", str(n)).replace(" ", "")
+                kontrol(f"Rusça çoğul biçimi ({n} → {bek})", ok, hs[:60])
+                pg.screenshot(path=str(OUT / "sonra-ru-390.png"))
+            ctx.close()
+        ctx, pg = sayfa(b, 390, ls={})
+        git(pg, f"/{dil}/yok-boyle-bir-sayfa/", 500)
+        r = pg.evaluate("({lang:document.documentElement.lang,t:document.querySelector('#t').textContent,a:document.querySelector('#a').getAttribute('href')})")
+        kontrol(f"404 sayfası {dil} dilinde", r["lang"] == dil and r["t"] == BS.NOT_FOUND[dil][0] and r["a"] == f"/{dil}/", str(r))
+        ctx.close()
     b.close()
 
 # 10) JS'siz HTML (curl yerine urllib): tam metin hâlâ var

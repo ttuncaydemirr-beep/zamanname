@@ -204,7 +204,7 @@ with sync_playwright() as p:
         ctx, pg = yeni(); bagla(pg, "tum")
         pg.add_init_script("document.addEventListener('DOMContentLoaded',()=>{window.__m=0;new MutationObserver(m=>window.__m+=m.length).observe(document.getElementById('reader'),{childList:true})})")
         uyumsuz, sayi = [], 0
-        for l in ["tr", "en", "de", "ar"]:
+        for l in idx["files"]:
             for hid in idx["files"][l]:
                 pg.goto(B + ("/" if l == "tr" else f"/{l}/") + f"h/{hid}/")
                 pg.wait_for_function("!document.querySelector('#reader').dataset.ssr")
@@ -214,7 +214,7 @@ with sync_playwright() as p:
         ctx.close()
         ctx, pg = yeni(390, 844, device_scale_factor=1, is_mobile=True); bagla(pg, "tum-mobil")
         tasan = []
-        for l in ["tr", "en", "de", "ar"]:
+        for l in idx["files"]:
             for hid in idx["files"][l]:
                 pg.goto(B + ("/" if l == "tr" else f"/{l}/") + f"h/{hid}/"); pg.wait_for_function("!document.querySelector('#reader').dataset.ssr")
                 sw = pg.evaluate("Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)")

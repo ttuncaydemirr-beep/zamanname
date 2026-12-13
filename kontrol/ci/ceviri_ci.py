@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Otomatik denetim (GitHub Actions) için çeviri denetimi sarmalayıcısı.
-ceviri_denetle.py'yi en, de, ar için çalıştırır; bilinen yanlış alarmları ayıklar.
+ceviri_denetle.py'yi data/ceviri/ altındaki her dil için (tr dışında) çalıştırır; bilinen yanlış alarmları ayıklar.
 Geriye kalan tek bir uyarı bile varsa çıkış kodu 1 olur (iş akışı kırmızıya döner).
 Kullanım: python3 kontrol/ci/ceviri_ci.py"""
 import pathlib, subprocess, sys
@@ -19,7 +19,8 @@ BILINEN = [
 ]
 
 kalan = 0
-for dil in ["en", "de", "ar"]:
+DILLER = sorted(d.name for d in (ROOT / "data" / "ceviri").iterdir() if d.is_dir() and d.name != "tr")
+for dil in DILLER:
     r = subprocess.run([sys.executable, str(ROOT / "ceviri_denetle.py"), dil], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         print(r.stdout, r.stderr); print(f"✗ {dil}: denetçi hata verdi"); kalan += 1; continue
