@@ -176,3 +176,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Sonuç: 48 hikâyede 102 Türkçe düzeltme, hepsi en/de/ar'ye işlendi. Uydurma alıntı yok; doğrulanamayan özgül ayrıntılar yumuşatıldı/çıkarıldı (ör. Karun 2011 cezası, Erzincan'da İnönü raporu, Concorde 7.574 $, Marconi McClure's, Hezarfen Galata hatırası, Noel samanlı başlık). Önemli düzeltmeler: Londra Yangını Hubert idam tarihi, Voynich 2023 Widemann kaydı, Ramazan ilk mahya (Fatih Camii), Güney Kutbu siyah bayrak, Bilge Kağan çeviri atfı, Kasparov 2017 kitabı, Sivas başkanlık oylaması.
 - Kontroller: derleme, dogrula 96/0, ceviri_ci 0 gerçek uyarı.
 - Kalan küçük notlar: Okmeydanı yilEtiketi "14 Eylül 1835" kesin yazıyor (metin Ünsal Yücel'e atıflı); Bilge Kağan alıntısındaki Talât Tekin çevirisi ve "22. satır" kitaptan kontrol edilebilir; Hattuşa'da 2026'da Kadeş antlaşmasının yeni parçası bulunduğu bilgisi denetçi notunda (doğrulanmadı, eklenmedi).
+
+## Sohbet — 13 Aralık 2026 (öğleden sonra): 10 yeni kapak (dal `sohbet/sahne-10c`, CEO onayı bekliyor → v14.20)
+- Özel kapak eklenenler (en çok okunan 20'den kapağı olmayan 10): Agatha Christie, Kunuri, Opportunity, Spyridon Louis, Erzurum Kongresi, Selanik'te Bir Çocuk, Takiyüddin, Attention Is All You Need, Cumhuriyetin İlanı, Trablusgarp. Toplam 67 hikâyede özel sahne (74 kaldı).
+- Her biri ayrı Fable 5.2 ajanı, ayrı worktree, ayrı port (aynı anda en fazla 4 ajan; sınıra takılmadı). Görev şablonu /home/claude/yeni/SAHNE_GOREV.md (geçici; kopyası bu dalda değil). Ajanlar dogrula.py çalıştırmaz, genel müdür sonda topluca çalıştırır.
+- Derleme + dogrula (96/0) + ceviri_ci (0) geçti. Hiçbir sahnede yeni renk kodu yok.
+- Not: Spyridon Louis sahnesi gündüz göğünü kendi boyar (scene()'in yıldızlarını örter). Cumhuriyet sahnesinde top atışları yok (yemek 28 Ekim akşamı, toplar 29 Ekim).
