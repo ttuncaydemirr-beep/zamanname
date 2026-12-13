@@ -158,3 +158,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **v14.18.8 yayında (13 Ara):** Denetim parti 2 (Mary Celeste, Apollo 13, Erzurum Kongresi, Opportunity, İstanbul'un Fethi): uydurma yok; Mary Celeste ödül oranı, Opportunity görüntü sayısı ve Spirit karşılaştırması, Apollo 13 kaynağı düzeltildi (4 dil). Açık not: Erzurum Kongresi telgraf saatleri Nutuk metniyle karşılaştırılacak. Sıradaki parti 11-15 CEO onayı bekliyor.
 - **v14.18.9 yayında (13 Ara):** Denetim parti 3 (Selanik'te Bir Çocuk, Takiyüddin, Attention Is All You Need, Kolomb, İbn Sina): ciddi hata yok, küçük düzeltmeler 4 dilde. Toplam 15 hikâye denetlendi. Sıradaki parti 16-20 (Cumhuriyetin İlanı, Trablusgarp/Derne, Saraybosna Suikastı, Vezüv/Pompeii, Spyridon Louis) CEO onayı bekliyor.
 - **v14.18.10 yayında (13 Ara):** ENIAC kesin/tartışmalı kutusu 5 tartışmalı madde yüzünden hiçbir dilde görünmüyordu (sınır 4); iki tarih maddesi birleştirildi, kutu 4 dilde görünüyor. Denetim parti 4 (16-20) başladı.
+
+## Code — 13 Aralık 2026
+- **Açık dal `claude/sekiz-dil` (C3, 8 dil altyapısı):** hazır, CI geçti; AdSense onayından sonra CEO "birleştir" deyince main'e alınacak (v15.0). Yasal sayfaların yeni dil metinleri sohbetin işi. Dal, v14.18.10 (ENIAC) sonrası main ile güncellendi.
+- **Gece derlemesi üç saate kuruldu** (v14.18.11 yayında): 00:13, 01:43, 04:13 İstanbul; gecede en fazla bir derleme. Ayrıntı: docs/CODE-ISLERI.md C1 eki.

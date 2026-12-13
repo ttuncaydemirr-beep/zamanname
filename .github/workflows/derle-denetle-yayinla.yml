@@ -1,11 +1,13 @@
 # Zamanname — otomatik derleme, denetim ve yayın
 #
-# Her push ve PR'da:   derle (build.py + build_site.py) → çeviri denetimi (en/de/ar) → 96 tasarım kontrolü.
+# Her push ve PR'da:   derle (build.py + build_site.py) → çeviri denetimi → tasarım kontrolleri.
 # Yalnızca şu durumlarda, denetimler geçerse dist/ içeriği `yayin` dalına yayınlanır (geçmiş korunur):
 #   - main dalına push
 #   - v ile başlayan bir etiket (ör. v12.1) push edildiğinde
-#   - Her gece 00.05'te (İstanbul saati; zamanlanmış çalışma, yalnız main) — içerik değişmese de
-#     günün hikâyesi gibi tarihe bağlı bölümler o günün sabit HTML'ine yazılsın diye
+#   - Her gece (İstanbul saati; zamanlanmış çalışma, yalnız main) — içerik değişmese de günün hikâyesi gibi
+#     tarihe bağlı bölümler o günün sabit HTML'ine yazılsın diye. GitHub zamanlanmış çalışmaları saatlerce
+#     geciktirebildiği için üç saate kurulu (00.13, 01.43, 04.13); o gün gece yarısından sonra main'den
+#     başarılı bir yayın zaten varsa (önceki gece çalışması ya da bir birleştirme) sonraki çalışmalar derlemeden kapanır.
 #   - Actions sekmesinden elle çalıştırıp "dry_run" kutusunun işaretini kaldırdığınızda (main veya v* etiketi seçiliyse)
 # Elle çalıştırmada "dry_run" işaretliyse (varsayılan) hiçbir şey yayınlanmaz; dist/ yalnızca indirilebilir artefakt olur.
 name: Derle, denetle, yayınla
@@ -16,9 +18,11 @@ on:
     tags: ['v*']
   pull_request:
   schedule:
-    # 21:05 UTC = 00:05 İstanbul (Türkiye 2016'dan beri yaz saati uygulamıyor, UTC+3 sabit).
-    # GitHub zamanlanmış çalışmaları yoğunlukta birkaç dakika–yarım saat gecikebilir; sorun değil.
-    - cron: '5 21 * * *'
+    # İstanbul = UTC+3 sabit (Türkiye 2016'dan beri yaz saati uygulamıyor). Dakikalar :00/:30 dışında
+    # seçildi (o anlarda GitHub kuyruğu en yoğun). 9–11 Aralık'ta tek saatli çalışma 8–14 saat gecikti.
+    - cron: '13 21 * * *'   # 00:13 İstanbul
+    - cron: '43 22 * * *'   # 01:43 İstanbul
+    - cron: '13 1 * * *'    # 04:13 İstanbul
   workflow_dispatch:
     inputs:
       dry_run:
@@ -34,8 +38,34 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  gece:
+    name: Gece — bugün yayın yapıldı mı
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      atla: ${{ steps.bak.outputs.atla }}
+    steps:
+      - name: İstanbul gece yarısından sonra main'den başarılı yayın var mı
+        id: bak
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gun=$(TZ=Europe/Istanbul date +%F)
+          T=$(date -u -d "$gun 00:00 +0300" +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/derle-denetle-yayinla.yml/runs?branch=main&status=success&created=%3E%3D$T&per_page=100" \
+                --jq '[.workflow_runs[] | select(.event == "push" or .event == "schedule")] | length') || n=0
+          echo "İstanbul günü $gun (>= $T UTC): main'de $n başarılı yayın"
+          if [ "${n:-0}" -gt 0 ]; then echo "atla=true" >> "$GITHUB_OUTPUT"; echo "::notice::Bugün zaten yayın yapılmış; bu gece çalışması atlandı."; else echo "atla=false" >> "$GITHUB_OUTPUT"; fi
+
   derle-denetle:
     name: Derle ve denetle
+    needs: gece
+    # gece işi yalnız zamanlanmış çalışmada koşar; diğer olaylarda "atlandı" olur, bu iş yine çalışır.
+    # gece işi hata verirse de derlenir (güvenli taraf).
+    if: ${{ !cancelled() && needs.gece.outputs.atla != 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
@@ -68,7 +98,7 @@ jobs:
       - name: Çok sayfalı site (build_site.py → dist/)
         run: python3 build_site.py
 
-      - name: Çeviri denetimi (en, de, ar; bilinen yanlış alarmlar hariç)
+      - name: Çeviri denetimi (data/ceviri/ altındaki diller; bilinen yanlış alarmlar hariç)
         run: python3 kontrol/ci/ceviri_ci.py
 
       - name: Yerel sunucuyu başlat
@@ -113,7 +143,9 @@ jobs:
   yayinla:
     name: yayin dalına yayınla
     needs: derle-denetle
+    # !cancelled() + açık sonuç kontrolü: üstteki gece işi atlandığında (push vb.) yayın atlanmasın.
     if: >-
+      !cancelled() && needs.derle-denetle.result == 'success' &&
       (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')) &&
       (github.event_name == 'push' || github.event_name == 'schedule' ||
        (github.event_name == 'workflow_dispatch' && !inputs.dry_run))
