@@ -1,4 +1,4 @@
-assets/app.3b2b26f84c.js
+assets/app.01e0faa7e3.js
 assets/data/ar/abebe-bikila-roma-maratonu-1960.e9a29cd2.json
 assets/data/ar/adana-gorusmesi-1943.eb98ac49.json
 assets/data/ar/agatha-christie-kayboluyor-1926.f3d90cbe.json
