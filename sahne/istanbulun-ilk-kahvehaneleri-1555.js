@@ -1,4 +1,4 @@
-// Tahtakale'de kulpsuz kahve fincanları, cezve, sedir ve yüzsüz müşteriler.
+// Tahtakale kahvehanesinde sedirlerde oturan yüzsüz müşteriler, mangal, ibrik ve fincanlar.
 "istanbulun-ilk-kahvehaneleri-1555":(P,r)=>{
   const {s1,s2,f1,f2,ink:I,sun,uid}=P;
   const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -39,16 +39,19 @@
   const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
   const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
 
-  let s=rect(0,0,800,293,f2)+lit(231,175,229,125,sun,.59);
-  s+=wall(0,114,324,156)+path("M390 108h233v150H390Z",I)+path("M400 119h210v126H400Z",s2)+ridge(153,f1);
-  s+=rect(485,112,7,143,I)+rect(400,179,210,6,I)+path("M0 232 508 229 552 257 0 272Z",I);
-  s+=rect(0,239,342,17,f1)+fade(strokes(89,5,227,320,36,sun,16,-1),.41);
-  s+=figure(94,235,1.3)+figure(160,239,1.17)+figure(243,239,1.43)+figure(314,235,1.03);
-  s+=table(292)+shade(186,325,132,34);
-  const cup=(x,y,k)=>group(x,y,k,oval(0,22,32,8,I)+oval(0,18,28,6,s2)+path("M-16 0q1 23 11 25h10q10-2 12-25Z",sun,I,1.6)+oval(0,0,17,5,f2)+oval(0,0,13,3,I)+line("M-12 5q4 13 9 15",f1,1.2));
-  s+=cup(120,303,.76)+cup(211,307,1.15)+cup(271,289,.83);
-  s+=path("M136 283q-17-24-9-44h44q9 21-20 46Z",f1,I,2)+oval(149,240,23,6,I)+line("M132 248q-5 19 10 29m26-30 37-29 12-5",sun,2);
-  s+=fade(line("M210 300q-14-13-2-26t0-24m8 46q7-11 1-19m-95 21q-9-10-1-18",sun,2.6),.48);
-  s+=fade(strokes(72,3,308,296,62,sun,13,-2),.27);
+  let s=rect(0,0,800,270,s1)+halo("lamp",sun,.62);
+  s+=wall(0,113,800,160)+path("M0 113h800v14H0Z",I)+line("M0 138h800m-800 98h800",s2,2);
+  s+=path("M0 238h372v44H0Z",I)+path("M0 245h370v17H0Z",f2)+path("M0 245q74-17 153-12t212 11v9H0Z",f1);
+  s+=fade(repeat(30,i=>line("M"+(i*12)+" 245l8 8m-8 9 10 5",s2,1.1)),.63);
+  s+=path("M80 119v32m-19 20 18-21 20 21-7 12H68Z",I)+oval(80,176,15,7,sun)+oval(80,178,121,82,glow("lamp"));
+  s+=path("M274 112v24m-26 22 27-27 28 26-9 14h-36Z",I)+oval(275,161,22,6,sun)+oval(275,164,111,75,glow("lamp"));
+  s+=floor(277)+path("M0 284 307 265 455 290 0 345Z",f1)+fade(strokes(88,3,279,438,53,s2,21,-2),.62);
+  const guest=(x,y,k)=>group(x,y,k,oval(0,-54,9,10,I)+path("M-12-47Q0-54 11-46l15 27-9 5-10-12-1 16 24 11 8 12H-17l-15-9 7-11 13-6Z",I)+path("M-11-43q13-9 23 0l7 16-14-9-9 28-14 3Z",f1)+line("M-17 6q18 5 38 1m-15-30 20 7",s2,1.5));
+  s+=guest(54,263,1.3)+guest(127,262,1.16)+guest(262,264,1.29)+guest(325,253,.97);
+  s+=shade(189,334,116,22)+path("M133 306h118l-15 33H148Z",I)+oval(191,301,60,14,s2)+oval(191,297,53,11,f2);
+  s+=halo("ember",s2,.83)+oval(185,289,63,38,glow("ember"))+fade(repeat(14,i=>oval(q(149+r()*83),q(290+r()*11),2.3,1.6,sun)),.76);
+  s+=path("M169 288q-12-13-8-34h47q8 17-11 35Z",f1,I,2)+oval(184,254,24,5,I)+line("M200 256l40-30 10-2m-87 33q-3 15 13 27",sun,1.9);
+  const cup=(x,y,k)=>group(x,y,k,oval(0,14,20,5,I)+path("M-12 0q0 15 7 19H5q7-4 7-19Z",sun,I,1.3)+oval(0,0,12,4,f2));
+  s+=cup(92,319,1.16)+cup(278,305,1.04)+cup(115,339,.76)+fade(line("M183 251q-9-11 0-19t-2-17m11 35q8-11 5-19",sun,2),.63);
   return s;
 },
