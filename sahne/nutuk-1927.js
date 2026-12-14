@@ -1,4 +1,4 @@
-// Ankara salonunda boş kürsü ve yazısız konuşma dosyası. Atatürk figürü yok.
+// Kongre salonunda yüksek pencereler, dinleyici sıraları ve boş kürsü. Atatürk ve okunur yazı yok.
 "nutuk-1927":(P,r)=>{
   const {s1,s2,f1,f2,ink:I,sun,uid}=P;
   const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -39,20 +39,20 @@
   const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
   const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
 
-  let s=rect(0,0,800,285,f2)+lit(245,164,188,119,sun,.48);
-  s+=repeat(8,i=>{
-    const x=i*106;
-    return path("M"+x+" 108h90v145H"+x+"Z",i%2?f1:f2)+line("M"+(x+10)+" 244V118h70v126",s2,1.6)+line("M"+(x+17)+" 239V125h55v113",I,1);
-  });
-  s+=fade(path("M157 111h137l58 169H120Z",sun),.12)+floor(267);
-  s+=path("M0 282 361 255 476 276 385 305 0 323Z",f1,I,2)+line("M0 310l398-42m-331 47 355-36",s2,2);
-  s+=shade(245,329,100,19)+path("M166 292 289 273 306 294 274 316 184 327Z",I);
-  s+=path("M185 229l95-11 13 22-13 72-93 12-13-61Z",f2,I,2.4);
-  s+=path("M185 229l95-11 12 21-105 17-13-18Z",f1,I,2)+line("M194 260l75-14-6 59-66 10Z",s2,2.2);
-  s+=fade(strokes(50,201,260,55,47,sun,11,-4),.35);
-  s+=page("M185 227l67-18 29 5-65 22Z")+page("M184 223l66-20 27 9-64 20Z")+page("M190 219l53-20 23 7-51 20Z");
-  s+=line("M210 216l41-13m-33 20 48-15m-38 17 42-13",f1,1.1);
-  const seat=(x,y,k)=>group(x,y,k,path("M0 9v-22q0-12 13-13h36q13 2 14 12V8Z",I)+path("M5 8v-19q0-10 10-10h31q12 1 11 10V7Z",f1)+line("M9-12q4-6 15-6h23",s2));
-  s+=seat(-8,369,1.4)+seat(82,371,1.2)+seat(291,365,.65)+seat(36,333,.73);
+  let s=rect(0,0,800,285,f2)+halo("beam",sun,.43);
+  s+=path("M0 86 136 120h370l294-34v186H0Z",f1)+path("M0 86l137 36v106L0 301Z",f2)+path("M506 120 800 86v209l-294-64Z",f2);
+  s+=repeat(5,i=>{const x=149+i*68;return rect(x,126,42,70,I)+rect(x+4,130,34,61,sun)+rect(x+19,129,3,64,f1)+rect(x+3,156,36,3,f1);});
+  s+=fade(path("M157 191h32l-77 108H36Zm111 0h41l8 102H207Zm130 0h40l90 95h-83Z",sun),.19);
+  s+=oval(246,219,207,96,glow("beam"))+floor(265);
+  s+=path("M135 230 500 228 557 259 108 272Z",f1,I,2)+path("M109 261 554 251v17L109 279Z",I);
+  s+=shade(260,281,100,16)+path("M199 218l105-6 12 13-9 10-103 6-14-12Z",f1,I,2.4);
+  s+=path("M198 238l109-8-13 48-86 7Z",f2,I,2.5)+path("M218 247l73-6-6 29-62 7Z",f1)+fade(strokes(50,223,246,61,24,s2,7,-2),.53);
+  s+=page("M202 221l58-19 39 7-63 20Z")+page("M211 216l53-20 27 9-60 20Z");
+  const row=(x,y,n,k)=>group(x,y,k,repeat(n,i=>{
+    const a=i*35;
+    return path("M"+a+" 0h32v18H"+a+"Z",f1,I,1.4)+oval(a+16,-10,5.6,6,I)+path("M"+(a+6)+" 0q1-10 10-10t11 10Z",I)+line("M"+(a+3)+" 4h26",s2,1.3);
+  }));
+  s+=row(0,283,4,.79)+row(2,309,4,1)+row(8,345,4,1.17)+row(11,379,4,1.39)+row(206,306,3,.77)+row(196,339,3,1.03)+row(193,377,3,1.2);
+  s+=fade(strokes(111,13,282,776,103,s2,19,-2),.37);
   return s;
 },
