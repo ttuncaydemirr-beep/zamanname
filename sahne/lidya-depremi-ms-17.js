@@ -1,4 +1,4 @@
-// Sardes'te gece sarsıntısından sonra Paktolos kıyısında hasarlı evler. Sağ altta yalnız sakin toprak.
+// Gece sarsıntısı sırasında kent duvarları ve sütunlar çöküyor. Figür yok, yıl alanı sakin toprak.
 "lidya-depremi-ms-17":(P,r)=>{
   const {s1,s2,f1,f2,ink:I,sun,uid}=P;
   const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -39,14 +39,20 @@
   const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
   const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
 
-  let s=lit(514,147,180,102,"#fff",.37)+fade(oval(514,145,26,26,"#fff"),.8)+stars();
-  s+=ridge(143,f1)+fade(line("M72 201l70 5 31-23m82 8 68-30 52 20m32-10 25-20 65 50m104 6 50-16","#fff",1.3),.4);
-  s+=ground()+path("M0 282Q171 250 280 266T538 267Q593 257 647 260Q487 284 398 278T210 284Q73 298 0 319Z",s2);
-  s+=fade(line("M5 303q114-31 241-25m28-3q89-8 169 2m25-2 82-8","#fff",2.3),.46);
-  const house=(x,y,k)=>group(x,y,k,path("M0 3 2-59 27-74 62-64 70-41 58-38 66-25 55-17 68-3 58 8Z",f1,I,2)+path("M2-59 27-75 62-64 59-57 28-66 1-51Z",s2)+path("M9-26h16v23H9Zm26-19h15v14H35Z",I)+line("M9-30h16m10-17h15m-2 1-8 13 9 10-13 15",I,1.3)+grainWall(4,-51,49,47,sun));
-  s+=shade(177,315,155,27)+house(57,298,1.07)+house(147,302,1.25)+house(249,303,.76);
-  s+=path("M11 305 31 290 58 296 68 309 54 321 14 323Z",f2,I,2)+line("M14 303l17-10 20 4",s2,2);
-  s+=rubble(14,300,284,62,47)+fade(line("M169 334l-30 13 14 4-36 13 7 6-37 12m128-28 19-4 21 3",I,1.7),.76);
-  s+=fade(strokes(112,6,323,787,60,s2,16,-2),.23)+fade(strokes(55,0,268,292,35,sun,9,-2),.31);
+  let s=rect(0,0,800,230,s1)+halo("dust",sun,.43);
+  s+=fade(path("M0 204q95-60 197-44t239 15q179-15 364-24v121H0Z",f1),.64);
+  const city=(x,y,k)=>group(x,y,k,path("M0 24V-19l21-12 15 11v-13l18-6 28 20v43Z",f2)+path("M8 16v-10h8v10m34-15v-16h9V1m13 13v-11h7v11Z",I)+line("M0-19l21-12 15 11m19-17 26 19",s2,1.1));
+  s+=repeat(9,i=>city(18+i*86,q(203+r()*18),.72+r()*.37));
+  s+=oval(423,195,258,58,glow("dust"))+oval(648,203,136,35,glow("dust"))+ground(f2);
+  s+=path("M0 254 62 224 81 231 111 210 131 231 169 214 210 234 242 219 281 243 316 230 332 268 295 302 0 322Z",f1,I,3);
+  s+=path("M0 252l61-27 20 7 30-22 20 21 38-17 41 20 32-15 39 24-29 12-25-13-13 12-43-24-36 18-21-19-34 19-30-10Z",s2);
+  s+=fade(strokes(167,4,236,300,58,sun,11,-3),.48);
+  const fallen=(x,y,k)=>group(x,y,k,path("M0 0 91-52 103-45 100-31 13 27 1 17Z",f1,I,3)+path("M5 3l90-52 5 7-88 53Z",s2)+line("M12 12l83-51m-80 62 79-47m-67 10-1 14",I,1.6)+path("M0-6l18 11 2 24L3 36-8 22-8 3Z",f2,I,2));
+  s+=path("M17 307 51 272 50 167l33-6 5 97-12 5 11 10 4 22-32 19Z",f1,I,3)+path("M43 165l45-9 5 13-47 10Z",s2,I,2)+line("M60 179v67m11-70 2 74",sun,1.2);
+  s+=fallen(144,306,1.08)+fallen(226,324,.82)+rubble(5,282,308,90,81);
+  s+=oval(172,287,125,32,glow("dust"))+fade(strokes(125,3,259,335,88,sun,11,-3),.4);
+  s+=path("M253 320l-41 21 4 8-49 14 9 10-59 11 44-16-9-9 53-16-8-7Z",I);
+  s+=fade(line("M253 320l-42 21m-9 9-35 12m-12 13-39 9",sun,1),.37);
+  s+=fade(strokes(122,328,286,468,94,s2,24,-2),.24);
   return s;
 },
