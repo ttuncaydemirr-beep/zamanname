@@ -281,8 +281,9 @@ with sync_playwright() as p:
                   and (r["kiril"] if dil == "ru" else (not r["kiril"] or "ru" in r["secici"])) and r["secici"] == [d for d in BS.DILLER if d == dil or len(VERI["ceviri"].get(d, {})) >= BS.DIL_ESIK or d == "tr"])
             kontrol(f"yeni dil ana sayfası {w} /{dil}/", ok, f"{ {k: v for k, v in r.items() if k != 'not'} } {pg._hatalar[:2]}")
             if dil == "ru" and w == 390:
-                # Ana sayfa alt yazısı hikâye sayısına göre çoğul alır: 141 → "один" biçimi (…1), 11–14 hariç
-                n = len(HIK); son2 = n % 100; son1 = n % 10
+                # Ana sayfa alt yazısı sayıya göre çoğul alır (1 → …1, 2–4 → …2, 11–14 hariç). Sayı = ru'ya çevrilmiş
+                # hikâye sayısı; hiç çeviri yoksa toplam hikâye sayısı (site.src.html heroShort ile aynı kural).
+                n = len(VERI["ceviri"].get("ru", {})) or len(HIK); son2 = n % 100; son1 = n % 10
                 bek = "heroShort" + ("1" if son1 == 1 and son2 != 11 else "2" if 2 <= son1 <= 4 and not 12 <= son2 <= 14 else "")
                 hs = pg.evaluate("document.querySelector('#heroShort').textContent")
                 kalip = BS.Ceviri((ROOT / "site.src.html").read_text(encoding="utf-8")).I18N["ru"][bek]
