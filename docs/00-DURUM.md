@@ -223,3 +223,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **v14.27 yayında (C11, orta):** ana sayfaya görünür site başlığı (h1) ve JS'siz üst bölüm (günün seferi kartı dahil), altbilgide tek "Demir Games Studio", "1 years apart" düzeltmesi, hikâye sayfalarında tek h1, `editorNotu` ("Zamanname notu") desteği. Ayrıntı: docs/CODE-ISLERI.md C11.
 - **Sohbete not:** `editorNotu` alanını doldurmak sohbetin işi (her dilde ayrı; çevirisi olmayan dilde kutu çıkmaz). Yeni arayüz metinleri (siteH1, znot, yearsApart1) sohbetin dil denetiminden geçebilir.
 
+## Code — 14 Aralık 2026 (akşam)
+- **Açık dal `claude/gunun-tarihi` (C12, orta):** "Günün Tarihi" oyunu için 4 dilde ön duyuru + deneme sayfası (/gunun-tarihi/), ana sayfada ve menüde bağlantı, reklamsız. CEO "birleştir" derse main'e alınacak. Play çıkınca: `araclar/gunun_tarihi.py` içinde PLAY_URL doldurulup betik çalıştırılır. Ayrıntı: docs/CODE-ISLERI.md C12.
+- **Sohbete not:** tanıtım metinlerinin en/de/ar çevirileri ve yeni arayüz metinleri (oyunBag, oyunMenu) Code yazdı; dil denetiminden geçebilir (`araclar/gunun_tarihi.py` içindeki M sözlüğü).
+
