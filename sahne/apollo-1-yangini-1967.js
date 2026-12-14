@@ -1,58 +1,80 @@
-// Prova rampasında Apollo kapsülü ve servis kolları. Yangın hafif parıltıyla, kişiler olmadan ifade edildi.
+// Saturn IB, servis kulesi ve test kapsülünün kısa parlaması.
+// Fotoğraf, teknik çizim ve NASA işareti aktarılmadı. Rampa yerleşimi özgün, anlaşılır canlandırma.
 "apollo-1-yangini-1967":(P,r)=>{
-  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
-  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
-  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
-  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
-  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
-  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
-  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
-  const q=n=>Number(n.toFixed(2));
-  const glow=id=>"url(#"+uid+id+")";
-  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
-  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
-  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
-    const a=q(x+r()*w),b=q(y+r()*h);
-    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
-  });
-  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
-  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
-  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
-  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
-  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
-  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
-  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
-  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
-    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
-    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
-  });
-  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
-  const page=(d)=>path(d,sun,I,1.2);
-  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
-  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
-  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
-  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
-  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
-    const a=x+column*29-(row%2)*8,b=y+row*13;
-    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
-  }));
-  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
-  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
-
-  let s=rect(0,0,800,289,s1)+stars()+lit(229,212,179,128,sun,.51);
-  s+=ridge(183,f2)+ground(I)+path("M0 324 800 267v183H0Z",f2);
-  s+=fade(strokes(123,1,307,797,95,s2,16,-2),.54);
-  s+=shade(238,354,126,24);
-  s+=path("M82 357V132h61v222Zm10-9h42V141H92Z",f1,I,2);
-  s+=repeat(12,i=>line("M91 "+(145+i*16)+"l42 14m-42 0 42-14",s2,1.25));
-  s+=path("M172 352l6-112h70l9 109-19 9h-47Z",f2,I,2)+path("M183 232 201 200 215 160 228 162 242 201 257 230 246 245h-54Z",sun,I,2.7);
-  s+=path("M219 163l15 30 18 37-8 12h-17l6-13-19-53Z",s2)+path("M184 223h66l7 7-11 12h-54Z",f1);
-  s+=path("M200 205l12-10 11 8-8 10Z",I)+line("M204 203l8-5 8 4m-31 31h52m-44 17v102m37-99v99",s2,1.8);
-  s+=path("M138 207h47v10h-47Zm0 58h43v9h-43Zm110-39 42-16 20 4-5 12-52 14Z",I);
-  s+=line("M140 215l21 8 20-12m-41 60 21 11 18-11m74-40 44-14",s2,1.8);
-  s+=halo("heat",s2,.76)+oval(221,219,65,41,glow("heat"))+oval(244,239,60,24,glow("heat"));
-  s+=fade(path("M224 220q18-20 12-38 32 19 24 33 13-3 20 2-17 18-56 3Z",s2),.61);
-  s+=fade(line("M235 215q14-6 11-17m-3 23 23-5",sun,1.3),.76);
-  s+=path("M46 356h254v17H46Z",f1,I,2)+fade(strokes(74,49,359,237,19,sun,8,-2),.36);
-  return s;
+  const {s1,s2,f1,f2,ink,sun,uid}=P;
+  const scene = ["space",229,174,257,"star",44];
+  const [mode,glowX,glowY,groundY,texture,count] = scene;
+  const key = `${uid}-illustration-`;
+  const paint = {A:s1,B:s2,C:f1,D:f2,I:ink,L:sun,W:"#fff",
+    H:`url(#${key}halo)`,G:`url(#${key}ground)`,V:`url(#${key}vertical)`};
+  const resolve = (svg) => svg.replace(/@([ABCDILWHGV])\b/g,(_,tone)=>paint[tone]);
+  const n = (value) => value.toFixed(1);
+  let svg = `
+    <defs>
+      <radialGradient id="${key}halo" gradientUnits="userSpaceOnUse" cx="${glowX}" cy="${glowY}" r="${mode==='space'?350:292}">
+        <stop stop-color="${sun}" stop-opacity="${mode==='room'?.67:.78}"/>
+        <stop offset=".36" stop-color="${s2}" stop-opacity=".42"/>
+        <stop offset="1" stop-color="${s1}" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="${key}ground" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="${mode==='space'?s1:f1}"/>
+        <stop offset=".47" stop-color="${mode==='sea'?s2:f2}"/>
+        <stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+      <linearGradient id="${key}vertical" x1="0" y1="0" x2=".8" y2="1">
+        <stop stop-color="${sun}"/><stop offset=".28" stop-color="${s2}"/>
+        <stop offset=".71" stop-color="${f1}"/><stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+    </defs>`;
+  const back = mode === "space" ? ink : mode === "room" ? s1 : s2;
+  svg += `<rect width="800" height="450" fill="${back}" opacity="${mode==='outside'?.48:1}"/>
+    <rect width="800" height="${mode==='space'?450:Math.min(450,groundY+72)}" fill="${paint.H}"/>`;
+  if(mode === "room"){
+    svg += `<path d="M0 68L197 49 708 60 800 110V${groundY+12}H0Z" fill="${f2}" opacity=".49"/>
+      <path d="M0 0H800V106L708 64 193 54 0 74Z" fill="${ink}" opacity=".51"/>
+      <path d="M0 74L193 54 708 64 800 106" fill="none" stroke="${sun}" stroke-width="2" opacity=".23"/>
+      <path d="M0 ${groundY}Q370 ${groundY-16} 800 ${groundY+9}V450H0Z" fill="${paint.G}"/>`;
+  }
+  if(mode === "outside" || mode === "sea"){
+    const curve = `M0 ${groundY+8}Q142 ${groundY-26} 292 ${groundY-5} T542 ${groundY-6}Q704 ${groundY-22} 800 ${groundY+1}`;
+    svg += `<path d="${curve}V450H0Z" fill="${paint.G}"/>
+      <path d="${curve}" fill="none" stroke="${sun}" stroke-width="1.8" opacity=".25"/>`;
+  }
+  svg += resolve(`
+    <path fill="@D" d="M0 321l207-25 118 18 153-15 160 25 162-4v130H0Z" opacity="0.72"/>
+    <path fill="@C" d="M340 265h460v16H340Z" opacity="0.34"/>
+    <rect fill="@C" x="383" y="213" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="385" cy="211" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="487" y="226" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="489" cy="224" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="593" y="213" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="595" cy="211" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="662" y="226" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="664" cy="224" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="750" y="213" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="752" cy="211" rx="3" ry="3" opacity="0.67"/>
+    <path fill="none" stroke="@C" stroke-width="2" opacity="0.67" stroke-linecap="round" stroke-linejoin="round" d="M0 365l349-41 334 18m-672 43 314-48"/>
+  `);
+  // Doku sahnenin düzlemine uyar. Sağ alttaki tarih alanında yalnız ton geçişi kalır.
+  for(let i=0;i<count;i++){
+    const light = i%5 === 0;
+    const color = light ? sun : i%2 ? s2 : ink;
+    if(texture==="star" || texture==="snow" || texture==="dust"){
+      const x=r()*793, y=62+r()*270;
+      if(x>320 && y>265) continue;
+      const radius = .43+r()*(texture==="star"?1.25:texture==="snow"?2.9:1.75);
+      svg += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(radius)}" fill="${light?"#fff":sun}" opacity="${n(.2+r()*.42)}"/>`;
+    } else {
+      const x=6+r()*306, y=groundY+7+r()*Math.max(14,382-groundY);
+      const len=(texture==="water"?30:texture==="wood"?24:12)*r()+3;
+      const fall=texture==="rock"?-r()*5:texture==="wood"?-r()*3:0;
+      svg += `<path d="M${n(x)} ${n(y)}q${n(len*.45)} ${n(fall-1)} ${n(len)} ${n(fall)}" fill="none" stroke="${color}" stroke-width="${light?1.4:1}" opacity="${n(.16+r()*.25)}" stroke-linecap="round"/>`;
+    }
+  }
+  return svg + resolve(`
+    <path fill="@I" d="M75 354V129h34v42h37v13h-35v169Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.67" stroke-linecap="round" stroke-linejoin="round" d="M79 352V132h24v220m-24-191h24m-23 32h24m-24 32h24m-24 33h24m-24 34h24m-24 29h24"/>
+    <path fill="none" stroke="@B" stroke-width="3" opacity="0.88" stroke-linecap="round" stroke-linejoin="round" d="M79 133l24 28-23 32 22 32-22 32 21 33-22 32 22 28"/>
+    <path fill="@C" d="M104 207h95v20h-96Z"/>
+    <path fill="none" stroke="@L" stroke-width="1.5" opacity="0.64" stroke-linecap="round" stroke-linejoin="round" d="M104 204h95m-95 21h95m-86-18 17 16 13-16 18 17 13-16 14 15"/>
+    <path fill="@C" d="M147 143h98v77h-98Z" opacity="0.46"/>
+    <path fill="none" stroke="@L" stroke-width="1.3" opacity="0.51" stroke-linecap="round" stroke-linejoin="round" d="M147 146h97v71h-99m4-52h97m-94 36h92m-75-52v66m51-67v68"/>
+    <g transform="translate(43 -22) scale(.79 1.06)"><path fill="@I" d="M185 362V253l11-19v-28l-8-10 40-73 41 73-10 12v26l13 21v107Z"/><path fill="@V" d="M190 357V251l15-16v-25l-9-12 32-67 31 67-8 13v25l14 17v104Z"/><path fill="@W" d="M199 192l29-56-12 53-4 48-5 15v103h-12V253l11-17v-25Z" opacity="0.38"/><path fill="@D" d="M226 156l10 10 9 26-16 6-21-5 8-24Z"/><path fill="none" stroke="@L" stroke-width="2" opacity="0.62" stroke-linecap="round" stroke-linejoin="round" d="M211 191l16 5 16-5m-38 33h47m-57 43h70m-70 31h70"/><ellipse fill="@H" cx="220" cy="184" rx="47" ry="37" opacity="0.79"/><ellipse fill="@L" cx="220" cy="185" rx="3.8" ry="3.8" opacity="0.77"/></g>
+    <path fill="@V" d="M218 116v-28l4-9 5 9v28l5 8h-18Z"/>
+    <path fill="none" stroke="@L" stroke-width="1.3" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" d="M223 83v36m-8 12 13-11m-2 0 7 11"/>
+    <path fill="none" stroke="@I" stroke-width="1.1" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" d="M220 343v-68m-13-6h44m-44 24h44m-44 37h44"/>
+    <path fill="@I" d="M150 360h153v11H150Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.49" stroke-linecap="round" stroke-linejoin="round" d="M153 358h145m-137 14h131"/>
+  `);
 },
