@@ -235,3 +235,27 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **v14.30 yayında (C13, orta):** "Günün Tarihi" oyunu için 4 dilde ön duyuru + deneme sayfası (/gunun-tarihi/), ana sayfada ve menüde bağlantı, reklamsız. Play çıkınca: `araclar/gunun_tarihi.py` içinde PLAY_URL doldurulup betik çalıştırılır. Ayrıntı: docs/CODE-ISLERI.md C13.
 - **Sohbete not:** tanıtım metinlerinin en/de/ar çevirileri ve yeni arayüz metinleri (oyunBag, oyunMenu) Code yazdı; dil denetiminden geçebilir (`araclar/gunun_tarihi.py` içindeki M sözlüğü).
 
+
+## Sohbet — 14 Aralık 2026 (akşam): devir notu (v14.28.1 → v14.32)
+**Yayına girenler (bugün öğleden sonra):**
+- v14.28.1: durum notu güncellemesi.
+- v14.28.2: arayüz dil denetimi — Almanca "Jahre dazwischen"; Arapça sayı uyumu Code işi **C12** olarak yazıldı (`t()` için ikil/çoğul seçimi; metinleri sonra sohbet yazacak).
+- v14.29: ChatGPT GM kapakları v2 — Talas, Nokia Snake, Erzincan.
+- v14.30 (Code): Günün Tarihi oyunu 4 dilde ön duyuru/deneme sayfası, ana sayfa + menü bağlantısı, reklamsız (C13). Sohbet çevirileri denetledi, sorun yok.
+- v14.31: ChatGPT GM kapakları — Justinianus, Bilge Kağan, Son Yıllar 1938, Deir el-Medina.
+- v14.32: ChatGPT GM kapakları — 19 kapak (Lidya, Kanun-i Esasi, Nutuk, İlk Kahvehaneler, Lale Devri, Abebe Bikila, Adana, Apollo 1, Baird, Calcio, Kadeş, 1977 bilgisayarları, Londra 1948, Mavi Mermer, Nika, Okmeydanı, Plüton, Takvim ve Saat Reformu, Tereşkova).
+
+**Kapak durumu:** 29 kapaklık iş için 26 kapak yayında. Kalan 3: **Onbinlerin Dönüşü, Karun Hazinesi, Zigetvar** — yeniden çizim GM-104 ile ChatGPT (GM Yardımcısı) tarafından bekleniyor; teslim `chatgpt/sahne-29` dalına gelir.
+- Entegrasyon yöntemi: dalın `sahne/<id>.js` dosyaları `site.src.html` içindeki `OZEL_SAHNE` nesnesinin sonuna eklenir (anahtar zaten varsa eklenmez). Önizleme: `araclar/sahne_onizle.py <klasör> <id...>` (yerel sunucu 8731/8737 açık olmalı). Değerlendirme ölçütü: Talas v2 ve Fable kapakları (Mohaç, Rosetta, Süveyş); kırpımlı karşılaştırma görselleri studio-management `RAPORLAR/zamanname/` altında.
+
+**Açık dallar:**
+- `claude/sekiz-dil`, `sohbet/yasal-8dil`, `sohbet/hikaye-krakatau-machupicchu-8dil` — AdSense onayından sonra.
+- Birleştirilmeyecek deneme dalları (silinebilir): `sohbet/sahne-chatgpt-3`, `sohbet/sahne-chatgpt-p12`, `sohbet/sahne-chatgpt-22`.
+
+**Sıradaki işler:**
+1. ChatGPT'den 3 kapak gelince sitede dene, CEO'ya sun.
+2. Code C12'yi bitirince Arapça sayı biçimi metinlerini yaz (yearsApart, readMin, nStories vb.).
+3. AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor).
+4. Search Console (14 Ara): 413 sayfa dizinde, 146 "keşfedildi–eklenmedi", 27 "tarandı–eklenmedi", 1 adet 404, 2 yönlendirme. CEO 27 sayfalık listeyi ve 404'ü gönderirse incelenecek.
+
+**Ortak çalışma notu (CEO kararları 14 Ara):** ChatGPT artık Genel Müdür Yardımcısı (GM-92); kayıt trafiği günde 3–4 not, yalnız karar/teslim/itiraz (GM-93).
