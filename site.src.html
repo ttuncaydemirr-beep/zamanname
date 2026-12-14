@@ -10069,6 +10069,269 @@ const OZEL_SAHNE={
   s+=v;
   return s;
 },
+/* ChatGPT GM teslimi v2 (GM-073) */
+// İki yüzsüz ordu yaz ışığında Talas Irmağı'nın iki yakasında. Sağ altta yalnız sakin arazi var.
+"talas-savasi-751":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>`<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const oval=(x,y,rx,ry,fill)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}"/>`;
+  const fade=(a,opacity)=>`<g opacity="${opacity}">${a}</g>`;
+  const translate=(x,y,scale,a)=>`<g transform="translate(${x} ${y}) scale(${scale})">${a}</g>`;
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const ticks=(n,x,y,w,h,color,dx,dy)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path(`M${a} ${b}l${q(dx*(.35+r()))} ${q(dy*r())}`, "none",color,q(.5+r()*.6));
+  });
+  const radial=(id,color,opacity)=>`<radialGradient id="${uid}${id}"><stop stop-color="${color}" stop-opacity="${opacity}"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>`;
+  const glow=id=>`url(#${uid}${id})`;
+
+  // Burnt summer light over the valley.
+  let s="<defs>"+radial("heat",sun,.72)+radial("dust",sun,.46)+"</defs>";
+  s+=oval(568,160,197,97,glow("heat"))+oval(567,152,34,34,sun);
+  s+=fade(path("M0 220 54 192 108 197 167 177 218 197 300 151 351 174 420 146 462 163 529 131 586 168 634 159 699 190 762 170 800 181V275H0Z",s2),.9);
+  s+=path("M0 229 61 203 116 211 187 188 230 207 284 191 342 213 408 178 447 203 500 189 547 205 591 193 680 222 728 207 800 213V299H0Z",f1);
+  s+=fade(path("M28 220l32-16 53 5m79-20 35 18 42-11m145-15 32 23 48-13m94 3 82 25","none",sun,2),.28);
+  s+=path("M0 232Q183 199 344 231Q441 262 546 231T800 223V450H0Z",f2);
+  s+=path("M0 270Q113 223 192 244L283 277 355 297 323 323 230 292Q140 271 0 310Z",f1);
+  s+=path("M481 222Q429 228 421 239Q416 247 466 255Q511 263 483 281Q455 296 398 310Q350 324 343 352Q335 373 282 397H185Q281 359 310 332Q338 306 419 286Q472 272 453 268Q381 253 400 239Q424 224 481 222Z",s2);
+  s+=fade(path("M465 224Q420 230 410 242Q407 250 446 262M477 269Q486 277 434 292Q359 310 335 330M331 342Q315 363 273 382","none",sun,2),.55);
+  s+=fade(ticks(100,14,244,275,96,s2,16,-2),.62)+fade(ticks(79,480,230,301,36,sun,13,-1),.3);
+  s+=oval(284,254,127,33,glow("dust"))+oval(447,231,124,27,glow("dust"))+oval(190,282,117,43,glow("dust"));
+  const soldier=(x,y,k,facing,front)=>{
+    const shade=fade(path("M-2 2l-18 7 11 2L5 3Z",I),.52);
+    const head=oval(0,-12,2.1,2.5,I);
+    const shape=path("M-2-9h4l3 5-2 3 1 4H1L0 0-2 4h-3l2-8-2 2-1-2Z",I);
+    const gear=path("M"+(facing*3)+" -8l"+(facing*8)+" -17m"+(-facing*3)+" 2l"+(facing*3)+" -2 0 4","none",I,front?.95:.65);
+    const edge=front?path("M0-14l2 1m-2 4 2 3","none",s2,.7):"";
+    return translate(x,y,k,shade+head+shape+gear+edge);
+  };
+  // Infantry on either bank, with nearer ranks larger and more strongly outlined.
+  for(let row=0;row<8;row++){
+    const westY=229+row*8.6;
+    const westStart=103-row*6;
+    const westEnd=304+row*2;
+    const westCount=13+row;
+    s+=repeat(westCount,i=>soldier(q(westStart+(i+.1+r()*.7)*(westEnd-westStart)/westCount),q(westY+(r()-.5)*7),.39+row*.085,1,row>4));
+  }
+  for(let row=0;row<6;row++){
+    const eastY=216+row*7.6;
+    const eastStart=479+row*12;
+    const eastCount=15-row;
+    s+=repeat(eastCount,i=>soldier(q(eastStart+i*12+r()*6),q(eastY+(r()-.5)*6),.34+row*.055,-1,row>3));
+  }
+  s+=path("M0 355 60 334 113 340 142 329 171 343 210 345 239 360 207 389H0Z",I);
+  s+=fade(ticks(68,0,350,196,45,f1,18,-5),.9);
+  s+=path("M29 352l19-14 17 2 16 11m31-3 15-12 15 3 13 8m-115 30 25-8 39 5","none",s2,2);
+  // Grass clumps trace the dry bank. The closer stems are darker and larger.
+  for(let i=0;i<34;i++){
+    const x=q(7+r()*223),y=q(334+r()*46);
+    const h=q(2+r()*6),lean=q(1+r()*4);
+    s+=fade(path("M"+x+" "+y+"q-"+lean+" -"+q(h*.6)+" -"+q(lean*1.6)+" -"+h+
+      "m"+q(lean*1.6)+" "+h+"q1 -"+q(h*.5)+" "+q(lean*.75)+" -"+q(h*.86),
+      "none",i%3?f1:s2,.72),.75);
+  }
+  // Bank shelves catch thin light where current cuts through the dry soil.
+  s+=fade(path("M380 305q-36 12-55 27m-21 27q-17 16-47 32m179-101q29-9 42-15m-83-33q10-12 40-17",
+    "none",I,2.1),.6);
+  s+=fade(path("M368 306q18-10 38-15m-66 37q-5 8-8 13m-26 17-11 9m-19 9-22 12m161-132 14 5m31 7 11 2",
+    "none",sun,.85),.68);
+  // Sparse airborne dust follows the lit bank above the infantry silhouettes.
+  for(let i=0;i<49;i++){
+    const east=i%3===0;
+    const x=q((east?483:123)+r()*(east?192:203));
+    const y=q((east?225:241)+r()*(east?29:31));
+    const width=q(2+r()*7);
+    s+=fade(path("M"+x+" "+y+"l"+width+" -1","none",sun,.67),.15+r()*.16);
+  }
+  // Pebble faces pick up warm edge light without competing with the armies.
+  for(let i=0;i<26;i++){
+    const x=q(8+r()*194),y=q(353+r()*35),w=q(2+r()*11);
+    s+=path("M"+x+" "+y+"l"+q(w*.45)+" -2 "+w+" 1 -"+q(w*.35)+" 3Z",f2);
+    s+=fade(path("M"+x+" "+y+"l"+q(w*.45)+" -2 "+q(w*.72)+" 1","none",s2,1.1),.56);
+  }
+  // Three rocky outcrops in the high country keep the ridges from reading as a single silhouette.
+  s+=fade(path("M127 210l31-9 13-15 17 2 22 17-28-9-17 7Zm164-16 31-23 20 4 25 19-28-9-15 7Zm242 4 23-22 32 12 27 19-37-12-17 3Z",f2),.62);
+  s+=fade(path("M154 204l10-6 7-11m149 2 13-10 9 2m213 15 11-11 13 5","none",sun,.86),.32);
+  // Long shallow grooves organize the otherwise quiet year area.
+  s+=fade(path("M495 297q89-11 177-15m-82 40q113-13 210-11m-252 33q97-10 175-13m-288 27q97-13 175-13m46 24q64-9 144-12","none",I,1.15),.19);
+  return s;
+},
+// Masa lambasının altında yazısız tuşlu telefon. Telefon ve masa eşyaları yıl alanının solunda.
+"nokia-snake-1998":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>`<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const oval=(x,y,rx,ry,fill)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}"/>`;
+  const rect=(x,y,w,h,fill,rx=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}"/>`;
+  const fade=(a,opacity)=>`<g opacity="${opacity}">${a}</g>`;
+  const translate=(x,y,scale,a)=>`<g transform="translate(${x} ${y}) scale(${scale})">${a}</g>`;
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const ticks=(n,x,y,w,h,color,dx,dy)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path(`M${a} ${b}l${q(dx*(.35+r()))} ${q(dy*r())}`, "none",color,q(.5+r()*.6));
+  });
+  const radial=(id,color,opacity)=>`<radialGradient id="${uid}${id}"><stop stop-color="${color}" stop-opacity="${opacity}"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>`;
+  const glow=id=>`url(#${uid}${id})`;
+
+  let s="<defs>"+radial("lamp",sun,.77)+radial("screen",sun,.25)+"</defs>";
+  // Window frame and a dim room behind a low desk.
+  s+=rect(0,0,800,285,s1)+fade(oval(193,191,295,153,glow("lamp")),.75);
+  s+=path("M0 117 113 105 145 120V256L0 272Z",I);
+  s+=path("M0 128 106 118 130 130V234L0 245Z",f2);
+  s+=path("M0 181 131 166M61 123v118M113 119v115","none",f1,5);
+  s+=fade(path("M0 151l52-20m-52 35 71-27m-67 58 45-16m24 13 40-15","none",sun),.24);
+  s+=path("M0 281 635 246 800 272V450H0Z",f2);
+  s+=path("M0 290 635 256 800 278 800 450H0Z",f1);
+  s+=path("M0 397Q280 365 579 376T800 371V450H0Z",f2);
+  s+=fade(oval(209,278,220,126,glow("lamp")),.85);
+  s+=fade(ticks(164,0,286,800,102,s2,26,-2),.21);
+  // A shaded desk lamp with its pool of light aimed at the handset.
+  s+=fade(oval(93,297,92,16,I),.76);
+  s+=oval(77,290,65,14,I)+oval(77,286,58,11,f2);
+  s+=path("M79 286 66 242 52 221 66 181 118 163","none",I,11);
+  s+=path("M76 282 62 241 51 223 63 185 112 167","none",s2,2);
+  s+=oval(51,220,8,7,f2)+oval(65,182,7,7,f2);
+  s+=path("M103 182Q97 159 120 142Q149 126 186 147L207 174Q161 198 103 182Z",I);
+  s+=path("M107 177Q108 153 126 145Q151 137 180 147L199 171Q166 183 107 177Z",f1);
+  s+=oval(154,176,49,10,f2)+oval(155,177,44,7,sun);
+  s+=fade(path("M130 182 181 180 329 315 119 341Z",sun),.09);
+  s+=fade(oval(184,197,75,47,glow("lamp")),.62);
+  // A closed notebook and unmarked pencil identify the room without room signage.
+  s+=path("M29 333 94 313 141 330 75 351Z",I)+path("M31 329 92 311 137 326 74 346Z",f2);
+  s+=path("M40 331l50-15m-38 20 50-16m-40 20 52-17","none",s2,1.3);
+  s+=path("M122 354 183 337 188 339 126 359 117 359Z",sun,I,1.5);
+  // The phone rests at a shallow angle, with a contacting shadow and a thick underside.
+  s+=fade(path("M165 300 299 251 350 262 309 326 236 352 143 337Z",I),.55);
+  s+=fade(oval(214,336,75,11,I),.69);
+  s+='<g transform="translate(210 210) matrix(1 .13 -.47 .52 0 0)">';
+  s+=path("M25 25Q29 5 49 2H126Q152 5 158 24L158 173Q155 194 134 202H47Q24 197 24 177Z",I);
+  s+=path("M25 17Q30 0 49 0H126Q152 3 154 21L154 170Q151 189 132 194H47Q26 191 24 173Z",f2,sun,1.8);
+  s+=path("M34 22Q39 9 53 9H123Q139 11 143 24L145 162Q144 182 127 183H49Q37 180 35 166Z",f1);
+  s+=rect(121,-17,13,28,I,4)+rect(124,-16,3,14,s2,1)+rect(65,17,47,6,I,3);
+  s+=rect(44,31,93,61,I,7)+rect(49,35,83,53,s2,5)+rect(52,38,77,47,sun,3);
+  s+=oval(90,60,78,59,glow("screen"));
+  s+=fade(repeat(10,i=>path("M54 "+(40+i*4.4)+"h73","none",f1,.7)),.31);
+  s+=fade(repeat(16,i=>path("M"+(55+i*4.5)+" 40v42","none",f1,.45)),.27);
+  const trail=[[0,4],[1,4],[2,4],[3,4],[3,3],[3,2],[4,2],[5,2],[6,2],[7,2],[7,3],[7,4],[8,4],[9,4]];
+  s+=trail.map(([x,y])=>rect(58+x*5.8,43+y*6,5.7,5.8,I)).join("")+rect(115,49,5.4,5.4,I);
+  s+=fade(path("M54 43v-3h68","none","#fff",1.3),.7);
+  s+=rect(48,100,21,11,I,4)+rect(112,100,21,11,I,4)+rect(74,94,34,18,I,6);
+  s+=path("M80 102h22","none",s2,1.6);
+  for(let row=0;row<4;row++){
+    for(let col=0;col<3;col++){
+      const x=47+col*30,y=120+row*14+(col===1?2:0);
+      s+=rect(x,y+2,24,10,I,4)+rect(x,y,24,9,f2,4)+fade(path("M"+(x+4)+" "+(y+2)+"h15","none",sun,.8),.54);
+    }
+  }
+  s+="</g>";
+  // Light separates the desktop grain from the dark front apron.
+  s+=fade(path("M0 369q87-10 148-6m-20 13q69-8 102-5m114-51 64-5m-382 24 29-3m315 17 42-2",
+    "none",sun,1.05),.33);
+  s+=fade(path("M0 397Q280 365 579 376T800 371","none",I,2.2),.47);
+  for(let i=0;i<32;i++){
+    const x=q(4+r()*137),y=q(293+r()*31);
+    if(y>313&&x>30)continue;
+    s+=fade(path("M"+x+" "+y+"q7 -2 "+q(12+r()*21)+" -2","none",sun,.66),.15+r()*.12);
+  }
+  // The cord can be followed from the base to the edge of the frame.
+  s+=path("M52 290Q32 295 38 305T24 316Q9 320 0 316","none",I,2.2);
+  s+=fade(path("M57 290Q36 296 40 305T25 316","none",s2,.65),.52);
+  // A warm rim marks the underside of the shade and the two articulated joints.
+  s+=fade(path("M110 174q21-4 42-3m11-22q16 4 25 14m-133 54 3 2m4-39 4-2","none",sun,1.3),.54);
+  // The desk edge catches narrow highlights beneath the lamp.
+  s+=fade(path("M0 387q33-5 80-9m-19 18 94-13m-140 15 47-5m285-89q35-7 69-7m4-18 59-2","none",s2,1.35),.52);
+  // Short paper-edge accents keep the notebook legible at thumbnail size.
+  s+=fade(path("M35 329l55-16 42 13m-83 9 33 8 49-15m-98 5 30 9","none",sun,.72),.52);
+  s+=fade(path("M56 133v36m10 11v48m51-102v25m-3 27v45","none",s2,1.45),.33);
+  s+=fade(path("M118 177q33 5 60-3m-51-23q10-6 25-6m25 11 10 8","none",sun,1.1),.59);
+  s+=fade(path("M0 266q113-19 210-11m143-6q103-4 197-9","none",s2,1.7),.24);
+  return s;
+},
+// Ay ışığı altında karlı ovaya oturan hasarlı kerpiç evler. İnsan figürü yok; sağ altta sakin kar zemini.
+"erzincan-depremi-1939":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>`<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const oval=(x,y,rx,ry,fill)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}"/>`;
+  const rect=(x,y,w,h,fill,rx=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}"/>`;
+  const fade=(a,opacity)=>`<g opacity="${opacity}">${a}</g>`;
+  const q=n=>Number(n.toFixed(2));
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const ticks=(n,x,y,w,h,color,dx,dy)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path(`M${a} ${b}l${q(dx*(.35+r()))} ${q(dy*r())}`, "none",color,q(.5+r()*.6));
+  });
+  const radial=(id,color,opacity)=>`<radialGradient id="${uid}${id}"><stop stop-color="${color}" stop-opacity="${opacity}"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>`;
+  const glow=id=>`url(#${uid}${id})`;
+
+  let s="<defs>"+radial("moon","#fff",.37)+radial("snow",sun,.14)+"</defs>";
+  // Cool moonlight uses only neutral palette tones and the allowed white.
+  s+=rect(0,0,800,230,s1);
+  s+=oval(477,143,156,94,glow("moon"));
+  s+=fade(oval(477,144,25,25,"#fff"),.86);
+  s+=fade(path("M455 142q8-11 19-9m4 20q11-1 16-8m-31 13q6 3 12 2","none",s2,2),.36);
+  s+=fade(path("M0 204Q145 166 293 184T593 177Q714 155 800 164M0 151Q146 127 262 148T462 135","none",s2,1.3),.28);
+  // Munzur ridge, lit slopes and the snowy plain behind the houses.
+  s+=path("M0 226l68-29 46 7 59-42 38 12 62-42 51 28 37-41 54 28 34-15 80 46 33-10 45 32 60-29 67 34 66-12v84H0Z",f1);
+  s+=fade(path("M115 204l58-42 38 12-36-2-26 22Zm96-30 62-42 51 28-42-9-24 13-21-3Zm113-14 37-41 54 28 34-15 80 46-49-22-29-8-28 15-24-9-36-18-11 14Zm283 40 60-29 67 34-49-16-18-4-22 11Z","#fff"),.59);
+  s+=fade(path("M173 166l-22 40m119-64-31 66m128-76-28 75m91-53-21 45m73-48 18 42m164-13-24 31","none",I,2),.42);
+  s+=path("M0 236Q161 209 286 222Q476 258 607 230T800 216V450H0Z",s2);
+  s+=fade(path("M0 253Q144 221 321 242T800 229V450H0Z","#fff"),.19);
+  s+=path("M0 293Q123 271 224 279Q423 297 540 286T800 269V450H0Z",f1);
+  s+=fade(path("M0 306Q189 282 326 296T800 283V450H0Z","#fff"),.26);
+  s+=fade(oval(480,294,217,72,glow("moon")),.57);
+  s+=fade(ticks(108,328,281,470,97,"#fff",22,-2),.27);
+  // The wall shadows start at their foundations, then stretch left with the moon behind them.
+  s+=fade(path("M132 284 219 301 161 337 56 332 0 349V325Zm109 22 65 17-64 30-117 4 25-16Z",I),.55);
+  const doorway=(d)=>path(d,I)+fade(path("M118 295v16m129-32v22","none",s2,1),.6);
+  // First house: plaster missing along a fractured edge, with snow on the earthen roof.
+  s+=path("M93 301 93 227 144 205 198 220 204 253 193 257 200 268 189 277 199 295 171 304Z",f1,I,2.4);
+  s+=path("M93 226 142 201 200 216 199 226 142 216 94 236Z",f2,I,2);
+  s+=fade(path("M91 225 137 202 144 200 201 216 198 223 171 218 143 211 116 220 97 231Z","#fff"),.8);
+  s+=path("M144 218 191 228 198 250 187 255 191 267 180 278 189 295 144 303Z",f2);
+  s+=doorway("M113 247h21v22h-21Zm33 53v-42h23l6 42Z");
+  s+=path("M111 247h25m-24 24h24m9-14 23 1m20-26-10 13 7 10-13 12 8 11","none",s2,1.65);
+  s+=fade(ticks(55,98,231,45,65,s2,7,-1),.5);
+  s+=fade(ticks(31,149,225,38,64,s1,7,-1),.42);
+  // Second house: lower collapsed wall, with a partly standing corner.
+  s+=path("M218 314 220 262 239 248 251 258 263 241 282 247 303 242 311 266 308 312 275 325Z",f2,I,2.5);
+  s+=path("M269 255l35-8 7 20-3 45-36 12Z",f1);
+  s+=fade(path("M217 263 237 244 251 254 261 238 283 243 300 237 304 245 281 251 264 248 252 265 239 255 219 269Z","#fff"),.65);
+  s+=doorway("M238 282l15-3 3 30-20 1Zm40-12 16-3 2 17-17 2Z");
+  s+=path("M271 253l-7 11 8 8-8 13 4 13m-43-23 13-4m39 16 22-4","none",s2,1.7);
+  s+=fade(ticks(40,222,266,77,43,s2,7,-2),.64);
+  // Broken roof fragments and stones in the snow.
+  for(let i=0;i<34;i++){
+    const x=q(74+r()*231),y=q(307+r()*45),w=q(3+r()*15),h=q(2+r()*6);
+    s+=path("M"+x+" "+y+"l"+q(w*.45)+" "+(-h)+" "+w+" "+q(h*.5)+" "+q(-w*.26)+" "+h+"Z",i%3?f2:I);
+    s+=fade(path("M"+q(x+w*.45)+" "+q(y-h)+"l"+q(w*.75)+" "+q(h*.49),"none","#fff",1.3),.59);
+  }
+  s+=fade(path("M179 335l-30 9 10 5-33 10 8 5-36 14m57-27 21 5 10 8m-58-4-17-1-12 5","none",I,1.5),.72);
+  s+=fade(path("M0 363Q80 349 157 368T316 366Q487 350 638 369T800 355V450H0Z","#fff"),.17);
+  for(let i=0;i<125;i++){
+    const x=q(r()*800),y=q(111+r()*197),size=q(.44+r()*1.08);
+    if(x>320&&y>269)continue;
+    s+=fade(oval(x,y,size,size*.8,"#fff"),.25+r()*.42);
+  }
+  // Snow follows the contour of the rubble at the foot of the walls.
+  s+=fade(path("M82 314q23-6 44-4m-22 15q18-6 37-3m64-9q16 2 22 7m29 10q16-2 22-6",
+    "none","#fff",1.3),.57);
+  s+=fade(path("M96 303q37 1 74 1m53 13q36 8 68 2m-169 14 30-7m121 17 29-8",
+    "none",I,1.3),.54);
+  for(let i=0;i<31;i++){
+    const x=q(19+r()*275),y=q(317+r()*45);
+    const w=q(4+r()*12);
+    s+=fade(path("M"+x+" "+y+"q"+q(w*.5)+" -2 "+w+" -1","none","#fff",.8),.24+r()*.33);
+  }
+  // Short marks in the plaster distinguish the broken wall from the smooth snow.
+  s+=fade(path("M102 240l10-4m19-8 7 1m-37 51 9-2m24 8 8-2m36-44 10 2m-4 13 4 7m-28 25 8-2m58-10 8-3m21 19 5-6m32 5 7-5",
+    "none",sun,.82),.25);
+  // Thin wind-carved lines on bare snow echo the direction of the distant ridge.
+  s+=fade(path("M340 301q59 5 127 4m-20 13q51 3 98-5m-114 19 70 1m43 9q67-4 131-19m-109 34 61-4m-215 13 91 2m148-41 80-18m-14 40 77-10","none",s1,.9),.29);
+  s+=fade(path("M70 208q25-13 48-5m63-18 18 5m93-38 20 11m78-23 24 11m66 13 31 16m149-1 35 15","none","#fff",1.3),.45);
+  s+=fade(path("M34 290q24-9 48-8m-74 29 44-7m241 39 15-6m-153 20 21-4","none","#fff",1),.48);
+  return s;
+},
 };
 function scene(h){
   if(NOSCENE)return "";
