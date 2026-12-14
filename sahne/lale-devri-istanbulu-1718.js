@@ -1,4 +1,4 @@
-// Bahçe gecesinde laleler ve sırtında mum taşıyan kaplumbağalar. Sağ altta yalnız loş patika.
+// Gece bahçesinde büyük kaplumbağalar, mumlar, laleler ve havuz. Köşk seküler düz çatıyla gösterildi.
 "lale-devri-istanbulu-1718":(P,r)=>{
   const {s1,s2,f1,f2,ink:I,sun,uid}=P;
   const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -39,16 +39,16 @@
   const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
   const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
 
-  let s=rect(0,0,800,244,s1)+stars()+ridge(147,f2)+ground(I);
-  s+=halo("candle",sun,.77)+oval(190,223,124,86,glow("candle"))+oval(282,239,92,57,glow("candle"));
-  s+=path("M0 313Q151 243 319 267q112 25 248 0t233-9v192H0Z",f2)+fade(strokes(121,1,289,797,102,s2,19,-2),.44);
-  const tulip=(x,y,k,c)=>group(x,y,k,line("M0 16Q2 1-1-10",s2,1.5)+path("M1 10q8-11 13-8Q10 10 1 13Zm-1 0q-9-9-15-6 4 8 15 9Z",f1)+path("M-9-17l5 3 4-7 4 7 6-4q0 12-10 14-9-2-9-13Z",c,I,.75));
-  s+=repeat(78,i=>{
-    const x=q(7+r()*309),y=q(236+r()*115);
-    return tulip(x,y,.39+(y-235)/152,i%5? s2:sun);
-  });
-  const turtle=(x,y,k)=>group(x,y,k,shade(1,11,41,10)+path("M-39 6q14-10 25-8h14l28 3 10-5 16 6-8 7-20 5-13 7H-3l-12-8-20 3Z",f1,I,2)+path("M-32 6q5-25 34-28 25-1 32 25-23 13-66 3Z",s2,I,2)+line("M-24-3l11-12 13 5 12-9 12 11-2 12-21 4-12-6-13 3m15-19 8 6 10-8",f2,1.4)+rect(-3,-34,6,16,sun,1)+oval(0,-38,30,26,glow("candle"))+path("M-3-36q-3-5 3-13 7 8 3 13Z",sun));
-  s+=turtle(147,302,.94)+turtle(270,271,.82)+turtle(56,335,.54);
-  s+=fade(strokes(71,6,320,303,57,sun,10,-3),.34);
+  let s=rect(0,0,800,276,s1)+stars()+halo("candle",sun,.72)+ground(f2);
+  s+=path("M415 216v-49l-30-13 30-17h252l51 24-19 12v54Z",I)+path("M429 165h255v55H429Z",f1)+path("M402 155l25-13h228l42 15-27 1Z",s2);
+  s+=repeat(9,i=>{const x=440+i*25;return rect(x,173,13,29,I)+fade(rect(x+2,176,9,21,sun),i%3?.48:.76);});
+  s+=line("M430 209h254m-244-41h227",s2,2);
+  s+=path("M383 241q85-34 235-22t133 37q-84 26-207 9t-161-24Z",I)+path("M405 241q101-30 221-15t103 27q-82 21-185 6t-139-18Z",s2)+fade(line("M456 239q38-8 129-5m-75 15q75 6 165-1",sun,1.3),.57);
+  s+=path("M0 289q163-34 354-10t446-15v186H0Z",f2)+fade(strokes(131,5,275,789,108,s2,22,-2),.44);
+  const tulip=(x,y,k)=>group(x,y,k,line("M0 18q3-15 0-23",s2,1.5)+path("M1 14q10-13 14-9-4 8-14 12Zm-1 0q-10-8-15-6 4 8 15 8Z",f1)+path("M-10-17l5 4 5-9 5 9 6-5q0 14-11 15-10-2-10-14Z",r()>.82?sun:s2,I,.8));
+  s+=repeat(92,()=>{const x=q(7+r()*369),y=q(232+r()*119);return x>313&&y>271?"":tulip(x,y,.44+r()*.68);});
+  for(const [x,y,k] of [[43,222,.75],[113,224,.78],[359,225,.7],[691,219,.66]])s+=group(x,y,k,line("M0 2v38",I,3)+rect(-5,-1,10,9,f1,2)+oval(0,2,31,24,glow("candle"))+oval(0,1,3,4,sun));
+  const turtle=(x,y,k)=>group(x,y,k,shade(2,17,56,12)+path("M-56 8l23-7 21-5 41 5 14-6 19 6-2 12-29 6-17 9h-18l-14-10-23 4Z",f1,I,2)+path("M-46 6q5-35 45-39 34-1 49 35-33 18-94 4Z",s2,I,2.5)+line("M-36 0l15-19 18 5 11-12 19 12 10 13-6 8-24 8-17-10-13 4-13-9m15-19 12 17 6-12m10-12 9 17",f2,1.65)+rect(-4,-56,8,24,sun,1)+oval(0,-59,51,43,glow("candle"))+path("M-4-55q-6-8 4-20 10 13 3 19Z",sun));
+  s+=turtle(210,308,1.15)+turtle(275,248,.81)+turtle(103,330,.7);
   return s;
 },
