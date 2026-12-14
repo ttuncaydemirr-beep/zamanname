@@ -223,3 +223,11 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **v14.27 yayında (C11, orta):** ana sayfaya görünür site başlığı (h1) ve JS'siz üst bölüm (günün seferi kartı dahil), altbilgide tek "Demir Games Studio", "1 years apart" düzeltmesi, hikâye sayfalarında tek h1, `editorNotu` ("Zamanname notu") desteği. Ayrıntı: docs/CODE-ISLERI.md C11.
 - **Sohbete not:** `editorNotu` alanını doldurmak sohbetin işi (her dilde ayrı; çevirisi olmayan dilde kutu çıkmaz). Yeni arayüz metinleri (siteH1, znot, yearsApart1) sohbetin dil denetiminden geçebilir.
 
+
+## Sohbet — 14 Aralık 2026 (öğlen): devir notu tamamlandı (v14.24 → v14.28)
+- **v14.24 YAYINDA** (14 Ara 02:16): Krakatau (1883) ve Machu Picchu (1911) ana dalda; yukarıdaki "CEO onayı bekliyor" notu kapandı. Yeni 4 dil kopyası `sohbet/hikaye-krakatau-machupicchu-8dil` dalında bekliyor (8 dil dalıyla birlikte birleşir).
+- **v14.25 YAYINDA** (dal `sohbet/adsense-hazirlik`): Nasıl hazırlıyoruz, Hakkımızda ve Gizlilik sayfaları 4 dilde yeniden yazıldı (süreç odaklı, yayıncı kimliği, AdSense ve onay bandı şimdiki zamanla; "Son güncelleme: 14 Aralık 2026").
+- **v14.26 / v14.27** Code'un işleri (yukarıda "Code — 14 Aralık" bölümleri).
+- **v14.28 YAYINDA** (dal `sohbet/zamanname-notlari`): arama görünürlüğü en yüksek 25 hikâyeye 4 dilde `editorNotu` ("Zamanname notu") eklendi. Code'un istediği yeni arayüz metinleri (siteH1, znot, yearsApart1) dil denetimi ayrıca yapılmadıysa sıradaki küçük iş.
+- Açık dallar: `claude/sekiz-dil`, `sohbet/yasal-8dil`, `sohbet/hikaye-krakatau-machupicchu-8dil` (AdSense onayından sonra); `sohbet/sahne-chatgpt-3` (ChatGPT GM'nin 3 deneme kapağı, CEO yetersiz buldu, birleştirilmeyecek; GM-041 yeniden çizim).
+- Sıradaki: ChatGPT GM kapak cevabı (GM-041) denetimi; kalan 26 kapak; AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor).
