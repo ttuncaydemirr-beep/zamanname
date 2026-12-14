@@ -214,3 +214,8 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Yeni 4 dil (es, pt, ru, id): dal `sohbet/hikaye-krakatau-machupicchu-8dil` (`sohbet/yasal-8dil` üstünde; 8 dil dalıyla birlikte, AdSense onayından sonra birleşir). dogrula 113/1: Rusça çoğul kontrolü toplam hikâye sayısını bekliyor, sayfa ru'ya çevrilmiş sayıyı gösteriyor — Code'a not (CODE-ISLERI C3).
 - Kapaklar: ChatGPT GM 3 deneme teslim etti (dal `sohbet/sahne-chatgpt-3`, birleştirilmedi); CEO kaliteyi yetersiz buldu, GM-041 ile yeniden çizim istendi (studio-management GM_ILETISIM.md). Kalan 26 kapak onaya bağlı.
 - Not: ceviri_kontrol.py depoda olmayan hikâyede çalışmıyor (StopIteration); çevirmenler ceviri_denetle.py kopyasıyla geçici klasörde denetledi.
+
+## Code — 14 Aralık 2026 (öğleden sonra)
+- **Açık dal `claude/adsense-hazirlik` (C11, orta):** ana sayfaya görünür site başlığı (h1) ve JS'siz üst bölüm (günün seferi kartı dahil), altbilgide tek "Demir Games Studio", "1 years apart" düzeltmesi, hikâye sayfalarında tek h1, `editorNotu` ("Zamanname notu") desteği. CEO "birleştir" derse main'e alınacak. Ayrıntı: docs/CODE-ISLERI.md C11.
+- **Sohbete not:** `editorNotu` alanını doldurmak sohbetin işi (her dilde ayrı; çevirisi olmayan dilde kutu çıkmaz). Yeni arayüz metinleri (siteH1, znot, yearsApart1) sohbetin dil denetiminden geçebilir.
+

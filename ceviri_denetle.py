@@ -62,6 +62,8 @@ for h in src:
                (ck[i].get("tarih", "") + " " + ck[i].get("olay", "")) if i < len(ck) else "") for i, k in enumerate(h.get("kronoloji", []))]
     hk, ckz = h.get("kesinlik"), c.get("kesinlik")
     if hk and not ckz: problems.append(f"{hid}: kesinlik kutusu çevrilmemiş")
+    if h.get("editorNotu") and not c.get("editorNotu"): problems.append(f"{hid}: Zamanname notu (editorNotu) çevrilmemiş")
+    pairs += [("editorNotu", h.get("editorNotu"), c.get("editorNotu"))] if h.get("editorNotu") and c.get("editorNotu") else []
     if hk and ckz:
         for a in ("kesin", "tartismali"):
             chk(f"kesinlik.{a}", hk.get(a), ckz.get(a))

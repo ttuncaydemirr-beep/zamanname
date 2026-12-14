@@ -30,7 +30,7 @@ YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
     "de": ["/de/datenschutz/", "/de/ueber-uns/", "/de/kontakt/", "/de/so-arbeiten-wir/"],
     "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/", "/ar/how-we-work/"],
 }
-GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar", "kaynakLink", "kesinlik"]   # kaynakLink: zn_ortak hesaplar; kesinlik: "kesin olan / tartışmalı olan" kutusu
+GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar", "kaynakLink", "kesinlik", "editorNotu"]   # kaynakLink: zn_ortak hesaplar; kesinlik: "kesin olan / tartışmalı olan" kutusu
 LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji", "seoBaslik"]   # seoBaslik: isteğe bağlı Google başlığı
 OG_SURUM = "og-v4"   # v4: oxipng ile kayıpsız ek sıkıştırma
 DIST = ROOT / "dist"
@@ -140,7 +140,7 @@ def on_uret(shell, js, veri, dist_fonts_css):
     hatalar = []
     with sync_playwright() as p:
         b = p.chromium.launch()
-        pg = b.new_page()
+        pg = b.new_page(timezone_id="Europe/Istanbul")   # günün seferi ve tarih İstanbul gününe göre (gece derlemesi UTC'de önceki güne düşmesin)
         pg.on("pageerror", lambda e: hatalar.append(str(e)))
         pg.on("console", lambda m: hatalar.append(m.text) if m.type == "error" else None)
         pg.goto((tmp / "on.html").as_uri())
@@ -346,6 +346,7 @@ def main():
             if not c: continue
             g = {f: (c[f] if (f in c and c[f] != "") else h.get(f)) for f in GOVDE}
             if "kesinlik" not in c: g["kesinlik"] = None   # çevirisi yoksa kutu Türkçe gösterilmez
+            if not c.get("editorNotu"): g["editorNotu"] = None   # "Zamanname notu" da yalnız çevirisi varsa
             base = tests.get(h["id"])
             if base:
                 ct = c.get("test")
@@ -473,6 +474,10 @@ def main():
                     s = tek(s, kal, kal.replace("></div>", f' data-ssr="{hp[k]["h"]}">{hp[k]["html"]}</div>'))
             s = tek(s, '<div id="shelves"></div>', f'<div id="shelves">{hp["shelves"]["html"]}</div>')
             s = tek(s, '<span class="hero-short" id="heroShort"></span>', f'<span class="hero-short" id="heroShort">{esc(hp["heroShort"])}</span>')
+            # Üst bölüm JS'siz: günün seferi kartı, sıradaki seferler ve tarih HTML'de (JS açılışta aynısını yeniden yazar)
+            s = tek(s, '<article class="sg" id="gun"></article>', f'<article class="sg" id="gun">{hp["gun"]["html"]}</article>')
+            s = tek(s, '<div class="tarife" id="tarife"></div>', f'<div class="tarife" id="tarife">{hp["tarife"]["html"]}</div>')
+            s = tek(s, '<span id="gar-tarih"></span>', f'<span id="gar-tarih">{esc(hp["garTarih"])}</span>')
             if hp["trnote"]:
                 s = tek(s, '<p class="trnote" id="trnote" hidden></p>', f'<p class="trnote" id="trnote">{esc(hp["trnote"])}</p>')
             return s
@@ -509,6 +514,9 @@ def main():
                     {"@type": "ListItem", "position": 2, "name": st["baslik"], "item": kanonik}]}]}
             def doldur(s, st=st):
                 s = tek(s, '<div id="home">', '<div id="home" hidden>')
+                # Hikâye sayfasında tek h1 olsun: gizli ana sayfanın site başlığı h2'ye iner
+                s, n = re.subn(r'<h1 class="site-h1"([^>]*)>(.*?)</h1>', r'<h2 class="site-h1"\1>\2</h2>', s, count=1)
+                assert n == 1
                 s = tek(s, '<div id="reader" hidden></div>', f'<div id="reader" data-ssr="{st["h"]}">{st["html"]}</div>')
                 s = tek(s, '<div class="progress" id="progress" hidden></div>', '<div class="progress" id="progress"></div>')
                 return s
