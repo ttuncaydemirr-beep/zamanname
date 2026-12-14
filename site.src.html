@@ -10563,6 +10563,1049 @@ const OZEL_SAHNE={
   s+=rubble(165,324,138,39,22);
   return s;
 },
+/* ChatGPT GM teslimi */
+// Appia Yolu'nun iri taşlarına basan çıplak ayaklar ve yol kıyısında meşaleler. Portre yok.
+"abebe-bikila-roma-maratonu-1960":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,285,s1)+lit(543,156,182,110,sun,.38)+ridge(154,f1);
+  s+=path("M0 302 403 230 800 283v167H0Z",f2)+path("M0 358 379 231l47 2 374 138V450H0Z",f1);
+  s+=halo("torch",sun,.77);
+  for(const [x,y,k] of [[37,226,1.2],[179,216,.83],[289,219,.61],[523,214,.54],[658,227,.71]]){
+    s+=group(x,y,k,line("M0-15v66",I,3.8)+oval(0,-29,46,54,glow("torch"))+path("M-5-14q-9-11 0-19 6-8 5-12 11 14 4 31Z",sun)+oval(0,-12,7,2,f2));
+  }
+  s+=repeat(88,()=>{
+    const x=q(7+r()*303),y=q(281+r()*100),k=.3+(y-280)/83;
+    return group(x,y,k,path("M0 0 7-5l13 3 6 6-13 3-14-2Z",r()>.39?f2:I)+fade(line("M1 0l6-5 12 3",sun,.84),.5));
+  });
+  const foot=(x,y,k)=>group(x,y,k,path("M0-64 19-69l10 35 15 18 19 2 6 8-7 8-27 4-24-11-8-13Z",sun,I,2.4)+path("M0-64l19-5 7 28-14 8-9 12Z",s2)+line("M14-22l13 15 17 4m12-8 6 4m-13-5 4 4",f2,1.3));
+  s+=shade(203,339,110,24)+path("M91 125 172 123 217 201 212 225 154 281 132 271 170 215 123 173Z",I);
+  s+=path("M163 124h83l7 55-17 73 42 46-16 20-66-41-8-27 8-56Z",f2,I,2.6);
+  s+=line("M170 138l26 51m39-34 7 20-17 77m-66-42-21 34",s2,2);
+  s+=foot(124,320,.94)+foot(253,341,.73);
+  s+=fade(strokes(80,4,311,300,67,sun,14,-3),.25);
+  return s;
+},
+// Yenice'de yan hatta bekleyen yolcu vagonu ve peron. Vagon üzerinde işaret, yazı ve yüz yok.
+"adana-gorusmesi-1943":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=lit(574,151,192,109,sun,.54)+oval(574,149,25,25,sun)+ridge(154,s2)+ridge(169,f1);
+  s+=ground()+path("M0 303 456 224 800 223v38L0 371Z",f2)+path("M0 342 490 232 800 227 800 450H0Z",f1);
+  s+=fade(strokes(129,13,284,783,106,s2,21,-3),.4);
+  s+=line("M0 371 493 249 726 238m-678 145 485-128 198-14",I,2.6);
+  s+=fade(repeat(19,i=>{
+    const t=i/18,x=q(34+t*537),y=q(368-t*115);
+    return line("M"+x+" "+y+"l"+q(24-t*18)+" "+q(6-t*5),I,q(2.2-t*1.1));
+  }),.72);
+  s+=shade(195,308,148,25);
+  s+=path("M42 216q37-23 250-48 21 3 35 17l-2 82-90 25-190 24-12-15Z",I);
+  s+=path("M46 224 287 178 316 186 312 264 232 285 49 308Z",f2)+path("M38 219q94-20 248-48l28 12-275 50Z",s2,I,2);
+  s+=path("M49 232l265-46v15L49 247Z",f1)+line("M48 281l264-53m-266 64 259-53",s2,2);
+  s+=repeat(7,i=>{
+    const x=61+i*34,y=243-i*5.9;
+    return path("M"+x+" "+y+"l23-4v24l-23 5Z",I,s2,.8)+fade(line("M"+(x+3)+" "+(y+5)+"l15-3",sun,.9),.67);
+  });
+  s+=oval(88,304,16,14,I)+oval(243,279,15,12,I)+oval(88,303,7,6,f1)+oval(243,278,6,6,f1);
+  s+=line("M355 178v93m-9-93h25m-13 1 9 11",I,3)+oval(367,194,7,4,sun);
+  s+=fade(strokes(60,12,322,290,45,sun,14,-3),.26);
+  return s;
+},
+// Saturn IB, servis kulesi ve test kapsülünün kısa parlaması.
+// Fotoğraf, teknik çizim ve NASA işareti aktarılmadı. Rampa yerleşimi özgün, anlaşılır canlandırma.
+"apollo-1-yangini-1967":(P,r)=>{
+  const {s1,s2,f1,f2,ink,sun,uid}=P;
+  const scene = ["space",229,174,257,"star",44];
+  const [mode,glowX,glowY,groundY,texture,count] = scene;
+  const key = `${uid}-illustration-`;
+  const paint = {A:s1,B:s2,C:f1,D:f2,I:ink,L:sun,W:"#fff",
+    H:`url(#${key}halo)`,G:`url(#${key}ground)`,V:`url(#${key}vertical)`};
+  const resolve = (svg) => svg.replace(/@([ABCDILWHGV])\b/g,(_,tone)=>paint[tone]);
+  const n = (value) => value.toFixed(1);
+  let svg = `
+    <defs>
+      <radialGradient id="${key}halo" gradientUnits="userSpaceOnUse" cx="${glowX}" cy="${glowY}" r="${mode==='space'?350:292}">
+        <stop stop-color="${sun}" stop-opacity="${mode==='room'?.67:.78}"/>
+        <stop offset=".36" stop-color="${s2}" stop-opacity=".42"/>
+        <stop offset="1" stop-color="${s1}" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="${key}ground" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="${mode==='space'?s1:f1}"/>
+        <stop offset=".47" stop-color="${mode==='sea'?s2:f2}"/>
+        <stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+      <linearGradient id="${key}vertical" x1="0" y1="0" x2=".8" y2="1">
+        <stop stop-color="${sun}"/><stop offset=".28" stop-color="${s2}"/>
+        <stop offset=".71" stop-color="${f1}"/><stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+    </defs>`;
+  const back = mode === "space" ? ink : mode === "room" ? s1 : s2;
+  svg += `<rect width="800" height="450" fill="${back}" opacity="${mode==='outside'?.48:1}"/>
+    <rect width="800" height="${mode==='space'?450:Math.min(450,groundY+72)}" fill="${paint.H}"/>`;
+  if(mode === "room"){
+    svg += `<path d="M0 68L197 49 708 60 800 110V${groundY+12}H0Z" fill="${f2}" opacity=".49"/>
+      <path d="M0 0H800V106L708 64 193 54 0 74Z" fill="${ink}" opacity=".51"/>
+      <path d="M0 74L193 54 708 64 800 106" fill="none" stroke="${sun}" stroke-width="2" opacity=".23"/>
+      <path d="M0 ${groundY}Q370 ${groundY-16} 800 ${groundY+9}V450H0Z" fill="${paint.G}"/>`;
+  }
+  if(mode === "outside" || mode === "sea"){
+    const curve = `M0 ${groundY+8}Q142 ${groundY-26} 292 ${groundY-5} T542 ${groundY-6}Q704 ${groundY-22} 800 ${groundY+1}`;
+    svg += `<path d="${curve}V450H0Z" fill="${paint.G}"/>
+      <path d="${curve}" fill="none" stroke="${sun}" stroke-width="1.8" opacity=".25"/>`;
+  }
+  svg += resolve(`
+    <path fill="@D" d="M0 321l207-25 118 18 153-15 160 25 162-4v130H0Z" opacity="0.72"/>
+    <path fill="@C" d="M340 265h460v16H340Z" opacity="0.34"/>
+    <rect fill="@C" x="383" y="213" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="385" cy="211" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="487" y="226" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="489" cy="224" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="593" y="213" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="595" cy="211" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="662" y="226" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="664" cy="224" rx="3" ry="3" opacity="0.67"/><rect fill="@C" x="750" y="213" width="5" height="62" rx="0" opacity="1"/>,<ellipse fill="@L" cx="752" cy="211" rx="3" ry="3" opacity="0.67"/>
+    <path fill="none" stroke="@C" stroke-width="2" opacity="0.67" stroke-linecap="round" stroke-linejoin="round" d="M0 365l349-41 334 18m-672 43 314-48"/>
+  `);
+  // Doku sahnenin düzlemine uyar. Sağ alttaki tarih alanında yalnız ton geçişi kalır.
+  for(let i=0;i<count;i++){
+    const light = i%5 === 0;
+    const color = light ? sun : i%2 ? s2 : ink;
+    if(texture==="star" || texture==="snow" || texture==="dust"){
+      const x=r()*793, y=62+r()*270;
+      if(x>320 && y>265) continue;
+      const radius = .43+r()*(texture==="star"?1.25:texture==="snow"?2.9:1.75);
+      svg += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(radius)}" fill="${light?"#fff":sun}" opacity="${n(.2+r()*.42)}"/>`;
+    } else {
+      const x=6+r()*306, y=groundY+7+r()*Math.max(14,382-groundY);
+      const len=(texture==="water"?30:texture==="wood"?24:12)*r()+3;
+      const fall=texture==="rock"?-r()*5:texture==="wood"?-r()*3:0;
+      svg += `<path d="M${n(x)} ${n(y)}q${n(len*.45)} ${n(fall-1)} ${n(len)} ${n(fall)}" fill="none" stroke="${color}" stroke-width="${light?1.4:1}" opacity="${n(.16+r()*.25)}" stroke-linecap="round"/>`;
+    }
+  }
+  return svg + resolve(`
+    <path fill="@I" d="M75 354V129h34v42h37v13h-35v169Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.67" stroke-linecap="round" stroke-linejoin="round" d="M79 352V132h24v220m-24-191h24m-23 32h24m-24 32h24m-24 33h24m-24 34h24m-24 29h24"/>
+    <path fill="none" stroke="@B" stroke-width="3" opacity="0.88" stroke-linecap="round" stroke-linejoin="round" d="M79 133l24 28-23 32 22 32-22 32 21 33-22 32 22 28"/>
+    <path fill="@C" d="M104 207h95v20h-96Z"/>
+    <path fill="none" stroke="@L" stroke-width="1.5" opacity="0.64" stroke-linecap="round" stroke-linejoin="round" d="M104 204h95m-95 21h95m-86-18 17 16 13-16 18 17 13-16 14 15"/>
+    <path fill="@C" d="M147 143h98v77h-98Z" opacity="0.46"/>
+    <path fill="none" stroke="@L" stroke-width="1.3" opacity="0.51" stroke-linecap="round" stroke-linejoin="round" d="M147 146h97v71h-99m4-52h97m-94 36h92m-75-52v66m51-67v68"/>
+    <g transform="translate(43 -22) scale(.79 1.06)"><path fill="@I" d="M185 362V253l11-19v-28l-8-10 40-73 41 73-10 12v26l13 21v107Z"/><path fill="@V" d="M190 357V251l15-16v-25l-9-12 32-67 31 67-8 13v25l14 17v104Z"/><path fill="@W" d="M199 192l29-56-12 53-4 48-5 15v103h-12V253l11-17v-25Z" opacity="0.38"/><path fill="@D" d="M226 156l10 10 9 26-16 6-21-5 8-24Z"/><path fill="none" stroke="@L" stroke-width="2" opacity="0.62" stroke-linecap="round" stroke-linejoin="round" d="M211 191l16 5 16-5m-38 33h47m-57 43h70m-70 31h70"/><ellipse fill="@H" cx="220" cy="184" rx="47" ry="37" opacity="0.79"/><ellipse fill="@L" cx="220" cy="185" rx="3.8" ry="3.8" opacity="0.77"/></g>
+    <path fill="@V" d="M218 116v-28l4-9 5 9v28l5 8h-18Z"/>
+    <path fill="none" stroke="@L" stroke-width="1.3" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" d="M223 83v36m-8 12 13-11m-2 0 7 11"/>
+    <path fill="none" stroke="@I" stroke-width="1.1" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" d="M220 343v-68m-13-6h44m-44 24h44m-44 37h44"/>
+    <path fill="@I" d="M150 360h153v11H150Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.49" stroke-linecap="round" stroke-linejoin="round" d="M153 358h145m-137 14h131"/>
+  `);
+},
+// Soho atölyesinde delikli disk, kablolar, lambalar ve küçük deney ekranı. Ekranda portre ya da yazı yok.
+"baird-ilk-televizyon-gosterimi-1926":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,298,s1)+lit(264,202,210,122,sun,.62);
+  s+=wall(0,116,380,143)+wood(575,123,159,126)+fade(line("M574 176h156m-100-50v114",s2,4),.61);
+  s+=figure(458,239,.94)+figure(502,244,.82)+figure(545,236,1.06);
+  s+=table(296)+shade(197,338,140,21);
+  s+=path("M68 326 207 287 287 309 169 360Z",I)+wood(91,254,182,72);
+  s+=panel(211,194,88,82)+rect(218,201,72,56,f2,8)+rect(224,207,60,44,sun,6);
+  s+=fade(repeat(21,i=>line("M226 "+q(209+i*1.94)+"h56",i%4?f1:I,.7)),.72);
+  s+=fade(path("M242 246q-9-12-8-22 9-15 20-12 15 1 17 15l-5 15-12 3Z",f2),.48);
+  s+=path("M114 280h91v14h-91ZM148 246h12v39h-12Z",I);
+  s+=oval(154,212,59,61,I)+oval(153,211,54,56,f1)+oval(152,210,45,48,f2);
+  s+=repeat(30,i=>{
+    const a=i/30*2*Math.PI,radius=41-i*.48;
+    return oval(q(152+radius*Math.cos(a)),q(210+radius*Math.sin(a)),1.9,1.65,sun);
+  });
+  s+=oval(152,211,8,8,I)+oval(152,211,3.8,3.8,s2)+fade(line("M103 211q4-42 44-53",sun,2),.54);
+  s+=path("M37 278h41l-7-12-6-44H51l-6 44Z",I)+oval(58,217,27,17,f2)+oval(63,218,16,10,sun)+halo("bulb",sun,.43)+oval(72,217,64,43,glow("bulb"));
+  s+=line("M293 274q14 46-18 50t-12 24m-59-66q31 44 2 45t2 19",I,2.7);
+  return s;
+},
+// Kuşatma altındaki Floransa meydanında topa koşan oyuncular. Kent cephesinde dinî yapı yok.
+"floransa-kusatmasinda-calcio-1530":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=lit(557,143,182,98,sun,.55)+oval(557,142,24,24,sun);
+  const facade=(x,y,w)=>wall(x,y,w,122)+path("M"+x+" "+y+"l"+q(w*.45)+" -23 "+q(w*.55)+" 23Z",f2,I,1.5)+repeat(Math.floor(w/25),i=>rect(x+7+i*25,y+21,10,19,I))+line("M"+x+" "+(y+48)+"h"+w,s2,2);
+  s+=facade(0,134,115)+facade(118,127,99)+facade(221,148,114)+fade(facade(341,161,151),.7)+fade(facade(498,164,115),.75)+fade(facade(616,155,183),.61);
+  s+=floor(259)+path("M0 266 260 245 624 255 800 273V450H0Z",f2)+fade(strokes(151,5,275,785,106,s2,26,-2),.46);
+  s+=fade(repeat(22,i=>figure(8+i*26,257+i%3*3,.27+r()*.22)),.65);
+  const runner=(x,y,k,flip)=>'<g transform="translate('+x+' '+y+') scale('+flip*k+' '+k+')">'+oval(4,-42,6,7,I)+path("M-5-34 7-35 16-20 32-18 29-13 12-14 5-24 0-5 24 6 32 21 26 23 14 12-9 5-15 22-29 33-34 27-22 16-17-2-12-29-24-17-31-19-24-27Z",I)+line("M-4-31 6-30 12-20m-23 19 11 6",sun,1.25)+'</g>';
+  s+=shade(173,328,113,22)+runner(122,303,1.16,1)+runner(251,300,1,-1)+runner(190,273,.82,1)+runner(292,265,.68,-1);
+  s+=oval(192,328,9,8,sun)+line("M186 322q5 4 9 0m-9 8q6-5 12 0",f2,1.1);
+  s+=fade(strokes(47,73,308,216,49,sun,10,-3),.45);
+  return s;
+},
+// Hattuşa sarayında parlayan gümüş tablet ve kil taslaklar. Yüzeyler yazısız, insanlar yüzsüz.
+"hititler-kades-antlasmasi-mo-1259":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,283,s1)+lit(254,182,219,131,sun,.63);
+  s+=wall(0,113,800,157)+path("M344 110h283v156H344Z",I)+rect(358,122,254,130,s2);
+  s+=ridge(163,f1)+rect(348,111,12,155,I)+rect(612,111,18,155,I)+rect(347,248,283,15,I);
+  s+=fade(ground(f2),.53)+figure(95,244,1.38)+figure(278,244,1.13);
+  s+=table(292)+shade(225,322,135,25);
+  s+=path("M91 287l76-20 39 19-73 26Z",f2,I,2)+path("M92 282l76-20 36 17-75 27Z",s2,I,1.8);
+  s+=fade(line("M103 284l59-17 29 11m-65 14 53-15m-36 18 33-9",sun,1),.57);
+  s+=path("M130 308l119-61 83 21-94 77-103-22Z",I);
+  s+=path("M133 306l117-62 76 22-88 68-103-20Z",sun,I,2);
+  s+=path("M137 306l113-57 69 18-82 61Z",s2)+fade(path("M152 306l96-52 28 7-72 60Z",sun),.76);
+  s+=fade(line("M135 306l115-61 75 22m-83 62 75-58m-182 50 91 19",sun,1.7),.82);
+  s+=fade(strokes(54,149,302,147,21,f1,9,-2),.29);
+  return s;
+},
+// Tahtakale kahvehanesinde sedirlerde oturan yüzsüz müşteriler, mangal, ibrik ve fincanlar.
+"istanbulun-ilk-kahvehaneleri-1555":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,270,s1)+halo("lamp",sun,.62);
+  s+=wall(0,113,800,160)+path("M0 113h800v14H0Z",I)+line("M0 138h800m-800 98h800",s2,2);
+  s+=path("M0 238h372v44H0Z",I)+path("M0 245h370v17H0Z",f2)+path("M0 245q74-17 153-12t212 11v9H0Z",f1);
+  s+=fade(repeat(30,i=>line("M"+(i*12)+" 245l8 8m-8 9 10 5",s2,1.1)),.63);
+  s+=path("M80 119v32m-19 20 18-21 20 21-7 12H68Z",I)+oval(80,176,15,7,sun)+oval(80,178,121,82,glow("lamp"));
+  s+=path("M274 112v24m-26 22 27-27 28 26-9 14h-36Z",I)+oval(275,161,22,6,sun)+oval(275,164,111,75,glow("lamp"));
+  s+=floor(277)+path("M0 284 307 265 455 290 0 345Z",f1)+fade(strokes(88,3,279,438,53,s2,21,-2),.62);
+  const guest=(x,y,k)=>group(x,y,k,oval(0,-54,9,10,I)+path("M-12-47Q0-54 11-46l15 27-9 5-10-12-1 16 24 11 8 12H-17l-15-9 7-11 13-6Z",I)+path("M-11-43q13-9 23 0l7 16-14-9-9 28-14 3Z",f1)+line("M-17 6q18 5 38 1m-15-30 20 7",s2,1.5));
+  s+=guest(54,263,1.3)+guest(127,262,1.16)+guest(262,264,1.29)+guest(325,253,.97);
+  s+=shade(189,334,116,22)+path("M133 306h118l-15 33H148Z",I)+oval(191,301,60,14,s2)+oval(191,297,53,11,f2);
+  s+=halo("ember",s2,.83)+oval(185,289,63,38,glow("ember"))+fade(repeat(14,i=>oval(q(149+r()*83),q(290+r()*11),2.3,1.6,sun)),.76);
+  s+=path("M169 288q-12-13-8-34h47q8 17-11 35Z",f1,I,2)+oval(184,254,24,5,I)+line("M200 256l40-30 10-2m-87 33q-3 15 13 27",sun,1.9);
+  const cup=(x,y,k)=>group(x,y,k,oval(0,14,20,5,I)+path("M-12 0q0 15 7 19H5q7-4 7-19Z",sun,I,1.3)+oval(0,0,12,4,f2));
+  s+=cup(92,319,1.16)+cup(278,305,1.04)+cup(115,339,.76)+fade(line("M183 251q-9-11 0-19t-2-17m11 35q8-11 5-19",sun,2),.63);
+  return s;
+},
+// İstanbul kıyısında gece ilanı, top ışıkları ve iç mekânda yazısız anayasa sayfaları. Kentte dinî simge yok.
+"kanun-i-esasi-1876":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,270,s1)+stars()+halo("flash",sun,.68);
+  s+=path("M0 193q116-52 235-35t217 14q132-29 348-10v95H0Z",f2);
+  s+=repeat(34,i=>{
+    const x=i*25,y=q(205-r()*37),w=q(13+r()*16);
+    return path("M"+x+" 250V"+y+"l"+q(w*.45)+" -8 "+q(w*.55)+" 8v55Z",I)+fade(rect(x+4,y+11,3,5,sun),.25+r()*.62)+fade(rect(x+9,y+19,3,4,sun),.25+r()*.52);
+  });
+  s+=water(240)+fade(strokes(107,310,246,489,48,sun,14,-1),.46);
+  for(const [x,y,k] of [[484,232,.66],[584,217,1],[717,229,.74]]){
+    s+=group(x,y,k,oval(0,0,78,51,glow("flash"))+path("M-7 0-19-7-5-7 2-23 4-6 25-2 7 4 11 15-3 8-13 13Z",sun)+fade(path("M3-6q24-18 50-16 32-2 51-16-18 19-44 24t-48 21Z",s2),.79));
+  }
+  s+=path("M0 111h47v206H0Z",I)+path("M0 112q57 25 61 47l-17 128H10Z",f1)+line("M11 125q18 48 13 125m4-120q18 57 13 115",s2,1.8);
+  s+=path("M0 303 365 258 800 283v167H0Z",f2)+path("M0 314 363 267 800 291 800 328 0 385Z",f1)+line("M0 366l800-46",I,4);
+  s+=fade(strokes(143,5,293,790,72,s2,24,-2),.46)+shade(205,336,129,20);
+  s+=page("M91 319l114-53 114 28-91 63-135-19Z")+page("M94 311l109-55 114 27-93 65-129-23Z")+page("M115 304l88-45 92 25-78 55-106-21Z");
+  s+=line("M120 304l85-41 83 21m-148 32 41-15",f1,1.2);
+  s+=oval(82,321,20,8,I)+oval(82,316,15,7,s2)+oval(82,315,9,3,I)+path("M149 333q41-41 96-45-35 23-68 29Z",I);
+  return s;
+},
+// Bir sergi tezgâhında farklı gövdelere sahip üç erken kişisel bilgisayar.
+// Gövde, klavye ve ekranlar özgün genelleme. Ürün logoları, ticari kasa kopyaları ve gerçek ekran görüntüsü yok.
+"kisisel-bilgisayar-ucluusu-1977":(P,r)=>{
+  const {s1,s2,f1,f2,ink,sun,uid}=P;
+  const scene = ["room",273,151,275,"wood",39];
+  const [mode,glowX,glowY,groundY,texture,count] = scene;
+  const key = `${uid}-illustration-`;
+  const paint = {A:s1,B:s2,C:f1,D:f2,I:ink,L:sun,W:"#fff",
+    H:`url(#${key}halo)`,G:`url(#${key}ground)`,V:`url(#${key}vertical)`};
+  const resolve = (svg) => svg.replace(/@([ABCDILWHGV])\b/g,(_,tone)=>paint[tone]);
+  const n = (value) => value.toFixed(1);
+  let svg = `
+    <defs>
+      <radialGradient id="${key}halo" gradientUnits="userSpaceOnUse" cx="${glowX}" cy="${glowY}" r="${mode==='space'?350:292}">
+        <stop stop-color="${sun}" stop-opacity="${mode==='room'?.67:.78}"/>
+        <stop offset=".36" stop-color="${s2}" stop-opacity=".42"/>
+        <stop offset="1" stop-color="${s1}" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="${key}ground" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="${mode==='space'?s1:f1}"/>
+        <stop offset=".47" stop-color="${mode==='sea'?s2:f2}"/>
+        <stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+      <linearGradient id="${key}vertical" x1="0" y1="0" x2=".8" y2="1">
+        <stop stop-color="${sun}"/><stop offset=".28" stop-color="${s2}"/>
+        <stop offset=".71" stop-color="${f1}"/><stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+    </defs>`;
+  const back = mode === "space" ? ink : mode === "room" ? s1 : s2;
+  svg += `<rect width="800" height="450" fill="${back}" opacity="${mode==='outside'?.48:1}"/>
+    <rect width="800" height="${mode==='space'?450:Math.min(450,groundY+72)}" fill="${paint.H}"/>`;
+  if(mode === "room"){
+    svg += `<path d="M0 68L197 49 708 60 800 110V${groundY+12}H0Z" fill="${f2}" opacity=".49"/>
+      <path d="M0 0H800V106L708 64 193 54 0 74Z" fill="${ink}" opacity=".51"/>
+      <path d="M0 74L193 54 708 64 800 106" fill="none" stroke="${sun}" stroke-width="2" opacity=".23"/>
+      <path d="M0 ${groundY}Q370 ${groundY-16} 800 ${groundY+9}V450H0Z" fill="${paint.G}"/>`;
+  }
+  if(mode === "outside" || mode === "sea"){
+    const curve = `M0 ${groundY+8}Q142 ${groundY-26} 292 ${groundY-5} T542 ${groundY-6}Q704 ${groundY-22} 800 ${groundY+1}`;
+    svg += `<path d="${curve}V450H0Z" fill="${paint.G}"/>
+      <path d="${curve}" fill="none" stroke="${sun}" stroke-width="1.8" opacity=".25"/>`;
+  }
+  svg += resolve(`
+    <path fill="@C" d="M0 137l110-22 174 8 125-16 209 10 182-12v153H0Z" opacity="0.55"/>
+    <rect fill="@V" x="410" y="155" width="56" height="90" rx="4" opacity="0.72"/>,<rect fill="@I" x="416" y="161" width="45" height="75" rx="3" opacity="0.75"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M414 230v-72h49"/>,<g transform="translate(440 260) scale(0.64)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="0" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-4 -24Q0 -27 5 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-3 -30q3-4 6-1M-7-21l3-2"/></g><rect fill="@V" x="489" y="155" width="56" height="90" rx="4" opacity="0.72"/>,<rect fill="@I" x="495" y="161" width="45" height="75" rx="3" opacity="0.75"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M493 230v-72h49"/>,<g transform="translate(519 260) scale(0.64)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="0" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-4 -24Q0 -27 5 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-3 -30q3-4 6-1M-7-21l3-2"/></g><rect fill="@V" x="568" y="155" width="56" height="90" rx="4" opacity="0.72"/>,<rect fill="@I" x="574" y="161" width="45" height="75" rx="3" opacity="0.75"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M572 230v-72h49"/>,<g transform="translate(598 260) scale(0.64)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="0" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-4 -24Q0 -27 5 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-3 -30q3-4 6-1M-7-21l3-2"/></g><rect fill="@V" x="647" y="155" width="56" height="90" rx="4" opacity="0.72"/>,<rect fill="@I" x="653" y="161" width="45" height="75" rx="3" opacity="0.75"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M651 230v-72h49"/>,<g transform="translate(677 260) scale(0.64)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="0" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-4 -24Q0 -27 5 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-3 -30q3-4 6-1M-7-21l3-2"/></g><rect fill="@V" x="726" y="155" width="56" height="90" rx="4" opacity="0.72"/>,<rect fill="@I" x="732" y="161" width="45" height="75" rx="3" opacity="0.75"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M730 230v-72h49"/>,<g transform="translate(756 260) scale(0.64)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="0" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-4 -24Q0 -27 5 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-3 -30q3-4 6-1M-7-21l3-2"/></g>
+    <path fill="@H" d="M107 123h291l42 183H22Z" opacity="0.66"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.51" stroke-linecap="round" stroke-linejoin="round" d="M0 143l114-25 168 7 130-16m-286 38h151"/>
+  `);
+  // Doku sahnenin düzlemine uyar. Sağ alttaki tarih alanında yalnız ton geçişi kalır.
+  for(let i=0;i<count;i++){
+    const light = i%5 === 0;
+    const color = light ? sun : i%2 ? s2 : ink;
+    if(texture==="star" || texture==="snow" || texture==="dust"){
+      const x=r()*793, y=62+r()*270;
+      if(x>320 && y>265) continue;
+      const radius = .43+r()*(texture==="star"?1.25:texture==="snow"?2.9:1.75);
+      svg += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(radius)}" fill="${light?"#fff":sun}" opacity="${n(.2+r()*.42)}"/>`;
+    } else {
+      const x=6+r()*306, y=groundY+7+r()*Math.max(14,382-groundY);
+      const len=(texture==="water"?30:texture==="wood"?24:12)*r()+3;
+      const fall=texture==="rock"?-r()*5:texture==="wood"?-r()*3:0;
+      svg += `<path d="M${n(x)} ${n(y)}q${n(len*.45)} ${n(fall-1)} ${n(len)} ${n(fall)}" fill="none" stroke="${color}" stroke-width="${light?1.4:1}" opacity="${n(.16+r()*.25)}" stroke-linecap="round"/>`;
+    }
+  }
+  return svg + resolve(`
+    <path fill="@I" d="M0 313l323-60 108 33-96 67-335 32Z"/>
+    <path fill="@V" d="M0 309l323-58 105 34-88 45-340 47Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.73" stroke-linecap="round" stroke-linejoin="round" d="M0 308l323-55 104 31-87 45-340 47"/>
+    <g transform="translate(72 260) scale(1.04)"><path fill="@V" d="M-39-55l39-24 61 9 10 51-9 17-100 8Z"/><path fill="@I" d="M-30-49h69v43h-69Z"/><rect fill="@L" x="-23" y="-43" width="52" height="30" rx="4" opacity="0.83"/><path fill="none" stroke="@C" stroke-width="1.4" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" d="M-18-36h39m-39 6h30m-30 6h19"/><path fill="none" stroke="@L" stroke-width="2" opacity="0.74" stroke-linecap="round" stroke-linejoin="round" d="M-35-55l39-20 47 7"/><g transform="translate(-27 13) scale(0.83)"><path fill="@I" d="M0 11 104 1 124 22 17 35Z"/><path fill="@C" d="M0 8 103-2 123 17 16 29Z"/><path fill="@A" d="M0 4 99-5 118 12 15 24Z"/><path fill="@I" d="M15 5 93-2 104 10 23 19Z"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M22 6l69-6"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M25 10l69-6"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M28 14l69-6"/></g></g>
+    <g transform="translate(180 249) scale(1.03)"><path fill="@D" d="M-38-61l66-9 30 27-6 62h-90Z"/><rect fill="@V" x="-36" y="-59" width="73" height="53" rx="4" opacity="1"/><rect fill="@I" x="-31" y="-55" width="62" height="45" rx="3" opacity="1"/><rect fill="@B" x="-25" y="-49" width="48" height="31" rx="2" opacity="0.81"/><path fill="none" stroke="@L" stroke-width="1.6" opacity="0.69" stroke-linecap="round" stroke-linejoin="round" d="M-22-43h39m-36 8h21m-5 6h12"/><g transform="translate(-35 14) scale(0.91)"><path fill="@I" d="M0 11 104 1 124 22 17 35Z"/><path fill="@C" d="M0 8 103-2 123 17 16 29Z"/><path fill="@A" d="M0 4 99-5 118 12 15 24Z"/><path fill="@I" d="M15 5 93-2 104 10 23 19Z"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M22 6l69-6"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M25 10l69-6"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M28 14l69-6"/></g></g>
+    <g transform="translate(287 236) scale(0.93)"><path fill="@C" d="M-39-48l64-10 34 19v55l-31 13h-67Z"/><rect fill="@V" x="-38" y="-46" width="72" height="48" rx="4" opacity="1"/><rect fill="@I" x="-33" y="-41" width="61" height="37" rx="2" opacity="1"/><ellipse fill="@H" cx="-3" cy="-23" rx="27" ry="17" opacity="0.8"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.76" stroke-linecap="round" stroke-linejoin="round" d="M-28-32h33m-31 6h20m-20 7h29"/><g transform="translate(-32 20) scale(0.89)"><path fill="@I" d="M0 11 104 1 124 22 17 35Z"/><path fill="@C" d="M0 8 103-2 123 17 16 29Z"/><path fill="@A" d="M0 4 99-5 118 12 15 24Z"/><path fill="@I" d="M15 5 93-2 104 10 23 19Z"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M22 6l69-6"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M25 10l69-6"/><path fill="none" stroke="@L" stroke-width="1.5" opacity="0.46" stroke-linecap="round" stroke-linejoin="round" d="M28 14l69-6"/></g></g>
+    <path fill="none" stroke="@C" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" d="M125 288q-23 16 10 15m105-12q28-10 15-22m88 11 28-7"/>
+  `);
+},
+// Gece bahçesinde büyük kaplumbağalar, mumlar, laleler ve havuz. Köşk seküler düz çatıyla gösterildi.
+"lale-devri-istanbulu-1718":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,276,s1)+stars()+halo("candle",sun,.72)+ground(f2);
+  s+=path("M415 216v-49l-30-13 30-17h252l51 24-19 12v54Z",I)+path("M429 165h255v55H429Z",f1)+path("M402 155l25-13h228l42 15-27 1Z",s2);
+  s+=repeat(9,i=>{const x=440+i*25;return rect(x,173,13,29,I)+fade(rect(x+2,176,9,21,sun),i%3?.48:.76);});
+  s+=line("M430 209h254m-244-41h227",s2,2);
+  s+=path("M383 241q85-34 235-22t133 37q-84 26-207 9t-161-24Z",I)+path("M405 241q101-30 221-15t103 27q-82 21-185 6t-139-18Z",s2)+fade(line("M456 239q38-8 129-5m-75 15q75 6 165-1",sun,1.3),.57);
+  s+=path("M0 289q163-34 354-10t446-15v186H0Z",f2)+fade(strokes(131,5,275,789,108,s2,22,-2),.44);
+  const tulip=(x,y,k)=>group(x,y,k,line("M0 18q3-15 0-23",s2,1.5)+path("M1 14q10-13 14-9-4 8-14 12Zm-1 0q-10-8-15-6 4 8 15 8Z",f1)+path("M-10-17l5 4 5-9 5 9 6-5q0 14-11 15-10-2-10-14Z",r()>.82?sun:s2,I,.8));
+  s+=repeat(92,()=>{const x=q(7+r()*369),y=q(232+r()*119);return x>313&&y>271?"":tulip(x,y,.44+r()*.68);});
+  for(const [x,y,k] of [[43,222,.75],[113,224,.78],[359,225,.7],[691,219,.66]])s+=group(x,y,k,line("M0 2v38",I,3)+rect(-5,-1,10,9,f1,2)+oval(0,2,31,24,glow("candle"))+oval(0,1,3,4,sun));
+  const turtle=(x,y,k)=>group(x,y,k,shade(2,17,56,12)+path("M-56 8l23-7 21-5 41 5 14-6 19 6-2 12-29 6-17 9h-18l-14-10-23 4Z",f1,I,2)+path("M-46 6q5-35 45-39 34-1 49 35-33 18-94 4Z",s2,I,2.5)+line("M-36 0l15-19 18 5 11-12 19 12 10 13-6 8-24 8-17-10-13 4-13-9m15-19 12 17 6-12m10-12 9 17",f2,1.65)+rect(-4,-56,8,24,sun,1)+oval(0,-59,51,43,glow("candle"))+path("M-4-55q-6-8 4-20 10 13 3 19Z",sun));
+  s+=turtle(210,308,1.15)+turtle(275,248,.81)+turtle(103,330,.7);
+  return s;
+},
+// Gece sarsıntısı sırasında kent duvarları ve sütunlar çöküyor. Figür yok, yıl alanı sakin toprak.
+"lidya-depremi-ms-17":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,230,s1)+halo("dust",sun,.43);
+  s+=fade(path("M0 204q95-60 197-44t239 15q179-15 364-24v121H0Z",f1),.64);
+  const city=(x,y,k)=>group(x,y,k,path("M0 24V-19l21-12 15 11v-13l18-6 28 20v43Z",f2)+path("M8 16v-10h8v10m34-15v-16h9V1m13 13v-11h7v11Z",I)+line("M0-19l21-12 15 11m19-17 26 19",s2,1.1));
+  s+=repeat(9,i=>city(18+i*86,q(203+r()*18),.72+r()*.37));
+  s+=oval(423,195,258,58,glow("dust"))+oval(648,203,136,35,glow("dust"))+ground(f2);
+  s+=path("M0 254 62 224 81 231 111 210 131 231 169 214 210 234 242 219 281 243 316 230 332 268 295 302 0 322Z",f1,I,3);
+  s+=path("M0 252l61-27 20 7 30-22 20 21 38-17 41 20 32-15 39 24-29 12-25-13-13 12-43-24-36 18-21-19-34 19-30-10Z",s2);
+  s+=fade(strokes(167,4,236,300,58,sun,11,-3),.48);
+  const fallen=(x,y,k)=>group(x,y,k,path("M0 0 91-52 103-45 100-31 13 27 1 17Z",f1,I,3)+path("M5 3l90-52 5 7-88 53Z",s2)+line("M12 12l83-51m-80 62 79-47m-67 10-1 14",I,1.6)+path("M0-6l18 11 2 24L3 36-8 22-8 3Z",f2,I,2));
+  s+=path("M17 307 51 272 50 167l33-6 5 97-12 5 11 10 4 22-32 19Z",f1,I,3)+path("M43 165l45-9 5 13-47 10Z",s2,I,2)+line("M60 179v67m11-70 2 74",sun,1.2);
+  s+=fallen(144,306,1.08)+fallen(226,324,.82)+rubble(5,282,308,90,81);
+  s+=oval(172,287,125,32,glow("dust"))+fade(strokes(125,3,259,335,88,sun,11,-3),.4);
+  s+=path("M253 320l-41 21 4 8-49 14 9 10-59 11 44-16-9-9 53-16-8-7Z",I);
+  s+=fade(line("M253 320l-42 21m-9 9-35 12m-12 13-39 9",sun,1),.37);
+  s+=fade(strokes(122,328,286,468,94,s2,24,-2),.24);
+  return s;
+},
+// Empress Hall'da ışık altındaki güreş minderi ve yüzsüz sporcular. Bayrak, forma numarası ve halka yok.
+"londra-1948-turk-guresciler":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,285,s1)+lit(246,199,241,151,sun,.63);
+  s+=path("M0 122h800v129H0Z",f2)+fade(repeat(12,i=>line("M0 "+(135+i*10)+"h800",i%3?s2:I,1)),.6);
+  s+=fade(repeat(141,i=>oval(q(r()*800),q(139+r()*106),q(1+r()*2),q(1+r()*2.2),i%4?I:sun)),.72);
+  s+=path("M162 85h153l97 212H65Z",sun)+fade(rect(0,91,800,225,s1),.83);
+  s+=lit(231,174,179,128,sun,.27)+floor(274);
+  s+=path("M43 298 315 264 470 305 221 370 39 344Z",f1,I,3)+path("M51 303 311 271 430 301 219 357 55 338Z",s2);
+  s+=fade(line("M65 306 309 277 415 303 218 350 67 334Z",sun,1.5),.69);
+  s+=shade(216,327,111,20)+figure(89,286,.62)+figure(111,285,.58);
+  const athlete=(x,y,k,flip)=>'<g transform="translate('+x+' '+y+') scale('+flip*k+' '+k+')">'+oval(25,-50,8,8,I)+path("M-18-42q19-15 33-11l7 10-13 17-11 8 21 9 10 25-10 3-11-16-24-12-11 30-24 6-6-9 20-9 4-23Z",I)+path("M-17-40l13-10 13 1 11 9-13 15-18 6Z",f1)+line("M14-39l19 11 21-15m-38 15 21 5 20-13",I,6)+line("M-15-39q12-9 26-9",sun,1.2)+'</g>';
+  s+=athlete(171,302,.94,1)+athlete(266,302,.94,-1)+fade(strokes(69,55,295,250,51,sun,10,-2),.36);
+  return s;
+},
+// Ay yolunda bir kapsülün çerçevesinden bakılan, özgün çizilmiş Dünya.
+// NASA karesi, harita verisi ve bulut desenleri aktarılmadı. Coğrafya elle sadeleştirildi, bakış ve çerçeve farklı.
+"mavi-mermer-fotografi-1972":(P,r)=>{
+  const {s1,s2,f1,f2,ink,sun,uid}=P;
+  const scene = ["space",247,216,240,"star",86];
+  const [mode,glowX,glowY,groundY,texture,count] = scene;
+  const key = `${uid}-illustration-`;
+  const paint = {A:s1,B:s2,C:f1,D:f2,I:ink,L:sun,W:"#fff",
+    H:`url(#${key}halo)`,G:`url(#${key}ground)`,V:`url(#${key}vertical)`};
+  const resolve = (svg) => svg.replace(/@([ABCDILWHGV])\b/g,(_,tone)=>paint[tone]);
+  const n = (value) => value.toFixed(1);
+  let svg = `
+    <defs>
+      <radialGradient id="${key}halo" gradientUnits="userSpaceOnUse" cx="${glowX}" cy="${glowY}" r="${mode==='space'?350:292}">
+        <stop stop-color="${sun}" stop-opacity="${mode==='room'?.67:.78}"/>
+        <stop offset=".36" stop-color="${s2}" stop-opacity=".42"/>
+        <stop offset="1" stop-color="${s1}" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="${key}ground" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="${mode==='space'?s1:f1}"/>
+        <stop offset=".47" stop-color="${mode==='sea'?s2:f2}"/>
+        <stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+      <linearGradient id="${key}vertical" x1="0" y1="0" x2=".8" y2="1">
+        <stop stop-color="${sun}"/><stop offset=".28" stop-color="${s2}"/>
+        <stop offset=".71" stop-color="${f1}"/><stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+    </defs>`;
+  const back = mode === "space" ? ink : mode === "room" ? s1 : s2;
+  svg += `<rect width="800" height="450" fill="${back}" opacity="${mode==='outside'?.48:1}"/>
+    <rect width="800" height="${mode==='space'?450:Math.min(450,groundY+72)}" fill="${paint.H}"/>`;
+  if(mode === "room"){
+    svg += `<path d="M0 68L197 49 708 60 800 110V${groundY+12}H0Z" fill="${f2}" opacity=".49"/>
+      <path d="M0 0H800V106L708 64 193 54 0 74Z" fill="${ink}" opacity=".51"/>
+      <path d="M0 74L193 54 708 64 800 106" fill="none" stroke="${sun}" stroke-width="2" opacity=".23"/>
+      <path d="M0 ${groundY}Q370 ${groundY-16} 800 ${groundY+9}V450H0Z" fill="${paint.G}"/>`;
+  }
+  if(mode === "outside" || mode === "sea"){
+    const curve = `M0 ${groundY+8}Q142 ${groundY-26} 292 ${groundY-5} T542 ${groundY-6}Q704 ${groundY-22} 800 ${groundY+1}`;
+    svg += `<path d="${curve}V450H0Z" fill="${paint.G}"/>
+      <path d="${curve}" fill="none" stroke="${sun}" stroke-width="1.8" opacity=".25"/>`;
+  }
+  svg += resolve(`
+    <path fill="@I" d="M0 0H107L66 91 57 178 65 308 104 450H0ZM461 0h339v72l-295 1-28 25-42-9Z" opacity="0.91"/>
+    <path fill="none" stroke="@B" stroke-width="1.8" opacity="0.56" stroke-linecap="round" stroke-linejoin="round" d="M395 49q64-26 117-6h239M481 69h251"/>
+    <ellipse fill="@H" cx="209" cy="217" rx="177" ry="154" opacity="0.64"/>
+  `);
+  // Doku sahnenin düzlemine uyar. Sağ alttaki tarih alanında yalnız ton geçişi kalır.
+  for(let i=0;i<count;i++){
+    const light = i%5 === 0;
+    const color = light ? sun : i%2 ? s2 : ink;
+    if(texture==="star" || texture==="snow" || texture==="dust"){
+      const x=r()*793, y=62+r()*270;
+      if(x>320 && y>265) continue;
+      const radius = .43+r()*(texture==="star"?1.25:texture==="snow"?2.9:1.75);
+      svg += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(radius)}" fill="${light?"#fff":sun}" opacity="${n(.2+r()*.42)}"/>`;
+    } else {
+      const x=6+r()*306, y=groundY+7+r()*Math.max(14,382-groundY);
+      const len=(texture==="water"?30:texture==="wood"?24:12)*r()+3;
+      const fall=texture==="rock"?-r()*5:texture==="wood"?-r()*3:0;
+      svg += `<path d="M${n(x)} ${n(y)}q${n(len*.45)} ${n(fall-1)} ${n(len)} ${n(fall)}" fill="none" stroke="${color}" stroke-width="${light?1.4:1}" opacity="${n(.16+r()*.25)}" stroke-linecap="round"/>`;
+    }
+  }
+  return svg + resolve(`
+    <ellipse fill="@I" cx="192" cy="230" rx="149" ry="150" opacity="0.9"/>
+    <ellipse fill="@C" cx="192" cy="230" rx="140" ry="141" opacity="0.91"/>
+    <ellipse fill="@I" cx="192" cy="230" rx="132" ry="132" opacity="1"/>
+    <ellipse fill="@L" cx="211" cy="221" rx="105" ry="106" opacity="0.77"/>
+    <ellipse fill="@G" cx="209" cy="221" rx="102" ry="102" opacity="0.9"/>
+    <path fill="@V" d="M137 165q17-25 43-34l16 6 25-10 17 10-10 17 19 14-13 13-27-5-14 10-32-3Zm47 29 30 3 26-9 13 12 24 2 9 23-19 8-9 37-15 17-5 24-16-5-14-26-8-20 1-23-20-19Zm83-40 23 14 18 28-14 9-11-8-8-22-20-3Zm5 131 15-15 5 7-5 13-13 11Z"/>
+    <path fill="@W" d="M138 244q21-12 37-2t23 3q-11 13-31 6t-29 1Zm77-9q29-13 60 3-32-8-51 8Zm-15-78q32-8 64 6-37-4-62 3ZM153 274q17 7 28 16l29 1q-11 10-37 5Z" opacity="0.68"/>
+    <path fill="none" stroke="@L" stroke-width="1.5" opacity="0.76" stroke-linecap="round" stroke-linejoin="round" d="M124 221a86 86 0 0 1 43-73m-35 132a99 99 0 0 0 164 5"/>
+    <ellipse fill="@I" cx="330" cy="230" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M328.4 230h3.2"/><ellipse fill="@I" cx="316.3337037705338" cy="289.87595599822305" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M314.7337037705338 289.87595599822305h3.2"/><ellipse fill="@I" cx="278.04159265650526" cy="337.8927445805881" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M276.44159265650524 337.8927445805881h3.2"/><ellipse fill="@I" cx="222.70788888597139" cy="364.5400518810917" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M221.1078888859714 364.5400518810917h3.2"/><ellipse fill="@I" cx="161.29211111402861" cy="364.5400518810917" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M159.69211111402862 364.5400518810917h3.2"/><ellipse fill="@I" cx="105.95840734349478" cy="337.8927445805881" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M104.35840734349479 337.8927445805881h3.2"/><ellipse fill="@I" cx="67.66629622946617" cy="289.87595599822305" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M66.06629622946618 289.87595599822305h3.2"/><ellipse fill="@I" cx="54" cy="230.00000000000003" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M52.4 230.00000000000003h3.2"/><ellipse fill="@I" cx="67.66629622946616" cy="170.124044001777" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M66.06629622946616 170.124044001777h3.2"/><ellipse fill="@I" cx="105.95840734349476" cy="122.1072554194119" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M104.35840734349476 122.1072554194119h3.2"/><ellipse fill="@I" cx="161.2921111140286" cy="95.45994811890833" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M159.6921111140286 95.45994811890833h3.2"/><ellipse fill="@I" cx="222.70788888597124" cy="95.4599481189083" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M221.10788888597125 95.4599481189083h3.2"/><ellipse fill="@I" cx="278.0415926565052" cy="122.10725541941187" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M276.4415926565052 122.10725541941187h3.2"/><ellipse fill="@I" cx="316.3337037705339" cy="170.12404400177707" rx="4.7" ry="4.7" opacity="0.96"/>,<path fill="none" stroke="@L" stroke-width="1" opacity="0.53" stroke-linecap="round" stroke-linejoin="round" d="M314.73370377053385 170.12404400177707h3.2"/>
+    <path fill="@D" d="M0 350 59 337 103 358 114 386H0Z"/>
+    <path fill="none" stroke="@L" stroke-width="1.7" opacity="0.48" stroke-linecap="round" stroke-linejoin="round" d="M0 348l59-9 40 19m-91 15 38-9 20 3"/>
+  `);
+},
+// Hipodrom’da boş yarış pisti ve taş tribünlerde toplanan kalabalık.
+// Özgün pist, seyirci ve mimari. İsyan silahsız, yaralanma ve dinî işaret olmadan anlatıldı.
+"nika-ayaklanmasi-hipodrom-532":(P,r)=>{
+  const {s1,s2,f1,f2,ink,sun,uid}=P;
+  const scene = ["outside",394,143,242,"dust",49];
+  const [mode,glowX,glowY,groundY,texture,count] = scene;
+  const key = `${uid}-illustration-`;
+  const paint = {A:s1,B:s2,C:f1,D:f2,I:ink,L:sun,W:"#fff",
+    H:`url(#${key}halo)`,G:`url(#${key}ground)`,V:`url(#${key}vertical)`};
+  const resolve = (svg) => svg.replace(/@([ABCDILWHGV])\b/g,(_,tone)=>paint[tone]);
+  const n = (value) => value.toFixed(1);
+  let svg = `
+    <defs>
+      <radialGradient id="${key}halo" gradientUnits="userSpaceOnUse" cx="${glowX}" cy="${glowY}" r="${mode==='space'?350:292}">
+        <stop stop-color="${sun}" stop-opacity="${mode==='room'?.67:.78}"/>
+        <stop offset=".36" stop-color="${s2}" stop-opacity=".42"/>
+        <stop offset="1" stop-color="${s1}" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="${key}ground" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="${mode==='space'?s1:f1}"/>
+        <stop offset=".47" stop-color="${mode==='sea'?s2:f2}"/>
+        <stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+      <linearGradient id="${key}vertical" x1="0" y1="0" x2=".8" y2="1">
+        <stop stop-color="${sun}"/><stop offset=".28" stop-color="${s2}"/>
+        <stop offset=".71" stop-color="${f1}"/><stop offset="1" stop-color="${ink}"/>
+      </linearGradient>
+    </defs>`;
+  const back = mode === "space" ? ink : mode === "room" ? s1 : s2;
+  svg += `<rect width="800" height="450" fill="${back}" opacity="${mode==='outside'?.48:1}"/>
+    <rect width="800" height="${mode==='space'?450:Math.min(450,groundY+72)}" fill="${paint.H}"/>`;
+  if(mode === "room"){
+    svg += `<path d="M0 68L197 49 708 60 800 110V${groundY+12}H0Z" fill="${f2}" opacity=".49"/>
+      <path d="M0 0H800V106L708 64 193 54 0 74Z" fill="${ink}" opacity=".51"/>
+      <path d="M0 74L193 54 708 64 800 106" fill="none" stroke="${sun}" stroke-width="2" opacity=".23"/>
+      <path d="M0 ${groundY}Q370 ${groundY-16} 800 ${groundY+9}V450H0Z" fill="${paint.G}"/>`;
+  }
+  if(mode === "outside" || mode === "sea"){
+    const curve = `M0 ${groundY+8}Q142 ${groundY-26} 292 ${groundY-5} T542 ${groundY-6}Q704 ${groundY-22} 800 ${groundY+1}`;
+    svg += `<path d="${curve}V450H0Z" fill="${paint.G}"/>
+      <path d="${curve}" fill="none" stroke="${sun}" stroke-width="1.8" opacity=".25"/>`;
+  }
+  svg += resolve(`
+    <path fill="@C" d="M0 224 87 170 268 146 486 143 685 160 800 187V273H0Z" opacity="0.79"/>
+    <path fill="@D" d="M0 239Q217 155 472 161T800 209V261H0Z"/>
+    <path fill="none" stroke="@L" stroke-width="3" opacity="0.61" stroke-linecap="round" stroke-linejoin="round" d="M0 218Q214 151 464 154T800 196M0 231Q208 169 470 173T800 210M0 243Q215 190 465 190T800 221"/>
+    <path fill="@I" d="M393 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M395 236v-18q10-14 20 0"/><path fill="@I" d="M438 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M440 236v-18q10-14 20 0"/><path fill="@I" d="M483 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M485 236v-18q10-14 20 0"/><path fill="@I" d="M528 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M530 236v-18q10-14 20 0"/><path fill="@I" d="M573 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M575 236v-18q10-14 20 0"/><path fill="@I" d="M618 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M620 236v-18q10-14 20 0"/><path fill="@I" d="M663 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M665 236v-18q10-14 20 0"/><path fill="@I" d="M708 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M710 236v-18q10-14 20 0"/><path fill="@I" d="M753 241v-24q12-19 24 0v24Z" opacity="0.71"/>,<path fill="none" stroke="@L" stroke-width="1.5" opacity="0.38" stroke-linecap="round" stroke-linejoin="round" d="M755 236v-18q10-14 20 0"/>
+    <path fill="@A" d="M0 279Q142 255 269 252Q451 240 800 247V450H0Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.32" stroke-linecap="round" stroke-linejoin="round" d="M327 249q205-12 453 5m-460 3 195 1m40 0h166"/>
+    
+  `);
+  for(let i=0;i<78;i++){
+    const x=8+i*10.1;
+    const arch=27*Math.sin(i/77*Math.PI);
+    const y=215-arch+(i%3)*7;
+    const head=1.2+(i%3)*.26;
+    const color=i%5?ink:sun;
+    svg+=`<circle cx="${n(x)}" cy="${n(y-6)}" r="${head}" fill="${color}" opacity=".72"/>
+      <path d="M${n(x-3)} ${n(y+4)}l1-8h4l1 8Z" fill="${color}" opacity=".73"/>`;
+  }
+  // Doku sahnenin düzlemine uyar. Sağ alttaki tarih alanında yalnız ton geçişi kalır.
+  for(let i=0;i<count;i++){
+    const light = i%5 === 0;
+    const color = light ? sun : i%2 ? s2 : ink;
+    if(texture==="star" || texture==="snow" || texture==="dust"){
+      const x=r()*793, y=62+r()*270;
+      if(x>320 && y>265) continue;
+      const radius = .43+r()*(texture==="star"?1.25:texture==="snow"?2.9:1.75);
+      svg += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(radius)}" fill="${light?"#fff":sun}" opacity="${n(.2+r()*.42)}"/>`;
+    } else {
+      const x=6+r()*306, y=groundY+7+r()*Math.max(14,382-groundY);
+      const len=(texture==="water"?30:texture==="wood"?24:12)*r()+3;
+      const fall=texture==="rock"?-r()*5:texture==="wood"?-r()*3:0;
+      svg += `<path d="M${n(x)} ${n(y)}q${n(len*.45)} ${n(fall-1)} ${n(len)} ${n(fall)}" fill="none" stroke="${color}" stroke-width="${light?1.4:1}" opacity="${n(.16+r()*.25)}" stroke-linecap="round"/>`;
+    }
+  }
+  return svg + resolve(`
+    <path fill="@G" d="M0 310Q301 265 800 285V450H0Z"/>
+    <path fill="@I" d="M0 324l185-44 128-7-122 26L0 361Z"/>
+    <path fill="none" stroke="@L" stroke-width="2" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" d="M0 324l185-44 130-8M0 357l193-56 114-13"/>
+    <g transform="translate(119 298) scale(1.25)"><path fill="@V" d="M-59 24v-61h24v34H46l-6-34h22v63H39V10h-74v14Z"/><path fill="none" stroke="@L" stroke-width="2" opacity="0.57" stroke-linecap="round" stroke-linejoin="round" d="M-56-34h17v44m-18 12 1-52m99-3h15v53M-38 2h82"/><path fill="none" stroke="@C" stroke-width="2" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-32-1l38-8m-25 5 18 12 14-15 19 12"/></g>
+    <g transform="translate(192 309) scale(1.6)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="-1" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-5 -24Q-1 -27 4 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-4 -30q3-4 6-1M-7-21l3-2"/></g>
+    <g transform="translate(229 298) scale(1.48)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="0" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-4 -24Q0 -27 5 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-3 -30q3-4 6-1M-7-21l3-2"/></g>
+    <g transform="translate(261 294) scale(1.33)"><ellipse fill="@I" cx="3" cy="1" rx="16" ry="2" opacity="0.44"/><ellipse fill="@I" cx="-2" cy="-29" rx="4.7" ry="5.2" opacity="1"/><path fill="@I" d="M-6 -24Q-2 -27 3 -24L7-12 5-9 5-2 2 0 0-10-4 0H-7L-4-15-9-10-11-12-8-22Z"/><path fill="none" stroke="@L" stroke-width="1" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" d="M-5 -30q3-4 6-1M-7-21l3-2"/></g>
+    <path fill="none" stroke="@I" stroke-width="4.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" d="M188 276l9-15 10-7m17 16 4-17 5-9m23 30 8-14 11-2"/>
+    <path fill="none" stroke="@L" stroke-width="1" opacity="0.67" stroke-linecap="round" stroke-linejoin="round" d="M188 275l9-14m28 6 4-15"/>
+    <g transform="translate(132 335) scale(1.9)"><ellipse fill="@I" cx="0" cy="3" rx="21" ry="4" opacity="0.59"/><path fill="@I" d="M-9-23q8-10 15-1l6 17-5 4 1 11h-5l-3-10-4 10h-5l3-12-5-13Z"/><path fill="@C" d="M-8-22q7-10 14-1l3 14-2 2-5-3-7 1Z"/><ellipse fill="@I" cx="-1" cy="-29" rx="5" ry="6" opacity="1"/><path fill="none" stroke="@L" stroke-width="1.3" opacity="0.73" stroke-linecap="round" stroke-linejoin="round" d="M-7-22l6-3 5 1m-2 9 2 6"/><path fill="none" stroke="@I" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round" d="M-6-21l-11-8-5-13"/><path fill="none" stroke="@L" stroke-width="1.2" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" d="M-7-22l-10-8-5-11"/></g><g transform="translate(177 325) scale(1.78)"><ellipse fill="@I" cx="0" cy="3" rx="21" ry="4" opacity="0.59"/><path fill="@I" d="M-9-23q8-10 15-1l6 17-5 4 1 11h-5l-3-10-4 10h-5l3-12-5-13Z"/><path fill="@C" d="M-8-22q7-10 14-1l3 14-2 2-5-3-7 1Z"/><ellipse fill="@I" cx="1" cy="-29" rx="5" ry="6" opacity="1"/><path fill="none" stroke="@L" stroke-width="1.3" opacity="0.73" stroke-linecap="round" stroke-linejoin="round" d="M-7-22l6-3 5 1m-2 9 2 6"/><path fill="none" stroke="@I" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round" d="M5-22l12-10 4-11"/><path fill="none" stroke="@L" stroke-width="1.2" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" d="M6-23l10-9 4-11"/></g><g transform="translate(224 314) scale(1.55)"><ellipse fill="@I" cx="0" cy="3" rx="21" ry="4" opacity="0.59"/><path fill="@I" d="M-9-23q8-10 15-1l6 17-5 4 1 11h-5l-3-10-4 10h-5l3-12-5-13Z"/><path fill="@C" d="M-8-22q7-10 14-1l3 14-2 2-5-3-7 1Z"/><ellipse fill="@I" cx="0" cy="-29" rx="5" ry="6" opacity="1"/><path fill="none" stroke="@L" stroke-width="1.3" opacity="0.73" stroke-linecap="round" stroke-linejoin="round" d="M-7-22l6-3 5 1m-2 9 2 6"/><path fill="none" stroke="@I" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round" d="M5-22l12-10 4-11"/><path fill="none" stroke="@L" stroke-width="1.2" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" d="M6-23l10-9 4-11"/></g>
+  `);
+},
+// Kongre salonunda yüksek pencereler, dinleyici sıraları ve boş kürsü. Atatürk ve okunur yazı yok.
+"nutuk-1927":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,285,f2)+halo("beam",sun,.43);
+  s+=path("M0 86 136 120h370l294-34v186H0Z",f1)+path("M0 86l137 36v106L0 301Z",f2)+path("M506 120 800 86v209l-294-64Z",f2);
+  s+=repeat(5,i=>{const x=149+i*68;return rect(x,126,42,70,I)+rect(x+4,130,34,61,sun)+rect(x+19,129,3,64,f1)+rect(x+3,156,36,3,f1);});
+  s+=fade(path("M157 191h32l-77 108H36Zm111 0h41l8 102H207Zm130 0h40l90 95h-83Z",sun),.19);
+  s+=oval(246,219,207,96,glow("beam"))+floor(265);
+  s+=path("M135 230 500 228 557 259 108 272Z",f1,I,2)+path("M109 261 554 251v17L109 279Z",I);
+  s+=shade(260,281,100,16)+path("M199 218l105-6 12 13-9 10-103 6-14-12Z",f1,I,2.4);
+  s+=path("M198 238l109-8-13 48-86 7Z",f2,I,2.5)+path("M218 247l73-6-6 29-62 7Z",f1)+fade(strokes(50,223,246,61,24,s2,7,-2),.53);
+  s+=page("M202 221l58-19 39 7-63 20Z")+page("M211 216l53-20 27 9-60 20Z");
+  const row=(x,y,n,k)=>group(x,y,k,repeat(n,i=>{
+    const a=i*35;
+    return path("M"+a+" 0h32v18H"+a+"Z",f1,I,1.4)+oval(a+16,-10,5.6,6,I)+path("M"+(a+6)+" 0q1-10 10-10t11 10Z",I)+line("M"+(a+3)+" 4h26",s2,1.3);
+  }));
+  s+=row(0,283,4,.79)+row(2,309,4,1)+row(8,345,4,1.17)+row(11,379,4,1.39)+row(206,306,3,.77)+row(196,339,3,1.03)+row(193,377,3,1.2);
+  s+=fade(strokes(111,13,282,776,103,s2,19,-2),.37);
+  return s;
+},
+// Okmeydanı çayırında ayak taşı, adı yazılmamış menzil taşları ve okçu silüeti.
+"okmeydani-menzil-taslari-1835":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=lit(539,147,193,113,sun,.63)+oval(539,143,27,27,sun);
+  s+=path("M0 229q125-70 245-29t257-28q155-17 298 42v72H0Z",f1);
+  s+=fade(path("M0 236q174-28 348-15t452-13v51H0Z",s2),.71)+ground();
+  const marker=(x,y,k)=>group(x,y,k,shade(-14,4,35,6)+path("M-10 3 -8-49 0-62 9-51 12 3Z",sun,I,1.5)+path("M0-62 9-51 12 3 3 3Z",s2)+fade(line("M-6-44l2 36m3-35 1 30","none",.75),.36));
+  s+=marker(423,246,.63)+marker(506,234,.42)+marker(579,245,.47)+marker(144,287,.92)+marker(74,315,1.22);
+  s+=path("M0 321q152-45 337-30t463-17v176H0Z",f2)+marker(108,335,1.02);
+  s+=shade(213,340,86,19)+figure(222,311,1.44)+line("M222 272l26 7 30-10m-32 10-18 9m54-47q26 26 0 55m0-55-8 28 8 27m-22-27 48-3",I,2.4);
+  s+=path("M174 320l31-8 22 13-24 7-28-3Z",sun,I,1.3);
+  s+=repeat(69,()=>{
+    const x=q(r()*311),y=q(293+r()*93),h=q(2+r()*10);
+    return fade(line("M"+x+" "+y+"l-3 -"+h+"m3 "+h+" 5 -"+q(h*.9),r()>.5?s2:sun,.85),.48);
+  });
+  s+=fade(strokes(83,325,286,469,95,s2,21,-1),.31);
+  return s;
+},
+// Lowell Gözlemevi'nde karşılaştırıcı ve iki yıldız plağı. Yazı ve kişi portresi yok.
+"pluton-kesfi-1930":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,285,s1)+lit(245,179,211,113,sun,.51);
+  s+=wood(0,109,365,149)+panel(444,115,268,131)+rect(448,120,259,120,f2)+stars();
+  s+=rect(573,120,6,123,I)+rect(446,178,264,5,I)+table(298)+shade(199,335,133,26);
+  s+=path("M76 319 260 271 333 291 168 354 82 336Z",I)+path("M88 319 261 279 321 293 167 345 86 330Z",f2);
+  s+=path("M132 305v-82l28-38h89l33 43v49l-19 6-16-53-77 4-10 73Z",I);
+  s+=path("M140 305v-80l27-34h79l30 40v45l-10 4-18-57-79 4-10 72Z",f1);
+  s+=line("M143 223l25-29h77l21 30m-119 7v59m111-60 13 40",s2,2);
+  s+=path("M176 197l25-36 37 4 9 23-19 11Z",f2,I,2)+oval(215,164,18,7,I)+oval(215,162,12,4,sun);
+  s+=line("M207 177l-8 9m26-8 7 11",sun,1.3);
+  const plate=(x,y,k)=>group(x,y,k,path("M0 0 59-15 93-3 32 28Z",f2,sun,1.3)+fade(path("M9 0l48-12 25 10-49 23Z",s2),.42)+repeat(44,()=>{
+    const a=9+r()*48,b=-8+r()*17;
+    return oval(q(a),q(b+a*.1),q(.5+r()*.9),.77,sun);
+  }));
+  s+=plate(67,321,.86)+plate(185,327,.94)+plate(231,247,.7);
+  s+=fade(strokes(74,7,307,298,58,s2,11,-2),.48)+fade(oval(261,248,32,14,sun),.14);
+  return s;
+},
+// Reform öncesi farklı saat düzenlerini çağrıştıran yazısız kadranlar ve günbatımı. Yıl alanı masa yüzeyi.
+"takvim-ve-saat-reformu-1926":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const group=(x,y,scale,body)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const strokes=(n,x,y,w,h,color,dx=14,dy=-3)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h);
+    return path("M"+a+" "+b+"l"+q(dx*(.35+r()))+" "+q(dy*r()),"none",color,q(.55+r()*.65));
+  });
+  const ground=(color=f2)=>path("M0 266Q198 229 399 254T800 244V450H0Z",color);
+  const ledge=(top=306)=>path("M0 "+top+"Q182 "+(top-17)+" 380 "+(top+3)+"T800 "+(top-11)+"V450H0Z",f1);
+  const ridge=(top,color)=>path("M0 "+(top+67)+"l66-20 66 8 50-30 52 16 79-32 58 22 58-38 66 50 53-11 60 18 42-19 65 23 85-11v115H0Z",color);
+  const water=(y=247)=>path("M0 "+(y+12)+"Q184 "+(y-2)+" 395 "+(y+1)+"T800 "+(y-6)+"V450H0Z",f2)+fade(strokes(125,13,y+20,774,141,s2,24,-1.2),.53);
+  const grainWall=(x,y,w,h,color)=>fade(strokes(88,x,y,w,h,color,9,-2),.48);
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const figure=(x,y,k,color=I)=>group(x,y,k,oval(0,-29,4.7,5.9,color)+path("M-5-22h10l10 15-4 3-7-8 3 19 5 12H5L0 6-4 19h-7l5-16-2-13-5 8-4-3Z",color));
+  const rubble=(x,y,w,h,n)=>repeat(n,()=>{
+    const a=q(x+r()*w),b=q(y+r()*h),side=q(2+r()*13),rise=q(2+r()*5);
+    return path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2 -"+q(side*.2)+" "+rise+"Z",r()>.42?f2:I)+fade(path("M"+a+" "+b+"l"+q(side*.4)+" -"+rise+" "+side+" 2","none",sun,.8),.54);
+  });
+  const plank=(x,y,w,h)=>rect(x,y,w,h,f2,1)+path("M"+x+" "+y+"h"+w,"none",s2,1.4);
+  const page=(d)=>path(d,sun,I,1.2);
+  const table=(y=294)=>path("M0 "+y+" 424 "+(y-48)+" 800 "+(y-25)+"V450H0Z",f1)+path("M0 "+(y+50)+"Q227 "+(y+30)+" 477 "+(y+24)+"T800 "+(y+11)+"V450H0Z",f2)+fade(strokes(95,4,y-8,798,105,s2,23,-2),.33);
+  const floor=(y=274)=>path("M0 "+y+"Q190 "+(y-10)+" 386 "+(y+9)+"T800 "+(y-3)+"V450H0Z",f2)+fade(strokes(115,6,y+12,786,115,s2,20,-2),.43);
+  const panel=(x,y,w,h)=>rect(x,y,w,h,I,2)+rect(x+3,y+3,w-6,h-6,f1,2)+path("M"+(x+6)+" "+(y+h-7)+"V"+(y+6)+"h"+(w-12),"none",s2,1);
+  const shade=(x,y,rx,ry)=>fade(oval(x,y,rx,ry,I),.53);
+  const wall=(x,y,w,h)=>rect(x,y,w,h,f1)+repeat(Math.ceil(h/13),row=>repeat(Math.ceil(w/29),column=>{
+    const a=x+column*29-(row%2)*8,b=y+row*13;
+    return path("M"+Math.max(a,x)+" "+b+"h"+Math.max(0,Math.min(a+26,x+w)-Math.max(a,x))+"m0 0v9","none",row%3?s2:I,.9);
+  }));
+  const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,290,s1)+lit(551,183,216,106,sun,.71);
+  s+=path("M351 108h449v159H351Z",I)+rect(369,122,431,130,s2);
+  s+=oval(620,208,38,38,sun)+path("M369 228l104-39 56 33 33-15 60 17 64-20 114 20v38H369Z",f2);
+  s+=rect(547,120,7,128,I)+rect(370,244,430,10,I)+wood(0,116,76,151);
+  s+=table(292)+shade(195,330,121,30);
+  const clock=(x,y,k,angle)=>group(x,y,k,path("M-52 62h104l-9-24V4Q49-48 0-51-49-48-43 4v34Z",I)+path("M-45 54h90l-9-17V0q0-42-36-42T-36 0v38Z",f2)+oval(0,0,31,31,sun)+oval(0,0,27,27,f1)+repeat(12,i=>{
+    const a=2*Math.PI*i/12;
+    return line("M"+q(22*Math.cos(a))+" "+q(22*Math.sin(a))+"L"+q(26*Math.cos(a))+" "+q(26*Math.sin(a)),sun,1.3);
+  })+line("M0 0L"+q(Math.cos(angle)*18)+" "+q(Math.sin(angle)*18)+"M0 0l-7-10",sun,2.4)+oval(0,0,2.6,2.6,I)+line("M-38 50h76",s2,2));
+  s+=clock(134,233,1.15,-1.57)+clock(256,268,.86,.54);
+  s+=page("M141 334l61-20 83 11-68 23Z")+page("M147 329l62-22 75 13-65 22Z");
+  s+=fade(strokes(52,176,321,58,14,f2,5,-2),.53)+fade(strokes(88,8,305,295,58,sun,16,-2),.29);
+  return s;
+},
+// Yörüngedeki Vostok kapsülü, kısa antenler ve Dünya'nın eğrisi. Portre, yazı ve işaret yok.
+"tereskova-vostok-6-1963":(P,r)=>{
+  const {s1,s2,f1,f2,ink:I,sun,uid}=P;
+  const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+  const oval=(x,y,rx,ry,fill)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'"/>';
+  const fade=(body,opacity)=>'<g opacity="'+opacity+'">'+body+'</g>';
+  const repeat=(n,draw)=>Array.from({length:n},(_,i)=>draw(i)).join("");
+  const q=n=>Number(n.toFixed(2));
+  const glow=id=>"url(#"+uid+id+")";
+  const halo=(id,color,opacity)=>'<defs><radialGradient id="'+uid+id+'"><stop stop-color="'+color+'" stop-opacity="'+opacity+'"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></radialGradient></defs>';
+  const lit=(x,y,rx,ry,color,opacity)=>halo("light",color,opacity)+oval(x,y,rx,ry,glow("light"));
+  const stars=()=>fade(repeat(86,()=>oval(q(r()*800),q(64+r()*162),q(.37+r()*.86),q(.4+r()*.75),sun)),.72);
+  const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
+
+  let s=rect(0,0,800,450,s1)+stars()+halo("horizon",sun,.43)+oval(573,362,406,117,glow("horizon"));
+  s+=path("M0 410Q279 224 800 258V450H0Z",f2)+fade(path("M0 410Q279 206 800 250l-1 14Q281 237 0 420Z",s2),.79);
+  s+=fade(line("M122 340q204-90 510-85m-210 56q151-20 305-16m-526 72q98-35 177-40",sun,1.4),.35);
+  s+=lit(231,194,163,120,sun,.36);
+  s+=path("M278 203 315 226 317 266 285 296 237 286 215 245Z",f1,I,3);
+  s+=path("M282 208l32 21 4 31-23 16-28-14 3-37Z",s2)+path("M285 277l28-14 6 8-20 22-18-4Z",f2);
+  s+=oval(220,219,72,70,I)+oval(218,215,68,66,f1);
+  s+=path("M158 223q-3-47 34-65t74 16q-25-10-49 2-38 15-46 60Z",sun);
+  s+=path("M218 152q43 0 62 32t5 60q-17 33-50 37 25-16 32-44 10-37-23-73Z",f2);
+  s+=oval(224,205,20,19,I)+oval(224,204,14,13,s2)+fade(oval(221,201,7,5,sun),.84);
+  s+=fade(repeat(31,i=>{const a=i/31*6.283;return oval(q(218+64*Math.cos(a)),q(215+62*Math.sin(a)),1.12,1.12,sun);}),.75);
+  s+=line("M177 169l-36-38m17 62-52-12m161-17 21-39m-6 55 46-22m-67 106 21 36",sun,1.6)+oval(141,131,2,2,sun)+oval(106,181,2,2,sun);
+  s+=fade(line("M172 238q17 19 46 22m-24-87q12-7 29-8m68 63 13 11m-20 11 22 17",sun,1.7),.67);
+  return s;
+},
 };
 function scene(h){
   if(NOSCENE)return "";
