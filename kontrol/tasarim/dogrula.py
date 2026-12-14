@@ -273,6 +273,16 @@ for yol, metin in [(f"/h/{NORMAL}/", HIK[NORMAL]["bolumler"][0]["metin"][:60]), 
     kontrol(f"JS'siz HTML'de tam metin {yol}", H.escape(metin, quote=True) in html or metin in html, metin[:30] + "…")
 html = urllib.request.urlopen(B + "/").read().decode("utf-8")
 kontrol("ana sayfa HTML'inde raflar ve kısa alt yazı önceden üretilmiş", 'class="rails"' in html and re.search(r"Kaynaklara dayanan \d+", html) is not None and 'id="go-ata"' not in html)
+# AdSense hazırlığı (v14.25): ana sayfada tek ve görünür site başlığı; üst bölüm (günün seferi, sıradaki seferler, tarih) JS'siz HTML'de
+for yol in ["/", "/en/", "/de/", "/ar/"]:
+    hs = urllib.request.urlopen(B + yol).read().decode("utf-8")
+    kontrol(f"ana sayfa {yol}: tek h1 (site başlığı) ve üst bölüm HTML'de",
+            hs.count("<h1") == 1 and '<h1 class="site-h1"' in hs and re.search(r'<article class="sg" id="gun"><p class="durum">', hs) is not None
+            and re.search(r'<div class="tarife" id="tarife"><div class="tarife-bas">', hs) is not None and re.search(r'<span id="gar-tarih">[^<]+</span>', hs) is not None
+            and "pagead2.googlesyndication.com" in hs)
+for yol in [f"/h/{NORMAL}/", f"/ar/h/{AR_STORY}/"]:
+    hs = urllib.request.urlopen(B + yol).read().decode("utf-8")
+    kontrol(f"hikâye sayfası {yol}: tek h1", hs.count("<h1") == 1 and '<h2 class="site-h1"' in hs)
 
 (OUT / "dogrulama-sonuc.txt").write_text("\n".join(satirlar) + f"\n\nToplam {len(satirlar)} kontrol, {hatali} kaldı.\n", encoding="utf-8")
 print(f"\nToplam {len(satirlar)} kontrol, {hatali} kaldı.")

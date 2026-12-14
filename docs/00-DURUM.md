@@ -217,4 +217,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 
 ## Code — 14 Aralık 2026
 - **Gece derlemesi:** 12→13 ve 13→14 gecelerinde zamanlanmış çalışma olmadı (GitHub zamanlayıcısı). İş akışı 14 Ara 08:51 UTC'de kapatılıp açıldı. 15 Ara sabahı kontrol: yine çalışmadıysa her gece 00:20 İstanbul'da yedek tetikleyici kurulacak (CEO onaylı).
-- **Açık dal `claude/onceki-nesil` (C10, küçük):** eski adlı assets/ dosyaları bir yayın boyunca daha yayında kalır (Search Console 404'ü). Hazır; CEO "birleştir" derse main'e alınacak.
+- **v14.26 yayında (C10, küçük):** eski adlı assets/ dosyaları bir yayın boyunca daha yayında kalır (Search Console 404'ü).
+
+## Code — 14 Aralık 2026 (öğleden sonra)
+- **v14.27 yayında (C11, orta):** ana sayfaya görünür site başlığı (h1) ve JS'siz üst bölüm (günün seferi kartı dahil), altbilgide tek "Demir Games Studio", "1 years apart" düzeltmesi, hikâye sayfalarında tek h1, `editorNotu` ("Zamanname notu") desteği. Ayrıntı: docs/CODE-ISLERI.md C11.
+- **Sohbete not:** `editorNotu` alanını doldurmak sohbetin işi (her dilde ayrı; çevirisi olmayan dilde kutu çıkmaz). Yeni arayüz metinleri (siteH1, znot, yearsApart1) sohbetin dil denetiminden geçebilir.
+

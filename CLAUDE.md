@@ -30,7 +30,7 @@ Kurallar:
 - Her iki taraf da işe başlamadan `git pull` yapar ve açık dallara (`git branch -r`) bakar; aynı dosyada açık bir dal varsa önce o birleştirilir.
 - Main'e alma yine yalnız CEO'nun "birleştir" demesiyle; Code da birleştirmeden önce CEO'ya sade Türkçe özet, sürüm adı ve iş büyüklüğü verir.
 - Code teknik işi bitirince `docs/00-DURUM.md`'ye kendi bölümünü ("Code — <tarih>") yazar; sohbet kendi bölümünü. Biri diğerinin bölümünü silmez.
-- AdSense onayı gelene kadar sayfa yapısını değiştiren işler (reklam betiği, ana sayfa yapısı, büyük JS bölme) yapılmaz; Code bu işleri hazırlayıp dalda bekletebilir.
+- AdSense onayı gelene kadar sayfa yapısını değiştiren işler (reklam betiği, ana sayfa yapısı, büyük JS bölme) yapılmaz; Code bu işleri hazırlayıp dalda bekletebilir. (İstisna, CEO kararı 14 Aralık 2026: C11 — ana sayfa site başlığı ve JS'siz üst bölüm; AdSense betiği ana sayfadan kaldırılmaz.)
 
 ## Sohbet devri kuralı
 Ekip Yapısı belgesinde tanımlandı (CEO onayı, 3 Aralık 2026): https://claude.ai/artifact/B8P7njW81mZjt3oxEkZtTK

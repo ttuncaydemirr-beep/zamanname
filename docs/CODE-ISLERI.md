@@ -39,14 +39,21 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 - Kapsam: DILLER listesi, I18N arayüz metinleri (4 yeni dil), yol yapısı (/es/, /pt/, /ru/, /id/), hreflang ve site haritası, yasal sayfaların yeni dil adresleri, 404 sayfası dil tanıma, `ceviri_ci.py` ve `dogrula.py`'nin yeni dillere açılması, çevirisi olmayan hikâyede "yalnız Türkçe" notunun yeni dillerde görünmesi.
 - Hikâye çevirileri sohbetin işi (parti parti, önce `docs/oncelikli30.txt`).
 
-### C10 — Eski adlı assets/ dosyaları 404 vermesin · hazır, birleştirme bekliyor (dal `claude/onceki-nesil`) · küçük
+### C10 — Eski adlı assets/ dosyaları 404 vermesin · yayında (v14.26) · küçük
 - Sorun (Search Console, 9 Ara): `/assets/data/index.df39034354.json` 404. Dosya adları her yayında değişiyor; eski sayfayı açık tutan ya da önbellekten gelen ziyaretçi eski adı istiyor.
 - Çözüm: yayın adımı `yayin` dalındaki bir önceki yayını indirir, yeni dist/'te olmayan assets/ dosyalarını yayına ekler (`kontrol/ci/onceki_nesil.py`). Her yayın kendi dosya listesini `assets/nesil.txt`'e yazar; bir sonraki yayın yalnız o listedekileri taşır. Böylece yalnız bir önceki nesil kalır, dosyalar birikmez. Adım başarısız olursa yayın yine sürer (uyarı yazar).
 - Deneme: yapay 3 nesil + gerçek `yayin` dalı (index.e716946472.json taşındı, sonraki turda düştü). Derleme, dogrula 96/0, ceviri_ci 0.
 
+### C11 — AdSense hazırlığı (CEO onayı 14 Ara; rapor: sohbetteki adsense-denetim.md) · yayında (v14.27) · orta
+- **Y5 ana sayfa:** görünür site başlığı (h1, 4 dil, I18N `siteH1`): "Zamanname — tarihi olaylar, kaynaklara dayanan hikâyeler". Eski "Kalkışlar" başlığı aynı görünümle h2 oldu. Üst bölüm JS'siz HTML'de: günün seferi kartı, sıradaki seferler tablosu, gar tarihi (ön üretim İstanbul saat dilimiyle; gece derlemesi her gün yeniler). AdSense betiği ana sayfada duruyor (dogrula.py denetler). CLAUDE.md'deki "ana sayfa yapısı değişmez" kuralı bu iş için CEO kararıyla kaldırıldı.
+- **Altbilgi:** 16 yasal sayfada iki kez yazılan "Demir Games Studio" teke indi (`&copy; 2026 <a>Demir Games Studio</a>`). Not: `sohbet/yasal-8dil` ve `claude/sekiz-dil` dallarındaki yeni dil sayfalarında aynı düzeltme birleştirmede yapılmalı.
+- **Y9:** "1 years apart" → "1 year apart" (en, de, ar için tekil biçim; 12 İngilizce sayfa). Hikâye sayfalarındaki gizli ikinci h1 (ana sayfanın başlığı) h2 oldu; her sayfada tek h1.
+- **editorNotu:** hikâye verisine isteğe bağlı `editorNotu` (düz metin; paragraflar boş satırla). Türkçe hikâyede ve her çeviride ayrı alan; çevirisi yoksa o dilde kutu çıkmaz (Türkçe gösterilmez) ve `ceviri_denetle.py` "çevrilmemiş" uyarısı verir. Hikâyenin başında küçük kutu, başlık "Zamanname notu" (en "A note from Zamanname", de "Anmerkung von Zamanname", ar "ملاحظة من Zamanname"). İçerik sohbetin işi.
+- dogrula.py'ye 6 yeni kontrol: 4 ana sayfada tek h1 + üst bölüm HTML'de + AdSense betiği; 2 hikâye sayfasında tek h1.
+
 ## AdSense onayından sonra
 
-### C4 — Günün seferi kartını HTML'e yaz · AdSense sonrası · orta
+### C4 — Günün seferi kartını HTML'e yaz · C11 içinde yapıldı (v14.27) · orta
 - `build_site.py` ana sayfa ön üretiminde günün seferi kartını (o günün hikâyesiyle) HTML'e yazsın; JavaScript yalnız üzerine binsin (içerik aynıysa yeniden çizmesin). C1'in gece derlemesiyle her gün doğru kart sabit HTML'de olur.
 - Ölçüt: PageSpeed mobil LCP < 2,5 sn, mobil performans 90+.
 
