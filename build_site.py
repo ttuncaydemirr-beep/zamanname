@@ -577,6 +577,12 @@ def main():
     for c in cakisma: print("  ⚠ statik/ şu üretilmiş dosyanın üstüne yazdı:", c)
     for i in range(len(YASAL["tr"])):
         var = [(l, KOK + YASAL[l][i]) for l in DILLER if (DIST / YASAL[l][i].strip("/") / "index.html").is_file()]
+        for l, _ in var:   # henüz açılmayan dilin yasal sayfası: noindex, haritada ve hreflang'de yok
+            if l in ACIK: continue
+            sp = DIST / YASAL[l][i].strip("/") / "index.html"; h = sp.read_text(encoding="utf-8")
+            if 'name="robots"' not in h:
+                sp.write_text(re.sub(r"(<head[^>]*>)", r'\1\n<meta name="robots" content="noindex">', h, count=1), encoding="utf-8")
+        var = [(l, u) for l, u in var if l in ACIK]
         if not var: continue
         alt = var + ([("x-default", KOK + YASAL["tr"][i])] if any(l == "tr" for l, _ in var) else [])
         for l, u in var:
