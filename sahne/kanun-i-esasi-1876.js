@@ -1,4 +1,4 @@
-// Babıâli'de anayasa ilanını çağrıştıran yazısız kâğıt ve kıyıdan yükselen top dumanı.
+// İstanbul kıyısında gece ilanı, top ışıkları ve iç mekânda yazısız anayasa sayfaları. Kentte dinî simge yok.
 "kanun-i-esasi-1876":(P,r)=>{
   const {s1,s2,f1,f2,ink:I,sun,uid}=P;
   const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -39,19 +39,21 @@
   const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
   const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
 
-  let s=lit(551,146,180,103,sun,.47)+oval(551,142,24,24,sun)+ridge(153,f1)+water(233);
-  s+=fade(repeat(17,i=>{const x=342+i*26,y=q(197+r()*24);return rect(x,y,18,44,i%3?f1:f2);}),.85);
-  s+=path("M365 251 685 232 778 241v17H362Z",I);
-  s+=halo("smoke",sun,.43)+oval(633,220,63,38,glow("smoke"))+oval(666,206,68,31,glow("smoke"))+oval(703,194,71,26,glow("smoke"));
-  s+=fade(path("M605 231q31-3 42-16t49-15q34-4 58-21-19 20-47 25t-41 15q-13 10-61 12Z",sun),.42);
-  s+=path("M0 100h317v171H0Z",I)+path("M0 115h300v142H0Z",f2)+path("M0 126h283v116H0Z",f1);
-  s+=rect(85,123,7,125,I)+rect(198,123,8,121,I)+rect(0,180,290,5,I);
-  s+=fade(strokes(103,4,126,280,119,s2,13,-1),.54);
-  s+=table(293)+shade(218,316,110,33);
-  s+=page("M95 278 215 240 298 271 209 342 111 328Z")+path("M107 284 215 249 284 274 210 333 119 322Z",s2);
-  s+=page("M108 276 220 236 300 267 207 322 113 314Z")+fade(line("M121 278l100-36 62 26m-152 21 73-25m-61 34 87-32",f1,1.2),.68);
-  s+=fade(strokes(48,135,272,91,28,f1,6,-1.7),.4);
-  s+=path("M158 324q43-43 92-52l-17 15-43 25-28 22Z",I)+line("M168 325l64-45",sun,1);
-  s+=oval(107,314,16,8,I)+oval(107,310,13,6,f2)+oval(107,309,7,3,s2);
+  let s=rect(0,0,800,270,s1)+stars()+halo("flash",sun,.68);
+  s+=path("M0 193q116-52 235-35t217 14q132-29 348-10v95H0Z",f2);
+  s+=repeat(34,i=>{
+    const x=i*25,y=q(205-r()*37),w=q(13+r()*16);
+    return path("M"+x+" 250V"+y+"l"+q(w*.45)+" -8 "+q(w*.55)+" 8v55Z",I)+fade(rect(x+4,y+11,3,5,sun),.25+r()*.62)+fade(rect(x+9,y+19,3,4,sun),.25+r()*.52);
+  });
+  s+=water(240)+fade(strokes(107,310,246,489,48,sun,14,-1),.46);
+  for(const [x,y,k] of [[484,232,.66],[584,217,1],[717,229,.74]]){
+    s+=group(x,y,k,oval(0,0,78,51,glow("flash"))+path("M-7 0-19-7-5-7 2-23 4-6 25-2 7 4 11 15-3 8-13 13Z",sun)+fade(path("M3-6q24-18 50-16 32-2 51-16-18 19-44 24t-48 21Z",s2),.79));
+  }
+  s+=path("M0 111h47v206H0Z",I)+path("M0 112q57 25 61 47l-17 128H10Z",f1)+line("M11 125q18 48 13 125m4-120q18 57 13 115",s2,1.8);
+  s+=path("M0 303 365 258 800 283v167H0Z",f2)+path("M0 314 363 267 800 291 800 328 0 385Z",f1)+line("M0 366l800-46",I,4);
+  s+=fade(strokes(143,5,293,790,72,s2,24,-2),.46)+shade(205,336,129,20);
+  s+=page("M91 319l114-53 114 28-91 63-135-19Z")+page("M94 311l109-55 114 27-93 65-129-23Z")+page("M115 304l88-45 92 25-78 55-106-21Z");
+  s+=line("M120 304l85-41 83 21m-148 32 41-15",f1,1.2);
+  s+=oval(82,321,20,8,I)+oval(82,316,15,7,s2)+oval(82,315,9,3,I)+path("M149 333q41-41 96-45-35 23-68 29Z",I);
   return s;
 },
