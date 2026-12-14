@@ -1,4 +1,4 @@
-// Denizi gören yorgun askerler ve taş yığını. Silüetler yüzsüz, yıl alanı kıyı gölgesi.
+// Yüzsüz askerler dağ sırtına koşuyor, aşağıda Karadeniz öğle ışığında parlıyor. Yıl alanı açık su.
 "onbinlerin-donusu-mo-401":(P,r)=>{
   const {s1,s2,f1,f2,ink:I,sun,uid}=P;
   const path=(d,fill="none",stroke="none",width=1)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -39,14 +39,16 @@
   const wood=(x,y,w,h)=>panel(x,y,w,h)+fade(strokes(53,x+5,y+5,w-10,h-10,s2,15,-.7),.67);
   const line=(d,color=I,w=1.5)=>path(d,"none",color,w);
 
-  let s=lit(561,160,197,95,sun,.45)+fade(oval(561,153,24,24,sun),.84)+ridge(148,s2)+ridge(168,f1);
-  s+=water(223)+fade(line("M448 251q99-18 222-15m-101 25q86-9 190-7m-146 14 175-7",sun,2),.54);
-  s+=path("M0 240l83-22 81 10 54-22 63 18 42 38-36 52-103 43L0 379Z",f1)+path("M0 302l129-38 63 8 67-22 48 16-27 38-106 55L0 390Z",f2);
-  s+=fade(path("M0 251l79-26 83 11 56-23 56 18 28 22-53-17-45 3-72 20L0 274Z","#fff"),.56);
-  s+=line("M0 314l126-43 68 5 65-19",s2,3);
-  s+=shade(168,306,124,23)+rubble(28,298,265,68,38);
-  const cairn=path("M80 313l17-15 8-10 15-4 5-10 13-7 12 7 12 4 5 11 15 8 10 17Z",I)+path("M109 290l12-5 4-12 13-6 13 7-8 8-20 4Zm-16 17 16-11 21 4-10 9Zm50-11 15-10 14 7 9 10-27 4Z",s2);
-  s+=cairn+figure(211,280,1.02)+figure(250,281,.87)+figure(285,270,.69)+line("M215 264l25-14m-29 12-16 6m54 2 16-19",I,2.8);
-  s+=fade(strokes(116,2,272,305,96,sun,11,-4),.38);
+  let s=rect(0,0,800,279,s2)+halo("day",sun,.55)+oval(421,112,357,123,glow("day"));
+  s+=fade(path("M0 183q124 3 227-15t233 13q143 13 340-5v12q-127 19-290 6-188-13-288-4t-222 4Z",sun),.48);
+  s+=path("M0 219Q196 180 373 210T800 197V450H0Z",f1);
+  s+=path("M0 244Q157 206 290 225T800 213V450H0Z",f2)+fade(strokes(138,259,232,534,145,s2,28,-1),.66);
+  s+=fade(line("M376 242q89-26 213-17m-73 26 226-17m-199 29 202-12m-126 29 155-8",sun,2.1),.59);
+  s+=path("M0 215l71 25 58-19 63 18 42-9 58 38 29 35-27 28-101 25L0 397Z",I);
+  s+=path("M0 213l72 27 58-23 63 18 42-9 58 38 26 34-32 1-59-41-44-2-45 14-50-8-89 34Z",f1);
+  s+=fade(path("M0 215l71 25 59-23 63 18 42-9 58 38-57-30-42 15-64-24-55 26Z",sun),.8);
+  s+=rubble(11,264,285,107,67)+fade(strokes(103,2,265,299,111,sun,17,-4),.35);
+  const scout=(x,y,k)=>group(x,y,k,oval(4,-35,5.3,6.6,I)+path("M-7-29 6-31 15-18 29-20 30-14 11-10 3-20 0-6 12 4 23 14 17 20 2 10-11 0-14 17-28 25-32 19-23 10-18-10-14-25Z",I)+oval(-12,-15,11,14,f2)+fade(line("M-20-20q3-9 11-7m22 13 23-28",sun,1.7),.76)+line("M4 13l47-72",I,1.8));
+  s+=scout(73,315,1.32)+scout(150,299,1.13)+scout(220,284,.91)+scout(274,273,.76)+scout(253,251,.58);
   return s;
 },
