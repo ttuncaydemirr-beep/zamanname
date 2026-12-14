@@ -263,5 +263,5 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Sohbet — 14 Aralık 2026 (akşam): 29 kapak işi kapandı (**v14.33 YAYINDA**)
 - ChatGPT GM'nin son 3 kapağı (GM-106): Onbinlerin Dönüşü, Karun Hazinesi, Zigetvar — dal `sohbet/sahne-chatgpt-3son`, CEO kararıyla üçü birden yayında. Derleme + dogrula (108/0) + ceviri_ci (0) geçti.
 - Genel müdür notu: Zigetvar'daki köşeli koyu yapının Kâbe'yi andırma riski CEO'ya söylendi; CEO şimdiki hâliyle yayını seçti. İleride okur yorumu gelirse sekizgen/açık taş/sivri çatı olarak yeniden çizdirilebilir.
-- 29 kapaklık ChatGPT işi tamamlandı. Kapaksız kalan hikâyeler: Ramazan geceleri (dinî öğe nedeniyle bilerek), Krakatau ve Machu Picchu (kontrol edilmeli).
+- 29 kapaklık ChatGPT işi tamamlandı. Kapaksız kalan hikâyeler: Ramazan geceleri (dinî öğe nedeniyle bilerek), Krakatau ve Machu Picchu (özel kapak yok, 14 Ara kontrolü).
 - Sıradaki: C12 bitince Arapça sayı metinleri; AdSense yeniden başvurusu Ocak ilk haftası (CEO onayı bekliyor); Search Console 27 sayfa listesi CEO'dan gelirse.
