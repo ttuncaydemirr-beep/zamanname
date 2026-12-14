@@ -90,11 +90,11 @@ with sync_playwright() as p:
     pg.focus("#secBtn"); pg.keyboard.press("ArrowDown"); pg.wait_for_timeout(100)
     a1 = pg.evaluate("document.activeElement.dataset.k")
     pg.keyboard.press("ArrowDown"); a2 = pg.evaluate("document.activeElement.dataset.k")
-    pg.keyboard.press("End"); a3 = pg.evaluate("document.activeElement.dataset.k")
+    pg.keyboard.press("End"); a3 = pg.evaluate("document.activeElement.dataset.k||(document.activeElement.classList.contains('oyun')?'oyun':null)")   # son öğe: Günün Tarihi oyun bağlantısı
     ring = pg.evaluate("getComputedStyle(document.activeElement).outlineStyle+' '+getComputedStyle(document.activeElement).outlineWidth")
     pg.keyboard.press("Escape"); pg.wait_for_timeout(80)
     s = pg.evaluate("({kapali:document.querySelector('#secMenu').hidden,odak:document.activeElement.id,reader:!document.querySelector('#reader').hidden})")
-    ok = (a1 == "hepsi" and a2 and a2 != "hepsi" and a3 and s["kapali"] and s["odak"] == "secBtn" and s["reader"] and ring.startswith("solid"))
+    ok = (a1 == "hepsi" and a2 and a2 != "hepsi" and a3 == "oyun" and s["kapali"] and s["odak"] == "secBtn" and s["reader"] and ring.startswith("solid"))
     kontrol("menü klavye (↓, End, Esc, görünür odak; Esc hikâyeden çıkarmaz)", ok, f"{a1}→{a2}→{a3}, outline={ring}, {s}")
     # Enter ile seçim
     pg.focus("#secBtn"); pg.keyboard.press("Enter"); pg.wait_for_timeout(80)
@@ -283,6 +283,18 @@ for yol in ["/", "/en/", "/de/", "/ar/"]:
 for yol in [f"/h/{NORMAL}/", f"/ar/h/{AR_STORY}/"]:
     hs = urllib.request.urlopen(B + yol).read().decode("utf-8")
     kontrol(f"hikâye sayfası {yol}: tek h1", hs.count("<h1") == 1 and '<h2 class="site-h1"' in hs)
+# Günün Tarihi oyunu (v14.30): tanıtım + deneme sayfaları, reklamsız; ana sayfada bağlantı
+OYUN_YOL = {"tr": "/gunun-tarihi/", "en": "/en/gunun-tarihi/", "de": "/de/gunun-tarihi/", "ar": "/ar/gunun-tarihi/"}
+for l, yol in OYUN_YOL.items():
+    hs = urllib.request.urlopen(B + yol).read().decode("utf-8")
+    ana = urllib.request.urlopen(B + ("/" if l == "tr" else f"/{l}/")).read().decode("utf-8")
+    kontrol(f"oyun sayfası {yol}: çerçeve, reklamsız, ana sayfada bağlantı",
+            f'src="/gunun-tarihi/oyun/?lang={l}"' in hs and "adsbygoogle" not in hs and f'id="oyunBag" href="{yol}"' in ana)
+oy = urllib.request.urlopen(B + "/gunun-tarihi/oyun/").read().decode("utf-8")
+kontrol("oyun dosyası: noindex, reklamsız, dış yazı tipi yok", 'name="robots" content="noindex"' in oy and "adsbygoogle" not in oy
+        and "cdn.jsdelivr" not in oy and "googlesyndication" not in oy)
+sm = urllib.request.urlopen(B + "/sitemap.xml").read().decode("utf-8")
+kontrol("site haritasında oyun sayfaları var, oyun dosyası yok", all(f"<loc>https://zamanname.com{y}</loc>" in sm for y in OYUN_YOL.values()) and "/gunun-tarihi/oyun/" not in sm)
 
 (OUT / "dogrulama-sonuc.txt").write_text("\n".join(satirlar) + f"\n\nToplam {len(satirlar)} kontrol, {hatali} kaldı.\n", encoding="utf-8")
 print(f"\nToplam {len(satirlar)} kontrol, {hatali} kaldı.")

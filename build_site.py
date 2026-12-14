@@ -30,6 +30,9 @@ YASAL = {  # anahtar: [gizlilik, hakkımızda, iletişim, nasıl hazırlıyoruz]
     "de": ["/de/datenschutz/", "/de/ueber-uns/", "/de/kontakt/", "/de/so-arbeiten-wir/"],
     "ar": ["/ar/privacy/", "/ar/about/", "/ar/contact/", "/ar/how-we-work/"],
 }
+# Günün Tarihi oyunu: ön duyuru + deneme sayfaları (araclar/gunun_tarihi.py statik/ altına üretir). Reklam yok.
+OYUN = {l: "/gunun-tarihi/" if l == "tr" else f"/{l}/gunun-tarihi/" for l in ["tr", "en", "de", "ar"]}
+oyun_url = lambda l: OYUN.get(l, OYUN["en"])
 GOVDE = ["bolumler", "alinti", "biliyorMuydun", "kaynaklar", "kaynakLink", "kesinlik", "editorNotu"]   # kaynakLink: zn_ortak hesaplar; kesinlik: "kesin olan / tartışmalı olan" kutusu
 LISTE = ["baslik", "altBaslik", "ozet", "yer", "yilEtiketi", "kronoloji", "seoBaslik"]   # seoBaslik: isteğe bağlı Google başlığı
 OG_SURUM = "og-v4"   # v4: oxipng ile kayıpsız ek sıkıştırma
@@ -294,6 +297,7 @@ def kabuk(shell, C, l, ev):
     s = tek(s, '<span class="lcode" id="lcode" aria-hidden="true">TR</span>', f'<span class="lcode" id="lcode" aria-hidden="true">{l.upper()}</span>')
     for i, (eski) in enumerate(YASAL["tr"]):
         s = tek(s, f'data-legal="{i}" href="{eski}"', f'data-legal="{i}" href="{YASAL[l][i]}"')
+    s = tek(s, 'id="oyunBag" href="/gunun-tarihi/"', f'id="oyunBag" href="{oyun_url(l)}"')
     for k, v in ev.items():
         s = v(s)
     return s
@@ -561,6 +565,11 @@ def main():
             mt = datetime.date.fromtimestamp((DIST / yol).stat().st_mtime).isoformat()
             sayfa_listesi.append((yol, alt, mt))
 
+    var = [(l, KOK + OYUN[l]) for l in DILLER if l in OYUN and (DIST / OYUN[l].strip("/") / "index.html").is_file()]
+    for l, u in var:
+        yol = OYUN[l].strip("/") + "/index.html"
+        sayfa_listesi.append((yol, var + [("x-default", KOK + OYUN["tr"])], bugun))
+
     # 8) sitemap.xml
     satir = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
@@ -583,6 +592,7 @@ def main():
             parca = p.relative_to(DIST).parts
             if "h" in parca and parca[parca.index("h") + 1:parca.index("h") + 2] and parca[parca.index("h") + 1] in ata:
                 atlanan += 1; continue
+            if "gunun-tarihi" in parca: continue   # oyun sayfalarında reklam yok (CEO kararı)
             s = p.read_text(encoding="utf-8")
             if "adsbygoogle.js" in s or "</head>" not in s: continue
             p.write_text(s.replace("</head>", etiket + "</head>", 1), encoding="utf-8"); eklenen += 1
@@ -596,6 +606,7 @@ def main():
                   'data-domains="zamanname.com" data-do-not-track="true"></script>')
         n = 0
         for p in DIST.rglob("*.html"):
+            if "gunun-tarihi" in p.relative_to(DIST).parts and "oyun" in p.relative_to(DIST).parts: continue   # çerçevedeki oyun ayrıca sayılmaz
             s = p.read_text(encoding="utf-8")
             if "cloud.umami.is" in s or "</head>" not in s: continue
             p.write_text(s.replace("</head>", etiket + "</head>", 1), encoding="utf-8"); n += 1

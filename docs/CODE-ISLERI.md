@@ -51,6 +51,14 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 - **editorNotu:** hikâye verisine isteğe bağlı `editorNotu` (düz metin; paragraflar boş satırla). Türkçe hikâyede ve her çeviride ayrı alan; çevirisi yoksa o dilde kutu çıkmaz (Türkçe gösterilmez) ve `ceviri_denetle.py` "çevrilmemiş" uyarısı verir. Hikâyenin başında küçük kutu, başlık "Zamanname notu" (en "A note from Zamanname", de "Anmerkung von Zamanname", ar "ملاحظة من Zamanname"). İçerik sohbetin işi.
 - dogrula.py'ye 6 yeni kontrol: 4 ana sayfada tek h1 + üst bölüm HTML'de + AdSense betiği; 2 hikâye sayfasında tek h1.
 
+### C13 — "Günün Tarihi" oyunu: ön duyuru ve deneme sayfası · BİTTİ, v14.30 yayında · orta
+- Sayfalar: /gunun-tarihi/, /en/gunun-tarihi/, /de/gunun-tarihi/, /ar/gunun-tarihi/ (sitenin yasal sayfalarıyla aynı Kâğıt ve Mürekkep görünümü). Üstte kısa tanıtım ("Her gün bir tarih sahnesi: yılı tahmin et — yakında telefonlarınızda"), altta oynanabilir deneme (çerçeve içinde; telefonda tam genişlik). Site haritasında ve hreflang'li.
+- Oyun: `ttuncaydemirr-beep/zamanname-gunun-tarihi` main, `web-onizleme/index.html` → `statik/gunun-tarihi/oyun/index.html` (noindex, site haritasında yok). Yazı tipleri jsDelivr yerine sitenin kendi sunucusundan (`statik/gunun-tarihi/oyun/fonts/`, OFL lisansları LISANS.txt'te). Gizlenenler: "Önizleme: bugün hangi gün?" seçicisi, "web önizlemesi" notu, reklam yer tutucuları, ödüllü reklamla ek can. Dil tanıtım sayfasından geçer (?lang=xx). "Hikâyenin tamamı" bağlantısı aynı pencerede açılır.
+- Reklam yok: AdSense kodu `gunun-tarihi` altındaki hiçbir sayfaya eklenmez; Umami yalnız tanıtım sayfasında (çerçevedeki oyunda değil).
+- Bağlantılar: ana sayfada Zaman Garı'nın alt yazısının altında küçük bağlantı (I18N `oyunBag`), Bölümler menüsünün sonunda "Günün Tarihi (oyun)" (`oyunMenu`). 8 dil açıldığında yeni diller İngilizce oyun sayfasına gider.
+- **Güncelleme:** oyun deposu değişince ya da uygulama Play'e çıkınca `python3 araclar/gunun_tarihi.py [oyun_deposu]` çalıştırılır. Play için betikteki `PLAY_URL` doldurulur: tanıtım "artık telefonunuzda" metnine ve "Google Play'den indir" düğmesine döner.
+- dogrula.py'ye 6 kontrol (4 sayfa + oyun dosyası + site haritası); menü klavye kontrolü son öğenin oyun bağlantısı olduğunu bekliyor.
+
 ## AdSense onayından sonra
 
 ### C4 — Günün seferi kartını HTML'e yaz · C11 içinde yapıldı (v14.27) · orta
