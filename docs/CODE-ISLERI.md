@@ -39,6 +39,11 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 - Kapsam: DILLER listesi, I18N arayüz metinleri (4 yeni dil), yol yapısı (/es/, /pt/, /ru/, /id/), hreflang ve site haritası, yasal sayfaların yeni dil adresleri, 404 sayfası dil tanıma, `ceviri_ci.py` ve `dogrula.py`'nin yeni dillere açılması, çevirisi olmayan hikâyede "yalnız Türkçe" notunun yeni dillerde görünmesi.
 - Hikâye çevirileri sohbetin işi (parti parti, önce `docs/oncelikli30.txt`).
 
+### C10 — Eski adlı assets/ dosyaları 404 vermesin · hazır, birleştirme bekliyor (dal `claude/onceki-nesil`) · küçük
+- Sorun (Search Console, 9 Ara): `/assets/data/index.df39034354.json` 404. Dosya adları her yayında değişiyor; eski sayfayı açık tutan ya da önbellekten gelen ziyaretçi eski adı istiyor.
+- Çözüm: yayın adımı `yayin` dalındaki bir önceki yayını indirir, yeni dist/'te olmayan assets/ dosyalarını yayına ekler (`kontrol/ci/onceki_nesil.py`). Her yayın kendi dosya listesini `assets/nesil.txt`'e yazar; bir sonraki yayın yalnız o listedekileri taşır. Böylece yalnız bir önceki nesil kalır, dosyalar birikmez. Adım başarısız olursa yayın yine sürer (uyarı yazar).
+- Deneme: yapay 3 nesil + gerçek `yayin` dalı (index.e716946472.json taşındı, sonraki turda düştü). Derleme, dogrula 96/0, ceviri_ci 0.
+
 ## AdSense onayından sonra
 
 ### C4 — Günün seferi kartını HTML'e yaz · AdSense sonrası · orta

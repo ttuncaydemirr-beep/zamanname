@@ -163,6 +163,22 @@ jobs:
           name: dist
           path: dist
 
+      - name: Taşıma betiğini al (yalnız kontrol/ci)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: kontrol/ci
+          path: kaynak
+
+      - name: Bir önceki yayının assets/ dosyalarını taşı (eski adlar 404 vermesin)
+        # Yalnız bir önceki nesil: yeni dist/'e assets/nesil.txt yazılır; bir sonraki yayın
+        # yalnız o listedekileri taşır, daha eskiler düşer. Hata yayını durdurmaz.
+        continue-on-error: true
+        run: |
+          git clone --quiet --depth 1 --branch yayin "https://github.com/${{ github.repository }}.git" eski-yayin \
+            && python3 kaynak/kontrol/ci/onceki_nesil.py eski-yayin dist \
+            || echo "::warning::Önceki yayın taşınamadı; yayın yine de sürer."
+          rm -rf eski-yayin
+
       - name: Kontrol (CNAME ve ana sayfa var mı)
         run: |
           test -f dist/CNAME && test -f dist/index.html && test -f dist/sitemap.xml

@@ -214,3 +214,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Yeni 4 dil (es, pt, ru, id): dal `sohbet/hikaye-krakatau-machupicchu-8dil` (`sohbet/yasal-8dil` üstünde; 8 dil dalıyla birlikte, AdSense onayından sonra birleşir). dogrula 113/1: Rusça çoğul kontrolü toplam hikâye sayısını bekliyor, sayfa ru'ya çevrilmiş sayıyı gösteriyor — Code'a not (CODE-ISLERI C3).
 - Kapaklar: ChatGPT GM 3 deneme teslim etti (dal `sohbet/sahne-chatgpt-3`, birleştirilmedi); CEO kaliteyi yetersiz buldu, GM-041 ile yeniden çizim istendi (studio-management GM_ILETISIM.md). Kalan 26 kapak onaya bağlı.
 - Not: ceviri_kontrol.py depoda olmayan hikâyede çalışmıyor (StopIteration); çevirmenler ceviri_denetle.py kopyasıyla geçici klasörde denetledi.
+
+## Code — 14 Aralık 2026
+- **Gece derlemesi:** 12→13 ve 13→14 gecelerinde zamanlanmış çalışma olmadı (GitHub zamanlayıcısı). İş akışı 14 Ara 08:51 UTC'de kapatılıp açıldı. 15 Ara sabahı kontrol: yine çalışmadıysa her gece 00:20 İstanbul'da yedek tetikleyici kurulacak (CEO onaylı).
+- **Açık dal `claude/onceki-nesil` (C10, küçük):** eski adlı assets/ dosyaları bir yayın boyunca daha yayında kalır (Search Console 404'ü). Hazır; CEO "birleştir" derse main'e alınacak.
