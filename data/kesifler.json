@@ -270,7 +270,8 @@
           "Mactan’da kaç kişi savaştı? Olayın en ayrıntılı tanığı Antonio Pigafetta’dır; Avrupalı sayısını yaklaşık 49 olarak verir ve karşı tarafın çok daha kalabalık olduğunu yazar. Rakamlar tek bir tanığa dayanır ve doğrulanması zordur.",
           "Yolculuğun başlangıç mürettebatı için tek bir sayı yoktur. Kayıtlar eksik olduğundan kaynaklar yaklaşık 240 ile 270 arasında değişen rakamlar verir; “yaklaşık 270” en sık anılan tahmindir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, dünya turunu Macellan'ın değil, Elcano ve Victoria'nın mürettebatının tamamladığını vurgular; Macellan 1521'de Mactan'da öldü. Bazı yazarlar Macellan'ın çevreyi iki ayrı yolculukla neredeyse tamamladığını söyler, ancak çoğu tarihçi turu Elcano'ya bağlar. Mactan çatışmasındaki rakamlar ise büyük ölçüde tek tanık Pigafetta'ya dayanır."
     },
     {
       "id": "evliya-celebi-seyahatname-1640",
@@ -645,7 +646,8 @@
           "Marco'nun kitaptaki bazı rolleri bağımsız kaynaklarla doğrulanmıyor: Yangzhou'yu yönettiği ve Xiangyang kuşatmasında mancınık yaptırdığı iddiası bunlardandır; kuşatma tarihleri de uyuşmaz. Bunlar abartı ya da aktarma hatası olarak yorumlanır.",
           "Elimizde tek bir özgün metin yok; yüzü aşkın el yazması birbirinden farklıdır. Rusticello'nun metne ne kadar roman süsü kattığı ve hangi bölümlerin sonradan eklendiği kesin bilinmiyor."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Marco Polo'nun kitabını hem bir yolculuk anlatısı hem de tartışmalı bir kaynak olarak okur. Frances Wood çay ve Çin Seddi'nin kitapta geçmemesinden kuşkulandı; Hans Ulrich Vogel ise vergi ayrıntılarının Yuan kaynaklarıyla örtüştüğünü gösterdi ve çoğu tarihçi Marco'nun Çin'e gittiğini kabul eder. Tek bir özgün metin yoktur; yüzü aşkın el yazması birbirinden farklıdır."
     },
     {
       "id": "kolomb-ilk-yolculuk-1492",
@@ -921,7 +923,8 @@
           "Hillary Basamağı 2015 depreminde çöktü mü? Tim Mosedale 2017'de \"artık yok\" dedi; Nepal Dağcılık Derneği başkanı Ang Tshering Sherpa ise basamağın yerinde olduğunu, yalnızca kalın karla örtüldüğünü söyledi.",
           "Tenzing Norgay'ın doğum yeri tartışmalıdır; kayıtlar yetersizdir. Kendisi Tibetli bir ailenin çocuğu olarak Nepal'in Khumbu bölgesinde doğduğunu söyledi; oğlunun ortak yazarı olduğu kitap gibi sonraki anlatımlar Tibet'te doğduğunu yazar. Doğum tarihi bilinmiyor."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, zirve başarısını iki kişinin değil, bir seferin ve Şerpa dağcıların emeğinin doruk noktası olarak anlatır. 1924'te Mallory ile Irvine'ın zirveye ulaşıp ulaşmadığı, kamera bulunamadığı için açık bir soru olarak kalır. Tenzing Norgay'ın doğum yeri de tartışmalıdır: kendisi Nepal'in Khumbu bölgesinde doğduğunu söylemiş, sonraki anlatımlar Tibet'te doğduğunu yazmıştır."
     },
     {
       "id": "suveys-kanali-acilisi-1869",
