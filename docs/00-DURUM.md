@@ -223,3 +223,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **v14.27 yayında (C11, orta):** ana sayfaya görünür site başlığı (h1) ve JS'siz üst bölüm (günün seferi kartı dahil), altbilgide tek "Demir Games Studio", "1 years apart" düzeltmesi, hikâye sayfalarında tek h1, `editorNotu` ("Zamanname notu") desteği. Ayrıntı: docs/CODE-ISLERI.md C11.
 - **Sohbete not:** `editorNotu` alanını doldurmak sohbetin işi (her dilde ayrı; çevirisi olmayan dilde kutu çıkmaz). Yeni arayüz metinleri (siteH1, znot, yearsApart1) sohbetin dil denetiminden geçebilir.
 
+
+## Sohbet — 14 Aralık 2026 (gündüz): AdSense hazırlığı (v14.24–v14.28 yayında)
+- v14.24 Krakatau + Machu Picchu; v14.25 Nasıl hazırlıyoruz / Hakkımızda / Gizlilik 4 dilde yeniden (süreç odaklı, yayıncı Demir Games Studio – Tuncay Demir, AdSense ve Avrupa onay bandı şimdiki zamanla); v14.26–27 Code (C10 önceki nesil assets, C11 ana sayfa h1 + JS'siz üst bölüm + editorNotu); v14.28 en çok görünen 25 hikâyeye 4 dilde "Zamanname notu" (data: editorNotu; içerik yalnız hikâyenin kendi bilgisi).
+- AdSense: CEO 14 Ara Avrupa onay bandını (Google CMP, tüm ülkelerde "İzin vermeyin" açık) yayınladı. Denetim raporu: Search Console'daki tek 404 eski veri dosyasıydı (C10 ile çözüldü). Plan (CEO onaylı): Ocak başına kadar yeni hikâye temposu düşük, en çok okunanlara not/iyileştirme; ~24 Aralık son kontrol; 5–10 Ocak yeniden başvuru.
+- Search Console (28 gün): gösterimlerin çoğu Almanya (1.050), ABD (521), Türkiye (232). En çok görünen: Anastasia, Gettysburg, 1509 İstanbul depremi, Lidya sikkesi, İstanbul'un Fethi.
+- Açık dallar: `sohbet/hikaye-krakatau-machupicchu-8dil` (8 dil, AdSense sonrası; 113/113), `sohbet/sahne-chatgpt-3` (ChatGPT 3 deneme kapağı, birleştirilmeyecek; GM-041 yeniden çizim bekleniyor), `sohbet/yasal-8dil`, `claude/sekiz-dil`. Not: EN gizlilik sayfasında kapalı dillere hreflang var (8 dil dalında; dil açılınca sorun kalmaz).
