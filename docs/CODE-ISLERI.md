@@ -59,6 +59,12 @@ Her iş: ayrı `claude/…` dalı → derleme + `kontrol/tasarim/dogrula.py` + `
 - **Güncelleme:** oyun deposu değişince ya da uygulama Play'e çıkınca `python3 araclar/gunun_tarihi.py [oyun_deposu]` çalıştırılır. Play için betikteki `PLAY_URL` doldurulur: tanıtım "artık telefonunuzda" metnine ve "Google Play'den indir" düğmesine döner.
 - dogrula.py'ye 6 kontrol (4 sayfa + oyun dosyası + site haritası); menü klavye kontrolü son öğenin oyun bağlantısı olduğunu bekliyor.
 
+### C14 — Gece derlemesi yedeği Claude'dan bağımsız · BİTTİ, v14.35 yayında · küçük
+- Sorun: 13, 14 ve 15 Aralık gecelerinde GitHub zamanlanmış çalışmaları hiç tetiklenmedi (iş akışı etkin; son zamanlanmış çalışma 12 Aralık).
+- Yapılan: `derle-denetle-yayinla.yml`'ye 00:20–05:00 (İstanbul) arasına 6 ek saat: 00:37, 01:07, 02:19, 02:53, 03:29, 04:47 (eskiler 00:13, 01:43, 04:13 duruyor; toplam 9). Gecede tek derleme kuralı değişmedi: "gece" işi o gün main'de başarılı push/schedule yayını görürse derlemeden kapanır.
+- Claude'daki 00:20 yedek zamanlanmış görevi (kota bitince çalışmayacağı için) kapatıldı.
+- Kalan risk: GitHub zamanlayıcısı bütünüyle dururse ek saatler de çalışmaz; o durumda yayın yalnız main'e push ya da Actions'tan elle çalıştırmayla olur.
+
 ## AdSense onayından sonra
 
 ### C4 — Günün seferi kartını HTML'e yaz · C11 içinde yapıldı (v14.27) · orta
