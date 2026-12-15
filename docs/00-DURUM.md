@@ -269,3 +269,6 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Sohbet — 14 Aralık 2026 (gece): Krakatau ve Machu Picchu kapakları (**v14.34 YAYINDA**)
 - ChatGPT GM teslimi (GM-116), dal `sohbet/sahne-chatgpt-krakatau-mp`; derleme + dogrula (108/0) + ceviri_ci (0) geçti. Artık Ramazan geceleri dışında (bilerek) bütün hikâyelerde özel kapak var.
 - **CEO çalışma talimatı (14 Ara 21:09, GM-113 teyidi):** verilen iş bitince sonuç + bekleyen görevler sunulur; genel müdür yetkisindeki işler gereksiz onay beklemeden yürütülür; öncelik seçimi veya CEO yetkisi gereken yerde öneri ve seçenekle sorulur. Ana dala alma kuralı (CEO "birleştir") ve geri alınamaz/para harcayan işler CEO onayında kalır.
+
+## Code — 15 Aralık 2026
+- **Gece derlemesi:** 14→15 gecesi de zamanlanmış çalışma olmadı. GM kararıyla yedek Claude'dan bağımsız yapıldı: iş akışına 00:20–05:00 arasına 6 ek GitHub saati (toplam 9; gecede tek derleme kuralı aynı). Claude'daki 00:20 yedek görevi kapatıldı. Açık dal `claude/gece-yedek` (C14, küçük), CEO "birleştir" derse main'e alınacak.
