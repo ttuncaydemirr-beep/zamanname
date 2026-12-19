@@ -1,4 +1,4 @@
-assets/app.01e0faa7e3.js
+assets/app.0a3d582cda.js
 assets/data/ar/abebe-bikila-roma-maratonu-1960.e9a29cd2.json
 assets/data/ar/adana-gorusmesi-1943.eb98ac49.json
 assets/data/ar/agatha-christie-kayboluyor-1926.f3d90cbe.json
@@ -596,4 +596,4 @@ assets/fonts/literata-latin-ext.46792f7cd1.woff2
 assets/fonts/literata-latin.9adbeac5b1.woff2
 assets/fonts/noto-naskh-arabic-400-arabic.9cc2d2e90f.woff2
 assets/fonts/noto-naskh-arabic-600-arabic.0cefc9b889.woff2
-assets/site.0514006cfb.css
+assets/site.8559fdafbe.css
