@@ -1,5 +1,10 @@
 # Zamanname kısa videoları (YouTube Shorts + Instagram Reels)
 
+> **CEO KARARI 19 Aralık 2026: YouTube Shorts, Instagram Reels ve akış gönderileri İPTAL.** Zamanname'de yalnız Instagram Story paylaşılır.
+> Metricool ücretsiz planının aylık 20 hakkının tamamı Story'ye ayrılır; Story'ler görselli ya da videolu (bu dosyadaki video kuralları ve ses seçimi kuralı geçerli) olabilir; paylaşımı tamamen Claude yapar.
+> Ocak 2027: haftada 4 Story (Pzt, Çrş, Cum, Cmt 19:00) = 18 + 2 yedek; görseller 28 Aralık'a kadar hazır, 1 Ocak'ta zamanlanır; her ay sonunda sonraki ayın planı. Story'de tıklanır bağlantı etiketi yok; metin "Devamı: zamanname.com · profildeki bağlantı".
+> Aşağıdaki Shorts/Reels bölümleri arşivdir.
+
 ## Kanallar
 - YouTube: https://www.youtube.com/@zamannamecom (ayrı kanal; Metricool'da zamanname.com.tr markasına bağlı, blogId 8302768)
 - Instagram: @zamanname.com.tr (aynı marka)
