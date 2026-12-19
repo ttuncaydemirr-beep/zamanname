@@ -279,3 +279,10 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **CEO kararı 2 (sosyal medya):** YouTube Shorts, Instagram Reels ve akış gönderileri dahil diğer tüm paylaşımlar İPTAL. Yalnız Instagram Story; Metricool ücretsiz planının aylık 20 hakkının tamamı Story'ye, Story'ler görselli ya da videolu olabilir; tamamen Claude yapar. Ocak: haftada 4 (Pzt, Çrş, Cum, Cmt 19:00) = 18 Story + 2 yedek; görseller 28 Ara'ya kadar hazır, 1 Ocak'ta zamanlanır; her ay sonu sonraki ay planı. Story'lerde tıklanır bağlantı etiketi yok (Metricool/API), metin "Devamı: zamanname.com · profildeki bağlantı".
 - **Sonraki 2–4 hafta:** sitede toplu/yapısal değişiklik yok; haftada bir Search Console ve Umami kontrolü; yeni içerik az ama özgün (kaynaklı, Zamanname notlu).
 - Eski sohbetlerde kurulu "24 Ara 19:13 Ocak video takvimi" hatırlatması artık geçersiz (video planı iptal).
+
+## Sohbet — 19 Aralık 2026 (öğleden sonra): v14.36 ana sayfa kısaltma + günlük bilet
+- CEO isteği: ana sayfa (özellikle telefonda) kısalsın; günlük bilet her gün değişsin. Telefonda sayfa ~11.500 px → ~6.800 px.
+- Raflar: ana sayfada her bölümden 1 kart (`RAF_MAX=1`), seçim `POP` (Umami son 30 gün, tüm diller; 19 Ara verisi) → EDITOR sırası; alt bölümler ana sayfada ayrı raf değil. Telefonda `#shelves.ozet` sıkı liste. Yeni "En çok okunanlar" bölümü (POP'tan ilk 6, 4 dil; DeepL çevirisi). Telefonda Geçmiş seferler, Hat haritası, Vitrin gizli (masaüstünde duruyor).
+- **Aylık iş:** `POP` (site.src.html) Story planıyla birlikte her ay Umami'den güncellenir.
+- Günlük bilet (`pickStory`): bugün yıl dönümü varsa ondan; yoksa 10 günlük penceredeki yıl dönümleri arasında günden güne döner, dünkü tekrar etmez.
+- Code'a not: `kontrol/tasarim/dogrula.py` iki denetim yeni tasarıma göre güncellendi (bilet: penceredeki herhangi bir yıl dönümü / bugün varsa bugünkü; raflar: bölüm başına tek kart). Raf kaydırma/klavye denetimi ana sayfadan kalktı.
