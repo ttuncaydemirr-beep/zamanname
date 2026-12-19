@@ -154,7 +154,8 @@ with sync_playwright() as p:
             if dil != "tr" and h["id"] not in VERI["ceviri"].get(dil, {}): continue
             for d in tarihleri(h):
                 if d in ileri and (en_yakin is None or ileri[d] < en_yakin): en_yakin = ileri[d]
-        tarih_ok = hid and any(d in ileri and ileri[d] == en_yakin for d in tarihleri(HIK[hid])) if en_yakin is not None else True
+        # 19 Ara 2026: bilet her gün değişir — bugün yıl dönümü varsa o gün olanlardan biri, yoksa önümüzdeki 10 gündeki herhangi bir yıl dönümü
+        tarih_ok = (hid and any(d in ileri and (ileri[d] == 0 if en_yakin == 0 else True) for d in tarihleri(HIK[hid]))) if en_yakin is not None else True
         dil_ok = dil == "tr" or k["href"].startswith(f"/{dil}/")
         ilk_ekran = k and k["top"] < 820
         ok = bool(k) and tarih_ok and dil_ok and ilk_ekran
@@ -217,20 +218,14 @@ with sync_playwright() as p:
                 kontrol(f"'Sıradaki hikâye' tıklayınca açılıyor {w} {dil}", s["href"].split("?")[0] == pg.evaluate("location.pathname"))
             ctx.close()
 
-    # 7) Raflar: telefonda yana kayıyor (scroll-snap), klavyeyle geziliyor; masaüstünde ızgara
+    # 7) Raflar (19 Ara 2026): ana sayfada her bölümden 1 kart (en çok okunan) ve "Tümü" bağlantısı; telefonda sıkı liste
     for yol in ["/", "/ar/"]:
         ctx, pg = sayfa(b, 390, ls={})
         git(pg, yol)
-        r = pg.evaluate("""()=>{const gs=[...document.querySelectorAll('.rails .grid')];const g=gs[0];const st=getComputedStyle(g);
-          const s0=g.scrollLeft;g.scrollBy({left:(document.dir==='rtl'?-1:1)*300,behavior:'instant'});return {raf:gs.length,kayar:g.scrollWidth>g.clientWidth,snap:st.scrollSnapType,ox:st.overflowX,s0,s1:g.scrollLeft,
-          heads:[...document.querySelectorAll('.rails .shelf-all')].length,sira:[...document.querySelectorAll('.rails > section')].map(x=>x.id||x.querySelector('h2').textContent).slice(0,3)}}""")
-        ok = r["raf"] >= 11 and r["raf"] == r["heads"] and r["kayar"] and "x" in r["snap"] and r["ox"] == "auto" and r["s1"] != r["s0"]
-        kontrol(f"raflar kayıyor {yol}", ok, str(r))
-        # klavye
-        pg.evaluate("document.querySelectorAll('.rails .grid')[0].scrollLeft=0")
-        pg.focus(".rails .grid .card"); pg.keyboard.press("ArrowRight" if yol == "/" else "ArrowLeft"); pg.wait_for_timeout(400)
-        k = pg.evaluate("({i:[...document.activeElement.parentElement.children].indexOf(document.activeElement),sl:document.activeElement.parentElement.scrollLeft})")
-        kontrol(f"raflar klavyeyle geziliyor {yol}", k["i"] == 1 and k["sl"] != 0, str(k))
+        r = pg.evaluate("""()=>{const gs=[...document.querySelectorAll('.rails .grid')];return {raf:gs.length,tek:gs.every(g=>g.querySelectorAll('.card').length===1),
+          heads:[...document.querySelectorAll('.rails .shelf-all')].length,ozet:document.querySelector('#shelves').classList.contains('ozet'),sira:[...document.querySelectorAll('.rails > section')].map(x=>x.id||x.querySelector('h2').textContent).slice(0,3)}}""")
+        ok = r["raf"] >= 11 and r["raf"] == r["heads"] and r["tek"] and r["ozet"]
+        kontrol(f"ana sayfa raflarında bölüm başına tek kart {yol}", ok, str(r))
         # Tümü → filtre
         pg.click(".rails section:nth-of-type(3) .shelf-all"); pg.wait_for_timeout(250)
         f = pg.evaluate("({chip:(document.querySelector('#chips [aria-pressed=\"true\"]')||{}).dataset?.k,flat:!!document.querySelector('#shelves .flat'),grid:getComputedStyle(document.querySelector('#shelves .grid')).display})")
