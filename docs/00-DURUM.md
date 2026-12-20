@@ -295,3 +295,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - CEO beyanı: yayımlanan bütün hikâyeleri okudu. "Nasıl hazırlıyoruz?" sayfasına (4 dil) "Yayıncı bütün hikâyeleri okumuştur; tarih uzmanı değildir, bu okuma uzman denetimi yerine geçmez" cümlesi eklendi. Hikâye sayfalarına rozet konmadı (toplu değişiklik yok kuralı). "İnsan editör/uzman onaylı" ifadesi gerçek bir uzman kontrolü olmadan kullanılmaz.
 - AdSense: 20 Ara'da yeniden gönderilmedi; 5 Ocak'ta Google toparlanması kontrol edilip CEO'ya tek soru sorulacak.
 - Sıradaki (sohbet): en çok okunan 10 hikâyede kaynak yeniden kontrolü + kısa "Zamanname notu"; hazır olunca CEO onayıyla yayın.
+
+## Sohbet — 20 Aralık akşam: hikâye sonu gezinme (dal sohbet/hikaye-sonu-gezinme, v14.38 adayı)
+- Araştırma ekibi raporuna göre her hikâyenin sonuna (önceki/sonraki satırının altına) üç düğmelik satır eklendi: "Rastgele bir hikâye" (öne çıkan), "Başa dön", "Ana sayfaya dön". 4 dil (DeepL), 48px dokunma alanı, telefonda alt alta, RTL uyumlu, hareket azaltma tercihine uyar.
+- Umami olayları: sonnav-rnd, sonnav-top, sonnav-home. 2 hafta sonra tıklanma oranına bakılıp gerekirse sadeleştirilecek.
+- Yanında reklam yok (AdSense politikası). Mevcut yüzen ↑ düğmesi duruyor.
+- Denetim: derleme tamam, dogrula 106/0, ceviri_ci 0 uyarı.
