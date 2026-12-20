@@ -1302,7 +1302,8 @@
         "Who objected to what at the congress? Some delegates opposed Mustafa Kemal's chairmanship and the powers of the Representative Committee and put forward a different programme. The decisions took shape through long debates and compromises.",
         "Karabekir's welcome. It is reported that Kâzım Karabekir received Mustafa Kemal with his headquarters officers and declared himself to be at his command; the details rest on memoirs."
       ]
-    }
+    },
+    "editorNotu": "This story presents the Erzurum Congress as the first major gathering at which Mustafa Kemal took part as a civilian, having resigned from the military. The number of delegates varies according to the sources, and the congress’s decisions were shaped by lengthy debates. Certain scenes, such as Karabekir’s welcome, are based on memoirs; the text presents these not as documents, but as narrative accounts."
   },
   "sivas-kongresi-1919": {
     "baslik": "The Congress in the School Building at Sivas",
@@ -3673,7 +3674,8 @@
         "Why did Leonidas stay behind? Herodotus gives reasons such as saving his allies and winning glory; some historians regard it as a deliberate rearguard action. Other scholars see his reason as an unsolved riddle.",
         "Ephialtes's showing of the path rests on Herodotus; it has been suggested that the Persian scouting parties could have found the way themselves, and that the story is not very convincing. The day of the battle is also uncertain: estimates range from August to September."
       ]
-    }
+    },
+    "editorNotu": "This story of Thermopylae draws largely on Herodotus’s account; he is the primary source from which the details of the battle have come down to us. Herodotus’s figures for the size of the armies do not tally with modern estimates, so both are given in the text. Why Leonidas stayed behind and the accuracy of the story of Ephialtes are matters of debate."
   },
   "malazgirt-meydan-muharebesi-1071": {
     "baslik": "A Friday at the Gates of Anatolia",
@@ -4029,7 +4031,8 @@
         "The ANZAC troops landed about 2 kilometres north of the planned site, off Arıburnu. Unseen currents or a navigational error are put forward as the reason; there is no definitive verdict.",
         "Whether the fleet could have forced the Straits had it kept up the attack after 18 March is debated. Officers such as Keyes believed that the ammunition of the Ottoman forts was close to running out; the commander, de Robeck, did not continue the attack because of the danger from mines."
       ]
-    }
+    },
+    "editorNotu": "This story covers the Gallipoli campaign as a whole, from the naval operation of 18 March to the withdrawal in January 1916. There is no single figure for casualties; the death tolls given in the text represent ranges that vary according to the sources. Why the ANZAC landing shifted northwards and whether the fleet could have passed through the Straits after 18 March remain matters of debate; the story does not present these as definitive conclusions."
   },
   "normandiya-cikarmasi-1944": {
     "baslik": "A Decision in the Eye of the Storm",
@@ -4639,7 +4642,8 @@
         "Numerical details such as water and weight loss. The crew's daily water ration and the weight they lost vary from account to account; for this reason the text uses only general wording.",
         "The day Mattingly was removed from the crew. It is known that the decision was made a few days before launch; the exact day varies by account, so no day is given in the text."
       ]
-    }
+    },
+    "editorNotu": "This story recounts Apollo 13’s days from the explosion to its return, based on NASA’s flight logs and the accident investigation report. The actual wording of the famous phrase ‘Houston, we have a problem’ as recorded differs from that in the film; the text is based on the recorded version. Details that vary from the narrative—such as the amount of water, weight loss and the day Mattingly was removed from the crew—have been deliberately left general."
   },
   "mohac-meydan-muharebesi-1526": {
     "baslik": "Two Hours That Ended in a Marsh",

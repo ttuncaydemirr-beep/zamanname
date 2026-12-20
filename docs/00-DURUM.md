@@ -300,4 +300,9 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Araştırma ekibi raporuna göre her hikâyenin sonuna (önceki/sonraki satırının altına) üç düğmelik satır eklendi: "Rastgele bir hikâye" (öne çıkan), "Başa dön", "Ana sayfaya dön". 4 dil (DeepL), 48px dokunma alanı, telefonda alt alta, RTL uyumlu, hareket azaltma tercihine uyar.
 - Umami olayları: sonnav-rnd, sonnav-top, sonnav-home. 2 hafta sonra tıklanma oranına bakılıp gerekirse sadeleştirilecek.
 - Yanında reklam yok (AdSense politikası). Mevcut yüzen ↑ düğmesi duruyor.
+## Sohbet — 20 Aralık akşam: en çok okunan 10 hikâyenin denetimi (dal sohbet/top10-not, v14.39 adayı)
+- Kaynak denetimi (Sonnet ajanı): 40 kaynak bakıldı; kırık ya da yanlış kaynak yok, "kesin" maddelerde çelişki yok. Britannica bağlantıları bu ortamdan açılamadı (engel), doğrulanamadı ama kırık değil.
+- Notu olmayan 7 hikâyeye "Zamanname notu" (TR + DeepL EN/DE/AR): Çanakkale, Agatha Christie, Termopylae, Apollo 13, Marconi, Erzurum Kongresi, Opportunity. İstanbul 1509, Takiyüddin, Kunuri'de not zaten vardı.
+- Bağlantı eklendi: Kırzıoğlu makalesi (DergiPark), Apollo 13 İnceleme Kurulu Raporu (NASA PDF).
+- Açık küçük işler (acil değil): 1509 için TDV "İstanbul" yerine daha isabetli kaynak; Opportunity "45 gün" için ek NASA kaynağı; Nusret "26 mayın" ve Kunuri "94 kayıp" ayrıntılarının ATASE/Erickson'dan sayfa numaralı teyidi.
 - Denetim: derleme tamam, dogrula 106/0, ceviri_ci 0 uyarı.
