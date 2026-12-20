@@ -477,7 +477,8 @@
           "Opportunity neden sustu? Fırtınanın güneş enerjisini kesmesi öne çıkan nedendir; ama tozun panelleri örtmesi mi yoksa kurtulunamayan bir arıza mı olduğu kesin belirlenemedi. Fırtına dindikten sonra 45 gün yanıt gelmezse kalıcı bir arıza varsayılacaktı; NASA yine de rüzgârın panelleri temizleyebileceği umuduyla yaklaşık sekiz ay dinlemeyi sürdürdü.",
           "İniş günü 24 mü, 25 Ocak mı? Greenwich saatine göre 25 Ocak, Kaliforniya'daki kontrol merkezinde ise 24 Ocak akşamıydı; tarih saat dilimine göre değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 90 gün için tasarlanıp yaklaşık 15 yıl çalışan Opportunity'yi NASA'nın görev kayıtlarına dayanarak anlatır. Sosyal medyada \"son sözleri\" diye yayılan cümle aracın kendi mesajı değil, bir gazetecinin yorumudur; metin bunu açıkça belirtir. Aracın tam olarak neden sustuğu da kesin bilinmiyor."
     },
     {
       "id": "pluton-kesfi-1930",
@@ -948,7 +949,8 @@
           "Su ve kilo kaybı gibi sayısal ayrıntılar. Mürettebatın günlük su miktarı ve kaybettikleri kilo, anlatıya göre değişir; bu yüzden metinde yalnızca genel ifadeler kullanıldı.",
           "Mattingly'nin kadrodan çıkarıldığı gün. Kararın fırlatmadan birkaç gün önce verildiği bilinir; kesin gün anlatımlara göre değişir, bu yüzden metinde gün verilmedi."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Apollo 13'ün patlamadan dönüşe kadar geçen günlerini NASA'nın uçuş kayıtlarına ve kaza inceleme raporuna dayanarak anlatır. Ünlü \"Houston, bir sorunumuz var\" sözünün kayıtlardaki gerçek biçimi filmdekinden farklıdır; metin kayıttaki hâlini esas alır. Su miktarı, kilo kaybı ve Mattingly'nin kadrodan çıkarıldığı gün gibi anlatıya göre değişen ayrıntılar bilerek genel bırakılmıştır."
     }
   ]
 }

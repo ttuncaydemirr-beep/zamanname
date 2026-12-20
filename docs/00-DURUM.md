@@ -295,3 +295,10 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - CEO beyanı: yayımlanan bütün hikâyeleri okudu. "Nasıl hazırlıyoruz?" sayfasına (4 dil) "Yayıncı bütün hikâyeleri okumuştur; tarih uzmanı değildir, bu okuma uzman denetimi yerine geçmez" cümlesi eklendi. Hikâye sayfalarına rozet konmadı (toplu değişiklik yok kuralı). "İnsan editör/uzman onaylı" ifadesi gerçek bir uzman kontrolü olmadan kullanılmaz.
 - AdSense: 20 Ara'da yeniden gönderilmedi; 5 Ocak'ta Google toparlanması kontrol edilip CEO'ya tek soru sorulacak.
 - Sıradaki (sohbet): en çok okunan 10 hikâyede kaynak yeniden kontrolü + kısa "Zamanname notu"; hazır olunca CEO onayıyla yayın.
+
+## Sohbet — 20 Aralık akşam: en çok okunan 10 hikâyenin denetimi (dal sohbet/top10-not, v14.39 adayı)
+- Kaynak denetimi (Sonnet ajanı): 40 kaynak bakıldı; kırık ya da yanlış kaynak yok, "kesin" maddelerde çelişki yok. Britannica bağlantıları bu ortamdan açılamadı (engel), doğrulanamadı ama kırık değil.
+- Notu olmayan 7 hikâyeye "Zamanname notu" (TR + DeepL EN/DE/AR): Çanakkale, Agatha Christie, Termopylae, Apollo 13, Marconi, Erzurum Kongresi, Opportunity. İstanbul 1509, Takiyüddin, Kunuri'de not zaten vardı.
+- Bağlantı eklendi: Kırzıoğlu makalesi (DergiPark), Apollo 13 İnceleme Kurulu Raporu (NASA PDF).
+- Açık küçük işler (acil değil): 1509 için TDV "İstanbul" yerine daha isabetli kaynak; Opportunity "45 gün" için ek NASA kaynağı; Nusret "26 mayın" ve Kunuri "94 kayıp" ayrıntılarının ATASE/Erickson'dan sayfa numaralı teyidi.
+- Denetim: derleme tamam, dogrula 106/0, ceviri_ci 0 uyarı.

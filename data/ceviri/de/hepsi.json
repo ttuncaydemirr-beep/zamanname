@@ -1072,7 +1072,8 @@
         "Wer widersprach auf dem Kongress wem? Einige Delegierte wandten sich gegen den Vorsitz Mustafa Kemals und gegen die Befugnisse des Repräsentativkomitees und legten ein anderes Programm vor. Die Beschlüsse entstanden in langen Debatten und Kompromissen.",
         "Karabekirs Empfang. Es wird berichtet, dass Kâzım Karabekir Mustafa Kemal mit den Offizieren seines Hauptquartiers empfing und erklärte, er stehe unter seinem Befehl; die Einzelheiten beruhen auf Erinnerungen."
       ]
-    }
+    },
+    "editorNotu": "Diese Erzählung schildert den Kongress von Erzurum als die erste große Versammlung, an der Mustafa Kemal nach seinem Ausscheiden aus dem Militärdienst als Zivilist teilnahm. Die Zahl der Delegierten variiert je nach Quelle, und die Beschlüsse des Kongresses sind das Ergebnis langwieriger Diskussionen. Einige Szenen, wie beispielsweise der Empfang durch Karabekir, basieren auf Erinnerungen; der Text gibt diese nicht als Dokumente, sondern als Erzählung wieder."
   },
   "sivas-kongresi-1919": {
     "baslik": "Der Kongress im Schulgebäude von Sivas",
@@ -2596,7 +2597,8 @@
         "Warum blieb Leonidas zurück? Herodot nennt Gründe wie die Rettung seiner Verbündeten und den Ruhm; manche Historiker halten es für ein bewusstes Rückzugsgefecht. Andere Forscher sehen seinen Beweggrund als ungelöstes Rätsel.",
         "Dass Ephialtes den Pfad zeigte, beruht auf Herodot; es wird vorgebracht, die persischen Spähtrupps hätten den Weg auch selbst finden können, die Geschichte sei wenig glaubwürdig. Auch der Tag der Schlacht ist unsicher: Die Schätzungen reichen von August bis September."
       ]
-    }
+    },
+    "editorNotu": "Diese Erzählung stützt sich bei der Schilderung der Schlacht bei den Thermopylen weitgehend auf Herodots Bericht; er ist die eigentliche Quelle, die uns die Einzelheiten der Schlacht überliefert. Herodots Angaben zu den Truppenstärken stimmen nicht mit modernen Schätzungen überein, weshalb im Text beide Angaben nebeneinander aufgeführt werden. Warum Leonidas zurückblieb und inwieweit die Geschichte um Ephialtes der Wahrheit entspricht, ist umstritten."
   },
   "malazgirt-meydan-muharebesi-1071": {
     "baslik": "Ein Freitag am Tor Anatoliens",
@@ -2952,7 +2954,8 @@
         "Die ANZAC-Truppen landeten etwa 2 Kilometer nördlich der geplanten Stelle, vor Arıburnu. Als Grund werden unsichtbare Strömungen oder ein Navigationsfehler genannt; ein endgültiges Urteil gibt es nicht.",
         "Ob die Flotte die Meerenge hätte durchbrechen können, wenn sie den Angriff nach dem 18. März fortgesetzt hätte, ist umstritten. Offiziere wie Keyes glaubten, die Munition der osmanischen Forts sei fast aufgebraucht; der Befehlshaber de Robeck setzte den Angriff wegen der Minengefahr nicht fort."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert die Ereignisse in Çanakkale als Ganzes, von der Seeschlacht am 18. März bis zum Rückzug im Januar 1916. Es gibt keine einheitliche Zahl für die Verluste; die im Text genannten Todeszahlen sind je nach Quelle schwankende Spannen. Warum die ANZAC-Landung nach Norden verlagert wurde und ob die Flotte nach dem 18. März die Meerenge passieren konnte, wird nach wie vor diskutiert; die Geschichte präsentiert diese Punkte nicht als endgültige Feststellungen."
   },
   "normandiya-cikarmasi-1944": {
     "baslik": "Eine Entscheidung mitten im Sturm",
@@ -3562,7 +3565,8 @@
         "Zahlenangaben wie Wasser- und Gewichtsverlust. Die tägliche Wassermenge der Besatzung und ihr Gewichtsverlust unterscheiden sich je nach Darstellung; deshalb wurden im Text nur allgemeine Formulierungen verwendet.",
         "Der Tag, an dem Mattingly aus der Besatzung genommen wurde. Bekannt ist, dass die Entscheidung wenige Tage vor dem Start fiel; der genaue Tag unterscheidet sich je nach Darstellung, deshalb wurde im Text kein Tag genannt."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert die Tage von Apollo 13 von der Explosion bis zur Rückkehr auf der Grundlage der Flugaufzeichnungen der NASA und des Unfalluntersuchungsberichts. Die tatsächliche Formulierung des berühmten Satzes „Houston, wir haben ein Problem“ in den Aufzeichnungen weicht von der im Film gezeigten ab; der Text orientiert sich an der Fassung aus den Aufzeichnungen. Details, die je nach Erzählung variieren – wie die Wassermenge, der Gewichtsverlust und der Tag, an dem Mattingly aus der Besatzung ausgeschlossen wurde –, wurden bewusst allgemein gehalten."
   },
   "mohac-meydan-muharebesi-1526": {
     "baslik": "Zwei Stunden, die im Sumpf endeten",
