@@ -290,3 +290,8 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 ## Ekip yönetimi — 20 Aralık 2026: AdSense sonucu
 - AdSense panelinde (bulut tarayıcıyla bakıldı) durum "Hesabınız onaylanmadı — AdSense program politikalarının şartlarını karşılayın"; somut sorun adı verilmiyor, yalnız politika onay kutusu ve "Yeniden gönder" var. ads.txt doğru (pub-3269207938446570).
 - Karar önerisi (GM): şimdi yeniden gönderilmez. 19 Aralık teşhisiyle (Google'ın kalite yeniden değerlendirmesi, dizinden düşen sayfalar) aynı neden; değişiklik olmadan göndermek üçüncü reddi getirir. Plan aynı: Ocak ilk haftası, Search Console'da dizin toparlanması görülünce. Gönderimi GM bulut tarayıcıyla yapar, CEO yalnız "evet" der.
+
+## Sohbet — 20 Aralık 2026: v14.37 yayıncı okuma notu
+- CEO beyanı: yayımlanan bütün hikâyeleri okudu. "Nasıl hazırlıyoruz?" sayfasına (4 dil) "Yayıncı bütün hikâyeleri okumuştur; tarih uzmanı değildir, bu okuma uzman denetimi yerine geçmez" cümlesi eklendi. Hikâye sayfalarına rozet konmadı (toplu değişiklik yok kuralı). "İnsan editör/uzman onaylı" ifadesi gerçek bir uzman kontrolü olmadan kullanılmaz.
+- AdSense: 20 Ara'da yeniden gönderilmedi; 5 Ocak'ta Google toparlanması kontrol edilip CEO'ya tek soru sorulacak.
+- Sıradaki (sohbet): en çok okunan 10 hikâyede kaynak yeniden kontrolü + kısa "Zamanname notu"; hazır olunca CEO onayıyla yayın.
