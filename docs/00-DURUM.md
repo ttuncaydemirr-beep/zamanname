@@ -286,3 +286,7 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - **Aylık iş:** `POP` (site.src.html) Story planıyla birlikte her ay Umami'den güncellenir.
 - Günlük bilet (`pickStory`): bugün yıl dönümü varsa ondan; yoksa 10 günlük penceredeki yıl dönümleri arasında günden güne döner, dünkü tekrar etmez.
 - Code'a not: `kontrol/tasarim/dogrula.py` iki denetim yeni tasarıma göre güncellendi (bilet: penceredeki herhangi bir yıl dönümü / bugün varsa bugünkü; raflar: bölüm başına tek kart). Raf kaydırma/klavye denetimi ana sayfadan kalktı.
+
+## Ekip yönetimi — 20 Aralık 2026: AdSense sonucu
+- AdSense panelinde (bulut tarayıcıyla bakıldı) durum "Hesabınız onaylanmadı — AdSense program politikalarının şartlarını karşılayın"; somut sorun adı verilmiyor, yalnız politika onay kutusu ve "Yeniden gönder" var. ads.txt doğru (pub-3269207938446570).
+- Karar önerisi (GM): şimdi yeniden gönderilmez. 19 Aralık teşhisiyle (Google'ın kalite yeniden değerlendirmesi, dizinden düşen sayfalar) aynı neden; değişiklik olmadan göndermek üçüncü reddi getirir. Plan aynı: Ocak ilk haftası, Search Console'da dizin toparlanması görülünce. Gönderimi GM bulut tarayıcıyla yapar, CEO yalnız "evet" der.
