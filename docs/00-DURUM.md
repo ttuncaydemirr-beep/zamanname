@@ -306,3 +306,12 @@ Ertelenen: rozet sistemi; atlas (bir aylık veriden sonra); ana sayfa reklamı (
 - Bağlantı eklendi: Kırzıoğlu makalesi (DergiPark), Apollo 13 İnceleme Kurulu Raporu (NASA PDF).
 - Açık küçük işler (acil değil): 1509 için TDV "İstanbul" yerine daha isabetli kaynak; Opportunity "45 gün" için ek NASA kaynağı; Nusret "26 mayın" ve Kunuri "94 kayıp" ayrıntılarının ATASE/Erickson'dan sayfa numaralı teyidi.
 - Denetim: derleme tamam, dogrula 106/0, ceviri_ci 0 uyarı.
+
+## Sohbet — 23 Aralık gece: küçük kaynak düzeltmeleri (v14.40)
+- 1509 depremi: genel TDV "İstanbul" maddesi yerine depreme özel çalışma kondu: Ambraseys, "The Earthquake of 1509 in the Sea of Marmara, Turkey, Revisited", BSSA 91(6), 2001 (DOI bağlantılı).
+- Opportunity: "45 gün" bilgisi için NASA JPL "Update on Opportunity Rover Recovery Efforts" eklendi (proje yöneticisi Callas'ın 45 gün sözü bu sayfada).
+- Çanakkale: Nusret'in 8 Mart gecesi Erenköy Koyu'na 26 mayın dökmesi Avustralya Gaziler Bakanlığı'nın Anzac Portal sayfasıyla (ATAM dergisi de aynı bilgiyi veriyor) bağlantılı kaynağa bağlandı.
+- Kunuri: "218 şehit, 455 yaralı, 94 askerden haber alınamadı" için TRT Haber kaynağı eklendi.
+- Sayfa numaralı teyit yapılamadı: ATASE ve Genelkurmay kitaplarına çevrimiçi erişim yok. Bu iki ayrıntı artık bağlantılı kaynaklarla destekli; sayfa numarası için basılı kitaba bakmak gerekir.
+- Dal temizliği: işi bitmiş 77 dal GitHub'dan silindi. Kalanlar: main, yayin, insta, chatgpt/sahne-29, claude/sekiz-dil, sohbet/yasal-8dil, sohbet/hikaye-krakatau-machupicchu-8dil, sohbet/sahne-chatgpt-3, sohbet/sahne-chatgpt-22, sohbet/sahne-chatgpt-p12, sohbet/durum-14aralik (birleşmemiş içerik var).
+- Denetim: derleme tamam, dogrula 106/0, ceviri_ci 0 uyarı.
