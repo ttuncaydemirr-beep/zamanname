@@ -94,7 +94,8 @@
           "Kıvılcım tam olarak nereden çıktı? Kurul, kabinin sol ekipman bölmesinde çevre kontrol sisteminin kablolarının yakınında bir ark saptadı; ama tek bir ateşleme kaynağı kesin olarak belirlenemedi. Bu bugün de belirsizdir.",
           "Asıl sorumluluk kimde? Kurul, yangını ölümcül yapan koşulları (saf oksijen, yanıcı malzemeler, özensiz kablolama, yetersiz kaçış) ve program yönetimindeki eksikleri öne çıkardı. Sorumluluğun NASA ile yüklenici firma arasında nasıl paylaşıldığı konusunda tarihçiler ve dönemin yorumcuları farklı vurgular yapmıştır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 27 Ocak 1967'deki rampa provasında Gus Grissom, Ed White ve Roger Chaffee'nin hayatını kaybettiği yangını ve sonrasında yapılan değişiklikleri NASA'nın inceleme kurulu belgelerine ve müze kaynaklarına dayanarak anlatır. Tek bir ateşleme kaynağı kesin olarak belirlenememiştir. Sorumluluğun NASA ile yüklenici firma arasında nasıl paylaşıldığı konusunda da farklı vurgular vardır."
     },
     {
       "id": "mavi-mermer-fotografi-1972",
@@ -185,11 +186,12 @@
           "Fotoğraf, elde tutulan 70 milimetrelik bir Hasselblad ile çekildi."
         ],
         "tartismali": [
-          "Deklanşöre kim bastı? NASA kareyi resmen mürettebata atfeder. Schmitt kendisinin çektiğini hatırlar; eski NASA arşivcisi Mike Gentry'ye göre üçü de “Ben” demiştir ve NASA'nın iç incelemesi hiçbir iddiayı doğrulayamadı ya da çürütemedi. En yaygın tahmin Schmitt'tir, ama kesin belge yoktur.",
+          "Deklanşöre kim bastı? NASA kareyi resmen mürettebata atfeder. Schmitt kendisinin çektiğini hatırlar; eski NASA arşivcisi Mike Gentry'ye göre üçü de “Ben” demiştir ve NASA'nın iç incelemesi hiçbir iddiayı doğrulayamadı ya da çürütemedi. En yaygın tahmin Schmitt'tir, ama kesin belge yoktur. NASA'nın bir sayfası ise kareyi Evans'a atfeder.",
           "Fotoğraf ters mi çevrildi? Derleme kaynaklara göre ham karede Güney Kutbu yukarıdaydı ve yayımlanan sürüm yaklaşık 180 derece çevrildi. Bu ayrıntı NASA'nın tanıtım sayfalarında yer almaz.",
           "“En çok çoğaltılan fotoğraf” iddiası kesin mi? Bu tanım kesin bir sıralamaya değil, Gentry gibi kişilerin değerlendirmelerine dayanır. Çekim anının saati ve Dünya'dan uzaklık da kaynaklara göre değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Apollo 17 mürettebatının 7 Aralık 1972'de Ay yolunda çektiği \"Mavi Mermer\" fotoğrafını NASA ve Smithsonian kaynaklarına dayanarak anlatır. Kareyi mürettebattan kimin çektiği kesin değildir. Karenin çevrilip çevrilmediği, çekim saati ve uzaklık gibi ayrıntılar ile \"en çok çoğaltılan fotoğraf\" tanımı da ihtiyatla okunmalıdır."
     },
     {
       "id": "gagarin-vostok-1-1961",
@@ -285,7 +287,8 @@
           "Uçuşun ayrıntıları neden tutarsız? Yörüngenin en yüksek noktası kaynaklara göre 301 ya da 327 kilometredir; iniş saati kaynaklar arasında yaklaşık 10 dakika ayrışır; Gagarin'i ilk gören kadın ve kızın adları da farklı yazılır.",
           "1968'deki kaza neden oldu? Resmî soruşturma, uçağın bir kuş ya da balondan kaçınırken kontrolden çıktığını söyledi; Alexei Leonov 2013'te yakından geçen bir Su-15'in uçağı dalışa soktuğunu belirtti. Kesin neden hâlâ tartışılır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Yuri Gagarin'in 12 Nisan 1961'de Vostok 1 ile Dünya'nın çevresinde bir tur attığı uçuşu ESA, NASA ve Smithsonian gibi kaynaklara dayanarak anlatır. Fırlayıp paraşütle inme ayrıntısının nasıl ortaya çıktığı ve uçuşun bazı ölçüleri kaynaklarda farklı geçer. Gagarin'in 1968'de öldüğü uçak kazasının kesin nedeni de hâlâ tartışılır."
     },
     {
       "id": "laika-sputnik-2-1957",
@@ -381,7 +384,8 @@
           "Kabin neden ısındı? Uydunun roketin ana kademesine bağlı kalmasının bir arıza mı yoksa tasarım gereği mi olduğu, ısı yalıtımının bir kısmının kaybolmasının nedeni ve yörüngenin güneşli bölümlerinin etkisi kaynaklara göre değişir.",
           "Zehirli yemekle uyutma planı vardı mı? Köpeğin birkaç gün yaşayıp acı çekmeden uyutulacağı plan kaynaklarda aktarılır, ama ayrıntıları tartışmalıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 3 Kasım 1957'de Sputnik 2 ile yörüngeye çıkan ve dönüşü planlanmamış olan Laika'yı NASA, Smithsonian ve RFE/RL gibi kaynaklara dayanarak anlatır. Laika'nın uçuştan birkaç saat sonra öldüğü ancak 2002'de açıklanmıştır. Kabinin neden ısındığı ve uyutma planının ayrıntıları ise tartışmalıdır."
     },
     {
       "id": "opportunity-mars-2004",
@@ -574,7 +578,8 @@
           "Plüton bir gezegen mi? IAU'nun gezegen ölçütleri (özellikle “yörüngesini temizlemiş olmak” şartı) bazı gezegen bilimcilerince eleştirilir ve karar, Prag'daki genel kurula katılan gökbilimcilerin oyuyla alındı. Bilim camiasında tartışma tümüyle bitmiş değildir.",
           "Keşif Lowell'in tahminini doğruladı mı? Plüton, Lowell'in aradığı Gezegen X'ten çok daha hafiftir; kütlesi Dünya'nın yüzde 0,25'inden azdır ve 1989'daki Voyager 2 geçişi, Neptün'ün kütlesinin sapmaları açıkladığını gösterdi. Bu yüzden keşif çoğu zaman Lowell'in hesabından çok Tombaugh'un sistematik taramasının sonucu olarak görülür."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Clyde Tombaugh'un 1930'da Plüton'u bulmasını, Venetia Burney'nin önerdiği adı ve sonraki yılları gözlemevi, NASA ve IAU kaynaklarına dayanarak anlatır. 2006'daki cüce gezegen kararı bazı gezegen bilimcilerince hâlâ eleştirilir. Keşif de çoğu zaman Lowell'in hesabından çok Tombaugh'un sistematik taramasının sonucu olarak görülür."
     },
     {
       "id": "sputnik-1-1957",
@@ -670,7 +675,8 @@
           "Korolyov neden acele etti? Korolyov'un ABD'nin önce uydu atacağı kaygısı kaynaklarda geçer; ama tarihçi Asif Siddiqi, onun ABD'deki bir denemeyle ilgili bilgisinin hatalı olmuş olabileceğini not eder.",
           "Küçük sayısal ayrışmalar var: Smithsonian çapı 58,3 santimetre olarak verir, NASA 58 santimetre; sinyal süresi de kaynaklara göre 21-22 gün arasında değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Sovyetler Birliği'nin 4 Ekim 1957'de fırlattığı Sputnik 1'i ve ABD'de yarattığı \"Sputnik şoku\"nu NASA, Smithsonian ve uzay tarihçilerinin çalışmalarına dayanarak anlatır. Bu şokun ne kadarının siyaset ve basınla büyütüldüğü tartışılır. Uydunun çapı ve sinyal süresi için de kaynaklarda küçük farklar vardır."
     },
     {
       "id": "tereskova-vostok-6-1963",
@@ -766,7 +772,8 @@
           "Seçimi kim yaptı, uçuş ne kadar iyi geçti? NASA'ya göre son seçimi Hruşçov yaptı; RussianSpaceWeb bunu aşırı basitleştirilmiş sayar. Bazı çağdaşların sonradan Tereşkova'yı eleştirmesi anonim ve çelişkili anlatımlara dayanır; kaynaklarda doğrulanmaz.",
           "İniş yeri tam olarak neresi? Kaynaklar aynı bölgeyi, Kazakistan–Altay sınırı yakınını farklı tarif eder: RussianSpaceWeb Karaganda'nın yaklaşık 620 kilometre kuzeydoğusunu, başka kaynaklar Barnaul'un yaklaşık 200 kilometre batısını yazar. Kesin nokta kaynaklarda örtüşmez."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 16 Haziran 1963'te Vostok 6 ile uzaya çıkan ilk kadın olan Valentina Tereşkova'nın uçuşunu ESA, NASA ve Smithsonian gibi kaynaklara dayanarak anlatır. Uçuşta yaşanan sorunlar konusunda anlatımlar ile uçuş günlüğü tam örtüşmez. Seçimi kimin yaptığı ve iniş yerinin kesin noktası da farklı aktarılır."
     },
     {
       "id": "voyager-altin-plak-1977",
@@ -858,7 +865,8 @@
           "Plak ne kadar dayanır? “Milyonlarca, hatta milyarlarca yıl” sözü bir tahmindir, ölçülmüş bir değer değildir. Plağı birinin bulup bulmayacağı da bilinmez.",
           "Voyager 1 ne zaman yıldızlararası uzaya geçti? 25 Ağustos 2012 tarihi parçacık yoğunluğundaki ani değişime dayanır ve bulgular 2013'te duyuruldu; geçişin belirtilerinden biri (manyetik alan yönü) beklendiği gibi değişmediği için başlangıçta bazı bilim insanları temkinliydi."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1977'de fırlatılan iki Voyager aracının taşıdığı, selamlar, görüntüler, sesler ve müzik içeren altın kaplamalı plağı NASA ve Smithsonian kaynaklarına dayanarak anlatır. \"Here Comes the Sun\" şarkısının neden plakta olmadığına dair iki anlatı birbiriyle bağdaşmaz. Plağın ne kadar dayanacağı ise ölçüm değil tahmindir."
     },
     {
       "id": "apollo-13-1970",

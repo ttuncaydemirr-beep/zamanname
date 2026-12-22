@@ -91,7 +91,8 @@
           "Taç sorusunu nasıl çözdü? Galileo gibi araştırmacılar, Arşimet'in aslında hassas bir terazi ve hidrostatik yöntem kullanmış olabileceğini öne sürdü. Bu bir varsayımdır; belgesi yoktur.",
           "Nasıl öldü? Antik yazarlar farklı anlatımlar verir. Çizim yaptığı sırada bir Roma askeri tarafından öldürüldüğü anlatısı yaygındır; ama ayrıntılar kaynaktan kaynağa değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Arşimet'in kaldırma kuvveti ilkesini, “Yüzen Cisimler Üzerine” adlı eserine ve Vitruvius'un anlatımına dayanarak aktarır. Hamamdan “Heureka!” diye koşma hikâyesi Arşimet'in kendi eserlerinde yoktur ve birçok araştırmacı onu efsane sayar; taç sorusunu nasıl çözdüğü de belgelenmiş değildir."
     },
     {
       "id": "el-cezeri-otomatlar-1206",
@@ -175,7 +176,8 @@
           "\"Robotların babası\" mı? Bu unvan modern bir yakıştırmadır. Makineleri bugünkü anlamda programlanabilir robotlar değildi; ama önceden ayarlanmış sırayla hareket eden otomatlardı.",
           "Ne kadarı kendi buluşu? Bazı düzenekleri için Hill \"bilinen en erken örnek\" demiştir; ancak başka araştırmacılar daha eski örnekler gösterir. El-Cezeri de kendinden önceki ustalardan, örneğin Arşimet'e atfedilen bir tariften, yararlandığını açıkça yazar."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, El-Cezeri'nin su gücüyle çalışan saatlerini, otomatlarını ve pompalarını, kendi kitabına ve bu kitap üzerine yapılan çalışmalara dayanarak anlatır. Doğum ve ölüm yılı bilinmez; “robotların babası” unvanı modern bir yakıştırmadır ve bazı düzeneklerin daha eski örnekleri olduğu öne sürülür."
     },
     {
       "id": "hezarfen-ahmed-celebi-ucus-1632",
@@ -255,7 +257,8 @@
           "Tarih. Kaynaklarda yıl verilmez; 1632 yaygın bir tahmindir ama olayın 1630'larda geçtiği rivayete dayanır.",
           "Sonrası. Evliya, Hezarfen'in padişahça ödüllendirildiğini, sonra Cezayir'e sürüldüğünü anlatır. Bu ayrıntılar da başka bir kaynakla doğrulanmaz."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Hezarfen Ahmed Çelebi'nin Galata Kulesi'nden Üsküdar'a uçuşunu, olayı anlatan tek kaynak olan Evliya Çelebi'ye dayanarak aktarır. Uçuş başka bir çağdaş kaynakla doğrulanmaz, yılı da kesin değildir; bu yüzden anlatı bir belge olarak değil, rivayet olarak okunmalıdır."
     },
     {
       "id": "fleming-penisilin-1928",
@@ -351,7 +354,8 @@
           "Öncelik kimin? Ernest Duchesne 1897 tezinde Penicillium küfü ile bakteriler arasındaki rekabeti inceledi ve küfün kobayları bakteriye karşı koruduğunu bildirdi. Kendisi deneylerinin az olduğunu ve tekrarlanması gerektiğini yazdı, ancak orduya katıldı ve araştırmaya dönemeden 1912'de veremden öldü; bazıları Fleming'i yeniden keşfeden sayar.",
           "Fleming penisilini neden ilaca dönüştürmedi? Bir görüşe göre tedavi gücünü yeterince öne çıkarmadı. Başka bir görüşe göre penisilini saflaştırmak o dönemin imkânlarıyla çok zordu. Küf kültürünü saklayıp meslektaşlarına göndermeyi sürdürdü."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Fleming'in 1928'deki gözleminden penisilinin Oxford'daki ekibin çalışmasıyla ilaca dönüşmesine uzanan yolu, Fleming'in 1929 tarihli makalesine, Nobel konuşmasına ve biyografi kitaplarına dayanarak anlatır. Küfün plakaya nasıl bulaştığı belirsizdir; önceliğin kime ait olduğu ve Fleming'in penisilini neden ilaca dönüştürmediği de tartışmalıdır. Hikâye bu soruları kesin yanıtlanmış gibi sunmaz."
     },
     {
       "id": "apollo-11-aya-inis-1969",
@@ -447,7 +451,8 @@
           "İnişte yakıt payı: o anda eldeki bilgiyle yaklaşık 25 saniyelik yakıt kaldığı sanılıyordu. Sonraki incelemeler düşük yakıt uyarısının erken geldiğini, payın yaklaşık 50 saniye olduğunu gösterdi; iniş bölgesi hedefin yaklaşık 6,4 km ötesindeydi.",
           "İlk adımı Armstrong'un atması nasıl karara bağlandı? Aldrin ilk çıkmak istedi; karar 14 Nisan 1969'da duyuruldu. Aldrin bunu kapının konumuna, Chris Kraft anılarında sakin bir ilk kişi istenmesine bağlar; resmî gerekçe komutanın önce çıkmasıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Apollo 11'in Ay'a inişini ve oraya uzanan mühendislik sürecini NASA yayınlarına ve Apollo programı ile Armstrong üzerine yazılmış kitaplara dayanarak anlatır. Armstrong'un ünlü cümlesinde \"a\" sözcüğünü söyleyip söylemediği tartışmalıdır; inişteki yakıt payı ve ilk adımı kimin atacağı kararının gerekçesi de farklı aktarılır."
     },
     {
       "id": "ibn-sina-kanun-1025",
@@ -540,7 +545,8 @@
           "Hayatının ilk yılları. Gençlik yıllarına dair bildiklerimizin çoğu öğrencisi Cüzcânî'ye anlattığı otobiyografiye dayanır. Metafiziği kırk kez okuduğu gibi anekdotlar başka bir kaynakla doğrulanamaz.",
           "Avrupa'daki etkisi ne kadardı? Kânûn'un birçok Avrupa üniversitesinde yüzyıllarca ders kitabı olarak okutulduğu anlatılır; ama bunun kapsamı ve süresi yerden yere değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, İbn-i Sînâ'nın el-Kânûn fi't-Tıb adlı eserini nasıl ortaya koyduğuna ve eserin Avrupa'ya nasıl ulaştığına odaklanır; TDV İslâm Ansiklopedisi, Encyclopaedia Iranica ve biyografi kaynaklarına dayanır. Eserin tamamlanma yılı kesin değildir, gençlik yıllarına dair anekdotların çoğu İbn-i Sînâ'nın öğrencisine anlattıklarına dayanır. Avrupa'da ders kitabı olarak kullanımının kapsamı ve süresi de yerden yere değişir."
     },
     {
       "id": "gutenberg-matbaa-1455",
@@ -633,7 +639,8 @@
           "Harfler nasıl dökülüyordu? Klasik anlatı metal kalıp ve matris sistemidir. Needham ile Agüera y Arcas (2001), harflerdeki düzensizliklere bakarak her dökümde yok edilen kum benzeri kalıplar önerdi; başkaları bunu reddeder. Kesin cevap yok.",
           "Kaç İncil basıldığı ve kaçının kaldığı kesin değil: Piccolomini'ye göre 158 ya da 180; modern tahminler 160–185. Bugün en az büyük bölümüyle korunmuş 49 nüsha bilinir; bunların tam olanı kaynağa göre 21 ile 25 arasındadır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Gutenberg'in metal harflerle 42 satırlı İncil'i basmasını ve sonrasında atölyesinden ayrılmak zorunda kalmasını, matbaa tarihi üzerine kitaplara ve Encyclopaedia Britannica'ya dayanarak anlatır. Gutenberg'in doğum yılı bilinmez; harflerin nasıl döküldüğü ile kaç İncil basılıp kaçının kaldığı konusunda da kesin cevap yoktur."
     },
     {
       "id": "takiyuddin-istanbul-rasathanesi-1577",
@@ -918,7 +925,8 @@
           "Gustave Whitehead'in 1901'de uçtuğu iddiası, Smithsonian, Kraliyet Havacılık Cemiyeti ve çoğu tarihçi tarafından kanıtsız bulunur. Buna karşın Connecticut eyaleti 2013'te yasayla onu ilk sayan bir karar aldı.",
           "Smithsonian, Samuel Langley'nin Aerodrome'unu uzun süre \"uçabilen ilk makine\" diye sergiledi; bu görüş, 1914'te Curtiss'in gizli değişikliklerle yaptığı testlere dayanıyordu. Kurum 1942'de görüşünü geri çekti; 1948 devir sözleşmesinin şartları ise hâlâ eleştirilir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Wright kardeşlerin 17 Aralık 1903'teki uçuşlarına giden deneyleri, biyografi kitaplarına, kardeşlerin mektuplarına ve ABD Ulusal Park Servisi'nin anlatımına dayanarak aktarır. Neyin \"ilk uçuş\" sayılacağı tartışmalıdır; Santos-Dumont'u ilk sayanlar vardır, Whitehead iddiasını ise çoğu tarihçi kanıtsız bulur."
     },
     {
       "id": "marconi-atlantik-sinyali-1901",
@@ -1108,7 +1116,8 @@
           "Edebiyat Ödülü kime gitmeliydi? 1901'de Sully Prudhomme'un seçilmesi, Tolstoy'un atlanması nedeniyle eleştirildi. Kimi yorumlar, Nobel'in \"idealist\" ifadesinin dar yorumlandığını söyler.",
           "Aile itirazı. Vasiyet ailesini şaşırttı ve itirazlara yol açtı; itirazların ne kadar güçlü olduğu kaynaklara göre farklı anlatılır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Alfred Nobel'in vasiyetinden 10 Aralık 1901'deki ilk ödül törenlerine uzanan süreci Nobel Ödülü kurumunun yayınlarına, Encyclopaedia Britannica'ya ve Norveç Parlamentosu'na dayanarak anlatır. Nobel, Barış Ödülü'nün neden Norveç'te verileceğini yazmamıştır. 1901 Edebiyat Ödülü seçimi tartışılmıştır, ailenin itirazının gücü de kaynaklara göre farklı anlatılır."
     },
     {
       "id": "baird-ilk-televizyon-gosterimi-1926",
@@ -1203,7 +1212,8 @@
           "Televizyonu kim icat etti? Tek bir yanıt yok. Paul Nipkow tarama diskini, Baird mekanik televizyonu, Philo Farnsworth ve Vladimir Zworykin elektronik sistemleri geliştirdi; \"ilk\" sözü neyin kastedildiğine göre değişir.",
           "İlk gösteri hangisi? Bazı kaynaklar 2 Ekim 1925 deneyini, bazıları 26 Ocak 1926'daki halk önünde gösteriyi başlangıç sayar. Mart 1925'teki Selfridges gösterilerinin tarihi için de kaynaklar farklı günler verir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Baird'in 26 Ocak 1926'daki gösterisine ve mekanik sisteminin elektronik televizyona yenilmesine odaklanır; müze kayıtlarına, IEEE ve English Heritage sayfalarına ve Encyclopaedia Britannica'ya dayanır. Televizyonu kimin icat ettiği sorusunun tek bir yanıtı yoktur. Hangi gösterinin başlangıç sayılacağı ve bazı gösteri tarihleri de kaynaklara göre değişir."
     },
     {
       "id": "concorde-ilk-yolcu-ucusu-1976",
@@ -1299,7 +1309,8 @@
           "Neden yalnızca 20 uçak? Ses patlaması yüzünden birçok güzergâhta uçma yasağı, yüksek yakıt ve işletme maliyeti ve petrol krizi birlikte sayılır; hangisinin ağır bastığı tartışılır.",
           "2000 kazasının sorumlusu kim? Resmî rapor, bir Continental uçağından düşen metal parçayı neden gösterir. Continental bunu kabul etmedi; Paris mahkemesi 2010'da şirketi mahkûm etti, temyiz 2012'de cezai mahkûmiyeti kaldırdı."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 21 Ocak 1976'da başlayan Concorde seferlerini ve yalnızca 20 uçak yapılmasıyla sonuçlanan koşulları Encyclopaedia Britannica, BAE Systems arşivi ve Fransız kaza raporu gibi kaynaklara dayanarak anlatır. \"İlk\" unvanı Sovyet Tu-144 nedeniyle tanıma bağlıdır. 20 uçakta kalınmasının ağır basan nedeni ve 2000 kazasının sorumluluğu da tartışılmıştır."
     },
     {
       "id": "rosetta-tasi-1799",
@@ -1395,7 +1406,7 @@
       "kesinlik": {
         "kesin": [
           "Taş Temmuz 1799'da Reşid yakınlarında, Fransız askerlerinin kale onarımı sırasında bulundu; hiyeroglif, demotik ve Eski Yunanca olmak üzere üç yazıyla, MÖ 196 tarihli bir kararnameyi taşır.",
-          "Taş 1801'de Fransızların teslim olmasının ardından İngilizlere geçti ve 1802'den beri British Museum'dadır (1917-1919 arasındaki savaş arası dışında).",
+          "Taş 1801'de Fransızların teslim olmasının ardından İngilizlere geçti ve 1802'den beri British Museum'dadır (1917-1919 arasında savaş nedeniyle başka bir yerde saklandığı dönem dışında).",
           "Champollion çözümünü 1822'de Lettre à M. Dacier'de açıkladı ve 1824'te Précis ile ayrıntılandırdı; Young öncü katkılar yaptı ama yazıyı tam çözemedi."
         ],
         "tartismali": [
@@ -1404,7 +1415,8 @@
           "Anekdotlar ve sunuluş. 14 Eylül 1822'deki bayılma sahnesi rivayettir ve sözün biçimi (\"Je tiens l'affaire!\" ya da \"Je tiens mon affaire!\") kaynaklarda farklıdır. Lettre'in 27 Eylül 1822'de Académie'de okunduğunu yazan kaynaklar çoğunluktadır; bazıları yalnızca içeriğinin tanıtıldığından söz eder.",
           "Kararname tarihi ve taşın mülkiyeti. Kararname kralın 9. saltanat yılına tarihlenir; bu genellikle 27 Mart 196 olarak hesaplanır, metinlerde ayrıca taç giyme yıldönümü olan 27 Kasım 197'ye gönderme bulunur. Mısır'daki dilekçe sahipleri taşın savaşta haksız yere alındığını, British Museum ise 1801 anlaşmasının geçerli olduğunu ve resmî bir hükümet talebi bulunmadığını öne sürer."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1799'da bulunan Rosetta Taşı'nın İngilizlere geçişini ve Champollion'un 1822'deki çözümünü British Museum kayıtları başta olmak üzere müze, ansiklopedi ve haber kaynaklarına dayanarak anlatır. Bulunuş günü kaynaklarda farklıdır; Young'ın Champollion'u ne ölçüde etkilediği ve bazı anekdotların doğruluğu tartışmalıdır. Taşın Mısır'a iadesi konusu da hâlâ tartışılmaktadır."
     }
   ]
 }

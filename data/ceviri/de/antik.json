@@ -112,7 +112,8 @@
         "Wurden die Anlagen absichtlich verschüttet? Früher nahm man an, die Ringe seien bewusst verfüllt worden; heute verweisen viele Forscher auf Auffüllungen, die durch Erdrutsche und Reparaturen entstanden. Warum die Pfeiler erneuert wurden, ist unbekannt.",
         "Zuerst das Monument oder zuerst der Ackerbau? Es wird vermutet, dass die großen Zusammenkünfte die Domestikation des Wildgetreides beschleunigten; unklar ist jedoch, ob das hier gefundene Getreide wild oder angebaut war, und ob die Sesshaftigkeit vor oder nach dem Ackerbau kam, ist umstritten."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte erzählt anhand von Ausgrabungsberichten und der UNESCO-Antragsunterlage von den T-förmigen Steinen in Göbeklitepe und davon, wie diese die Vorstellung „zuerst Landwirtschaft, dann Monument“ ins Wanken gebracht haben. Ob es sich bei diesem Ort um ein zeremonielles Zentrum oder eine Siedlung handelte, ob die Ringe absichtlich vergraben wurden oder nicht und ob die Besiedlung vor oder nach der Landwirtschaft stattfand, ist nach wie vor umstritten."
   },
   "hititler-kades-antlasmasi-mo-1259": {
     "baslik": "Die Silbertafel: Von Kadesch zum dauerhaften Frieden",
@@ -227,13 +228,14 @@
         "Das genaue Jahr des Vertrags ist nicht sicher. Der Text wird auf das 21. Regierungsjahr von Ramses datiert, doch da sich die ägyptische Chronologie je nach Quelle um einige Jahre verschieben kann, ist 1259 v. Chr. nur ein ungefähres Datum.",
         "Die Silbertafeln selbst sind nicht erhalten. Wir haben nur Abschriften auf Tontafeln und Wandinschriften; was wir über die Silberplatten wissen, beruht auf der eigenen Beschreibung dieser Texte."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert den Friedensvertrag, den Hattusili III. und Ramses II. Jahre nach der Schlacht von Kadesh geschlossen haben, und stützt sich dabei auf bis heute erhaltene Kopien von Tontafeln und Wandinschriften. Die Silbertäfelchen selbst wurden nicht gefunden; das Datum 1259 v. Chr. ist nur eine ungefähre Angabe, und obwohl Ramses Kadesh als Sieg darstellte, betrachten die meisten Historiker die Schlacht als unentschieden."
   },
   "buyuk-piramit-yapimi-mo-2560": {
     "baslik": "Die Erbauer des Steinbergs: Die Cheops-Pyramide",
     "seoBaslik": "Cheops-Pyramide 2560 v. Chr.: Die Erbauer des Steinbergs",
     "altBaslik": "Das für Pharao Cheops errichtete Bauwerk blieb Jahrtausende lang das höchste von Menschenhand geschaffene Gebäude. Doch wer baute es, und wie?",
-    "ozet": "Die Cheops-Pyramide, die als Grabmal für Pharao Cheops in mehr als etwa 20 Jahren errichtet wurde, besteht aus Millionen von Steinblöcken. Papyri, die 2013 gefunden wurden, haben uns die Tagebuchaufzeichnungen eines der Bauleute überliefert.",
+    "ozet": "Die Cheops-Pyramide, die als Grabmal für Pharao Cheops errichtet wurde, besteht aus Millionen von Steinblöcken. Papyri, die 2013 gefunden wurden, haben uns die Tagebuchaufzeichnungen eines der Bauleute überliefert.",
     "yer": "Gizeh, nahe Kairo, Ägypten",
     "yilEtiketi": "Etwa 2560 v. Chr. (Fertigstellung)",
     "bolumler": [
@@ -342,7 +344,8 @@
         "Wie wurden die Blöcke nach oben befördert? Es gibt Vorschläge mit geraden, spiralförmigen und inneren Rampen sowie mit Hebeln. Viele Ägyptologen halten Rampen für am wahrscheinlichsten, doch an der Cheops-Pyramide wurden keine Rampenreste gefunden; kein Modell ist bewiesen.",
         "Die Daten sind nicht sicher. Radiokarbonproben aus dem Mörtel ergaben ein um Hunderte Jahre höheres Alter als die anerkannte Chronologie; Fachleute führen das auf einen „Altholz“-Effekt zurück. Die Daten für Cheops' Regierungszeit und die Fertigstellung der Pyramide könnten sich um Jahrzehnte verschieben."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte konzentriert sich auf die Menschen, die die Große Pyramide erbaut haben, und stützt sich auf die Papyri von Merer sowie auf Funde aus der Arbeitersiedlung in Gizeh. Die Anzahl der Arbeiter, die Art und Weise, wie die Blöcke nach oben befördert wurden, sowie die Genauigkeit der Datierungen sind umstritten; kein Rampenmodell ist bisher bewiesen worden."
   },
   "vezuv-pompeii-ms-79": {
     "baslik": "Die Wolke, die den Himmel verdunkelte: Vesuv und Pompeji",
@@ -464,7 +467,8 @@
         "Die Zahl der Toten ist unbekannt. In den beiden Städten wurden die Überreste von mehr als 1.500 Menschen gefunden; für die Gesamtzahl werden meist einige Tausend geschätzt, manche Schätzungen reichen bis 16.000. Vom Küstenstreifen von Herculaneum ist nur ein kleiner Teil ausgegraben.",
         "Die Todesursache von Plinius dem Älteren ist ungewiss. Sein Neffe macht giftiges Gas verantwortlich; da seine Begleiter nicht betroffen waren, halten viele Forscher heute einen Herzinfarkt, einen Schlaganfall oder einen Asthmaanfall für wahrscheinlicher."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert den Ausbruch des Vesuvs im Jahr 79 n. Chr. auf der Grundlage von Briefen, die der junge Plinius Jahre später verfasste, sowie von Ausgrabungsfunden. Der Tag des Ausbruchs, die Gesamtzahl der Todesopfer und die Todesursache des alten Plinius sind nicht eindeutig geklärt."
   },
   "efes-celsus-kutuphanesi-ms-117": {
     "baslik": "Das Geschenk eines Sohnes: Die Celsus-Bibliothek in Ephesos",
@@ -583,7 +587,8 @@
         "Wann genau wurde sie fertig? Der Tod des Celsus wird um 114 n. Chr. angenommen, das genaue Jahr ist unbekannt. Für die Fertigstellung der Bibliothek schlagen Forscher einen Zeitraum zwischen 117 und 135 n. Chr. vor.",
         "Was geschah im Jahr 262 n. Chr.? Die Quellen erwähnen einen Brand; ob er mit einem Erdbeben oder mit Einfällen der Goten zusammenhing, ist ungewiss."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte beschreibt die Celsus-Bibliothek in Ephesos sowohl als Bibliothek als auch als Grabdenkmal, wobei sie sich auf Ausgrabungs- und Restaurierungsdaten stützt. Die Zahl von 12.000 Schriftrollen basiert nicht auf einem antiken Inventar, sondern auf einer Schätzung; auch das Fertigstellungsjahr des Bauwerks und die genaue Bestimmung dessen, was sich dort im Jahr 262 n. Chr. befand, sind unklar."
   },
   "catalhoyuk-mo-7400": {
     "baslik": "Die Stadt, in der man über die Dächer ging: Çatalhöyük",
@@ -703,7 +708,8 @@
         "Gab es eine Muttergöttin? Mellaart sah in den sitzenden weiblichen Figürchen einen Beleg für einen Kult der Muttergöttin. Das spätere Grabungsteam hielt diese Deutung für zu einfach; wozu die Figürchen dienten, ist unsicher.",
         "Waren die gemeinsam in einem Haus Bestatteten verwandt? Studien zu alter DNA zeigen, dass die Bindungen innerhalb eines Hauses nicht immer einfache Familienbeziehungen waren; wie die Gesellschaft organisiert war, ist weiterhin umstritten."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert das Leben in den Häusern von Çatalhöyük, in die man über die Dächer gelangte, und stützt sich dabei auf die Funde der Ausgrabungen aus der Zeit von Mellaart und Hodder. Umstritten sind die Bevölkerungszahl, die Interpretation der Muttergöttin sowie die Frage, ob die in ein und demselben Haus Bestatteten miteinander verwandt waren."
   },
   "uruk-yazinin-dogusu-mo-3200": {
     "baslik": "Von der Gerstenabrechnung zum Epos: Die Entstehung der Schrift in Uruk",

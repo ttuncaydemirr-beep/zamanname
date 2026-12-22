@@ -104,7 +104,7 @@
       "yilEtiketi": "Muharrem 919 (Mart-Nisan 1513)",
       "donem": "Yeni Çağ",
       "yer": "Gelibolu, Osmanlı İmparatorluğu",
-      "ozet": "Piri Reis'in dünya haritası, Kolomb'un kayıp bir haritasının izlerini taşıyan değerli bir belgedir. “Buzsuz Antarktika” ve “uzaylı” iddiaları ise bilimsel olarak çürütülmüştür.",
+      "ozet": "Piri Reis'in dünya haritası değerli bir belgedir; Piri Reis harita üzerindeki notlarında kayıp bir Kolomb haritasından da yararlandığını yazar. “Buzsuz Antarktika” ve “uzaylı” iddiaları ise bilimsel olarak çürütülmüştür.",
       "sahne": "harita",
       "bolumler": [
         {
@@ -180,7 +180,8 @@
           "Piri Reis, Kolomb'un haritasına ele geçirilen bir İspanyol denizci aracılığıyla ulaştığını yazar. Kolomb'un kendi haritaları kayıp olduğundan bu iddia doğrulanamıyor; haritanın gerçekten böyle bir kaynağa dayanıp dayanmadığı kanıtsız kalıyor.",
           "Charles Hapgood, güneydeki kıyının buzsuz Antarktika olduğunu öne sürdü. Bu görüş bilimsel olarak reddedilir; çoğu araştırmacı orayı dönemin haritalarında sık çizilen varsayımsal güney kıtası (Terra Australis) ya da sığdırmak için bükülmüş Güney Amerika kıyısı sayar."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Piri Reis'in 1513 tarihli dünya haritasını, TDV İslâm Ansiklopedisi ile harita üzerine yazılmış kitaplara dayanarak anlatır. Piri Reis, yararlandığı kaynaklar arasında bir Kolomb haritasını da sayar; ancak Kolomb'un kendi haritaları kayıp olduğu için bu bağlantı doğrulanamıyor. Güneydeki kıyının buzsuz Antarktika olduğu görüşü ise bilimsel olarak reddedilir."
     },
     {
       "id": "kayip-roanoke-kolonisi-1590",
@@ -276,7 +277,8 @@
           "Lumbee halkı kolonistlerin torunları mı? 19. yüzyılda öne sürüldü. DNA araştırmaları sürüyor, ama karşılaştırılabilecek kimliği kesin bir kolonist kalıntısı olmadığı için kesin sonuç yok.",
           "Dare Taşları gerçek mi? 1939-1940'ta çıkan 47 taşın sahte olduğu kabul edilir. İlk taş için ise çoğu uzman kuşkuludur, ama ne gerçek ne sahte olduğu kesin kanıtlanamadı. “Hiç iz bırakmadan buharlaştılar” anlatısı abartıdır; doğaüstü açıklamaların da tarihî dayanağı yoktur."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1587'de Roanoke Adası'na yerleşen İngiliz kolonistlerin kayboluşunu, John White'ın 1590 anlatısı ve sonraki tarih çalışmaları üzerinden ele alır. Kolonistlerin akıbetini gösteren yazılı bir belge yoktur; öne sürülen görüşlerin hiçbiri kesinleşmemiştir."
     },
     {
       "id": "tutankamon-laneti-1922",
@@ -555,7 +557,8 @@
           "Takvim halkasının 365 günlük güneş takvimini mi, 354 günlük ay takvimini mi gösterdiği tartışılır. Parçalı halkadaki delikleri sayan 2020 ve 2024 tarihli istatistiksel çalışmalar 354 (ya da 355) seçeneğini güçlendirdi; ancak bu doğrudan gözlem değil, çıkarımdır.",
           "Yazıtlar beş gezegenden söz eder, ancak gezegen dişlilerinin hiçbiri günümüze ulaşmadı. 2021'de önerilen tam model bir yeniden kurgudur; gezegen göstergesinin gerçekte nasıl çalıştığı bilinmiyor."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Antikythera batığından çıkan dişli düzeneğin bir astronomi aracı olarak nasıl anlaşıldığını, bilim insanlarının kitap ve makalelerine dayanarak anlatır. Aracın yapım tarihi ve yeri kesin değildir; gezegen göstergesinin gerçekte nasıl çalıştığı da bilinmiyor, önerilen tam model bir yeniden kurgudur."
     },
     {
       "id": "voynich-el-yazmasi-1420",
@@ -643,7 +646,8 @@
           "Kitap II. Rudolf'a ve Roger Bacon'a mı ait? Marci'nin mektubu bunu bir tanıdığından duyduğu rivayet olarak aktarır; Rudolf'un hesaplarındaki 1599 tarihli 600 florinlik el yazması alımının bu kitap olup olmadığı kanıtlanamadı. Radyokarbon tarihi de Bacon'dan yüzyıldan fazla sonrasını gösterir. İlk sayfadaki silik Horcicky imzasının gerçekliği de tartışılır.",
           "“Sonunda çözüldü” haberleri doğrulanmadı. Newbold'un 1921'deki Bacon iddiası 1931'de çürütüldü; 2019'daki “ilk Roman dili” çözümü uzmanlarca hızla eleştirildi. Uzaylılar ya da başka bir dünya iddiaları ise tamamen dayanaksızdır; yazılış yeri de hâlâ bilinmiyor."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Voynich El Yazması'nın bilinen geçmişini ve onu okuma çabalarını, Beinecke Kütüphanesi kaydı ile araştırma yayınlarına dayanarak anlatır. Metnin bir dil mi, şifre mi, yoksa anlamsız bir yazı mı olduğu belli değildir; hiçbir çözüm metnin tamamını tutarlı biçimde okuyamamıştır."
     },
     {
       "id": "zigetvar-kanuni-turbesi-1566",
@@ -654,7 +658,7 @@
       "yilEtiketi": "Eylül 1566 (türbenin aranması ve kazılar: 2013-2016)",
       "donem": "Yeni Çağ",
       "yer": "Zigetvar (Szigetvár) ve Turbék, Macaristan",
-      "ozet": "Kanuni, 1566'da Zigetvar kuşatması sırasında otağında öldü; iç organlarının orada gömüldüğü ve üzerine bir türbe yapıldığı biliniyordu. Yıkılan türbenin yeri yüzyıllarca yanlış yerde arandı; 2013-2016 arasındaki çalışmalar onu büyük olasılıkla bir bağın altında buldu.",
+      "ozet": "Kanuni, 1566'da Zigetvar kuşatması sırasında otağında öldü; iç organlarının orada gömüldüğü ve üzerine bir türbe yapıldığı aktarılıyordu. Yıkılan türbenin yeri yüzyıllarca yanlış yerde arandı; 2013-2016 arasındaki çalışmalar onu büyük olasılıkla bir bağın altında buldu.",
       "sahne": "kale",
       "bolumler": [
         {
@@ -734,7 +738,8 @@
           "Kalp orada mı gömülü? İç organların Zigetvar yakınında gömüldüğü rivayeti çağdaş kaynaklara dayanır ve geniş ölçüde kabul görür; ama hangi organların gömüldüğü kesin değildir. Kazılarda böyle bir kalıntı açıklanmadı. Altın kapta kalp anlatıları ya da türbenin kilisenin altında olduğu iddiası hiçbir bulguyla doğrulanmadı.",
           "Ölüm ne kadar gizli kaldı? Gizlilik süresi kaynaklarda 42 ile 48 gün arasında verilir. Selim'in tahta çıkış tarihi de bazı kaynaklarda birkaç gün farklıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Kanuni'nin 1566'daki ölümünü ve Zigetvar yakınındaki türbesinin yerini arama çalışmalarını, TDV İslâm Ansiklopedisi ile kazı ekibinin yayınına dayanarak anlatır. Bulunan yapının türbe olduğu büyük olasılık sayılır, ama bunu doğrudan kanıtlayan bir yazıt yoktur. Hangi organların orada gömüldüğü de kesin değildir."
     },
     {
       "id": "mary-celeste-1872",
@@ -838,7 +843,7 @@
       "yilEtiketi": "Eserler: MÖ 7.-6. yüzyıl; yağma: 1965-1968 dolayları; iade: 1993; broşun dönüşü: 2013",
       "donem": "Çağdaş Dönem",
       "yer": "Güre, Uşak, Türkiye",
-      "ozet": "1960'ların ortasında Uşak'ın Güre köyü çevresindeki Lidya tümülüsleri kaçak kazılarla soyuldu ve eserler New York'taki Metropolitan Müzesi'ne satıldı. Türkiye uzun bir davayla hazineyi 1993'te geri aldı; ama en ünlü parçası, kanatlı denizatı broşu, müzenin kendi müdürü tarafından çalındı.",
+      "ozet": "1960'ların ortasında Uşak'ın Güre köyü çevresindeki Lidya tümülüsleri kaçak kazılarla soyuldu ve eserler New York'taki Metropolitan Müzesi'ne satıldı. Türkiye uzun bir davayla hazineyi 1993'te geri aldı; ama en ünlü parçası, kanatlı denizatı broşu, daha sonra müzeden çalındı ve yerine sahtesi kondu.",
       "sahne": "tac",
       "bolumler": [
         {
@@ -919,7 +924,8 @@
           "Kaç eser yağmalandı? Toplam sayı tam bilinmiyor. 1998'de kaçak kazıdan çıkmış on eser daha ele geçirildi; 2000'de ise hazineye ait olduğu düşünülen sekiz altın eser Paris'te özel bir galeride görüldü. Bazı parçaların hâlâ yurt dışındaki koleksiyonlarda olduğu düşünülür. Kaçak kazıların tarihleri ve katılanlar konusunda da kaynaklar farklı bilgi veriyor; 1965-1968 yaygın olarak verilen tarihtir.",
           "Broş hangi tümülüsten çıktı, hazine lanetli mi? Türk basınında broşun çoğunlukla Aktepe'den çıktığı belirtilir, ama bu kesin değildir. Hazinenin lanetli olduğu söylentisi halk inancıdır; hiçbir kanıtı yoktur."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Uşak'ın Güre köyü çevresindeki Lidya mezarlarından kaçırılan eserlerin Türkiye'ye dönüşünü ve kanatlı denizatı broşunun başına gelenleri anlatır. Hazinenin Karun'un kendisine ait olduğunu gösteren bir kanıt yoktur; kaç eserin yağmalandığı ve kazıların kesin tarihleri de tam bilinmiyor."
     },
     {
       "id": "agatha-christie-kayboluyor-1926",
@@ -1112,7 +1118,8 @@
           "Dere yatağında bulunan dört kişiden üçündeki ağır göğüs ve kafatası yaralarının kaynağı tartışılıyor. Simülasyonlar küçük bir levha çığın benzer yaralar açabileceğini gösterdi; bazı uzmanlar bunu şaşırtıcı buluyor. Bazı cesetlerdeki yumuşak doku kayıplarının nedeni de kesin bilinmiyor.",
           "Askerî deney, radyasyon, infrasound ya da dış saldırı gibi onlarca teori öne sürüldü. Bir kurbanın giysisinde radyasyon izi bildirilmesi bazılarını besledi, ama çadır çevresinde yalnızca grubun izleri vardı ve hiçbir teori belgeyle kanıtlanmadı."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1959'da Kuzey Ural'da ölen dokuz yürüyüşçünün olayını, soruşturma sonuçlarına, 2021'deki çığ modeli çalışmasına ve basın haberlerine dayanarak anlatır. Çığ açıklaması güçlü bir senaryo olsa da kesin değildir; bazı yaraların ve yumuşak doku kayıplarının nedeni hâlâ tartışılıyor."
     }
   ]
 }

@@ -116,7 +116,8 @@
         "Nokia's decline is often blamed on the iPhone. A study by Vuori of Aalto and Huy of INSEAD, based on 76 interviews with Nokia managers, instead attributes the main cause to a culture of fear inside the company and to bad news not being passed upward; there is no agreement on a single cause.",
         "The start of the project is not certain: Wired writes that Jobs began thinking about a phone around 2002; Jean-Marie Hullot says he steered Jobs toward a phone in 2000; the official project, however, was launched in November 2004 with Jobs's request to the team."
       ]
-    }
+    },
+    "editorNotu": "This story recounts Steve Jobs’s unveiling of the iPhone in 2007, based on Apple’s press releases and news reports from the time. Multi-touch technology had previously been developed elsewhere. The exact timing of the project’s inception and the extent to which the iPhone contributed to Nokia’s decline remain a matter of debate."
   },
   "arpanet-ilk-mesaj-lo-1969": {
     "baslik": "Lo: Why the Internet's First Message Broke Off Halfway",
@@ -239,7 +240,8 @@
         "Was “Lo” a deliberate joke? The “Lo and behold” association was made afterwards; the half-finished message was an accident, not a plan.",
         "Which day is the internet's birthday? 1969 is the start of the ARPANET; for the “internet”, the 1983 TCP/IP switch is most often taken as the basis. Which date counts as the “birth” depends on the definition."
       ]
-    }
+    },
+    "editorNotu": "This story explains, drawing on sources from organisations such as UCLA, the IEEE and the Internet Society, why the word ‘LOGIN’, which was intended to be sent via ARPANET on 29 October 1969, arrived as merely ‘LO’. The time of the message is interpreted differently in the sources, whilst the connection to the phrase ‘Lo and behold’ was established later. Whether 1969 or the TCP/IP transition in 1983 is considered the birth of the internet depends on one’s definition."
   },
   "kisisel-bilgisayar-ucluusu-1977": {
     "baslik": "Plug In and Use: The Three Computers of 1977",
@@ -359,7 +361,8 @@
         "Is it fitting to call the trio the “Trinity”? This name is a label given later (according to some sources, by Byte magazine); there were other machines on the market in 1977.",
         "The price and date details are not certain. The PET's price is given as $495, $595 or $795 depending on the source; the Apple II's launch day appears as 16 or 17 April."
       ]
-    }
+    },
+    "editorNotu": "This story, based on museum and magazine sources, explains how the Commodore PET, Apple II and TRS-80—released in 1977—introduced the concept of ready-to-use computers rather than kits. The title of ‘first personal computer’ varies depending on who you ask, and the name ‘Trinity’ was given retrospectively. The price of the PET and the launch date of the Apple II are also given differently in the sources."
   },
   "kasparov-deep-blue-1997": {
     "baslik": "Nineteen Moves: Kasparov, Deep Blue and the One-Hour Final Game",
@@ -481,7 +484,8 @@
         "Was there human intervention in the second game? Kasparov thought the machine played too “humanly” and, suspecting cheating, asked IBM for the move printouts. The IBM team says there was no intervention; Kasparov kept his suspicion for many years; in his 2017 book he wrote that he had concluded no cheating had taken place. Some later analyses showed that a draw was possible in the position in which Kasparov resigned.",
         "Was the strange move in the first game a mistake? According to Murray Campbell's account as relayed in Nate Silver's 2012 book, Deep Blue made a random move because of a software bug, and this may have misled Kasparov. This is an after-the-fact account by a team member; how much it affected Kasparov's morale has not been proven."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the match on 11 May 1997, in which Garry Kasparov was defeated 3.5–2.5 by IBM’s Deep Blue, based on accounts from IBM, the Computer History Museum and news reports from the time. The IBM team denies any suspicion of human intervention; Kasparov also wrote in his 2017 book that he had concluded there had been no cheating. The claim that the peculiar move in the first game was a software error is based on a subsequent account by a team member, but its impact has not been proven."
   },
   "ilk-web-sitesi-cern-1991": {
     "baslik": "This Machine Is a Server: The First Website and the Web's Opening to Everyone",
@@ -607,7 +611,8 @@
         "Was the proposal officially approved? The note “vague but exciting” jotted down by his boss is counted as approval in some sources; the Computer History Museum, however, writes that neither proposal was approved and that the work went ahead with unofficial support. According to the W3C, in September 1990 the boss approved the purchase of a NeXT computer.",
         "What is the Web's birthday? 1989 (the proposal), the end of 1990 (the first server and browser), 6 August 1991 (the announcement) and 30 April 1993 (the opening to all) are cited as milestones in different sources. Which one counts as the “birth” depends on the definition."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the process from Tim Berners-Lee’s proposal in 1989 to CERN’s decision on 30 April 1993 to make the Web software available to everyone, drawing on sources from CERN, the W3C and the Computer History Museum. Sources differ as to whether the proposal was officially approved. The date considered to be the Web’s birthday also depends on one’s interpretation."
   },
   "nokia-snake-1998": {
     "baslik": "The Snake in Your Pocket: Nokia and Snake",
@@ -734,7 +739,8 @@
         "Who invented Snake? The idea has no single owner: there were precursors such as Blockade (1976), Worm (1978) and Nibbler (1982), and many similar games. Nokia did not invent the genre; it popularised it.",
         "Why was Tetris dropped? According to what Armanto told MEL magazine, Nokia gave it up because the rights holders wanted a cut from every phone. This is Armanto's account alone; no independent document is found in the sources."
       ]
-    }
+    },
+    "editorNotu": "This story traces the roots of the ‘Snake’ game, developed by Taneli Armanto for the Nokia 6110, back to ‘Blockade’ in 1976, and recounts its journey on mobile phones, drawing on the Nokia blog, interviews and industry articles. The game is generally dated to 1997 or 1998, and there is no single inventor of the genre. As for why Tetris was abandoned, this is based solely on Armanto’s account."
   },
   "tetris-1984": {
     "baslik": "Falling Blocks: Tetris from Moscow to the World",
@@ -854,11 +860,12 @@
         "In 1996, Pajitnov and Henk Rogers founded The Tetris Company to manage the rights to the game."
       ],
       "tartismali": [
-        "The date of the first version is disputed. Many accounts give June 1984; Britannica says 1985. The MoMA catalog mentions both years.",
+        "The date of the first edition is a matter of debate. Many sources give June 1984; the Encyclopaedia Britannica states 1985.",
         "Were the rights sold to the West legal? Robert Stein took Pajitnov's telex reply as consent and sold the rights to Mirrorsoft; Elorg later said that these sales were not legal. The parties tell the story differently.",
         "Sales figures such as \"520 million\" are based on The Tetris Company's own statement; they have not been independently verified and vary with how versions are counted."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the licensing saga surrounding Tetris—developed by Alexey Pajitnov in Moscow—and its global spread following the Game Boy deal, drawing on museum records and historical accounts. The dates cited for the first version range from 1984 to 1985, whilst the parties offer differing accounts regarding the legality of the rights sold to the West. Sales figures are based on the company’s statement and have not been independently verified."
   },
   "attention-is-all-you-need-2017": {
     "baslik": "Attention Is All You Need: The Birth of the Transformer",
@@ -981,6 +988,7 @@
         "Is the story of the name and the title true? That the title is a nod to the Beatles' song “All You Need Is Love”, and how the name “Transformer” was chosen (liking the sound of the word, or a joking reference to the Transformers cartoon), rest on the authors' later accounts; the accounts differ slightly from one another, and there is no documented record.",
         "Does the author order show contribution? No: the footnote in the paper states that all authors contributed equally and that the order is random. Who did which part is known only from the short contribution note and the authors' later accounts."
       ]
-    }
+    },
+    "editorNotu": "This story examines the paper published on 12 June 2017 by 8 researchers at Google, which introduced the Transformer architecture, drawing on the paper itself and subsequent accounts. The attention mechanism originates from a 2014 study; however, the claim by some researchers that they pioneered it has not gained widespread acceptance. The story behind the title and name also relies on slightly differing accounts provided by the authors at a later date."
   }
 }

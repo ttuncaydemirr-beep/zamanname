@@ -87,7 +87,8 @@
           "Deprem nerede ve ne kadar büyüktü? O çağda sismograf yoktu, elimizde yalnızca yazılı anlatımlar ve yıkım izleri var. Merkezin Sardes, Magnesia ya da Efes yakınlarında olabileceği öne sürülür; büyüklük için güvenilir bir tahmin yoktur ve bu konuda bir uzlaşma bulunmaz.",
           "Yıkılan kentlerin listesi tam mı? Tacitus on iki kent sayar; Efes ve Kibyra, sonraki yıllarda başka depremlerle zarar gördükten sonra yardım alanlar arasına eklendi; Puteoli kaidesinde bu yüzden on dört kent vardır. Bu yüzden “on iki şehir” sayısı, hangi kaynağa bakıldığına göre değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, MS 17 depreminde Batı Anadolu kentlerinin yıkımını ve Tiberius'un yardımını Tacitus, Plinius ve Strabon'un anlatımlarına dayanarak ele alır. Antik kaynaklar can kaybı sayısı vermez; depremin merkezi ve büyüklüğü de bilinmez. Yardım alan kentlerin sayısı hangi kaynağa bakıldığına göre 12 ya da 14 olarak görünür."
     },
     {
       "id": "istanbul-depremi-kiyamet-i-sugra-1509",
@@ -270,7 +271,8 @@
           "Deprem ne kadar büyüktü? Aletli kayıt olmadığından bilim insanları büyüklüğü 7,7 ile 9 arasında tahmin ediyor; aradaki fark çok büyüktür.",
           "Pombal krala “Ölüleri gömün, yaşayanlara bakın” dedi mi? Bu söz rivayettir; çağdaş belgelerde doğrulanmaz ve bazı tarihçiler sözün ona sonradan mal edildiğini düşünür. Kesin olan, felaketten hemen sonra hızlı yardım ve düzen kararları alındığıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1755 Lizbon depremini, ardından gelen tsunami ve yangınları ve şehrin yeniden kurulmasını tarih kitaplarına, akademik bir makaleye ve Encyclopaedia Britannica'ya dayanarak anlatır. Ölü sayısı kesin değildir, aletli kayıt olmadığı için büyüklük 7,7 ile 9 arasında tahmin edilir. Pombal'a atfedilen \"Ölüleri gömün, yaşayanlara bakın\" sözü ise rivayettir."
     },
     {
       "id": "titanik-batisi-1912",
@@ -367,7 +369,8 @@
           "Yakındaki Californian'ın uzaklığı ve Titanik'i görüp görmediği tartışılır. İlk soruşturmalar iki geminin birbirini görebildiğini söyler; 1992'deki İngiliz MAIB yeniden incelemesinde ise iki araştırmacı zıt sonuçlara vardı.",
           "Orkestranın son çaldığı parça bilinmiyor. Çoğu hayatta kalan “Nearer, My God, to Thee” dedi; telsizci Harold Bride ise başka bir parçadan söz etti, bazı tanıklar da hiç duymadığını söyledi."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Titanik'in ilk seferindeki batışını ve denizde can güvenliği kurallarına etkisini 1912 tarihli İngiliz ve Amerikan soruşturmalarına, Walter Lord'un kitabına ve Encyclopaedia Britannica'ya dayanarak anlatır. Ölü sayısı yaklaşık 1.490 ile 1.635 arasında değişir. Californian'ın uzaklığı ve orkestranın son çaldığı parça da kesin olarak bilinmez."
     },
     {
       "id": "cernobil-nukleer-kazasi-1986",
@@ -459,7 +462,8 @@
           "Toplam kaç kişi öldü, ölecek? Radyasyonun etkileri yıllar sonra çıkar ve başka nedenlerden ayırmak zordur. BM kuruluşlarının 2005 değerlendirmesi, en çok etkilenen nüfuslarda radyasyon kaynaklı ölümlerin sonunda 4.000 civarına ulaşabileceğini öngörür. Avrupa'nın tamamını hesaba katan bazı çalışmalar 16.000 civarında, bazı bağımsız çalışmalar ise çok daha yüksek tahminler verir.",
           "Kusur kimde? Uluslararası Atom Enerjisi Ajansı'na bağlı Uluslararası Nükleer Güvenlik Danışma Grubu'nun (INSAG) 1986 tarihli ilk raporu ağırlıkla operatör hatalarını öne çıkardı. 1992'deki gözden geçirilmiş rapor (INSAG-7) ise asıl nedeni reaktör tasarımındaki kusurlarda gördü ve operatörlere yöneltilen bazı suçlamaların yanlış bilgiye dayandığını kabul etti. Bugün kaza, tasarım zaafı, test koşulları ve zayıf güvenlik kültürünün birleşimi olarak görülür."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 26 Nisan 1986 Çernobil kazasını ve sonrasındaki boşaltmaları IAEA, Çernobil Forumu ve UNSCEAR raporları ile Serhii Plokhy'nin kitabına dayanarak anlatır. Kazanın uzun vadede kaç ölüme yol açacağı tartışmalıdır; tahminler hesaba katılan nüfusa ve yönteme göre çok farklıdır. Sorumluluğa ilişkin değerlendirme de operatör hatasından tasarım kusurlarına doğru değişmiştir."
     },
     {
       "id": "justinianus-vebasi-542",
@@ -554,7 +558,8 @@
           "Konstantinopolis'te kaç kişi öldü? Prokopios en ağır günlerde günde 5.000, zaman zaman 10.000 ölümden söz eder. Modern tarihçilerin çoğu bu rakamları bir tanığın dehşetini yansıtan, muhtemelen abartılı sayılar sayar; bazıları günde 5.000'e kadar ölümü olası görür. Şehir nüfusunun kaybı için tahminler yüzde 20 ile 40 arasında değişir.",
           "Tüm salgın kaç can aldı? 541'den 750'li yıllara uzanan dalgaların toplam kaybı için bazı tarihçiler 15 ile 100 milyon arasında sayılar verir. Lee Mordechai ve arkadaşları 2019'da bu büyük sayıların kanıtla desteklenmediğini, etkinin yerden yere çok değiştiğini savundu."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 542'de Konstantinopolis'e ulaşan veba salgınını Prokopios gibi dönemin tanıklarına, modern araştırmalara ve iskeletlerdeki bakteri DNA'sı bulgularına dayanarak anlatır. Prokopios'un ölüm rakamları büyük olasılıkla abartılı sayılır; salgının toplam kaybı ve etkisinin büyüklüğü de tartışmalıdır."
     },
     {
       "id": "buyuk-londra-yangini-1666",
@@ -649,7 +654,8 @@
           "Kaç kişi öldü? Resmî kayıtlarda yalnızca 6 ölüm vardır; bazı kaynaklar 6 ile 16 arasında bir sayı verir. Neil Hanson yoksulların ve kayıt dışı yaşayanların ölümlerinin belgelenmemiş olabileceğini, gerçek kaybın yüzlerce, hatta binlerce olabileceğini savunur. Adrian Tinniswood gibi tarihçiler ise yangının doğrudan öldürdüğü kişi sayısının düşük kaldığını, ama sonraki haftalarda evsizler arasında kayda geçmemiş ölümler olmasının muhtemel olduğunu düşünür.",
           "Yangını kim çıkardı? Parlamentonun incelemesi yangının bir kaza olduğu sonucuna vardı. Fransız saatçi Robert Hubert yangını kendisinin çıkardığını itiraf edip 27 Ekim 1666'da idam edildi; ama sonradan yangın başladığında Londra'da bile olmadığı anlaşıldı. Yabancıların kundakçılığı iddiaları kanıtlanmadı."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1666 Londra yangınını ve sonrasındaki yeniden inşayı Samuel Pepys'in günlüğüne, tarih kitaplarına ve Encyclopaedia Britannica'ya dayanarak anlatır. Resmî kayıtlarda yalnızca 6 ölüm vardır, ama gerçek kaybın daha yüksek olabileceği tartışılır. Yangının kaza olduğu sonucuna varılmıştır; kundakçılık iddiaları kanıtlanmamıştır."
     },
     {
       "id": "tambora-patlamasi-yazsiz-yil-1815",
@@ -737,7 +743,8 @@
           "Kaç kişi öldü? Patlamanın doğrudan etkisiyle 10.000 ile 12.000 kişinin öldüğü tahmin edilir. Açlık ve salgınlarla birlikte toplam kayıp için Clive Oppenheimer'ın 2003'teki değerlendirmesi en az 71.000 der, daha eski bazı tahminler 92.000'e çıkar. Bali ve Doğu Cava'daki kayıplar tam bilinmediği için gerçek sayı daha yüksek olabilir.",
           "1816'daki soğuğun tek sorumlusu Tambora mıydı? Bilim insanlarının çoğu ana nedeni Tambora'da görür; bu bağ ancak 20. yüzyılın başında kuruldu. Ama 1810'lar zaten soğuk başlamıştı: Buz örnekleri, yeri hâlâ bilinmeyen büyük bir patlamanın 1808 sonu ya da 1809'da gerçekleştiğini gösterir ve onun etkisi de hesaba katılır. Güneş etkinliğinin düşük olduğu Dalton Minimumu'nun (yaklaşık 1790-1830) katkısı ise tartışmalıdır; zamanların örtüşmesi tek başına bir neden-sonuç kanıtı sayılmaz."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1815 Tambora patlamasını ve 1816'daki \"Yazsız Yıl\"ı bilimsel bir makaleye, konu üzerine kitaplara, buz örneği bulgularına ve Encyclopaedia Britannica'ya dayanarak anlatır. Toplam can kaybı tahminidir ve kaynaktan kaynağa değişir. 1816 soğuğunda Tambora ana neden sayılsa da daha önceki bir patlamanın ve güneş etkinliğinin payı ayrıca tartışılır."
     },
     {
       "id": "tunguska-olayi-1908",
@@ -829,7 +836,8 @@
           "Patlama ne kadar güçlüydü? Tahminler 3 ile 50 megaton TNT arasında değişir; sık başvurulan hesaplar 10-15 megaton civarındadır.",
           "Can kaybı var mıydı? Bazı Evenki tanıklıkları en fazla üç kişinin ölmüş olabileceğini aktarır; bu ölümler hiçbir zaman kesin olarak doğrulanmadı."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 30 Haziran 1908'de Sibirya'daki patlamayı ve sonraki araştırmaları Encyclopaedia Britannica, bir popüler bilim kitabı ve Nature'da yayımlanan bir makaleye dayanarak anlatır. Patlayan cismin göktaşı mı kuyruklu yıldız parçası mı olduğu kesin değildir; patlamanın gücü tahminlere göre değişir. Can kaybına ilişkin tanıklıklar da doğrulanmamıştır."
     },
     {
       "id": "erzincan-depremi-1939",
@@ -918,7 +926,8 @@
           "Kaç bina yıkıldı? Kaynaklara göre 116.000'i aşkın bina yıkıldı ya da ağır hasar gördü; hasar sınıflandırması kaynaktan kaynağa değiştiği için bu rakam yaklaşık kabul edilmelidir.",
           "Hikâyedeki bazı ayrıntılar ölçümlere değil, anlatımlara dayanır: sarsıntının yaklaşık bir dakika sürdüğü ve sıcaklığın günler içinde eksi 30 dereceye indiği kaynaklarda “aktarılır”."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 27 Aralık 1939 Erzincan depremini, yardım çalışmalarını ve sonrasında çıkarılan deprem kanununu bilimsel bir makaleye, resmî mevzuata, deprem kataloğuna ve Encyclopaedia Britannica'ya dayanarak anlatır. Ölü ve yıkılan bina sayıları kaynaklar arasında farklılık gösterir. Sarsıntının süresi ve sıcaklık gibi bazı ayrıntılar ölçüme değil, anlatımlara dayanır."
     },
     {
       "id": "krakatau-patlamasi-1883",
@@ -1022,7 +1031,8 @@
           "Patlamanın saatleri. Dört büyük patlamanın saatleri kaynaklarda dakikalar farkla verilir (örneğin üçüncü patlama ‘yaklaşık 10.00’ ya da 10.02). Ayrıca patlamaların hangisinde adanın çöktüğü tam olarak belirlenememiştir.",
           "Atmosfer ve iklim etkisi. Gün batımlarının kızıllığının ve yıllık sıcaklık düşüşünün büyüklüğü kaynaklarda farklı aktarılır; bu hikâyede sayı verilmemiştir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1883 Krakatau patlamalarını, tsunamileri ve dünya çapındaki etkilerini Royal Society raporuna ve NOAA ile Smithsonian gibi kurumların kayıtlarına dayanarak anlatır. Yaklaşık 36.000 olarak anılan ölü sayısı kesin değildir; tsunami yüksekliği ve patlama saatleri de kaynaklarda farklı verilir."
     }
   ]
 }
