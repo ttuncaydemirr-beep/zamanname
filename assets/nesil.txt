@@ -18,7 +18,7 @@ assets/data/ar/bilge-kagan-orhun-yazitlari-732.931e739d.json
 assets/data/ar/buyuk-londra-yangini-1666.04075f40.json
 assets/data/ar/buyuk-piramit-yapimi-mo-2560.667b1e53.json
 assets/data/ar/buyuk-taarruz-1922.4dd78e73.json
-assets/data/ar/canakkale-cephesi-1915.6298e0bc.json
+assets/data/ar/canakkale-cephesi-1915.469af811.json
 assets/data/ar/canossa-yolu-1077.c1fc9af2.json
 assets/data/ar/catalhoyuk-mo-7400.a98dceab.json
 assets/data/ar/cengiz-han-kurultay-1206.0b96cfe5.json
@@ -53,7 +53,7 @@ assets/data/ar/ilk-nobel-toreni-1901.51114276.json
 assets/data/ar/ilk-web-sitesi-cern-1991.ddb63514.json
 assets/data/ar/iphone-tanitimi-2007.67d30c18.json
 assets/data/ar/iskender-gordion-dugumu-mo333.41052699.json
-assets/data/ar/istanbul-depremi-kiyamet-i-sugra-1509.fad13446.json
+assets/data/ar/istanbul-depremi-kiyamet-i-sugra-1509.321f2f57.json
 assets/data/ar/istanbulda-ramazan-geceleri-1880.19feb0ce.json
 assets/data/ar/istanbulun-fethi-1453.cff31449.json
 assets/data/ar/istanbulun-ilk-kahvehaneleri-1555.be8a246d.json
@@ -72,7 +72,7 @@ assets/data/ar/kayip-roanoke-kolonisi-1590.9bfef380.json
 assets/data/ar/kirkpinar-yagli-gures-1361.f10f92d6.json
 assets/data/ar/kisisel-bilgisayar-ucluusu-1977.027320fe.json
 assets/data/ar/kolomb-ilk-yolculuk-1492.18ef9b19.json
-assets/data/ar/kore-turk-tugayi-kunuri-1950.e1b12fe3.json
+assets/data/ar/kore-turk-tugayi-kunuri-1950.d4fbe5aa.json
 assets/data/ar/krakatau-patlamasi-1883.97feec45.json
 assets/data/ar/laika-sputnik-2-1957.7d53010c.json
 assets/data/ar/lale-devri-istanbulu-1718.4be41b6b.json
@@ -103,7 +103,7 @@ assets/data/ar/nutuk-1927.bd07f4ca.json
 assets/data/ar/okmeydani-menzil-taslari-1835.bfae6677.json
 assets/data/ar/olympia-ilk-olimpiyat-mo776.1c0e6adf.json
 assets/data/ar/onbinlerin-donusu-mo-401.92a9e632.json
-assets/data/ar/opportunity-mars-2004.f92b9a29.json
+assets/data/ar/opportunity-mars-2004.4f26cad2.json
 assets/data/ar/pearl-harbor-baskini-1941.95bd11c2.json
 assets/data/ar/piri-reis-haritasi-1513.a35e7844.json
 assets/data/ar/pluton-kesfi-1930.52969a02.json
@@ -165,7 +165,7 @@ assets/data/de/bilge-kagan-orhun-yazitlari-732.22f72582.json
 assets/data/de/buyuk-londra-yangini-1666.abf3f099.json
 assets/data/de/buyuk-piramit-yapimi-mo-2560.7a5309b8.json
 assets/data/de/buyuk-taarruz-1922.d1c1be7c.json
-assets/data/de/canakkale-cephesi-1915.67a65c5f.json
+assets/data/de/canakkale-cephesi-1915.323853a9.json
 assets/data/de/canossa-yolu-1077.59624303.json
 assets/data/de/catalhoyuk-mo-7400.30430a5e.json
 assets/data/de/cengiz-han-kurultay-1206.84afe759.json
@@ -200,7 +200,7 @@ assets/data/de/ilk-nobel-toreni-1901.b5566461.json
 assets/data/de/ilk-web-sitesi-cern-1991.b9f1f0e2.json
 assets/data/de/iphone-tanitimi-2007.2c2af28d.json
 assets/data/de/iskender-gordion-dugumu-mo333.a1b4cb50.json
-assets/data/de/istanbul-depremi-kiyamet-i-sugra-1509.a97c1a61.json
+assets/data/de/istanbul-depremi-kiyamet-i-sugra-1509.f9f94d0a.json
 assets/data/de/istanbulda-ramazan-geceleri-1880.b6706431.json
 assets/data/de/istanbulun-fethi-1453.0622f678.json
 assets/data/de/istanbulun-ilk-kahvehaneleri-1555.2c9c934c.json
@@ -219,7 +219,7 @@ assets/data/de/kayip-roanoke-kolonisi-1590.73f0bce1.json
 assets/data/de/kirkpinar-yagli-gures-1361.0c66daf8.json
 assets/data/de/kisisel-bilgisayar-ucluusu-1977.afe34c95.json
 assets/data/de/kolomb-ilk-yolculuk-1492.2eb53843.json
-assets/data/de/kore-turk-tugayi-kunuri-1950.d8781412.json
+assets/data/de/kore-turk-tugayi-kunuri-1950.d61c4034.json
 assets/data/de/krakatau-patlamasi-1883.30f018dd.json
 assets/data/de/laika-sputnik-2-1957.fa1d72ab.json
 assets/data/de/lale-devri-istanbulu-1718.68fc189a.json
@@ -250,7 +250,7 @@ assets/data/de/nutuk-1927.ff575048.json
 assets/data/de/okmeydani-menzil-taslari-1835.cc11ff48.json
 assets/data/de/olympia-ilk-olimpiyat-mo776.5ae753fb.json
 assets/data/de/onbinlerin-donusu-mo-401.8ea40184.json
-assets/data/de/opportunity-mars-2004.aa38df6c.json
+assets/data/de/opportunity-mars-2004.b380d065.json
 assets/data/de/pearl-harbor-baskini-1941.8ee8fca6.json
 assets/data/de/piri-reis-haritasi-1513.556dd0e0.json
 assets/data/de/pluton-kesfi-1930.16b5dd16.json
@@ -308,7 +308,7 @@ assets/data/en/bilge-kagan-orhun-yazitlari-732.92b90ccc.json
 assets/data/en/buyuk-londra-yangini-1666.6af8d90a.json
 assets/data/en/buyuk-piramit-yapimi-mo-2560.a55425bc.json
 assets/data/en/buyuk-taarruz-1922.19e15f4b.json
-assets/data/en/canakkale-cephesi-1915.d1ddedaa.json
+assets/data/en/canakkale-cephesi-1915.044c4211.json
 assets/data/en/canossa-yolu-1077.f7d54ee9.json
 assets/data/en/catalhoyuk-mo-7400.9d44de72.json
 assets/data/en/cengiz-han-kurultay-1206.4aef9ac5.json
@@ -343,7 +343,7 @@ assets/data/en/ilk-nobel-toreni-1901.bc78cdc3.json
 assets/data/en/ilk-web-sitesi-cern-1991.23f16fa3.json
 assets/data/en/iphone-tanitimi-2007.d91d6d2e.json
 assets/data/en/iskender-gordion-dugumu-mo333.0b20e1ef.json
-assets/data/en/istanbul-depremi-kiyamet-i-sugra-1509.162de57d.json
+assets/data/en/istanbul-depremi-kiyamet-i-sugra-1509.b739f045.json
 assets/data/en/istanbulda-ramazan-geceleri-1880.2896694a.json
 assets/data/en/istanbulun-fethi-1453.25a4aa96.json
 assets/data/en/istanbulun-ilk-kahvehaneleri-1555.8edccc24.json
@@ -362,7 +362,7 @@ assets/data/en/kayip-roanoke-kolonisi-1590.ac6289a4.json
 assets/data/en/kirkpinar-yagli-gures-1361.6f4085f2.json
 assets/data/en/kisisel-bilgisayar-ucluusu-1977.59fc4b01.json
 assets/data/en/kolomb-ilk-yolculuk-1492.dd6b8a0e.json
-assets/data/en/kore-turk-tugayi-kunuri-1950.f3dc7142.json
+assets/data/en/kore-turk-tugayi-kunuri-1950.b4a4f390.json
 assets/data/en/krakatau-patlamasi-1883.3d6bfde1.json
 assets/data/en/laika-sputnik-2-1957.04479e74.json
 assets/data/en/lale-devri-istanbulu-1718.d6b3c703.json
@@ -393,7 +393,7 @@ assets/data/en/nutuk-1927.44d342e4.json
 assets/data/en/okmeydani-menzil-taslari-1835.3fbe7963.json
 assets/data/en/olympia-ilk-olimpiyat-mo776.0782d269.json
 assets/data/en/onbinlerin-donusu-mo-401.8505d812.json
-assets/data/en/opportunity-mars-2004.096da8db.json
+assets/data/en/opportunity-mars-2004.9448482d.json
 assets/data/en/pearl-harbor-baskini-1941.9af867dd.json
 assets/data/en/piri-reis-haritasi-1513.7a3f3676.json
 assets/data/en/pluton-kesfi-1930.540d9ccb.json
@@ -435,7 +435,7 @@ assets/data/en/zigetvar-kanuni-turbesi-1566.ed171b66.json
 assets/data/index-ar.583910f9d6.json
 assets/data/index-de.8487bae060.json
 assets/data/index-en.ed5e3687de.json
-assets/data/index.cc0ef5cbe7.json
+assets/data/index.1f0e93a60d.json
 assets/data/soru-ar.8ed42aeb46.json
 assets/data/soru-de.cef9e35f9f.json
 assets/data/soru-en.4a019bfdf2.json
@@ -459,7 +459,7 @@ assets/data/tr/bilge-kagan-orhun-yazitlari-732.633176e0.json
 assets/data/tr/buyuk-londra-yangini-1666.f1b5c0cb.json
 assets/data/tr/buyuk-piramit-yapimi-mo-2560.c3cfae39.json
 assets/data/tr/buyuk-taarruz-1922.b447b980.json
-assets/data/tr/canakkale-cephesi-1915.9bc8e20d.json
+assets/data/tr/canakkale-cephesi-1915.17704e99.json
 assets/data/tr/canossa-yolu-1077.6413a10f.json
 assets/data/tr/catalhoyuk-mo-7400.626a3900.json
 assets/data/tr/cengiz-han-kurultay-1206.761448d2.json
@@ -494,7 +494,7 @@ assets/data/tr/ilk-nobel-toreni-1901.e811d889.json
 assets/data/tr/ilk-web-sitesi-cern-1991.62120994.json
 assets/data/tr/iphone-tanitimi-2007.9d6480c5.json
 assets/data/tr/iskender-gordion-dugumu-mo333.b12671ed.json
-assets/data/tr/istanbul-depremi-kiyamet-i-sugra-1509.04822278.json
+assets/data/tr/istanbul-depremi-kiyamet-i-sugra-1509.b374cf1b.json
 assets/data/tr/istanbulda-ramazan-geceleri-1880.e07640cf.json
 assets/data/tr/istanbulun-fethi-1453.0e28a691.json
 assets/data/tr/istanbulun-ilk-kahvehaneleri-1555.349040e8.json
@@ -513,7 +513,7 @@ assets/data/tr/kayip-roanoke-kolonisi-1590.26ba1b9a.json
 assets/data/tr/kirkpinar-yagli-gures-1361.28f30a77.json
 assets/data/tr/kisisel-bilgisayar-ucluusu-1977.5fc02d1c.json
 assets/data/tr/kolomb-ilk-yolculuk-1492.af93f588.json
-assets/data/tr/kore-turk-tugayi-kunuri-1950.b706f527.json
+assets/data/tr/kore-turk-tugayi-kunuri-1950.41475343.json
 assets/data/tr/krakatau-patlamasi-1883.9d2c8b6e.json
 assets/data/tr/laika-sputnik-2-1957.ec3a6fc0.json
 assets/data/tr/lale-devri-istanbulu-1718.88f1d468.json
@@ -544,7 +544,7 @@ assets/data/tr/nutuk-1927.28555e7b.json
 assets/data/tr/okmeydani-menzil-taslari-1835.897126b9.json
 assets/data/tr/olympia-ilk-olimpiyat-mo776.57dc2427.json
 assets/data/tr/onbinlerin-donusu-mo-401.97d550b4.json
-assets/data/tr/opportunity-mars-2004.7a3a84c6.json
+assets/data/tr/opportunity-mars-2004.ce56836d.json
 assets/data/tr/pearl-harbor-baskini-1941.cd32e989.json
 assets/data/tr/piri-reis-haritasi-1513.2b3f3c06.json
 assets/data/tr/pluton-kesfi-1930.1025c59f.json
