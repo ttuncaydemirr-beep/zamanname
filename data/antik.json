@@ -87,7 +87,8 @@
           "Yapılar bilerek mi gömüldü? Eskiden halkaların bilinçli doldurulduğu düşünülürdü; bugün birçok araştırmacı heyelan ve onarımlarla biriken dolguyu öne sürüyor. Dikmelerin neden yenilendiği ise bilinmiyor.",
           "Önce tarım mı, anıt mı? Büyük buluşmaların yaban tahılının ehlileşmesini hızlandırdığı öne sürülür; ancak buradaki tahılın yabani mi ekili mi olduğu belirsizdir ve yerleşikliğin tarımdan önce mi sonra mı geldiği tartışmalıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Göbeklitepe'deki T biçimli taşları ve bunların “önce tarım, sonra anıt” düşüncesini nasıl sarstığını, kazı yayınlarına ve UNESCO kayıt dosyasına dayanarak anlatır. Buranın bir tören merkezi mi yoksa yerleşim mi olduğu, halkaların bilerek gömülüp gömülmediği ve yerleşikliğin tarımdan önce mi sonra mı geldiği hâlâ tartışılmaktadır."
     },
     {
       "id": "hititler-kades-antlasmasi-mo-1259",
@@ -175,7 +176,8 @@
           "Antlaşmanın tam yılı kesin değildir. Metin Ramses'in saltanatının 21. yılına tarihlenir, ama Mısır kronolojisi kaynaklara göre birkaç yıl kayabildiği için MÖ 1259 yalnızca bir yaklaşık tarihtir.",
           "Gümüş tabletlerin kendisi günümüze ulaşmadı. Elimizde yalnızca kil tablet kopyaları ve duvar yazıtları var; gümüş levhalar hakkındaki bilgi bu metinlerin kendi anlatımına dayanır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, III. Hattuşili ile II. Ramses'in Kadeş Savaşı'ndan yıllar sonra yaptığı barış antlaşmasını, günümüze ulaşan kil tablet kopyalarına ve duvar yazıtlarına dayanarak anlatır. Gümüş tabletlerin kendisi bulunmuş değildir; MÖ 1259 yaklaşık bir tarihtir ve Ramses'in Kadeş'i zafer diye göstermesine karşın çoğu tarihçi savaşı sonuçsuz sayar."
     },
     {
       "id": "buyuk-piramit-yapimi-mo-2560",
@@ -186,7 +188,7 @@
       "yilEtiketi": "Yaklaşık MÖ 2560 (tamamlanış)",
       "donem": "Antik Çağ",
       "yer": "Gize, Kahire yakınları, Mısır",
-      "ozet": "Firavun Khufu'nun mezarı olarak yaklaşık 20 yıldan uzun bir sürede yapılan Büyük Piramit, milyonlarca taş bloktan oluşur. 2013'te bulunan papirüsler, inşaatçılardan birinin günlük kayıtlarını bize ulaştırdı.",
+      "ozet": "Firavun Khufu'nun mezarı olarak yapılan Büyük Piramit, milyonlarca taş bloktan oluşur. 2013'te bulunan papirüsler, inşaatçılardan birinin günlük kayıtlarını bize ulaştırdı.",
       "sahne": "piramit",
       "bolumler": [
         {
@@ -263,7 +265,8 @@
           "Bloklar yukarı nasıl çıkarıldı? Düz, spiral ve iç rampalar ile kaldıraç önerileri var. Birçok Mısırbilimci rampaları en olası görür, ama Büyük Piramit'te rampa kalıntısı bulunmadı; hiçbir model kanıtlanmış değildir.",
           "Tarihler kesin değildir. Harçtan alınan radyokarbon örnekleri kabul edilen kronolojiden yüzlerce yıl eski çıktı; uzmanlar bunu “eski odun” etkisine bağlar. Khufu'nun saltanat ve piramidin bitiş tarihleri onlarca yıl oynayabilir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Büyük Piramit'i yapan insanlara odaklanır ve Merer'in papirüsleri ile Gize'deki işçi yerleşiminden gelen bulgulara dayanır. İşçi sayısı, blokların yukarı nasıl çıkarıldığı ve tarihlerin kesinliği tartışmalıdır; hiçbir rampa modeli kanıtlanmış değildir."
     },
     {
       "id": "vezuv-pompeii-ms-79",
@@ -358,7 +361,8 @@
           "Ölü sayısı bilinmiyor. İki kentte 1.500'den fazla kişinin kalıntısı bulundu; toplam için tahminler genellikle birkaç bin kişidir, bazıları 16.000'e kadar çıkar. Herculaneum kıyısının yalnızca küçük bir bölümü kazılmıştır.",
           "Yaşlı Plinius'un ölüm nedeni belirsizdir. Yeğeni zehirli gazı sorumlu tutar; yanındakiler etkilenmediği için bugün birçok araştırmacı kalp krizi, felç ya da astım krizini daha olası görür."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, MS 79'daki Vezüv patlamasını, Genç Plinius'un yıllar sonra yazdığı mektuplara ve kazı bulgularına dayanarak anlatır. Patlamanın günü, toplam ölü sayısı ve Yaşlı Plinius'un ölüm nedeni kesin değildir."
     },
     {
       "id": "efes-celsus-kutuphanesi-ms-117",
@@ -450,7 +454,8 @@
           "Yapı tam olarak ne zaman bitti? Celsus'un ölümü yaklaşık MS 114 olarak düşünülür ve kesin yıl bilinmez. Kütüphanenin tamamlanışı için araştırmacılar MS 117 ile 135 arasını önerir.",
           "MS 262'de ne oldu? Kaynaklar yangını anar; bunun bir depremle ya da Got akınlarıyla bağlantılı olup olmadığı belirsizdir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Efes'teki Celsus Kütüphanesi'ni hem bir kütüphane hem de bir mezar anıtı olarak, kazı ve onarım bilgilerine dayanarak anlatır. 12.000 tomar sayısı antik bir envantere değil tahmine dayanır; yapının bitiş yılı ve MS 262'de tam olarak ne olduğu da belirsizdir."
     },
     {
       "id": "catalhoyuk-mo-7400",
@@ -543,7 +548,8 @@
           "Ana Tanrıça var mıydı? Mellaart, oturan kadın heykelciklerini bir Ana Tanrıça kültünün kanıtı saydı. Sonraki kazı ekibi bu yorumu fazla basit buldu; heykelciklerin ne işe yaradığı kesin değildir.",
           "Evde birlikte gömülenler akraba mıydı? Eski DNA çalışmaları ev içi bağların her zaman basit bir aile ilişkisi olmadığını gösteriyor; toplumun nasıl örgütlendiği hâlâ tartışmalıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Çatalhöyük'te damlardan girilen evlerde süren hayatı, Mellaart ve Hodder dönemlerindeki kazıların bulgularına dayanarak anlatır. Nüfus, Ana Tanrıça yorumu ve aynı eve gömülenlerin akraba olup olmadığı tartışmalıdır."
     },
     {
       "id": "uruk-yazinin-dogusu-mo-3200",

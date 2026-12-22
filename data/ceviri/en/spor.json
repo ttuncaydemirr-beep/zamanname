@@ -235,7 +235,8 @@
     "Are the forty akıncı and the legend of Ali and Selim real? This tale rests not on a written record but on oral tradition; it is not verified in the sources. The commander's name, the name of the place and the year vary from telling to telling.",
     "In what year did Kırkpınar begin? The organizers' count generally takes 1361 as the start, while a promotional text of the Ministry of Culture and Tourism dates the legend to 1346. The exact starting year is unknown; ordinal numbers such as “665th” are a calculation of tradition."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the tradition and the founding legend of the Kırkpınar oil wrestling tournament in Edirne. The tale of the forty akıncı warriors, along with Ali and Selim, is based on the oral tradition. The exact year the tournament began is unknown; the sequence numbers are based on a traditional reckoning."
  },
  "floransa-kusatmasinda-calcio-1530": {
   "baslik": "A Match Under Siege",
@@ -349,7 +350,8 @@
     "Did musicians play on the church roof? The story that musicians climbed onto the roof so that the enemy would hear the festivities is a rumour reported later; how much of it is true is disputed, and it is not verified in the sources.",
     "Was the match a deliberate act of defiance? The “message to the enemy” reading comes mostly from later accounts. Calcio was in any case a tradition played in the winter months, during Carnival; the exact purpose of the match is a matter of interpretation."
    ]
-  }
+  },
+  "editorNotu": "This story centres on a game of calcio played in Piazza Santa Croce in besieged Florence on 17 February 1530. The account of musicians playing on the church roof is a legend passed down through the ages. Whether the match was a deliberate act of defiance is also open to interpretation."
  },
  "jesse-owens-berlin-1936": {
   "baslik": "Four Golds in Berlin",
@@ -710,7 +712,8 @@
     "Did Theodora really give that speech? Procopius writes that the empress opposed fleeing and said that sovereignty is a fine burial shroud. Historians today think these words may not be hers word for word, and that the debate in the palace may have been relayed in literary form.",
     "Why did the revolt break out? The uprising is told not merely as a fight between fans but together with anger at the emperor's three officials and a reaction against the government; the weight of these varies according to the sources and the interpretation."
    ]
-  }
+  },
+  "editorNotu": "This account recounts the Nika Revolt, which began in 532 with the unification of the Blue and Green factions, based on Procopius’s account and modern scholarship. The figures given for those who died in the Hippodrome are estimates rather than precise counts. The wording of the speech attributed to Theodora and the relative importance of the causes of the revolt are also matters of debate."
  },
  "okmeydani-menzil-taslari-1835": {
   "baslik": "The Stones That Bear the Wind's Name",
@@ -827,10 +830,11 @@
    ],
    "tartismali": [
     "How many metres is a gez? According to Ünsal Yücel, about 66 centimetres; according to a measurement made in 2016 at a range (menzil) belonging to Mahmud II, about 60.7 centimetres. For this reason the metre equivalents of the records are approximate, and the shots can no longer be re-measured today.",
-    "Who made the longest shot? The shot of 1,281.5 gez (about 845 metres) attributed to Tozkoparan İskender is considered the longest; the TDV Encyclopedia of Islam gives the same distance under the name Tozkoparan Ahmed. The distance is roughly the same; the name is disputed.",
+    "Who holds the record for the longest shot? The commonly accepted account attributes the record of 1,281.5 gez (approximately 845 metres) to Tozkoparan İskender. The TDV Encyclopaedia of Islam, however, attributes the record of 845.66 metres to Tozkoparan Ahmed and refers to Tozkoparan İskender as a separate individual; the holder of the record varies depending on the source.",
     "How many stones were there? The TDV Encyclopedia of Islam writes that 132 arrow monuments were identified on the field, of which 55 survive to the present; other studies speak of about 300 stones, of which some 40 remain today."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the tradition of archery at the Okmeydanı range, the stones erected to mark record shots, and the reign of Mahmud II. As the exact equivalent of the ‘gez’ unit in metres is unknown, the distances given are approximate. Sources also differ regarding the name of the archer who achieved the longest shot and the number of stones in the square."
  },
  "spyridon-louis-atina-maratonu-1896": {
   "baslik": "The Water Carrier from Marousi",
@@ -949,7 +953,8 @@
     "Was the race run by men only? Because her application was not accepted, Stamata Revithi ran the same route alone the next day; her time, according to the sources, lies between four and a half and five and a half hours. It is also told that a woman named “Melpomene” ran; whether she was a separate person or Revithi is disputed.",
     "Who was Louis? That he was a water carrier is the common account; which of the gifts offered to him after his victory he accepted is unclear."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the first Olympic marathon at the 1896 Athens Olympics and Spyridon Louis’s victory, based on the race results and studies of Olympic history. Historians regard the story of the messenger who ran from Marathon to Athens and died as a myth. Stamata Revithi’s running time and the identity of the woman known as ‘Melpomene’ are also matters of debate."
  },
  "abebe-bikila-roma-maratonu-1960": {
   "baslik": "Bare Feet on the Appian Way",
@@ -1068,7 +1073,8 @@
     "Where did the decisive surge come? According to World Athletics, about 500 metres from the finish, beside the Obelisk of Axum; in some accounts, one kilometre from the finish. The symbolic link with the obelisk is the most-told part of the story, but also the part that shifts from account to account.",
     "Was this a world record? The time is called a “world best” because marathon courses were not standardized, and so official world records were not ratified at that time."
    ]
-  }
+  },
+  "editorNotu": "This story recounts Abebe Bikila’s barefoot victory in the 1960 Rome Marathon, drawing on race results, his biography and the account provided by World Athletics. Details regarding why he ran barefoot and the location of his decisive surge vary from source to source. As official world records were not recognised in the marathon at that time, his time is referred to as the ‘world’s best time’."
  },
  "londra-1948-turk-guresciler": {
   "baslik": "Six Golds in London",
@@ -1182,6 +1188,7 @@
     "Was Turkey really seventh? There is no official country ranking at the Olympics; the “seventh” place is a common presentation ordered by number of gold medals. Ranked by total medals, Turkey falls further behind.",
     "What was the reason for this success? The share of the oil wrestling and karakucak traditions, state support and rivals weakened by the war is often cited; but these are interpretations, and there is no single measurable cause. It was a Games in which Germany, Japan and the Soviet Union did not take part."
    ]
-  }
+  },
+  "editorNotu": "This story focuses on Turkey’s success at the 1948 London Olympics, where the country won 12 medals, most of which came from wrestling. As there is no official country ranking at the Olympics, seventh place is a common way of ranking nations based on the number of gold medals. Any statements regarding the reasons for this success are also matters of interpretation."
  }
 }

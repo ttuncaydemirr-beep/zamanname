@@ -3,7 +3,7 @@
   "baslik": "Builders of the Stone Mountain: The Great Pyramid",
   "seoBaslik": "Great Pyramid 2560 BC: Builders of the Stone Mountain",
   "altBaslik": "Raised for the pharaoh Khufu, the monument stood for thousands of years as the tallest structure ever built by human hands. But who built it, and how?",
-  "ozet": "Built as the tomb of the pharaoh Khufu over a span of more than 20 years, the Great Pyramid is made of millions of stone blocks. Papyri discovered in 2013 have handed down to us the daily records of one of its builders.",
+  "ozet": "Built as the tomb of the pharaoh Khufu, the Great Pyramid is made of millions of stone blocks. Papyri discovered in 2013 have handed down to us the daily records of one of its builders.",
   "yer": "Giza, near Cairo, Egypt",
   "yilEtiketi": "c. 2560 BC (completion)",
   "bolumler": [
@@ -112,7 +112,8 @@
     "How were the blocks raised? There are proposals involving straight, spiral and internal ramps, as well as levers. Many Egyptologists consider ramps the most likely, but no ramp remains have been found at the Great Pyramid; no model is proven.",
     "The dates are not certain. Radiocarbon samples taken from the mortar came out hundreds of years older than the accepted chronology; experts attribute this to an “old wood” effect. The dates of Khufu's reign and of the pyramid's completion could shift by several decades."
    ]
-  }
+  },
+  "editorNotu": "This story focuses on the people who built the Great Pyramid and is based on Merer’s papyri and findings from the workers’ settlement at Giza. The number of workers, how the blocks were hoisted upwards, and the accuracy of the dates are matters of debate; no ramp model has been proven."
  },
  "vezuv-pompeii-ms-79": {
   "baslik": "The Cloud That Darkened the Sky: Vesuvius and Pompeii",
@@ -234,7 +235,8 @@
     "The number of dead is unknown. The remains of more than 1,500 people have been found in the two towns; estimates for the total are generally a few thousand, and some go as high as 16,000. Only a small part of the Herculaneum shore has been excavated.",
     "The cause of the elder Pliny's death is uncertain. His nephew blames poisonous gas; because those with him were not affected, many researchers today consider a heart attack, a stroke or an asthma attack more likely."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the eruption of Vesuvius in AD 79, based on letters written by Pliny the Younger years later and findings from archaeological excavations. The exact date of the eruption, the total number of fatalities and the cause of Pliny the Elder’s death remain uncertain."
  },
  "efes-celsus-kutuphanesi-ms-117": {
   "baslik": "A Son's Gift: The Library of Celsus at Ephesus",
@@ -353,7 +355,8 @@
     "When exactly was it finished? Celsus's death is thought to have occurred around AD 114, and the exact year is unknown. Researchers propose a date between AD 117 and 135 for the library's completion.",
     "What happened in AD 262? Sources mention a fire; whether it was connected to an earthquake or to Gothic raids is uncertain."
    ]
-  }
+  },
+  "editorNotu": "This account describes the Library of Celsus in Ephesus as both a library and a funerary monument, drawing on information from excavations and restoration work. The figure of 12,000 scrolls is based on an estimate rather than an ancient inventory; the year of the building’s completion and exactly what it was in AD 262 also remain unclear."
  },
  "catalhoyuk-mo-7400": {
   "baslik": "The Town You Walked Across on Rooftops: Çatalhöyük",
@@ -473,7 +476,8 @@
     "Was there a Mother Goddess? Mellaart took the seated female figurines as evidence of a Mother Goddess cult. The later excavation team found this interpretation too simple; what the figurines were used for is uncertain.",
     "Were those buried together in a house relatives? Ancient DNA studies show that ties within a house were not always a simple family relationship; how the society was organised is still debated."
    ]
-  }
+  },
+  "editorNotu": "This story recounts life in the houses at Çatalhöyük, which were accessed via roof entrances, based on the findings of the excavations carried out during the Mellaart and Hodder periods. The population, the interpretation of the Great Mother Goddess, and whether those buried in the same house were related remain matters of debate."
  },
  "uruk-yazinin-dogusu-mo-3200": {
   "baslik": "From Barley Accounts to Epic: The Birth of Writing at Uruk",

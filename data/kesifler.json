@@ -90,7 +90,8 @@
           "Rakamlar ne kadar güvenilir? Ordunun büyüklüğü ve yolculuğun süresi büyük ölçüde Ksenofon'un anlatımına dayanır; “Onbinler” de yuvarlak bir addır. Kerasus'taki sayımda ağır piyadeler 8.600'e inmişti. Anabasis'in sonundaki 215 konak ve bir yıl üç ay notunun sonradan eklendiği düşünülür.",
           "Ksenofon'un rolü ne kadar büyüktü? Yürüyüşün ayrıntılı tek kaynağı Ksenofon'un kendisi olduğu için kendi katkısını öne çıkarmış olabileceği düşünülür. Antik çağda Plutarkhos, Ksenofon'un bu anlatıyı başka bir eserinde “Siraküzalı Themistogenes”e mal etmesini, kendini övmeyi daha inandırıcı kılmak için seçilmiş bir takma ad olarak yorumladı. Diodoros'un daha geç tarihli anlatısında ise başkomutan olarak Spartalı Kheirisofos öne çıkar, Ksenofon'un adı yürüyüş anlatısında geçmez; yalnızca dönüşten sonraki Trakya seferinde komutan olarak anılır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Yunan paralı askerlerin Pers topraklarından Karadeniz'e yürüyüşünü, başlıca Ksenofon'un Anabasis adlı eserine dayanarak anlatır. Ayrıntılı tek kaynak yürüyüşe katılan Ksenofon olduğu için kendi rolünü öne çıkarmış olabilir; denizin ilk görüldüğü dağın yeri de bilinmiyor."
     },
     {
       "id": "ibn-battuta-yolculugu-1325",
@@ -182,9 +183,10 @@
         "tartismali": [
           "Hepsini gerçekten gezdi mi? Bazı tarihçiler Çin bölümünün başka anlatılardan derlenmiş olabileceğini düşünür. Altın Orda'da Bulgar kentine yaptığı gezi de şüpheli görülür. İbn Cüzey de bazı yerlerde daha önceki gezginlerin betimlemelerini metne kattı.",
           "Ne zaman hangi şehirdeydi? Anadolu'ya 1330 ile 1332 arasında geldiği söylenir; kesin tarih tartışmalıdır. Kitaptaki tarihlerin bir kısmı birbiriyle tam tutmaz, bu yüzden güzergâhın kesin kronolojisi belirsizdir.",
-          "Kaç kilometre yol yaptı? Yaklaşık 117.000 kilometre tahmin edilir; güzergâhın bir kısmı belirsiz olduğu için bu rakam kesin değildir."
+          "Kaç kilometre yol yaptı? Toplam mesafe için yalnız kaba tahminler vardır; güzergâhın bir kısmı belirsiz olduğu için kesin bir rakam verilemez."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, İbn Battuta'nın 1325'te Tanca'dan başlayan yolculuklarını, kendi Seyahatnâme'sine, Ross E. Dunn'ın çalışmasına ve TDV İslâm Ansiklopedisi'ne dayanarak anlatır. Bazı bölümleri gerçekten görüp görmediği tartışmalıdır; güzergâhın kesin tarihleri ve kat edilen mesafe de belirsizdir."
     },
     {
       "id": "macellan-elcano-dunya-turu-1519",
@@ -364,7 +366,8 @@
           "Her yazdığı doğru mu? Evliya Çelebi bazen bir kalenin büyüklüğünü ya da nüfusu abartır, bazen masalı gerçek gibi anlatır. Danimarka, Hollanda ve Brandenburg’a gittiği iddiasından da araştırmacılar kuşkuludur. Bu yüzden eser, diğer kaynaklarla karşılaştırılarak kullanılır.",
           "Rüya anlatısı doğrulanabilir mi? Başlangıçtaki rüya ve “Seyahat” sözü yalnızca Evliya Çelebi’nin kendi anlatımına dayanır; başka bir kaynakta doğrulanmaz. Topkapı’daki bazı ciltlerin onun kendi eliyle yazıldığı ileri sürülmüştür, ama araştırmacılar arasında bu da tartışmalıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Evliya Çelebi'nin 1640'taki Bursa yolculuğundan başlayan gezginlik hayatını, büyük ölçüde onun Seyahatnâme'sine dayanarak anlatır. Başlangıçtaki rüya yalnızca kendi anlatımında geçer; eserde abartılar ve kuşkulu yolculuk iddiaları da vardır. Ölüm yeri ve tarihi ise kesin olarak bilinmez."
     },
     {
       "id": "guney-kutbu-yarisi-1911",
@@ -458,7 +461,8 @@
           "Son anlar nasıl yaşandı? Oates’in “Sadece dışarı çıkıyorum, biraz gecikebilirim” dediği anlatısı yalnızca Scott’un günlüğüne dayanır; başka tanık yoktur. Oates’in ölüm tarihi de kesin değildir (16 ya da 17 Mart).",
           "Amundsen’in yöntemi adil miydi? Planını son ana kadar saklaması ve yolculuk için bir kısım köpeği yem olarak kullanması, o dönemde de bugün de farklı yorumlanır. Kimileri bunu akıllıca planlama sayar, kimileri etik açıdan eleştirir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Amundsen ve Scott ekiplerinin Güney Kutbu'na ulaşma yarışını, iki kaşifin kendi anlatımlarına ve sonraki araştırmalara dayanarak anlatır. Scott ekibinin ölümünde planlamanın mı yoksa olağandışı soğuğun mu belirleyici olduğu hâlâ tartışılır. Oates'in ünlü son sözü de yalnızca Scott'un günlüğünden bilinir."
     },
     {
       "id": "kasgarli-mahmud-dunya-haritasi-1072",
@@ -550,7 +554,8 @@
           "Kitap kime sunuldu? Eser, büyük olasılıkla 1077’de Ebü’l-Kāsım Abdullah’a sunuldu. Bu adın Halife Muktedî-Biemrillâh’a mı, yoksa oğluna mı ait olduğu araştırmacılar arasında tartışmalıdır.",
           "Mahmud’un yaşamı büyük ölçüde belirsizdir. Doğum yılı ve Bağdat’a neden geldiği bilinmez; bilgilerin çoğu kendi eserinden gelir. Eserde geçen farklı tarihler yüzünden bazı araştırmacılar yazılış yılını 1077 olarak kabul eder."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Kaşgarlı Mahmud'un Divânu Lugâti't-Türk'ünü ve içindeki dünya haritasını, eserin kendisine ve onun üzerine yapılan çalışmalara dayanarak anlatır. Mahmud'un yaşamı büyük ölçüde belirsizdir. Haritadaki Cabarka'nın Japonya olup olmadığı ve eserin kime sunulduğu da tartışmalıdır."
     },
     {
       "id": "marco-polo-yolculugu-1271",
@@ -741,7 +746,8 @@
           "Taíno nüfusu ne kadardı, çöküşü neden oldu? Hispaniola’nın 1492’deki nüfusu için tahminler on binlerden bir milyona, hatta daha yükseğe kadar uzanır. Çöküşte salgın hastalıkların mı yoksa zorla çalıştırma ve şiddetin mi payının daha büyük olduğu tarihçiler arasında tartışılır.",
           "Karayı ilk kim gördü? Gözcü Rodrigo de Triana’ya atfedilen çağrı ile Kolomb’un birkaç saat önce uzakta bir ışık gördüğü iddiası ödül tartışmasına yol açtı. Işığın ne olduğu ve gözcünün kimliği kaynaklarda kesin değildir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Kolomb'un 1492 yolculuğunu yalnızca bir varış olarak değil, Taíno halkı için başlayan yıkımla birlikte ele alır. Kolomb'un tam olarak hangi adaya çıktığı ve karayı ilk kimin gördüğü tartışmalıdır. Taíno nüfusuna ilişkin tahminler de birbirinden çok farklıdır."
     },
     {
       "id": "seydi-ali-reis-miratul-memalik-1553",
@@ -831,7 +837,8 @@
           "Çatışmaların sonucu nedir? Hor Fakkan ve Maskat önündeki çarpışmaların ayrıntıları ve kayıp sayıları büyük ölçüde Seydi Ali’nin kendi anlatımına ve Osmanlı kaynaklarına dayanır; rakamlar kaynaktan kaynağa değişir. Fırtınanın on gün sürdüğü bilgisi de onun anlatımından gelir.",
           "Kitâbü’l-Muhît ne kadar özgün? Seydi Ali, İbn Mâcid ve Süleyman el-Mehrî gibi Arap denizcilerin kitaplarından yoğun biçimde yararlandı; bunları kendi gözlemleri ve denizcilerden duyduklarıyla birleştirdi. Hangi bilginin derleme, hangisinin kendi gözlemi olduğunu ayırmak her zaman mümkün değildir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Seydi Ali Reis'in gemilerini yitirdikten sonra karadan İstanbul'a dönüşünü, büyük ölçüde kendi eseri Mir'âtü'l-Memâlik'e dayanarak anlatır. Deniz çarpışmalarının ayrıntıları, kayıp sayıları ve fırtınanın süresi ağırlıklı olarak onun anlatımından gelir. Eserin ilk Türkçe seyahatname sayılıp sayılamayacağı da tartışmalıdır."
     },
     {
       "id": "everest-hillary-tenzing-1953",
@@ -1029,7 +1036,8 @@
           "Tamamlanma ve açılış tarihi. Britannica kanalın Ağustos 1869'da tamamlandığını, 17 Kasım'da resmen açıldığını söyler; BnF iki denizin 18 Ağustos 1869'da Acı Göller'de birleştiğini yazar; TDV ise tamamlanmayı 16 Kasım 1869 olarak verir (törenler 15-16 Kasım'da Port Said'de başlamış, gemi alayı 17 Kasım'da yola çıkmıştı).",
           "Hisse satışı ve borç rakamları. Satış bedeli Rothschild Arşivi ve Wikipedia'da yuvarlak 4 milyon sterlin, Wikipedia'nın İsmail maddesinde 3.976.582 sterlindir; Britannica 176.602 hisse ve hisse başına 568 frank verir (Said'in hissesi başka yerde yaklaşık 177.000). Borç için Britannica 7 milyondan yaklaşık 100 milyon sterline (1876) der; Wikipedia 3 milyondan yaklaşık 90 milyon sterline der."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Süveyş Kanalı'nın 1869'daki açılışını kazı, angarya, diplomasi çekişmesi ve Mısır'ın borçlarıyla birlikte anlatır. Kazıda ölen işçi sayısı kesin olarak bilinmez ve tahminler birbirinden çok farklıdır, bu yüzden metin kesin sayı vermez. Osmanlı onayının günü ile borç rakamları da kaynaklara göre değişir."
     },
     {
       "id": "machu-picchu-bingham-1911",
@@ -1135,7 +1143,8 @@
           "\"Keşif\" sözü. Burger, Bingham'a \"bilimsel keşifçi\" denmesini yerinde bulur; yerel halkın ve Lizárraga'nın siteyi önceden bildiği ise inkâr edilemez.",
           "Yapım tarihi. Yazılı kayıtlara dayanan 1440-1450 sonrası tahminine karşılık 2021 AMS tarihlemeleri kullanımı yaklaşık 1420'ye çekti."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Bingham'ın 1911'de Machu Picchu'ya çıkışını, kendi yazılarına, basın haberlerine ve güncel tarihleme çalışmalarına dayanarak anlatır; alanda o sırada çiftçi aileler yaşıyordu. \"Keşif\" sözü tartışmalıdır, çünkü yerel halk burayı önceden biliyordu. Çocuk rehberin adı ve yapının tarihlendirilmesi gibi ayrıntılar da kesin değildir."
     }
   ]
 }

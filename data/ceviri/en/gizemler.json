@@ -124,7 +124,7 @@
   "baslik": "An Ocean on Gazelle Skin",
   "seoBaslik": "Piri Reis Map 1513: An Ocean on Gazelle Skin",
   "altBaslik": "A map drawn by an Ottoman sailor in 1513 still draws people toward their own theories five centuries later.",
-  "ozet": "Piri Reis's world map is a precious document that bears traces of a lost map of Columbus. The claims of an “ice-free Antarctica” and of “aliens,” on the other hand, have been scientifically refuted.",
+  "ozet": "Piri Reis's world map is a precious document; in his notes on the map, Piri Reis writes that he also drew on a lost map of Columbus. The claims of an “ice-free Antarctica” and of “aliens,” on the other hand, have been scientifically refuted.",
   "yer": "Gallipoli (Gelibolu), Ottoman Empire",
   "yilEtiketi": "Muharram 919 (March-April 1513)",
   "bolumler": [
@@ -232,7 +232,8 @@
     "Piri Reis writes that he obtained Columbus's map through a captured Spanish sailor. Because Columbus's own maps are lost, this claim cannot be verified; whether the map was really based on such a source remains unproven.",
     "Charles Hapgood claimed that the southern coast was ice-free Antarctica. This view is rejected scientifically; most researchers regard that area as the hypothetical southern continent often drawn on maps of the period (Terra Australis) or as the coast of South America bent in order to fit it on the sheet."
    ]
-  }
+  },
+  "editorNotu": "This account of Piri Reis’s 1513 world map is based on the TDV Encyclopaedia of Islam and books written about the map. Piri Reis lists a map by Columbus amongst the sources he drew upon; however, as Columbus’s own maps are lost, this connection cannot be verified. The view that the southern coastline depicts ice-free Antarctica is, however, scientifically rejected."
  },
  "kayip-roanoke-kolonisi-1590": {
   "baslik": "A Single Word Carved on a Post",
@@ -355,7 +356,8 @@
     "Are the Lumbee people descendants of the colonists? This was suggested in the 19th century. DNA research continues, but there is no conclusive result because there are no definitively identified colonist remains to compare.",
     "Are the Dare Stones genuine? The 47 stones that appeared in 1939-1940 are regarded as fakes. As for the first stone, most experts are doubtful, but it could be proven neither genuine nor fake. The story that they “vanished without a trace” is exaggerated; supernatural explanations also have no historical basis."
    ]
-  }
+  },
+  "editorNotu": "This story examines the disappearance of the English colonists who settled on Roanoke Island in 1587, drawing on John White’s account from 1590 and subsequent historical research. There is no written record indicating the colonists’ fate; none of the theories put forward has been definitively proven."
  },
  "tutankamon-laneti-1922": {
   "baslik": "The Pharaoh's Curse Was Born in the Newspapers",
@@ -715,7 +717,8 @@
     "It is debated whether the calendar ring showed a 365-day solar calendar or a 354-day lunar calendar. Statistical studies from 2020 and 2024 that count the holes in the fragmentary ring strengthened the case for 354 (or 355) days; however, this is an inference, not a direct observation.",
     "The inscriptions mention five planets, but none of the planetary gears has survived. The full model proposed in 2021 is a reconstruction; how the planetary display actually worked is unknown."
    ]
-  }
+  },
+  "editorNotu": "This story explains, based on scientists’ books and articles, how the gear mechanism recovered from the Antikythera wreck came to be understood as an astronomical instrument. The date and place of the instrument’s construction are not certain; nor is it known exactly how the planetary indicator actually worked, and the proposed complete model is a reconstruction."
  },
  "voynich-el-yazmasi-1420": {
   "baslik": "The Book No One Can Read",
@@ -830,13 +833,14 @@
     "Did the book belong to Rudolf II and Roger Bacon? Marci's letter reports this as hearsay he had heard from an acquaintance; it has not been proved that the 600-florin purchase of a manuscript recorded in Rudolf's accounts in 1599 was this book. The radiocarbon date also points to more than a century after Bacon. The authenticity of the faded Horcicky signature on the first page is also disputed.",
     "Reports that it has “finally been solved” have not been verified. Newbold's 1921 Bacon claim was refuted in 1931; the 2019 “proto-Romance language” solution was quickly criticized by experts. Claims about aliens or another world are completely baseless; the place where it was written is also still unknown."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the known history of the Voynich Manuscript and the efforts to decipher it, drawing on the Beinecke Library’s catalogue and scholarly publications. It is unclear whether the text is a language, a cipher or a meaningless script; no solution has yet managed to read the entire text coherently."
  },
  "zigetvar-kanuni-turbesi-1566": {
   "baslik": "The Tomb Beneath the Vineyards",
   "seoBaslik": "Suleiman the Magnificent's Tomb, Szigetvár 1566",
   "altBaslik": "The trace Suleiman the Magnificent left behind at Szigetvár was lost for four centuries; how did a research team go looking for it?",
-  "ozet": "Suleiman the Magnificent died in his tent during the siege of Szigetvár in 1566; it was known that his internal organs were buried there and a tomb built over them. The site of the demolished tomb was searched for in the wrong place for centuries; work between 2013 and 2016 found it, most probably, beneath a vineyard.",
+  "ozet": "Suleiman the Magnificent died in his tent during the siege of Szigetvár in 1566; it was reported that his internal organs were buried there and a tomb built over them. The site of the demolished tomb was searched for in the wrong place for centuries; work between 2013 and 2016 found it, most probably, beneath a vineyard.",
   "yer": "Szigetvár (Zigetvar) and Turbék, Hungary",
   "yilEtiketi": "September 1566 (search for the tomb and excavations: 2013-2016)",
   "bolumler": [
@@ -948,7 +952,8 @@
     "Is the heart buried there? The tradition that the internal organs were buried near Szigetvár rests on contemporary sources and is widely accepted; but which organs were buried is not certain. No such remains have been reported from the excavations. Stories of a heart in a golden vessel, or the claim that the tomb lay beneath the church, have not been confirmed by any finding.",
     "How long did the death stay secret? The length of the secrecy is given in the sources as between 42 and 48 days. The date of Selim's accession also differs by a few days in some sources."
    ]
-  }
+  },
+  "editorNotu": "This account describes the death of Suleiman the Magnificent in 1566 and the search for the location of his mausoleum near Zigetvar, based on the TDV Encyclopaedia of Islam and a publication by the excavation team. It is highly likely that the structure discovered is the mausoleum, but there is no inscription providing direct proof of this. Nor is it certain which remains are buried there."
  },
  "mary-celeste-1872": {
   "baslik": "A Deck with No One on It",
@@ -1074,7 +1079,7 @@
   "baslik": "The Long Journey of the Winged Seahorse",
   "seoBaslik": "Lydian Hoard: The Winged Seahorse's Long Journey",
   "altBaslik": "The Lydian treasure looted from the burial mounds of Uşak went to New York, came back, and was stolen once more.",
-  "ozet": "In the mid-1960s the Lydian burial mounds around the village of Güre in Uşak were plundered by illicit digging, and the artefacts were sold to the Metropolitan Museum in New York. Turkey won the treasure back in 1993 after a long lawsuit; but its most famous piece, the winged seahorse brooch, was stolen by the museum's own director.",
+  "ozet": "In the mid-1960s the Lydian burial mounds around the village of Güre in Uşak were plundered by illicit digging, and the artefacts were sold to the Metropolitan Museum in New York. Turkey won the treasure back in 1993 after a long lawsuit; but its most famous piece, the winged seahorse brooch, was later stolen from the museum and replaced with a forgery.",
   "yer": "Güre, Uşak, Turkey",
   "yilEtiketi": "Artefacts: 7th-6th century BC; looting: c. 1965-1968; return: 1993; brooch's return: 2013",
   "bolumler": [
@@ -1187,7 +1192,8 @@
     "How many artefacts were plundered? The total number is not exactly known. In 1998 ten more pieces from illicit excavation were recovered; in 2000 eight gold objects thought to belong to the treasure were seen in a private gallery in Paris. Some pieces are thought still to be in collections abroad. The sources also give differing information about the dates of the illicit digs and who took part; 1965-1968 is the widely given date.",
     "Which tumulus did the brooch come from, and is the treasure cursed? In the Turkish press the brooch is mostly said to have come from Aktepe, but this is not certain. The rumour that the treasure is cursed is folk belief; there is no evidence for it."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the return to Turkey of artefacts looted from the Lydian tombs around the village of Güre in Uşak, and what became of the winged seahorse brooch. There is no evidence to suggest that the treasure belonged to Croesus; nor is it known exactly how many artefacts were looted or the precise dates of the excavations."
  },
  "agatha-christie-kayboluyor-1926": {
   "baslik": "Agatha Christie Vanishes",
@@ -1434,6 +1440,7 @@
     "The origin of the severe chest and skull injuries in three of the four people found in the stream bed is disputed. Simulations showed that a small slab avalanche could cause similar injuries; some experts find this surprising. The cause of the soft-tissue losses on some of the bodies is also not known for certain.",
     "Dozens of theories have been put forward, such as a military test, radiation, infrasound or an outside attack. The reported trace of radiation on a victim's clothing fed some of them, but around the tent there were only the group's own tracks, and no theory has been proven by documents."
    ]
-  }
+  },
+  "editorNotu": "This story recounts the incident involving nine hikers who died in the Northern Urals in 1959, drawing on the findings of the investigation, an avalanche modelling study conducted in 2021, and press reports. Whilst the avalanche explanation is a plausible scenario, it is not definitive; the cause of some of the injuries and soft-tissue damage remains a matter of debate."
  }
 }

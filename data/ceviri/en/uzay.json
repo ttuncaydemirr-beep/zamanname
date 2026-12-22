@@ -119,7 +119,8 @@
         "Where exactly did the spark come from? The Board found an arc in the cabin's left-hand equipment bay, near the wiring of the environmental control system; but a single ignition source could not be determined with certainty. This remains uncertain today.",
         "Who bears the main responsibility? The Board highlighted the conditions that made the fire deadly (pure oxygen, flammable materials, careless wiring, inadequate escape) and shortcomings in program management. Historians and commentators of the time have put different emphasis on how responsibility was shared between NASA and the contractor."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the fire that claimed the lives of Gus Grissom, Ed White and Roger Chaffee during a launch pad rehearsal on 27 January 1967, and the subsequent changes made, based on documents from NASA’s investigation committee and museum sources. A single source of ignition has not been definitively identified. There are also differing accounts regarding how responsibility was shared between NASA and the contractor."
   },
   "mavi-mermer-fotografi-1972": {
     "baslik": "The Blue Marble: A Portrait of Earth Taken on the Way to the Moon",
@@ -237,11 +238,12 @@
         "The photograph was taken with a hand-held 70-millimetre Hasselblad."
       ],
       "tartismali": [
-        "Who pressed the shutter? NASA officially attributes the frame to the crew. Schmitt remembers taking it himself; according to former NASA archivist Mike Gentry, all three have said “I did”, and NASA's internal review could neither confirm nor refute any claim. The most common guess is Schmitt, but there is no definitive document.",
+        "Who pressed the shutter button? NASA officially credits the photograph to the crew. Schmitt recalls taking it himself; according to former NASA archivist Mike Gentry, all three claimed, ‘It was me’, and NASA’s internal investigation was unable to confirm or refute any of the claims. The most common assumption is that it was Schmitt, but there is no definitive evidence. One of NASA’s web pages, however, credits the photograph to Evans.",
         "Was the photograph flipped? According to compiled sources, in the raw frame the South Pole was at the top and the published version was rotated by about 180 degrees. This detail does not appear on NASA's promotional pages.",
         "Is the claim “the most reproduced photograph” certain? This description rests not on a definitive ranking but on assessments by people such as Gentry. The time of the shot and the distance from Earth also vary by source."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the ‘Blue Marble’ photograph taken by the Apollo 17 crew on 7 December 1972 whilst en route to the Moon, based on sources from NASA and the Smithsonian. It is not certain which crew member took the photograph. Details such as whether the camera was rotated, the time of the shot and the distance, as well as the description of it as ‘the most reproduced photograph’, should be treated with caution."
   },
   "gagarin-vostok-1-1961": {
     "baslik": "Poyekhali! Gagarin's First Spaceflight",
@@ -364,7 +366,8 @@
         "Why are the details of the flight inconsistent? The highest point of the orbit is 301 or 327 kilometres depending on the source; the landing time differs by about 10 minutes between sources; and the names of the woman who first saw Gagarin, and of the girl, are also written differently.",
         "What caused the 1968 crash? The official investigation said the aircraft went out of control while avoiding a bird or a balloon; in 2013 Alexei Leonov stated that a Su-15 passing close by put the aircraft into a dive. The exact cause is still debated."
       ]
-    }
+    },
+    "editorNotu": "This story recounts Yuri Gagarin’s flight on 12 April 1961, when he orbited the Earth once aboard Vostok 1, drawing on sources such as the ESA, NASA and the Smithsonian. The details of how the launch and parachute landing came about, as well as some of the flight’s measurements, vary across the sources. The exact cause of the plane crash in which Gagarin died in 1968 is still a matter of debate."
   },
   "laika-sputnik-2-1957": {
     "baslik": "Laika: From the Street to Orbit, a Flight with No Return",
@@ -487,7 +490,8 @@
         "Why did the cabin overheat? Whether the satellite's remaining attached to the rocket's core stage was a malfunction or by design, why part of the thermal insulation was lost, and the effect of the sunlit parts of the orbit vary by source.",
         "Was there a plan to put her to sleep with poisoned food? The plan under which the dog would live a few days and then be put to sleep without suffering is reported in the sources, but its details are disputed."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the tale of Laika, who was launched into orbit on 3 November 1957 aboard Sputnik 2 and for whom no return was planned, drawing on sources such as NASA, the Smithsonian and RFE/RL. It was not until 2002 that it was revealed that Laika had died a few hours after the launch. The reasons why the cabin overheated and the details of the plan to put her to sleep remain a matter of debate."
   },
   "opportunity-mars-2004": {
     "baslik": "Opportunity: A 90-Day Mission, a 15-Year Journey",
@@ -734,7 +738,8 @@
         "Is Pluto a planet? The IAU's planet criteria (especially the “cleared its orbit” condition) are criticised by some planetary scientists, and the decision was taken by the vote of the astronomers attending the general assembly in Prague. The debate in the scientific community has not entirely ended.",
         "Did the discovery confirm Lowell's prediction? Pluto is much lighter than the Planet X that Lowell was looking for; its mass is less than 0.25 percent of Earth's, and the 1989 Voyager 2 flyby showed that Neptune's mass explained the deviations. For this reason the discovery is most often seen as the result of Tombaugh's systematic survey rather than of Lowell's calculation."
       ]
-    }
+    },
+    "editorNotu": "This story recounts Clyde Tombaugh’s discovery of Pluto in 1930, the name suggested by Venetia Burney, and the years that followed, based on sources from the observatory, NASA and the IAU. The 2006 decision regarding dwarf planets is still criticised by some planetary scientists. The discovery is also often regarded as the result of Tombaugh’s systematic survey rather than Lowell’s calculations."
   },
   "sputnik-1-1957": {
     "baslik": "Beep Beep: Sputnik 1 and the First Sound of the Space Age",
@@ -857,7 +862,8 @@
         "Why did Korolyov hurry? Korolyov's worry that the United States would launch a satellite first appears in the sources; but the historian Asif Siddiqi notes that his information about an American attempt may have been mistaken.",
         "There are small numerical discrepancies: the Smithsonian gives the diameter as 58.3 centimetres and NASA 58 centimetres; the signal duration also varies between 21 and 22 days depending on the source."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the launch of Sputnik 1 by the Soviet Union on 4 October 1957 and the ‘Sputnik shock’ it caused in the US, drawing on research by NASA, the Smithsonian and space historians. It discusses the extent to which this shock was exaggerated by politics and the press. There are also slight discrepancies in the sources regarding the satellite’s diameter and signal duration."
   },
   "tereskova-vostok-6-1963": {
     "baslik": "Chaika: Valentina Tereshkova's Three Days",
@@ -980,7 +986,8 @@
         "Who made the choice, and how well did the flight go? According to NASA the final choice was made by Khrushchev; RussianSpaceWeb calls this an oversimplification. Some contemporaries' later criticism of Tereshkova rests on anonymous and contradictory accounts; it is not verified in the sources.",
         "Where exactly was the landing site? The sources describe the same region, near the Kazakhstan–Altai border, differently: RussianSpaceWeb writes about 620 kilometres north-east of Karaganda, other sources about 200 kilometres west of Barnaul. The exact point does not match across the sources."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the flight of Valentina Tereshkova, the first woman to travel into space aboard Vostok 6 on 16 June 1963, drawing on sources such as the ESA, NASA and the Smithsonian. The accounts of the problems encountered during the flight do not fully correspond with the flight log. There are also discrepancies regarding who made the selection and the exact location of the landing site."
   },
   "voyager-altin-plak-1977": {
     "baslik": "Greetings from Earth: The Voyager Golden Records",
@@ -1099,6 +1106,7 @@
         "How long will the record last? The phrase “millions, even billions of years” is an estimate, not a measured value. Whether anyone will ever find the record is also unknown.",
         "When did Voyager 1 enter interstellar space? The date 25 August 2012 rests on a sudden change in particle density, and the findings were announced in 2013; because one of the signs of the crossing (the direction of the magnetic field) did not change as expected, some scientists were cautious at first."
       ]
-    }
+    },
+    "editorNotu": "This story recounts the history of the gold-plated record—carrying greetings, images, sounds and music—carried by the two Voyager spacecraft launched in 1977, based on sources from NASA and the Smithsonian. There are two conflicting accounts as to why the song ‘Here Comes the Sun’ is not on the record. As for how long the record will last, this is an estimate rather than a measurement."
   }
 }

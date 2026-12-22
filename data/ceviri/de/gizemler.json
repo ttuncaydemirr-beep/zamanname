@@ -124,7 +124,7 @@
     "baslik": "Ein Ozean auf Gazellenhaut",
     "seoBaslik": "Piri-Reis-Karte 1513: Ein Ozean auf Gazellenhaut",
     "altBaslik": "Eine Karte, die ein osmanischer Seemann 1513 zeichnete, zieht noch nach fünf Jahrhunderten Menschen in den Bann ihrer eigenen Theorien.",
-    "ozet": "Die Weltkarte des Piri Reis ist ein wertvolles Dokument, das Spuren einer verschollenen Karte des Kolumbus trägt. Die Behauptungen von einer „eisfreien Antarktis“ und von „Außerirdischen“ dagegen sind wissenschaftlich widerlegt.",
+    "ozet": "Die Weltkarte des Piri Reis ist ein wertvolles Dokument; in seinen Anmerkungen auf der Karte schreibt Piri Reis, dass er sich auch auf eine verschollene Karte des Kolumbus gestützt habe. Die Behauptungen von einer „eisfreien Antarktis“ und von „Außerirdischen“ dagegen sind wissenschaftlich widerlegt.",
     "yer": "Gelibolu (Gallipoli), Osmanisches Reich",
     "yilEtiketi": "Muharram 919 (März–April 1513)",
     "bolumler": [
@@ -232,7 +232,8 @@
         "Piri Reis schreibt, er sei über einen gefangenen spanischen Seemann an die Karte des Kolumbus gelangt. Da Kolumbus' eigene Karten verloren sind, lässt sich diese Behauptung nicht überprüfen; ob die Karte tatsächlich auf einer solchen Quelle beruht, bleibt unbewiesen.",
         "Charles Hapgood behauptete, die Südküste sei das eisfreie Antarktika. Diese Ansicht wird wissenschaftlich zurückgewiesen; die meisten Forscher sehen in dem Gebiet den hypothetischen Südkontinent, der auf Karten der Zeit häufig gezeichnet wurde (Terra Australis), oder die Küste Südamerikas, die gebogen wurde, damit sie aufs Blatt passt."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert die Weltkarte von Piri Reis aus dem Jahr 1513 auf der Grundlage der „TDV-Enzyklopädie des Islam“ sowie weiterer Bücher, die sich mit dieser Karte befassen. Piri Reis zählt unter den von ihm herangezogenen Quellen auch eine Karte von Kolumbus; da Kolumbus’ eigene Karten jedoch verloren gegangen sind, lässt sich dieser Zusammenhang nicht bestätigen. Die Ansicht, dass es sich bei der Küste im Süden um die eisfreie Antarktis handelt, wird wissenschaftlich widerlegt."
   },
   "kayip-roanoke-kolonisi-1590": {
     "baslik": "Ein einziges Wort, in einen Pfosten geritzt",
@@ -355,7 +356,8 @@
         "Sind die Lumbee Nachkommen der Kolonisten? Dies wurde im 19. Jahrhundert behauptet. DNA-Untersuchungen laufen, aber es gibt kein sicheres Ergebnis, da keine eindeutig identifizierten Überreste von Kolonisten zum Vergleich vorliegen.",
         "Sind die Dare-Steine echt? Die 47 Steine, die 1939–1940 auftauchten, gelten als Fälschungen. Beim ersten Stein sind die meisten Experten skeptisch, doch er ließ sich weder als echt noch als gefälscht beweisen. Die Erzählung, sie seien „spurlos verschwunden“, ist übertrieben; auch übernatürliche Erklärungen haben keine historische Grundlage."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte befasst sich mit dem Verschwinden der englischen Kolonisten, die sich 1587 auf Roanoke Island niedergelassen hatten, und stützt sich dabei auf John Whites Bericht aus dem Jahr 1590 sowie auf spätere historische Untersuchungen. Es gibt kein schriftliches Dokument, das Aufschluss über das Schicksal der Kolonisten gibt; keine der vorgebrachten Theorien ist als gesichert anzusehen."
   },
   "tutankamon-laneti-1922": {
     "baslik": "Der Fluch des Pharao wurde in den Zeitungen geboren",
@@ -715,7 +717,8 @@
         "Es ist umstritten, ob der Kalenderring einen Sonnenkalender mit 365 Tagen oder einen Mondkalender mit 354 Tagen anzeigte. Statistische Studien von 2020 und 2024, die die Löcher im bruchstückhaften Ring zählen, stützten eher die Variante 354 (oder 355); das ist jedoch keine direkte Beobachtung, sondern ein Rückschluss.",
         "Die Inschriften erwähnen fünf Planeten, doch keines der Planetenzahnräder ist erhalten. Das 2021 vorgeschlagene Gesamtmodell ist eine Rekonstruktion; wie die Planetenanzeige tatsächlich funktionierte, ist unbekannt."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert anhand von Büchern und Artikeln von Wissenschaftlern, wie das aus dem Antikythera-Schiffswrack geborgene Zahnradwerk als astronomisches Instrument interpretiert wurde. Der Zeitpunkt und der Ort der Herstellung des Instruments sind nicht eindeutig geklärt; auch ist nicht bekannt, wie der Planetenanzeiger tatsächlich funktionierte – das vorgeschlagene vollständige Modell ist eine Rekonstruktion."
   },
   "voynich-el-yazmasi-1420": {
     "baslik": "Das Buch, das niemand lesen kann",
@@ -830,13 +833,14 @@
         "Gehörte das Buch Rudolf II. und Roger Bacon? Marcis Brief gibt dies als Gerücht wieder, das er von einem Bekannten gehört hatte; ob der in Rudolfs Rechnungen verzeichnete Handschriftenkauf von 1599 für 600 Florin dieses Buch betraf, ist nicht nachgewiesen. Auch das Radiokarbondatum weist auf mehr als ein Jahrhundert nach Bacon. Die Echtheit der verblassten Unterschrift Horcicky auf der ersten Seite ist ebenfalls umstritten.",
         "Meldungen, es sei „endlich entschlüsselt“, wurden nicht bestätigt. Newbolds Bacon-Behauptung von 1921 wurde 1931 widerlegt; die „Ur-Romanisch“-Lösung von 2019 wurde von Experten rasch kritisiert. Behauptungen über Außerirdische oder eine andere Welt sind völlig haltlos; auch der Entstehungsort ist weiterhin unbekannt."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert die bekannte Geschichte des Voynich-Manuskripts und die Bemühungen, es zu entziffern, und stützt sich dabei auf Einträge der Beinecke-Bibliothek sowie auf wissenschaftliche Veröffentlichungen. Es ist unklar, ob es sich bei dem Text um eine Sprache, einen Code oder eine bedeutungslose Schrift handelt; bisher ist es noch niemandem gelungen, den gesamten Text schlüssig zu entziffern."
   },
   "zigetvar-kanuni-turbesi-1566": {
     "baslik": "Das Grabmal unter den Weinbergen",
     "seoBaslik": "Süleymans Grabmal in Szigetvár 1566: Unter Weinbergen",
     "altBaslik": "Die Spur, die Süleyman der Prächtige in Szigetvár hinterließ, blieb vierhundert Jahre verschollen; wie suchte ein Forschungsteam danach?",
-    "ozet": "Süleyman der Prächtige starb 1566 während der Belagerung von Szigetvár in seinem Zelt; bekannt war, dass seine inneren Organe dort beigesetzt und darüber eine Türbe (ein Grabmal) errichtet worden war. Der Ort des zerstörten Bauwerks wurde jahrhundertelang an der falschen Stelle gesucht; die Arbeiten der Jahre 2013–2016 fanden es höchstwahrscheinlich unter einem Weinberg.",
+    "ozet": "Süleyman der Prächtige starb 1566 während der Belagerung von Szigetvár in seinem Zelt; es wurde berichtet, dass seine inneren Organe dort beigesetzt und darüber eine Türbe (ein Grabmal) errichtet worden sei. Der Ort des zerstörten Bauwerks wurde jahrhundertelang an der falschen Stelle gesucht; die Arbeiten der Jahre 2013–2016 fanden es höchstwahrscheinlich unter einem Weinberg.",
     "yer": "Szigetvár und Turbék, Ungarn",
     "yilEtiketi": "September 1566 (Suche nach der Türbe und Grabungen: 2013–2016)",
     "bolumler": [
@@ -948,7 +952,8 @@
         "Ist das Herz dort begraben? Die Überlieferung, die inneren Organe seien nahe Szigetvár beigesetzt worden, beruht auf zeitgenössischen Quellen und ist weithin anerkannt; welche Organe begraben wurden, ist aber nicht sicher. Aus den Grabungen wurden keine solchen Überreste gemeldet. Erzählungen von einem Herzen in einem goldenen Gefäß oder die Behauptung, die Türbe liege unter der Kirche, wurden durch keinen Befund bestätigt.",
         "Wie lange blieb der Tod geheim? Die Dauer der Geheimhaltung wird in den Quellen mit 42 bis 48 Tagen angegeben. Auch das Datum von Selims Thronbesteigung weicht in einigen Quellen um einige Tage ab."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert den Tod von Suleiman dem Prächtigen im Jahr 1566 und die Suche nach dem Standort seines Grabmals in der Nähe von Zigetvar, basierend auf der „TDV-Enzyklopädie des Islam“ sowie der Veröffentlichung des Ausgrabungsteams. Es wird als sehr wahrscheinlich angesehen, dass es sich bei dem gefundenen Bauwerk um das Grabmal handelt, doch gibt es keine Inschrift, die dies direkt belegt. Auch ist nicht sicher, welche Personen dort bestattet wurden."
   },
   "mary-celeste-1872": {
     "baslik": "Ein Deck ohne Menschen",
@@ -1074,7 +1079,7 @@
     "baslik": "Die lange Reise des geflügelten Seepferdchens",
     "seoBaslik": "Lydischer Schatz: Die Reise des geflügelten Seepferdchens",
     "altBaslik": "Der aus den Grabhügeln von Uşak geplünderte lydische Schatz ging nach New York, kehrte zurück und wurde noch einmal gestohlen.",
-    "ozet": "Mitte der 1960er Jahre wurden die lydischen Grabhügel (Tumuli) rund um das Dorf Güre bei Uşak durch Raubgrabungen geplündert, und die Funde wurden an das Metropolitan Museum in New York verkauft. Die Türkei erhielt den Lydischen Hort (Karun-Schatz) nach einem langen Prozess 1993 zurück; doch sein berühmtestes Stück, die Brosche mit dem geflügelten Seepferdchen, wurde vom eigenen Direktor des Museums gestohlen.",
+    "ozet": "Mitte der 1960er Jahre wurden die lydischen Grabhügel (Tumuli) rund um das Dorf Güre bei Uşak durch Raubgrabungen geplündert, und die Funde wurden an das Metropolitan Museum in New York verkauft. Die Türkei erhielt den Lydischen Hort (Karun-Schatz) nach einem langen Prozess 1993 zurück; doch sein berühmtestes Stück, die Brosche mit dem geflügelten Seepferdchen, wurde später aus dem Museum gestohlen und durch eine Fälschung ersetzt.",
     "yer": "Güre, Uşak, Türkei",
     "yilEtiketi": "Fundstücke: 7.–6. Jahrhundert v. Chr.; Plünderung: um 1965–1968; Rückgabe: 1993; Rückkehr der Brosche: 2013",
     "bolumler": [
@@ -1187,7 +1192,8 @@
         "Wie viele Stücke wurden geplündert? Die Gesamtzahl ist nicht genau bekannt. 1998 wurden zehn weitere Stücke aus Raubgrabungen sichergestellt; im Jahr 2000 wurden in einer Privatgalerie in Paris acht goldene Stücke gesehen, die man dem Schatz zurechnet. Einige Stücke befinden sich vermutlich noch in Sammlungen im Ausland. Auch zu den Zeitpunkten der Raubgrabungen und den Beteiligten machen die Quellen unterschiedliche Angaben; 1965–1968 ist der verbreitet genannte Zeitraum.",
         "Aus welchem Grabhügel stammt die Brosche, und ist der Schatz verflucht? In der türkischen Presse heißt es meist, die Brosche stamme aus Aktepe, doch das ist nicht sicher. Das Gerücht, der Schatz sei verflucht, ist Volksglaube; es gibt keinen Beleg dafür."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte handelt von der Rückführung der aus den lydischen Gräbern in der Umgebung des Dorfes Güre in Uşak entwendeten Kunstwerke in die Türkei und von dem Schicksal der Brosche in Form eines geflügelten Seepferdchens. Es gibt keinen Beweis dafür, dass der Schatz tatsächlich Krönus gehörte; auch ist nicht genau bekannt, wie viele Kunstwerke geplündert wurden und wann genau die Ausgrabungen stattfanden."
   },
   "agatha-christie-kayboluyor-1926": {
     "baslik": "Agatha Christie verschwindet",
@@ -1434,6 +1440,7 @@
         "Die Ursache der schweren Brust- und Schädelverletzungen bei drei der vier im Bachbett gefundenen Personen ist umstritten. Simulationen zeigten, dass eine kleine Schneebrettlawine ähnliche Verletzungen verursachen kann; manche Fachleute finden das überraschend. Auch die Ursache der Weichteilverluste an einigen Leichen ist nicht sicher bekannt.",
         "Es wurden Dutzende Theorien vorgebracht, etwa ein Militärtest, Strahlung, Infraschall oder ein Angriff von außen. Die gemeldete Strahlungsspur an der Kleidung eines Opfers nährte manche davon, doch rund um das Zelt gab es nur die Spuren der Gruppe selbst, und keine Theorie ist durch Dokumente belegt."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert den Vorfall um neun Wanderer, die 1959 im Nordural ums Leben kamen, und stützt sich dabei auf die Ergebnisse der Ermittlungen, eine Lawinenmodellstudie aus dem Jahr 2021 sowie Presseberichte. Die Lawinenhypothese ist zwar ein plausibles Szenario, aber nicht endgültig bewiesen; die Ursache einiger Verletzungen und Weichteilverluste wird nach wie vor diskutiert."
   }
 }

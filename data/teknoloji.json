@@ -91,7 +91,8 @@
           "Nokia'nın gerilemesi sık sık iPhone'a bağlanır. Aalto'dan Vuori ve INSEAD'den Huy'un Nokia yöneticileriyle 76 görüşmeye dayanan çalışması ise asıl nedeni şirket içi korku kültürüne ve kötü haberin yukarı iletilmemesine bağlar; tek bir neden üzerinde uzlaşı yok.",
           "Projenin başlangıcı kesin değil: Wired, Jobs'un telefonu 2002 dolaylarında düşünmeye başladığını yazar; Jean-Marie Hullot 2000'de Jobs'u telefona yönlendirdiğini söyler; resmî proje ise Kasım 2004'te Jobs'un ekibe talebiyle başlatıldı."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Steve Jobs'un 2007'de iPhone'u tanıtmasını Apple'ın basın bildirilerine ve dönemin haberlerine dayanarak anlatır. Çoklu dokunmatik teknolojisi daha önce başka yerlerde geliştirilmiştir. Projenin ne zaman başladığı ve Nokia'nın gerilemesinde iPhone'un payı ise tartışmalıdır."
     },
     {
       "id": "arpanet-ilk-mesaj-lo-1969",
@@ -187,7 +188,8 @@
           "“Lo” bilinçli bir espri miydi? “Lo and behold” (bakın hele) ilişkilendirmesi sonradan yapıldı; yarım kalan mesaj bir plan değil, tesadüftü.",
           "İnternetin doğum günü hangisi? 1969 ARPANET'in başlangıcıdır; “internet” için çoğu zaman 1983'teki TCP/IP geçişi esas alınır. Hangi tarihin “doğum” sayılacağı tanıma bağlıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 29 Ekim 1969'da ARPANET üzerinden gönderilmek istenen \"LOGIN\" sözcüğünün neden yalnızca \"LO\" olarak ulaştığını; UCLA, IEEE ve Internet Society gibi kurumların kaynaklarına dayanarak anlatır. Mesajın saati kaynaklarda farklı yorumlanır, \"Lo and behold\" bağlantısı ise sonradan kurulmuştur. 1969'un mu yoksa 1983'teki TCP/IP geçişinin mi internetin doğumu sayılacağı tanıma bağlıdır."
     },
     {
       "id": "kisisel-bilgisayar-ucluusu-1977",
@@ -280,7 +282,8 @@
           "Üçlüye “Trinity” demek yerinde mi? Bu ad sonradan verilmiş bir etikettir (kimi kaynaklara göre Byte dergisi); 1977'de piyasada başka makineler de vardı.",
           "Fiyat ve tarih ayrıntıları kesin değil. PET'in fiyatı kaynaklara göre 495, 595 ya da 795 dolar; Apple II'nin tanıtım günü ise 16 veya 17 Nisan olarak geçer."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, 1977'de çıkan Commodore PET, Apple II ve TRS-80'in kit yerine hazır bilgisayar fikrini nasıl piyasaya sürdüğünü müze ve dergi kaynaklarına dayanarak anlatır. \"İlk kişisel bilgisayar\" unvanı tanıma göre değişir ve \"Trinity\" adı sonradan verilmiştir. PET'in fiyatı ile Apple II'nin tanıtım günü de kaynaklarda farklı geçer."
     },
     {
       "id": "kasparov-deep-blue-1997",
@@ -375,7 +378,8 @@
           "İkinci oyunda insan müdahalesi var mıydı? Kasparov, makinenin fazla “insanca” oynadığını düşünüp IBM'den hile şüphesiyle hamle dökümünü istedi. IBM ekibi müdahale olmadığını söyler, Kasparov kuşkusunu uzun yıllar sürdürdü; 2017'deki kitabında ise hile yapılmadığı sonucuna vardığını yazdı. Bazı sonraki analizler, Kasparov'un teslim olduğu konumda beraberliğin mümkün olduğunu gösterdi.",
           "Birinci oyundaki tuhaf hamle bir hata mıydı? Murray Campbell'in, Nate Silver'ın 2012 tarihli kitabında aktarılan anlatımına göre Deep Blue yazılım hatası yüzünden rastgele bir hamle yaptı ve bu Kasparov'u yanıltmış olabilir. Bu, ekip üyesinin sonradan yaptığı bir anlatımdır; Kasparov'un moralini ne kadar etkilediği kanıtlanmış değildir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Garry Kasparov'un 11 Mayıs 1997'de IBM'in Deep Blue'suna 3,5-2,5 yenildiği maçı IBM, Computer History Museum ve dönemin haberlerine dayanarak anlatır. İnsan müdahalesi şüphesini IBM ekibi reddeder; Kasparov da 2017'deki kitabında hile yapılmadığı sonucuna vardığını yazmıştır. İlk oyundaki tuhaf hamlenin yazılım hatası olduğu ise bir ekip üyesinin sonradan yaptığı anlatıma dayanır, etkisi kanıtlanmış değildir."
     },
     {
       "id": "ilk-web-sitesi-cern-1991",
@@ -474,7 +478,8 @@
           "Öneri resmen onaylandı mı? Amirin düştüğü “belirsiz ama heyecan verici” notu bazı kaynaklarda onay sayılır; Bilgisayar Tarihi Müzesi ise iki önerinin de onaylanmadığını, resmî olmayan destekle ilerlendiğini yazar. W3C'ye göre Eylül 1990'da amir bir NeXT bilgisayarının alınmasını onayladı.",
           "Web'in doğum günü hangisi? 1989 (öneri), 1990'ın sonu (ilk sunucu ve tarayıcı), 6 Ağustos 1991 (duyuru) ve 30 Nisan 1993 (herkese açılış) farklı kaynaklarda dönüm noktası olarak anılır. Hangisinin “doğum” sayılacağı tanıma bağlıdır."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Tim Berners-Lee'nin 1989'daki önerisinden CERN'in 30 Nisan 1993'te Web yazılımını herkese açmasına uzanan süreci CERN, W3C ve Computer History Museum kaynaklarına dayanarak anlatır. Önerinin resmen onaylanıp onaylanmadığı konusunda kaynaklar ayrışır. Web'in doğum günü olarak hangi tarihin sayılacağı da tanıma bağlıdır."
     },
     {
       "id": "nokia-snake-1998",
@@ -574,7 +579,8 @@
           "Snake'i kim icat etti? Fikrin tek sahibi yoktur: Blockade (1976), Worm (1978) ve Nibbler (1982) gibi öncüller ve çok sayıda benzeri vardı. Nokia türü icat etmedi, yaygınlaştırdı.",
           "Tetris neden bırakıldı? Armanto'nun MEL dergisine anlattığına göre hak sahipleri her telefondan pay istediği için Nokia vazgeçti. Bu, yalnızca Armanto'nun anlatımıdır; kaynaklarda bağımsız bir belge bulunmaz."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Taneli Armanto'nun Nokia 6110 için hazırladığı Snake'in 1976'daki Blockade'e uzanan köklerini ve telefonlardaki yolculuğunu Nokia blogu, söyleşiler ve sektör yazılarına dayanarak anlatır. Oyunun yılı 1997 ya da 1998 olarak geçer ve türün tek bir mucidi yoktur. Tetris'in neden bırakıldığı ise yalnızca Armanto'nun anlatımına dayanır."
     },
     {
       "id": "tetris-1984",
@@ -667,11 +673,12 @@
           "Pajitnov ile Henk Rogers 1996'da oyunun haklarını yönetmek için The Tetris Company'yi kurdu."
         ],
         "tartismali": [
-          "İlk sürümün tarihi tartışmalı. Pek çok anlatım Haziran 1984'ü verir; Britannica 1985 der. MoMA kataloğu ise iki yılı da anar.",
+          "İlk sürümün tarihi tartışmalı. Pek çok anlatım Haziran 1984'ü verir; Britannica 1985 der.",
           "Batı'ya satılan haklar yasal mıydı? Robert Stein, Pajitnov'un teleks yanıtını onay saydı ve hakları Mirrorsoft'a sattı; Elorg ise sonradan bu satışların yasal olmadığını söyledi. Taraflar olayı farklı anlatıyor.",
           "\"520 milyon\" gibi satış rakamları The Tetris Company'nin açıklamasına dayanıyor; bağımsız olarak doğrulanmış değildir ve sürümlerin nasıl sayıldığına göre değişir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Alexey Pajitnov'un Moskova'da geliştirdiği Tetris'in lisans karmaşası ve Game Boy anlaşmasıyla dünyaya yayılışını müze kayıtlarına ve tarih yazılarına dayanarak anlatır. İlk sürümün tarihi için 1984 ve 1985 yılları geçer, Batı'ya satılan hakların yasallığını da taraflar farklı anlatır. Satış rakamları şirket açıklamasına dayanır ve bağımsız olarak doğrulanmamıştır."
     },
     {
       "id": "attention-is-all-you-need-2017",
@@ -767,7 +774,8 @@
           "Adın ve başlığın hikâyesi doğru mu? Başlığın Beatles'ın “All You Need Is Love” şarkısına gönderme olduğu ve “Transformer” adının nasıl seçildiği (sözcüğün sesinin beğenilmesi ya da Transformers çizgi dizisine şakayla gönderme) yazarların sonradan yaptığı anlatımlara dayanır; anlatımlar birbirinden biraz farklıdır ve belgelenmiş bir tutanak yoktur.",
           "Yazar sırası katkıyı gösterir mi? Hayır: makaledeki dipnot, bütün yazarların eşit katkıda bulunduğunu ve sıranın rastgele olduğunu belirtir. Kimin hangi parçayı yaptığı yalnızca kısa katkı notundan ve yazarların sonraki anlatımlarından bilinir."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Google'daki 8 araştırmacının 12 Haziran 2017'de yayımladığı ve Transformer mimarisini tanıtan makaleyi, makalenin kendisine ve sonraki anlatımlara dayanarak ele alır. Dikkat mekanizması 2014'teki bir çalışmadan gelir; bazı araştırmacıların öncülük savı ise yaygın kabul görmemiştir. Başlığın ve adın hikâyesi de yazarların sonradan yaptığı, birbirinden biraz farklı anlatımlara dayanır."
     },
     {
       "id": "eniac-tanitimi-1946",
@@ -874,7 +882,8 @@
           "\"İlk bilgisayar\" meselesi. Yargıç Larson patenti birkaç gerekçeyle geçersiz saydı; IEEE Computer Society'ye göre kararı Atanasoff'u elektronik bilgisayarın ilk mucidi saydı. Britannica ise ENIAC ile Colossus'un uzun süre ilk elektronik dijital bilgisayarlar sayıldığını yazar; Colossus gizliydi ve belirli bir şifre işi içindi. Cevap, \"bilgisayar\" tanımına bağlıdır.",
           "Depolanmış program fikrinin sahibi ve peron hikâyesi. Von Neumann'ın 1945 tarihli İlk Taslak'ında yalnız onun adı vardı; Eckert ve Mauchly anılmadı, bu yüzden fikirdeki pay tartışmalıdır. Goldstine'in von Neumann'la peronda karşılaşması Goldstine'in kendi anlatımına dayanır; istasyonun yeri (Aberdeen mi Philadelphia mı) kaynaklarda farklı geçer."
         ]
-      }
+      },
+      "editorNotu": "Bu hikâye, Şubat 1946'da tanıtılan ENIAC'ı ve tanıtımda görünmez kalan 6 kadın programcıyı üniversite, müze ve mahkeme kayıtlarına dayanarak anlatır. Tüp sayısı, ağırlık, maliyet ve tanıtımın günü kaynaklarda farklı verilir. \"İlk bilgisayar\" unvanı ise \"bilgisayar\" tanımına bağlı olarak tartışılır."
     }
   ]
 }

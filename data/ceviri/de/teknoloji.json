@@ -116,7 +116,8 @@
         "Nokias Niedergang wird oft dem iPhone zugeschrieben. Eine Studie von Vuori (Aalto) und Huy (INSEAD), die auf 76 Gesprächen mit Nokia-Managern beruht, führt die Hauptursache dagegen auf eine Kultur der Angst im Unternehmen und darauf zurück, dass schlechte Nachrichten nicht nach oben weitergegeben wurden; über eine einzige Ursache besteht keine Einigkeit.",
         "Der Beginn des Projekts ist nicht sicher: Wired schreibt, Jobs habe um 2002 begonnen, über ein Telefon nachzudenken; Jean-Marie Hullot sagt, er habe Jobs 2000 auf ein Telefon gebracht; das offizielle Projekt wurde jedoch im November 2004 mit Jobs’ Auftrag an das Team gestartet."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert die Vorstellung des iPhones durch Steve Jobs im Jahr 2007 auf der Grundlage von Apples Pressemitteilungen und den damaligen Nachrichtenberichten. Die Multitouch-Technologie war bereits zuvor an anderer Stelle entwickelt worden. Wann das Projekt begann und inwieweit das iPhone zum Niedergang von Nokia beigetragen hat, ist umstritten."
   },
   "arpanet-ilk-mesaj-lo-1969": {
     "baslik": "Lo: Warum die erste Nachricht des Internets auf halbem Weg abbrach",
@@ -239,7 +240,8 @@
         "War „Lo“ ein bewusster Scherz? Die Verbindung zu „Lo and behold“ wurde nachträglich hergestellt; die halbfertige Nachricht war ein Zufall, kein Plan.",
         "Welcher Tag ist der Geburtstag des Internets? 1969 ist der Beginn des ARPANET; für das „Internet“ wird meist der TCP/IP-Wechsel von 1983 zugrunde gelegt. Welches Datum als „Geburt“ gilt, hängt von der Definition ab."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte erklärt anhand von Quellen von Institutionen wie der UCLA, dem IEEE und der Internet Society, warum das Wort „LOGIN“, das am 29. Oktober 1969 über das ARPANET gesendet werden sollte, nur als „LO“ ankam. Der Zeitpunkt der Nachricht wird in den Quellen unterschiedlich interpretiert, während der Zusammenhang mit „Lo and behold“ erst später hergestellt wurde. Ob das Jahr 1969 oder die TCP/IP-Umstellung im Jahr 1983 als Geburtsstunde des Internets gilt, hängt von der jeweiligen Definition ab."
   },
   "kisisel-bilgisayar-ucluusu-1977": {
     "baslik": "Einstecken und loslegen: Die drei Computer von 1977",
@@ -359,7 +361,8 @@
         "Ist es passend, das Trio „Trinity“ zu nennen? Dieser Name ist eine nachträglich vergebene Bezeichnung (nach manchen Quellen vom Magazin Byte); 1977 gab es auf dem Markt auch andere Maschinen.",
         "Die Angaben zu Preis und Datum sind nicht gesichert. Der Preis des PET wird je nach Quelle mit 495, 595 oder 795 Dollar angegeben; der Vorstellungstag des Apple II erscheint als 16. oder 17. April."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert anhand von Quellen aus Museen und Zeitschriften, wie der 1977 erschienene Commodore PET, der Apple II und der TRS-80 das Konzept des fertigen Computers anstelle eines Bausatzes auf den Markt brachten. Die Bezeichnung „erster Personalcomputer“ ist je nach Definition unterschiedlich, und der Name „Trinity“ wurde erst später vergeben. Auch der Preis des PET und das Datum der Vorstellung des Apple II werden in den Quellen unterschiedlich angegeben."
   },
   "kasparov-deep-blue-1997": {
     "baslik": "Neunzehn Züge: Kasparow, Deep Blue und die einstündige letzte Partie",
@@ -481,7 +484,8 @@
         "Gab es in der zweiten Partie menschliches Eingreifen? Kasparow fand, die Maschine spiele zu „menschlich“, und verlangte von IBM aus Betrugsverdacht den Ausdruck der Züge. Das IBM-Team sagt, es habe keinen Eingriff gegeben; Kasparow hielt viele Jahre an seinem Verdacht fest; in seinem Buch von 2017 schrieb er jedoch, er sei zu dem Schluss gekommen, dass nicht betrogen wurde. Einige spätere Analysen zeigten, dass in der Stellung, in der Kasparow aufgab, ein Remis möglich war.",
         "War der seltsame Zug in der ersten Partie ein Fehler? Nach Murray Campbells Darstellung, die in Nate Silvers Buch von 2012 wiedergegeben wird, machte Deep Blue wegen eines Softwarefehlers einen zufälligen Zug, und das könnte Kasparow in die Irre geführt haben. Das ist eine nachträgliche Darstellung eines Teammitglieds; wie stark sie Kasparows Moral beeinflusste, ist nicht bewiesen."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert das Match vom 11. Mai 1997, in dem Garry Kasparov gegen IBMs Deep Blue mit 3,5:2,5 verlor, und stützt sich dabei auf Angaben von IBM, dem Computer History Museum sowie auf damalige Medienberichte. Das IBM-Team weist den Verdacht auf menschliches Eingreifen zurück; auch Kasparov schreibt in seinem 2017 erschienenen Buch, dass er zu dem Schluss gekommen sei, dass kein Betrug vorlag. Dass es sich bei dem seltsamen Zug in der ersten Partie um einen Softwarefehler handelte, beruht auf der späteren Schilderung eines Teammitglieds; der Einfluss dieses Fehlers ist jedoch nicht nachgewiesen."
   },
   "ilk-web-sitesi-cern-1991": {
     "baslik": "Diese Maschine ist ein Server: Die erste Website und die Öffnung des Web für alle",
@@ -607,7 +611,8 @@
         "Wurde der Vorschlag offiziell genehmigt? Die Notiz „vage, aber aufregend“, die sein Vorgesetzter hinschrieb, gilt in manchen Quellen als Genehmigung; das Computer History Museum schreibt dagegen, keiner der beiden Vorschläge sei genehmigt worden, man habe mit inoffizieller Unterstützung weitergearbeitet. Laut W3C genehmigte der Vorgesetzte im September 1990 die Anschaffung eines NeXT-Rechners.",
         "Welcher Tag ist der Geburtstag des Web? 1989 (der Vorschlag), Ende 1990 (erster Server und Browser), der 6. August 1991 (die Ankündigung) und der 30. April 1993 (die Öffnung für alle) werden in verschiedenen Quellen als Wendepunkte genannt. Welcher als „Geburt“ gilt, hängt von der Definition ab."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert den Prozess von Tim Berners-Lees Vorschlag im Jahr 1989 bis hin zur Freigabe der Web-Software durch das CERN am 30. April 1993 für die breite Öffentlichkeit und stützt sich dabei auf Quellen des CERN, des W3C und des Computer History Museum. Die Quellen gehen auseinander, ob der Vorschlag offiziell genehmigt wurde oder nicht. Welches Datum als Geburtstag des Webs gilt, hängt ebenfalls von der jeweiligen Definition ab."
   },
   "nokia-snake-1998": {
     "baslik": "Die Schlange in der Hosentasche: Nokia und Snake",
@@ -734,7 +739,8 @@
         "Wer hat Snake erfunden? Die Idee hat keinen einzelnen Urheber: Es gab Vorläufer wie Blockade (1976), Worm (1978) und Nibbler (1982) und zahlreiche ähnliche Spiele. Nokia hat das Genre nicht erfunden, sondern verbreitet.",
         "Warum wurde Tetris fallen gelassen? Nach dem, was Armanto dem Magazin MEL erzählte, verzichtete Nokia darauf, weil die Rechteinhaber von jedem Telefon einen Anteil wollten. Das ist allein Armantos Darstellung; in den Quellen findet sich kein unabhängiges Dokument."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte erzählt anhand des Nokia-Blogs, von Interviews und Fachartikeln von den Wurzeln des von Taneli Armanto für das Nokia 6110 entwickelten Spiels „Snake“, die bis zum Spiel „Blockade“ aus dem Jahr 1976 zurückreichen, sowie von dessen Entwicklung auf Mobiltelefonen. Als Entstehungsjahr des Spiels wird 1997 oder 1998 angegeben, und es gibt keinen einzigen Erfinder dieses Genres. Die Gründe, warum „Tetris“ aufgegeben wurde, beruhen ausschließlich auf Armantos Schilderung."
   },
   "tetris-1984": {
     "baslik": "Fallende Blöcke: Tetris von Moskau in die Welt",
@@ -854,11 +860,12 @@
         "Pajitnov und Henk Rogers gründeten 1996 The Tetris Company, um die Rechte am Spiel zu verwalten."
       ],
       "tartismali": [
-        "Das Datum der ersten Version ist umstritten. Viele Darstellungen nennen Juni 1984; Britannica nennt 1985. Der MoMA-Katalog erwähnt beide Jahre.",
+        "Das Erscheinungsdatum der ersten Ausgabe ist umstritten. Viele Quellen geben Juni 1984 an; die Britannica nennt 1985.",
         "Waren die an den Westen verkauften Rechte legal? Robert Stein wertete Pajitnovs Telex-Antwort als Zustimmung und verkaufte die Rechte an Mirrorsoft; Elorg erklärte später, diese Verkäufe seien nicht legal gewesen. Die Parteien schildern den Vorgang unterschiedlich.",
         "Verkaufszahlen wie „520 Millionen“ beruhen auf Angaben von The Tetris Company; sie sind nicht unabhängig bestätigt und schwanken je nachdem, wie die Versionen gezählt werden."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte schildert anhand von Museumsunterlagen und historischen Aufzeichnungen das Lizenzchaos um „Tetris“, das Alexey Pajitnov in Moskau entwickelt hatte, sowie dessen weltweite Verbreitung durch den Game-Boy-Vertrag. Als Erscheinungsjahr der ersten Version werden die Jahre 1984 und 1985 genannt; hinsichtlich der Rechtmäßigkeit der an den Westen verkauften Rechte gehen die Aussagen der Beteiligten auseinander. Die Verkaufszahlen basieren auf Angaben des Unternehmens und wurden nicht unabhängig bestätigt."
   },
   "attention-is-all-you-need-2017": {
     "baslik": "Attention Is All You Need: Die Geburt des Transformers",
@@ -981,6 +988,7 @@
         "Stimmt die Geschichte hinter Namen und Titel? Dass der Titel eine Anspielung auf den Beatles-Song „All You Need Is Love“ ist und wie der Name „Transformer“ gewählt wurde (weil einem der Klang des Wortes gefiel oder als scherzhafte Anspielung auf die Zeichentrickserie Transformers), beruht auf späteren Schilderungen der Autoren; die Schilderungen weichen leicht voneinander ab, und es gibt kein dokumentiertes Protokoll.",
         "Zeigt die Reihenfolge der Autoren den Beitrag? Nein: Die Fußnote im Paper besagt, dass alle Autoren gleich viel beigetragen haben und die Reihenfolge zufällig ist. Wer welchen Teil gemacht hat, ist nur aus dem kurzen Beitragsvermerk und aus späteren Schilderungen der Autoren bekannt."
       ]
-    }
+    },
+    "editorNotu": "Diese Geschichte befasst sich mit dem am 12. Juni 2017 von 8 Forschern bei Google veröffentlichten Artikel, in dem die Transformer-Architektur vorgestellt wurde, und stützt sich dabei auf den Artikel selbst sowie auf spätere Darstellungen. Der Aufmerksamkeitsmechanismus stammt aus einer Studie aus dem Jahr 2014; der Anspruch einiger Forscher auf die Pionierrolle hat jedoch keine breite Akzeptanz gefunden. Die Geschichte des Titels und des Namens basiert ebenfalls auf den später von den Autoren abgegebenen, leicht voneinander abweichenden Darstellungen."
   }
 }
