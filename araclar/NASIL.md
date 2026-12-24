@@ -15,3 +15,8 @@
 ## Amblem (30 Kasım 2026)
 - Tüm kartların altında, "Zamanname" yazısının yanında profil fotoğrafıyla aynı amblem (`araclar/amblem.png`) bulunur. Kart üreticileri bu dosyayı kendi klasörlerinden okur; silme.
 - Üreticiler her kartta yazı/amblem çakışmasını ölçer; çıktıda "ÇAKIŞMA" satırı görürsen metni kısaltıp o kartı yeniden üret. Çakışmalı kart asla zamanlanmaz.
+
+## Ocak 2027 Story planı (CEO onayı 24 Aralık 2026)
+- 18 Story: Pzt, Çrş, Cum, Cmt 19:00; dosyalar `2027-01/story/<tarih>-19.png`, içerik `plan/2027-01-story.json`. 2 Metricool hakkı yedekte.
+- Yeni kart türü `bugun` ("Tarihte bugün · <gün>") yalnız yıl dönümü tam o gün olan Story'lerde; diğerleri `ozet`. Alt satır: "Devamı: zamanname.com · profildeki bağlantı".
+- Zamanlama 1 Ocak'ta (Metricool hakkı ayın 1'inde sıfırlanır), sohbetteki hatırlatmayla.

@@ -2,7 +2,7 @@
 import asyncio, json, sys, html, base64, pathlib
 AMBLEM = "data:image/png;base64," + base64.b64encode((pathlib.Path(__file__).parent / "amblem.png").read_bytes()).decode()
 from playwright.async_api import async_playwright
-SITE = "file:///home/claude/tarih/index.html"
+SITE = "file:///home/claude/zamanname/index.html"
 W, H = 1080, 1920
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
@@ -37,8 +37,10 @@ async def kart(pg, k):
         g = f'<span class="etiket">Günün sözü</span><div class="soz">{e(k["metin"])}</div><div class="kaynak">— {e(k["kaynak"])}</div><div class="hik">Hikâyesi: <b>{e(k["baslik"])}</b><br>Profildeki bağlantıda</div>'
     elif k["tur"] == "bilgi":
         g = f'<span class="etiket">Biliyor muydun?</span><div class="bilgi">{e(k["metin"])}</div><div class="hik">“{e(k["baslik"])}” hikâyesinden<br><b>Tamamı profildeki bağlantıda</b></div>'
+    elif k["tur"] == "bugun":
+        g = f'<span class="etiket">Tarihte bugün · {e(k["gun"])}</span><h1>{e(k["baslik"])}</h1><div class="cta">{e(k["metin"])}</div><div class="hik"><b>Devamı: zamanname.com · profildeki bağlantı</b></div>'
     elif k["tur"] == "ozet":
-        g = f'<span class="etiket">Bugün ne okusan?</span><h1>{e(k["baslik"])}</h1><div class="cta">{e(k["metin"])}</div><div class="hik"><b>Hikâyenin tamamı profildeki bağlantıda</b></div>'
+        g = f'<span class="etiket">Bugün ne okusan?</span><h1>{e(k["baslik"])}</h1><div class="cta">{e(k["metin"])}</div><div class="hik"><b>Devamı: zamanname.com · profildeki bağlantı</b></div>'
     else:
         if k.get("soru"):
             g = f'<span class="etiket">Bugünün sorusu akışta</span><h1>{e(k["baslik"])}</h1><div class="cta">Cevabını gönderinin altına yaz. Doğru cevap ilk yorumda.</div><div class="hik"><b>Profile dokun, gönderiyi gör</b></div>'
